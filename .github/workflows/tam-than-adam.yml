@@ -1,0 +1,48 @@
+name: Audio Adam – Ôn Tâm thần 13 câu
+on:
+  push:
+    paths: ["tools/tam-than-adam/**", ".github/workflows/tam-than-adam.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  tts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix: {shard: [0, 1, 2, 3]}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - name: Cài VieNeu-TTS
+        run: |
+          pip install -q vieneu soundfile numpy
+          pip install -q "onnxruntime==1.22.1"
+          sudo apt-get install -y -qq ffmpeg >/dev/null
+      - name: Tạo giọng Adam
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          OUT: ${{ runner.temp }}/out
+          SHARD: ${{ matrix.shard }}
+          NSHARD: "4"
+        run: |
+          python engine/vieneu_batch.py
+          cd "$OUT"; for f in *.wav; do ffmpeg -loglevel error -y -i "$f" -ac 1 -af loudnorm=I=-16:TP=-1.5 -b:a 64k "${f%.wav}.mp3" && rm "$f"; done; ls -la
+      - uses: actions/upload-artifact@v4
+        with: {name: "mp3-${{ matrix.shard }}", path: "${{ runner.temp }}/out/*.mp3"}
+  publish:
+    needs: tts
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {path: mp3, merge-multiple: true}
+      - name: Đẩy lên nhánh audio-tam-than
+        run: |
+          ls -la mp3; cp -r mp3 "$RUNNER_TEMP/mp3"
+          git config user.name "video-bot"; git config user.email "video-bot@users.noreply.github.com"
+          git checkout -f --orphan audio-tam-than && git rm -rf -q . && git clean -fdq
+          cp "$RUNNER_TEMP"/mp3/*.mp3 . && git add -A && git commit -qm "Audio Adam – Ôn Tâm thần 13 câu" && git push -f origin audio-tam-than
