@@ -1,0 +1,811 @@
+{
+ "title": "Sốc giảm thể tích – Phần 4: Ngoài chấn thương, sốc bỏng và áp dụng tại giường",
+ "tts": "vieneu",
+ "vieneu": {
+  "voice": "Adam"
+ },
+ "voice": "vi-VN-NamMinhNeural",
+ "rate": "-8%",
+ "series": "THƯ VIỆN Y KHOA ONLINE",
+ "subtitle": "Sốc giảm thể tích · seri Sốc (4)",
+ "part": "Sốc giảm thể tích · Phần 4/4",
+ "source_short": "Nguồn: Hướng dẫn châu Âu chảy máu chấn thương 2023 · ATLS 11 (2025) · ESICM dịch 2024–2025 · ESICM truyền máu 2021 · BSH 2022 · EAST 2017 · WHO 2025 · ESGE, ACG 2021 · ABA 2024 · thử nghiệm gốc · Cannon NEJM 2018 · Marino, Guyton",
+ "sign": "Thư Viện Y Khoa Online",
+ "lexicon": {
+  "Glasgow-Blatchford": "gờ lát gâu blát phớt",
+  "% diện tích bỏng": "phần trăm diện tích bỏng",
+  "Ringer lactate": "rinh gơ lắc tát",
+  "PATCH-Trauma": "pát chờ trô ma",
+  "CRYOSTAT-2": "crai ô xtát hai",
+  "Indorewala": "in đô rê oa la",
+  "Schreiber": "srai bơ",
+  "Mutschler": "mút xlơ",
+  "Kreimeier": "crai mai ơ",
+  "mL/kg/giờ": "mi li lít mỗi ký mỗi giờ",
+  "UK-REBOA": "u ka rê bô a",
+  "Richards": "ri chát",
+  "CRASH-2": "crát hai",
+  "CRASH-3": "crát ba",
+  "RePHILL": "rê phin",
+  "HALT-IT": "hôn ít",
+  "PROCOAG": "prô cô ác",
+  "ITACTIC": "i tác tích",
+  "CRISTAL": "cri xtan",
+  "Bickell": "bích cồn",
+  "Carrick": "ca rích",
+  "Myburgh": "mai bơc",
+  "Glasgow": "gờ lát gâu",
+  "× 10⁹/L": "giga mỗi lít",
+  "PROPPR": "prốp pơ",
+  "PAMPer": "pam pơ",
+  "COMBAT": "com bát",
+  "STAAMP": "xtam",
+  "4F-PCC": "pê xê xê bốn yếu tố",
+  "Standl": "xtan đồ",
+  "Guyton": "gai tơn",
+  "Cannon": "ca nần",
+  "Bouglé": "bu gơ lê",
+  "Annane": "a nan",
+  "Marino": "ma ri nô",
+  "mmol/L": "mi li mol mỗi lít",
+  "SWiFT": "xuýp",
+  "TOWAR": "tô oa",
+  "WOMAN": "u mần",
+  "REBOA": "rê bô a",
+  "ESICM": "e ét i xê em",
+  "ESAIC": "e ét ai xê",
+  "eFAST": "e phát",
+  "ROTEM": "rô tem",
+  "Nunez": "nu nhét",
+  "Maier": "mai ơ",
+  "Moore": "mua",
+  "mL/kg": "mi li lít mỗi ký",
+  "mEq/L": "mi li đương lượng mỗi lít",
+  "10⁹/L": "giga mỗi lít",
+  "SAFE": "xêi",
+  "ATLS": "a tê eo ét",
+  "EAST": "ít",
+  "ESGE": "e ét gờ e",
+  "FAST": "phát",
+  "LY30": "e li ba mươi",
+  "Guly": "gu li",
+  "Sims": "xim",
+  "SpO₂": "SpO hai",
+  "U/kg": "đơn vị mỗi ký",
+  "mmHg": "mi li mét thuỷ ngân",
+  "g/dL": "gam mỗi đề xi lít",
+  "ROC": "rốc",
+  "BSH": "bê ét hát",
+  "ACG": "a xê gờ",
+  "ABA": "a bê a",
+  "FDA": "ép đê a",
+  "TEG": "tê e gờ",
+  "PCC": "pê xê xê",
+  "CO₂": "CO hai",
+  "g/L": "gam mỗi lít"
+ },
+ "brand": {
+  "next": "Trọn bộ chuyên đề: thuvienykhoa.online"
+ },
+ "scenes": [
+  {
+   "layout": "title",
+   "chapter": "Mở đầu",
+   "kicker": "SỐC GIẢM THỂ TÍCH · PHẦN 4/4",
+   "title": "Ngoài chấn thương,<br>sốc bỏng và tại giường",
+   "subtitle": "Kiểm soát nguồn · xuất huyết tiêu hoá · băng huyết sau sinh · mất huyết tương · bỏng · giờ đầu",
+   "badges": [
+    {
+     "t": "Mỗi bệnh cảnh một luật riêng",
+     "c": "teal",
+     "at": 1
+    },
+    {
+     "t": "PPH: 300 mL",
+     "c": "coral",
+     "at": 2
+    },
+    {
+     "t": "Bỏng: 2 mL/kg/%",
+     "c": "amber",
+     "at": 3
+    }
+   ],
+   "note": "Hướng dẫn châu Âu 2023 · ESGE 2021 · ACG 2021 · WHO/FIGO/ICM 2025 · BSH 2022 · ESAIC 2022 · ABA 2024 · UK-REBOA 2023 · Myburgh 2013",
+   "note_at": 3,
+   "lines": [
+    "Thưa quý đồng nghiệp, chào mừng quý vị đến với phần cuối của loạt bài Sốc giảm thể tích.",
+    "Ba phần trước xoay quanh chấn thương. Phần bốn trả lời câu hỏi: khi nguồn chảy máu nằm ở đường tiêu hoá, ở tử cung, trong phòng mổ, hoặc khi thứ bị mất là huyết tương chứ không phải máu, thì luật chơi thay đổi thế nào.",
+    "Chúng ta sẽ đi qua kiểm soát nguồn chảy máu, xuất huyết tiêu hoá trên, băng huyết sau sinh theo hướng dẫn mới của WHO năm 2025, chảy máu chu phẫu,",
+    "sốc giảm thể tích không mất máu và sốc bỏng, rồi gói tất cả lại thành trình tự giờ đầu tại giường."
+   ],
+   "id": "s01"
+  },
+  {
+   "layout": "flow",
+   "chapter": "Kiểm soát nguồn",
+   "title": "Kiểm soát nguồn chảy máu: người hồi sức cần biết",
+   "ref": "Hướng dẫn châu Âu 2023, KC 19–22 · Jansen (UK-REBOA), JAMA 2023 · tổng hợp từ khuyến cáo, không phải hình gốc",
+   "nodes": [
+    {
+     "id": "a",
+     "t": "Sốc mất máu do chấn thương",
+     "d": "Còn chảy · rối loạn đông máu · hạ nhiệt · toan",
+     "x": 888,
+     "y": 160,
+     "w": 600,
+     "h": 100,
+     "c": "blue",
+     "at": 0
+    },
+    {
+     "id": "b",
+     "t": "Phẫu thuật kiểm soát tổn thương",
+     "d": "Mổ ngắn cầm máu → hồi sức sửa sinh lý → mổ dứt điểm (1B)",
+     "x": 340,
+     "y": 390,
+     "w": 560,
+     "h": 120,
+     "c": "teal",
+     "at": 1
+    },
+    {
+     "id": "c",
+     "t": "Chảy máu chậu",
+     "d": "Đai chậu (1C) · cố định vòng chậu sớm (1B) · chèn gạc ngoài phúc mạc (1C)",
+     "x": 1000,
+     "y": 390,
+     "w": 560,
+     "h": 120,
+     "c": "amber",
+     "at": 2
+    },
+    {
+     "id": "d",
+     "t": "REBOA",
+     "d": "Gợi ý cân nhắc (2C) · UK-REBOA: tử vong 54% vs 42%",
+     "x": 1560,
+     "y": 390,
+     "w": 440,
+     "h": 120,
+     "c": "coral",
+     "at": 3
+    },
+    {
+     "id": "e",
+     "t": "Hồi sức: kích hoạt sớm, chuẩn bị máu, gọi ngoại, can thiệp mạch",
+     "d": "Thuốc cầm máu tại chỗ kết hợp phẫu thuật, chèn gạc (1B)",
+     "x": 888,
+     "y": 610,
+     "w": 900,
+     "h": 100,
+     "c": "green",
+     "at": 4
+    }
+   ],
+   "edges": [
+    {
+     "a": "a",
+     "b": "b",
+     "at": 1
+    },
+    {
+     "a": "a",
+     "b": "c",
+     "at": 2
+    },
+    {
+     "a": "a",
+     "b": "d",
+     "at": 3
+    },
+    {
+     "a": "b",
+     "b": "e",
+     "at": 4
+    },
+    {
+     "a": "c",
+     "b": "e",
+     "at": 4
+    }
+   ],
+   "lines": [
+    "Người làm hồi sức không trực tiếp mổ hay nút mạch, nhưng cần biết khi nào gọi và chuẩn bị gì.",
+    "Phẫu thuật kiểm soát tổn thương, tức mổ ngắn để cầm máu rồi đưa về hồi sức sửa các rối loạn sinh lý trước khi mổ dứt điểm, được khuyến cáo ở người sốc mất máu còn chảy máu, rối loạn đông máu, hoặc tổn thương mạch bụng kèm tuỵ, mức 1B; hạ thân nhiệt và toan cũng là lý do chọn cách này.",
+    "Với chảy máu chậu: đai chậu từ trước viện, đóng và cố định vòng chậu sớm khi có sốc, và chèn gạc ngoài phúc mạc khi còn chảy hoặc không nút mạch kịp.",
+    "Bóng chẹn động mạch chủ là ví dụ về một can thiệp hợp lý về sinh lý nhưng chưa vượt qua thử nghiệm. Hướng dẫn châu Âu năm 2023 gợi ý cân nhắc, mức 2C; cùng năm, UK-REBOA trên 90 người cho tử vong 90 ngày 54% so với 42%, với xác suất 86,9% rằng bóng chẹn làm tăng tử vong.",
+    "Việc của hồi sức là kích hoạt sớm, chuẩn bị máu, gọi ngoại khoa và can thiệp mạch theo nguồn."
+   ],
+   "id": "s02"
+  },
+  {
+   "layout": "compare",
+   "chapter": "Xuất huyết tiêu hoá",
+   "title": "Xuất huyết tiêu hoá trên không do giãn tĩnh mạch",
+   "ref": "ESGE 2021, R1–R4, R9, R11 và thời điểm nội soi, tr. 303–304 · ACG 2021, tr. 900, 903 · BSH 2022, tr. 9",
+   "head": [
+    "Vấn đề",
+    "Khuyến cáo",
+    "Mức"
+   ],
+   "widths": "1fr 2.5fr 1.2fr",
+   "rows": [
+    {
+     "cells": [
+      "Hồi sức",
+      "Đánh giá huyết động ngay · bù thể tích bằng dịch tinh thể khi không ổn định",
+      "ESGE mạnh, thấp"
+     ],
+     "at": 0,
+     "c": "teal"
+    },
+    {
+     "cells": [
+      "Truyền hồng cầu",
+      "Ngưỡng Hb <b>7 g/dL</b> (đích 7–9) · bệnh tim mạch: <b>8 g/dL</b> (đích ≥ 10)",
+      "ESGE mạnh · ACG có điều kiện"
+     ],
+     "at": 1,
+     "c": "coral"
+    },
+    {
+     "cells": [
+      "Phân tầng",
+      "Glasgow-Blatchford ≤ 1: nguy cơ rất thấp",
+      "ESGE"
+     ],
+     "at": 2,
+     "c": "blue"
+    },
+    {
+     "cells": [
+      "Nội soi",
+      "<b>≤ 24 giờ sau hồi sức</b> · không khuyến cáo ≤ 12 giờ, ≤ 6 giờ",
+      "ESGE mạnh, cao"
+     ],
+     "at": 3,
+     "c": "amber"
+    },
+    {
+     "cells": [
+      "Acid tranexamic",
+      "<b>Không dùng</b> (HALT-IT)",
+      "ESGE mạnh, cao · BSH 1A"
+     ],
+     "at": 4,
+     "c": "violet"
+    }
+   ],
+   "lines": [
+    "Xuất huyết tiêu hoá là nguyên nhân quan trọng của sốc mất máu ngoài chấn thương ở hồi sức. ESGE khuyến cáo đánh giá huyết động ngay, và bù thể tích nội mạch kịp thời, ban đầu bằng dịch tinh thể, khi huyết động không ổn định.",
+    "Khác với đích 70 đến 90 gam mỗi lít của chấn thương, các hội tiêu hoá dùng ngưỡng hạn chế: truyền khi hemoglobin từ 7 gam mỗi đề xi lít trở xuống, đích sau truyền 7 đến 9; có bệnh tim mạch thì ngưỡng 8, đích từ 10. ACG lưu ý các thử nghiệm đã loại người chảy máu ồ ạt, nên ở người đang sốc, quyết định truyền vẫn dựa vào lâm sàng.",
+    "Phân tầng bằng điểm Glasgow-Blatchford: từ 1 trở xuống là nguy cơ rất thấp.",
+    "Về nội soi, ESGE khuyến cáo nội soi sớm, trong 24 giờ, sau khi đã hồi sức huyết động, khuyến cáo mạnh, chứng cứ cao; và không khuyến cáo nội soi khẩn trong 12 giờ hay cấp cứu trong 6 giờ. Hồi sức trước, nội soi sau, nhưng không quá 24 giờ.",
+    "Và điểm khác biệt quan trọng nhất: không dùng acid tranexamic."
+   ],
+   "id": "s03"
+  },
+  {
+   "layout": "stats",
+   "chapter": "Băng huyết sau sinh",
+   "title": "Băng huyết sau sinh: ngưỡng mới của WHO 2025",
+   "ref": "WHO/FIGO/ICM 2025, KC 21, 22, 27–29, tr. 38–46 · WOMAN, Lancet 2017",
+   "tiles": [
+    {
+     "tag": "NGƯỠNG MỚI",
+     "v": 300,
+     "suf": " mL",
+     "l": "Kèm bất kỳ dấu huyết động bất thường",
+     "d": "Mạch > 100 · chỉ số sốc > 1 · HA tâm thu < 100 hoặc tâm trương < 60",
+     "c": "coral",
+     "at": 0
+    },
+    {
+     "tag": "HOẶC",
+     "v": 500,
+     "suf": " mL",
+     "l": "Dù huyết động bình thường",
+     "d": "Tuỳ điều kiện nào đến trước · trong 24 giờ, nhất là 2 giờ đầu",
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "tag": "CƠ SỞ",
+     "v": 300,
+     "pre": "> ",
+     "suf": " nghìn",
+     "l": "Phụ nữ, 23 nước",
+     "d": "Phân tích dữ liệu cá thể · tốt hơn ngưỡng 500 mL đơn độc",
+     "c": "teal",
+     "at": 2
+    },
+    {
+     "tag": "TXA",
+     "v": 1,
+     "suf": " g",
+     "l": "Tĩnh mạch trong 10 phút, < 3 giờ sau sinh",
+     "d": "Nhắc 1 g nếu còn chảy sau 30 phút hoặc chảy lại trong 24 giờ",
+     "c": "violet",
+     "at": 3
+    }
+   ],
+   "cols": 4,
+   "note": {
+    "t": "Gói xử trí đồng thời: xoa tử cung · thuốc tăng co · acid tranexamic · dịch tinh thể đẳng trương · khám đường sinh dục · nâng bậc chăm sóc",
+    "at": 4,
+    "c": "green"
+   },
+   "lines": [
+    "Băng huyết sau sinh là một trong những nguyên nhân hàng đầu gây tử vong mẹ, và hướng dẫn hợp nhất năm 2025 của WHO thay đổi cách nhận diện. Thay vì chờ mất 500 mi li lít, hành động khi lượng máu mất đo khách quan từ 300 mi li lít trở lên kèm bất kỳ dấu huyết động bất thường nào: mạch trên 100, chỉ số sốc trên 1, huyết áp tâm thu dưới 100 hoặc tâm trương dưới 60.",
+    "Hoặc khi mất từ 500 mi li lít trở lên, tuỳ điều kiện nào đến trước, trong 24 giờ sau sinh, đặc biệt cảnh giác 2 giờ đầu.",
+    "Cơ sở là phân tích dữ liệu cá thể của hơn 300.000 phụ nữ ở 23 nước: ngưỡng 300 mi li lít kèm dấu huyết động cân bằng tốt giữa độ nhạy và độ đặc hiệu, tốt hơn ngưỡng 500 truyền thống.",
+    "Acid tranexamic 1 gam tĩnh mạch trong 10 phút, dùng trong 3 giờ tính từ lúc sinh, nhắc thêm 1 gam nếu còn chảy sau 30 phút hoặc chảy lại trong 24 giờ. Cơ sở là thử nghiệm WOMAN.",
+    "Và WHO khuyến cáo một gói xử trí làm đồng thời: xoa tử cung, thuốc tăng co, acid tranexamic, dịch truyền tĩnh mạch, khám đường sinh dục và nâng bậc chăm sóc. Dịch dùng tinh thể đẳng trương, không dùng dịch keo."
+   ],
+   "id": "s04"
+  },
+  {
+   "layout": "cards",
+   "chapter": "Sản khoa, chu phẫu",
+   "title": "Fibrinogen trong sản khoa và chảy máu chu phẫu",
+   "ref": "BSH 2022, tr. 8–9 · ESAIC 2022 · Maier, ICM 2024, pdf 2–3 · Vlaar 2021",
+   "cards": [
+    {
+     "tag": "SẢN KHOA",
+     "t": "Fibrinogen < 2 g/L → bù",
+     "d": "BSH 2B · cao hơn ngưỡng 1,5 của chấn thương · ESAIC: không bù dự phòng, bù khi còn chảy kèm giảm (1B)",
+     "c": "coral",
+     "at": 0
+    },
+    {
+     "tag": "KHI NÀO RỐI LOẠN ĐÔNG MÁU",
+     "t": "Mất > 3 lít · thuyên tắc ối · nhau bong non",
+     "d": "Fibrinogen < 2 g/L lúc khởi phát liên quan truyền lượng lớn",
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "tag": "CHU PHẪU",
+     "t": "Khuyến cáo chung về hồng cầu, chế phẩm",
+     "d": "BSH 2C · acid tranexamic 1 g trước rạch da ở phẫu thuật nội trú (1A) · huyết tương hạn chế (ESAIC)",
+     "c": "teal",
+     "at": 2
+    },
+    {
+     "tag": "PHẪU THUẬT TIM",
+     "t": "Xét nghiệm đàn hồi nhớt",
+     "d": "BSH 1B · ESICM: đàn hồi nhớt hay thường quy đều được",
+     "c": "blue",
+     "at": 3
+    }
+   ],
+   "lines": [
+    "Fibrinogen có vai trò riêng trong sản khoa. Hội Huyết học Anh gợi ý bù fibrinogen khi băng huyết còn chảy và fibrinogen dưới 2 gam mỗi lít, cao hơn ngưỡng 1,5 của chấn thương. ESAIC khuyến cáo không bù dự phòng, nhưng bù khi băng huyết đang tiếp diễn kèm giảm fibrinogen.",
+    "Maier lưu ý băng huyết sau sinh thường không kèm rối loạn đông máu, trừ khi mất trên 3 lít, hoặc trong thuyên tắc ối và nhau bong non; fibrinogen dưới 2 lúc khởi phát liên quan nhu cầu truyền máu lượng lớn.",
+    "Với chảy máu nặng trong hoặc sau mổ, áp dụng khuyến cáo chung về hồng cầu và chế phẩm. Hội Huyết học Anh khuyến cáo cho 1 gam acid tranexamic trước khi rạch da ở người phẫu thuật nội trú, mức 1A; ESAIC khuyến cáo truyền huyết tương hạn chế, không dùng huyết tương để bù thể tích.",
+    "Với phẫu thuật tim, Hội Huyết học Anh khuyến cáo dùng xét nghiệm đàn hồi nhớt để hướng dẫn truyền, còn ESICM cho rằng loại nào cũng được."
+   ],
+   "id": "s05"
+  },
+  {
+   "layout": "list",
+   "chapter": "Sốc bỏng",
+   "title": "Sốc bỏng theo ABA 2024",
+   "ref": "Cartotto (ABA), J Burn Care Res 2024, tr. 569–586 · người lớn bỏng ≥ 20% diện tích, 48 giờ đầu",
+   "dense": true,
+   "items": [
+    {
+     "t": "Khởi đầu 2 mL/kg/% diện tích bỏng",
+     "d": "Để giảm tổng dịch · chỉ là mức khởi đầu, chỉnh theo đáp ứng",
+     "c": "coral",
+     "at": 0
+    },
+    {
+     "t": "Nước tiểu 0,5 mL/kg/giờ",
+     "d": "Đích chuẩn thường dùng để chỉnh dịch",
+     "c": "teal",
+     "at": 1
+    },
+    {
+     "t": "Cân nhắc albumin",
+     "d": "Giảm dịch, tăng nước tiểu · bỏng rộng · cứu vãn khi xấu đi · thời điểm chưa rõ",
+     "c": "amber",
+     "at": 2
+    },
+    {
+     "t": "Theo dõi áp lực ổ bụng, nội nhãn",
+     "d": "Chọn lọc · cảnh giác khi dịch tới 6 mL/kg/% diện tích bỏng hoặc 250 mL/kg",
+     "c": "violet",
+     "at": 3
+    },
+    {
+     "t": "Không đưa được khuyến cáo",
+     "d": "Vitamin C liều cao · lọc máu sớm · chọn thuốc vận mạch · huyết tương chỉ trong nghiên cứu",
+     "c": "blue",
+     "at": 4
+    }
+   ],
+   "lines": [
+    "Bỏng rộng là dạng điển hình của sốc giảm thể tích do chấn thương: mất huyết tương kéo dài nhiều giờ qua mao mạch bị tổn thương. Điểm mới nhất của hướng dẫn ABA năm 2024 là công thức khởi đầu: cân nhắc bắt đầu với 2 mi li lít mỗi ký mỗi phần trăm diện tích bỏng để giảm tổng lượng dịch; đây chỉ là mức khởi đầu, sau đó chỉnh theo đáp ứng.",
+    "Lượng nước tiểu 0,5 mi li lít mỗi ký mỗi giờ là đích chuẩn thường dùng để chỉnh dịch.",
+    "ABA đề nghị cân nhắc albumin để giảm lượng dịch và cải thiện nước tiểu, nhất là ở bỏng rộng, và dùng albumin như biện pháp cứu vãn khi hồi sức xấu đi dù đã tăng dịch tinh thể; thời điểm tối ưu chưa rõ.",
+    "Áp lực ổ bụng và áp lực nội nhãn được theo dõi chọn lọc, nhất là khi lượng dịch tiến tới 6 mi li lít mỗi ký mỗi phần trăm diện tích bỏng, hoặc 250 mi li lít mỗi ký.",
+    "Điều đáng chú ý là nhiều câu hỏi chưa có khuyến cáo: vitamin C liều cao, lọc máu liên tục sớm, chọn norepinephrine hay vasopressin; còn huyết tương tươi đông lạnh chỉ dùng trong nghiên cứu. Cách chia dịch theo giờ nên theo phác đồ bỏng của cơ sở."
+   ],
+   "id": "s06"
+  },
+  {
+   "layout": "compare",
+   "chapter": "Không mất máu",
+   "title": "Mất máu hay mất huyết tương: hai cách bù khác nhau",
+   "ref": "Standl 2018, tr. 758 · Kreimeier 2000, pdf 2–3 · Myburgh & Mythen 2013, tr. 1248–1249 · ESICM dịch phần 1 · TCC 8e ch. 141",
+   "head": [
+    "",
+    "Sốc mất máu",
+    "Giảm thể tích không mất máu"
+   ],
+   "widths": "0.9fr 1.7fr 1.7fr",
+   "rows": [
+    {
+     "cells": [
+      "Thứ bị mất",
+      "Máu toàn phần · hồng cầu, yếu tố đông máu",
+      "Huyết tương · nước và điện giải"
+     ],
+     "at": 0,
+     "c": "teal"
+    },
+    {
+     "cells": [
+      "Nguồn",
+      "Chấn thương · tiêu hoá · sản khoa · chu phẫu",
+      "Tiêu chảy, nôn, rò · lợi niệu · sốt, bỏng · tắc ruột"
+     ],
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "cells": [
+      "Điều trị chính",
+      "Cầm máu · máu trước dịch · sửa đông máu",
+      "Bù dịch phục hồi thể tích + điều trị nguyên nhân"
+     ],
+     "at": 2,
+     "c": "coral"
+    },
+    {
+     "cells": [
+      "Chọn dịch",
+      "Tinh thể chỉ để bắc cầu",
+      "Tinh thể đẳng trương · cân bằng thay nước muối (ESICM) · theo loại dịch mất, điện giải, toan kiềm"
+     ],
+     "at": 3,
+     "c": "blue"
+    },
+    {
+     "cells": [
+      "Bẫy",
+      "Bù dịch nhiều trước cầm máu",
+      "Nước muối lượng lớn → toan tăng clo · quá tải ở người già"
+     ],
+     "at": 4,
+     "c": "violet"
+    }
+   ],
+   "lines": [
+    "Sốc giảm thể tích không mất máu có cùng chuỗi huyết động, nhưng thứ bị mất là huyết tương. Kreimeier gọi đây là mất chủ yếu thành phần huyết tương, khác với chấn thương mất máu toàn phần.",
+    "Nguồn mất gồm tiêu chảy, nôn, rò tiêu hoá, đa niệu, sốt, bỏng, tắc ruột.",
+    "Điều trị chủ yếu là bù dịch phục hồi thể tích nội mạch, kèm điều trị nguyên nhân; không cần chế phẩm máu.",
+    "Chọn dịch tinh thể đẳng trương; ESICM gợi ý dịch cân bằng thay nước muối ở người bệnh nặng. Myburgh nhấn mạnh không có dịch lý tưởng: lựa chọn phải dựa vào loại dịch đã mất, điện giải, toan kiềm và cân bằng dịch tích luỹ.",
+    "Bẫy cần tránh: nước muối lượng lớn gây toan chuyển hoá tăng clo, và quá tải dịch ở người già. Truyền từng lần, đánh giá đáp ứng theo nguyên tắc ở chuyên đề Tiếp cận sốc."
+   ],
+   "id": "s07"
+  },
+  {
+   "layout": "flow",
+   "chapter": "Tại giường",
+   "title": "Giờ đầu sốc mất máu do chấn thương: 10 bước",
+   "ref": "Tổng hợp từ Hướng dẫn châu Âu 2023, ATLS 11, BSH 2022, Cannon 2018 · không phải hình gốc · nhiều bước làm song song",
+   "nodes": [
+    {
+     "id": "1",
+     "t": "1 · Nhận diện",
+     "d": "SI ≥ 0,8–1 · lactate · kiềm thiếu",
+     "x": 200,
+     "y": 200,
+     "w": 320,
+     "h": 110,
+     "c": "blue",
+     "at": 0
+    },
+    {
+     "id": "2",
+     "t": "2 · Cầm máu ngoài",
+     "d": "Ép · garô · đai chậu",
+     "x": 560,
+     "y": 200,
+     "w": 320,
+     "h": 110,
+     "c": "coral",
+     "at": 0
+    },
+    {
+     "id": "3",
+     "t": "3 · Kích hoạt MTP",
+     "d": "Lâm sàng · ABC ≥ 2",
+     "x": 920,
+     "y": 200,
+     "w": 320,
+     "h": 110,
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "id": "4",
+     "t": "4 · Acid tranexamic",
+     "d": "< 3 giờ · 1 g + 1 g/8 giờ",
+     "x": 1280,
+     "y": 200,
+     "w": 320,
+     "h": 110,
+     "c": "violet",
+     "at": 1
+    },
+    {
+     "id": "5",
+     "t": "5 · Máu sớm",
+     "d": "O · ≥ 1:2 · dịch bolus nhỏ",
+     "x": 1640,
+     "y": 200,
+     "w": 320,
+     "h": 110,
+     "c": "teal",
+     "at": 1
+    },
+    {
+     "id": "6",
+     "t": "6 · Đích HA",
+     "d": "80–90 · TBI: MAP ≥ 80",
+     "x": 200,
+     "y": 480,
+     "w": 320,
+     "h": 110,
+     "c": "amber",
+     "at": 2
+    },
+    {
+     "id": "7",
+     "t": "7 · Tìm nguồn",
+     "d": "eFAST · CT khi đủ ổn định",
+     "x": 560,
+     "y": 480,
+     "w": 320,
+     "h": 110,
+     "c": "blue",
+     "at": 2
+    },
+    {
+     "id": "8",
+     "t": "8 · Cầm máu dứt điểm",
+     "d": "Mổ · nút mạch · chèn gạc",
+     "x": 920,
+     "y": 480,
+     "w": 320,
+     "h": 110,
+     "c": "coral",
+     "at": 3
+    },
+    {
+     "id": "9",
+     "t": "9 · Truyền theo đích",
+     "d": "Hb 70–90 · Fg > 1,5 · TC > 50 · Ca²⁺ · ấm",
+     "x": 1280,
+     "y": 480,
+     "w": 320,
+     "h": 110,
+     "c": "green",
+     "at": 3
+    },
+    {
+     "id": "10",
+     "t": "10 · Sau cầm máu",
+     "d": "Đánh giá lại · dự phòng huyết khối",
+     "x": 1640,
+     "y": 480,
+     "w": 320,
+     "h": 110,
+     "c": "violet",
+     "at": 4
+    }
+   ],
+   "edges": [
+    {
+     "a": "1",
+     "b": "2",
+     "at": 0
+    },
+    {
+     "a": "2",
+     "b": "3",
+     "at": 1
+    },
+    {
+     "a": "3",
+     "b": "4",
+     "at": 1
+    },
+    {
+     "a": "4",
+     "b": "5",
+     "at": 1
+    },
+    {
+     "a": "6",
+     "b": "7",
+     "at": 2
+    },
+    {
+     "a": "7",
+     "b": "8",
+     "at": 3
+    },
+    {
+     "a": "8",
+     "b": "9",
+     "at": 3
+    },
+    {
+     "a": "9",
+     "b": "10",
+     "at": 4
+    }
+   ],
+   "lines": [
+    "Gói tất cả lại thành trình tự giờ đầu ở sốc mất máu do chấn thương. Đây là trình tự gợi ý do người soạn tổng hợp, và nhiều bước làm song song. Bước một, nhận diện bằng cơ chế, chỉ số sốc từ 0,8 đến 1 trở lên, lactate và kiềm thiếu, không chờ tụt huyết áp. Bước hai, cầm máu ngoài: ép, garô, đai chậu.",
+    "Bước ba, kích hoạt quy trình truyền máu khối lượng lớn sớm. Bước bốn, acid tranexamic nếu còn trong 3 giờ. Bước năm, máu sớm, hồng cầu nhóm O khi chưa có nhóm, huyết tương trên hồng cầu ít nhất 1:2, dịch tinh thể chỉ từng lần nhỏ.",
+    "Bước sáu, đích huyết áp tâm thu 80 đến 90, hoặc huyết áp trung bình từ 80 khi chấn thương sọ não nặng. Bước bảy, tìm nguồn bằng siêu âm tại giường, chụp cắt lớp khi đủ ổn định.",
+    "Bước tám, cầm máu dứt điểm. Bước chín, truyền theo đích: hemoglobin 70 đến 90, fibrinogen trên 1,5, tiểu cầu trên 50, canxi ion bình thường, thân nhiệt bình thường, xét nghiệm mỗi 30 đến 60 phút.",
+    "Bước mười, sau cầm máu: đánh giá chảy tiếp, nợ oxy, đông máu, điện giải; và dự phòng huyết khối bằng ép hơi ngắt quãng sớm, thêm thuốc trong 24 giờ sau khi cầm máu."
+   ],
+   "id": "s08"
+  },
+  {
+   "layout": "compare",
+   "chapter": "Đã bỏ",
+   "title": "Những thực hành đã bị thay thế",
+   "ref": "Bickell 1994 · Myburgh 2013 · CRASH-2 2011 · HALT-IT 2020 · UK-REBOA 2023 · Hướng dẫn châu Âu 2023, KC 13, 15, 27, 32, 36, 37",
+   "head": [
+    "Thực hành",
+    "Lý do bỏ"
+   ],
+   "widths": "1.5fr 2fr",
+   "rows": [
+    {
+     "cells": [
+      "Bù dịch tinh thể nhiều tới HA bình thường trước cầm máu",
+      "Tăng chảy máu, pha loãng, rối loạn đông máu"
+     ],
+     "at": 0,
+     "c": "coral"
+    },
+    {
+     "cells": [
+      "Tinh bột hydroxyethyl, dịch keo thường quy · Ringer lactate khi chấn thương đầu nặng",
+      "Hại thận, cầm máu · nhược trương"
+     ],
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "cells": [
+      "Acid tranexamic sau 3 giờ · trong xuất huyết tiêu hoá",
+      "Tăng tử vong do chảy máu (RR 1,44) · HALT-IT không lợi ích"
+     ],
+     "at": 2,
+     "c": "violet"
+    },
+    {
+     "cells": [
+      "Yếu tố VII hoạt hoá đầu tay · bóng chẹn động mạch chủ thường quy",
+      "Không lợi ích rõ · UK-REBOA có thể có hại"
+     ],
+     "at": 3,
+     "c": "blue"
+    },
+    {
+     "cells": [
+      "Huyết tương để sửa giảm fibrinogen · tiểu cầu thường quy khi dùng kháng tiểu cầu · lọc tĩnh mạch chủ dưới dự phòng",
+      "Kém hiệu quả · không lợi ích · không khuyến cáo"
+     ],
+     "at": 4,
+     "c": "teal"
+    }
+   ],
+   "lines": [
+    "Cuối cùng, những thực hành đã bị thay thế. Bù dịch tinh thể nhiều tới huyết áp bình thường trước khi cầm máu: làm chảy máu nặng hơn, pha loãng và rối loạn đông máu.",
+    "Tinh bột hydroxyethyl và dịch keo thường quy; Ringer lactate ở chấn thương đầu nặng.",
+    "Acid tranexamic sau 3 giờ, vì làm tăng tử vong do chảy máu; và acid tranexamic trong xuất huyết tiêu hoá, vì HALT-IT không thấy lợi ích.",
+    "Yếu tố bảy hoạt hoá đầu tay, và bóng chẹn động mạch chủ thường quy.",
+    "Huyết tương để sửa giảm fibrinogen, truyền tiểu cầu thường quy ở người dùng kháng tiểu cầu, và lọc tĩnh mạch chủ dưới để dự phòng huyết khối."
+   ],
+   "id": "s09"
+  },
+  {
+   "layout": "quiz",
+   "chapter": "Tình huống",
+   "title": "Tình huống: sốc ở người tiêu chảy",
+   "ref": "Ca minh hoạ · Standl 2018 · ESICM dịch phần 1 · Myburgh 2013",
+   "case": "Nữ 78 tuổi, tiêu chảy cấp 3 ngày. Mạch 118, HA 82/50, niêm khô, tiểu ít, creatinin tăng. Hb 15,6 g/dL. Siêu âm: tĩnh mạch chủ dưới nhỏ, xẹp; thất trái nhỏ, co bóp mạnh.",
+   "case_at": 0,
+   "q": "Xử trí ban đầu hợp lý nhất?",
+   "q_at": 1,
+   "options": [
+    "Truyền 2 đơn vị hồng cầu và acid tranexamic",
+    "Albumin 20% để kéo dịch vào lòng mạch",
+    "Tinh thể đẳng trương từng lần, đánh giá đáp ứng sau mỗi lần; sửa điện giải theo xét nghiệm",
+    "Norepinephrine liều cao, hạn chế dịch"
+   ],
+   "answer": 2,
+   "answer_at": 3,
+   "countdown": {
+    "after": 2,
+    "s": 8
+   },
+   "explain": "Giảm thể tích theo nghĩa hẹp: mất huyết tương, không mất máu → không cần chế phẩm máu · tinh thể đẳng trương (ESICM) · người già: từng lần nhỏ, đánh giá lại · tránh HES",
+   "lines": [
+    "Tình huống. Nữ 78 tuổi, tiêu chảy cấp 3 ngày. Mạch 118, huyết áp 82 trên 50, niêm mạc khô, tiểu ít, creatinin tăng. Hemoglobin 15,6. Siêu âm thấy tĩnh mạch chủ dưới nhỏ và xẹp, thất trái nhỏ, co bóp mạnh.",
+    "Xử trí ban đầu hợp lý nhất là gì?",
+    "Quý vị có thể tạm dừng video để suy nghĩ.",
+    "Đáp án là C. Đây là sốc giảm thể tích theo nghĩa hẹp: mất huyết tương qua tiêu hoá, không mất máu, hemoglobin còn cô đặc. Người bệnh không cần chế phẩm máu hay acid tranexamic. Dịch tinh thể đẳng trương truyền từng lần, đánh giá đáp ứng sau mỗi lần vì người già dễ quá tải; điện giải và toan kiềm sửa theo xét nghiệm và loại dịch đã mất. Không dùng tinh bột hydroxyethyl, và ESICM gợi ý tinh thể thay albumin."
+   ],
+   "id": "s10"
+  },
+  {
+   "layout": "summary",
+   "chapter": "Tổng kết",
+   "title": "Tổng kết loạt bài Sốc giảm thể tích",
+   "dense": true,
+   "items": [
+    {
+     "t": "Huyết áp là dấu muộn",
+     "d": "ATLS 11 bỏ Class I–IV · chỉ số sốc, kiềm thiếu, đáp ứng hồi sức",
+     "c": "coral",
+     "at": 0
+    },
+    {
+     "t": "Cầm máu là điều trị",
+     "d": "HA 80–90 tới khi cầm máu · TBI là ngoại lệ",
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "t": "Máu trước dịch, tỉ lệ cao rồi theo đích",
+     "d": "Fibrinogen · tiểu cầu · canxi · đảo ngược chống đông",
+     "c": "teal",
+     "at": 2
+    },
+    {
+     "t": "Acid tranexamic < 3 giờ",
+     "d": "Chấn thương, băng huyết sau sinh · không cho xuất huyết tiêu hoá",
+     "c": "violet",
+     "at": 3
+    },
+    {
+     "t": "Mỗi bệnh cảnh một luật riêng",
+     "d": "XHTH: Hb 7, nội soi ≤ 24 giờ · PPH: 300 mL · bỏng: 2 mL/kg/% · mất huyết tương: tinh thể",
+     "c": "blue",
+     "at": 4
+    }
+   ],
+   "lines": [
+    "Tổng kết toàn loạt bài. Thứ nhất: huyết áp là dấu hiệu muộn; ATLS bản 11 đã bỏ phân độ theo phần trăm máu mất, chuyển sang chỉ số sốc, kiềm thiếu và đáp ứng với hồi sức.",
+    "Thứ hai: cầm máu là điều trị; trước khi cầm máu, huyết áp tâm thu 80 đến 90, trừ người chấn thương sọ não.",
+    "Thứ ba: máu trước dịch, tỉ lệ cao rồi chuyển sang truyền theo đích, cùng fibrinogen, tiểu cầu, canxi và đảo ngược thuốc chống đông.",
+    "Thứ tư: acid tranexamic trong 3 giờ cho chấn thương và băng huyết sau sinh, không dùng cho xuất huyết tiêu hoá.",
+    "Thứ năm: mỗi bệnh cảnh có luật riêng. Trọn bộ chuyên đề và tóm tắt có tại thuvienykhoa.online. Chuyên đề tiếp theo của seri Sốc là sốc phản vệ. Cảm ơn quý đồng nghiệp đã đồng hành cùng Thư Viện Y Khoa Online."
+   ],
+   "id": "s11"
+  }
+ ]
+}
