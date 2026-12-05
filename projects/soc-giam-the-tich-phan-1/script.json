@@ -1,0 +1,880 @@
+{
+ "title": "Sốc giảm thể tích – Phần 1: Sinh lý bệnh, nhận diện và phân độ",
+ "theme": "sinh-ly",
+ "tts": "vieneu",
+ "vieneu": {
+  "voice": "Adam"
+ },
+ "voice": "vi-VN-NamMinhNeural",
+ "rate": "-8%",
+ "series": "THƯ VIỆN Y KHOA ONLINE",
+ "subtitle": "Sốc giảm thể tích · seri Sốc (4)",
+ "part": "Sốc giảm thể tích · Phần 1/4",
+ "source_short": "Nguồn: Hướng dẫn châu Âu chảy máu chấn thương 2023 · ATLS 11 (2025) · ESICM dịch 2024–2025 · ESICM truyền máu 2021 · BSH 2022 · EAST 2017 · WHO 2025 · ESGE, ACG 2021 · ABA 2024 · thử nghiệm gốc · Cannon NEJM 2018 · Marino, Guyton",
+ "sign": "Thư Viện Y Khoa Online",
+ "lexicon": {
+  "Glasgow-Blatchford": "gờ lát gâu blát phớt",
+  "% diện tích bỏng": "phần trăm diện tích bỏng",
+  "Ringer lactate": "rinh gơ lắc tát",
+  "PATCH-Trauma": "pát chờ trô ma",
+  "CRYOSTAT-2": "crai ô xtát hai",
+  "Indorewala": "in đô rê oa la",
+  "Schreiber": "srai bơ",
+  "Mutschler": "mút xlơ",
+  "Kreimeier": "crai mai ơ",
+  "mL/kg/giờ": "mi li lít mỗi ký mỗi giờ",
+  "UK-REBOA": "u ka rê bô a",
+  "Richards": "ri chát",
+  "CRASH-2": "crát hai",
+  "CRASH-3": "crát ba",
+  "RePHILL": "rê phin",
+  "HALT-IT": "hôn ít",
+  "PROCOAG": "prô cô ác",
+  "ITACTIC": "i tác tích",
+  "CRISTAL": "cri xtan",
+  "Bickell": "bích cồn",
+  "Carrick": "ca rích",
+  "Myburgh": "mai bơc",
+  "Glasgow": "gờ lát gâu",
+  "× 10⁹/L": "giga mỗi lít",
+  "PROPPR": "prốp pơ",
+  "PAMPer": "pam pơ",
+  "COMBAT": "com bát",
+  "STAAMP": "xtam",
+  "4F-PCC": "pê xê xê bốn yếu tố",
+  "Standl": "xtan đồ",
+  "Guyton": "gai tơn",
+  "Cannon": "ca nần",
+  "Bouglé": "bu gơ lê",
+  "Annane": "a nan",
+  "Marino": "ma ri nô",
+  "mmol/L": "mi li mol mỗi lít",
+  "SWiFT": "xuýp",
+  "TOWAR": "tô oa",
+  "WOMAN": "u mần",
+  "REBOA": "rê bô a",
+  "ESICM": "e ét i xê em",
+  "ESAIC": "e ét ai xê",
+  "eFAST": "e phát",
+  "ROTEM": "rô tem",
+  "Nunez": "nu nhét",
+  "Maier": "mai ơ",
+  "Moore": "mua",
+  "mL/kg": "mi li lít mỗi ký",
+  "mEq/L": "mi li đương lượng mỗi lít",
+  "10⁹/L": "giga mỗi lít",
+  "SAFE": "xêi",
+  "ATLS": "a tê eo ét",
+  "EAST": "ít",
+  "ESGE": "e ét gờ e",
+  "FAST": "phát",
+  "LY30": "e li ba mươi",
+  "Guly": "gu li",
+  "Sims": "xim",
+  "SpO₂": "SpO hai",
+  "U/kg": "đơn vị mỗi ký",
+  "mmHg": "mi li mét thuỷ ngân",
+  "g/dL": "gam mỗi đề xi lít",
+  "ROC": "rốc",
+  "BSH": "bê ét hát",
+  "ACG": "a xê gờ",
+  "ABA": "a bê a",
+  "FDA": "ép đê a",
+  "TEG": "tê e gờ",
+  "PCC": "pê xê xê",
+  "CO₂": "CO hai",
+  "g/L": "gam mỗi lít"
+ },
+ "brand": {
+  "next": "Phần 2: Hồi sức ban đầu: cầm máu, đích huyết áp, dịch và vận mạch"
+ },
+ "scenes": [
+  {
+   "layout": "title",
+   "chapter": "Mở đầu",
+   "kicker": "SỐC GIẢM THỂ TÍCH · PHẦN 1/4",
+   "title": "Sinh lý bệnh,<br>nhận diện và phân độ",
+   "subtitle": "Bù trừ · tam giác chết · ATLS 11 · chỉ số sốc · kiềm thiếu",
+   "badges": [
+    {
+     "t": "Huyết áp là dấu muộn",
+     "c": "coral",
+     "at": 1
+    },
+    {
+     "t": "ATLS 11 bỏ Class I–IV",
+     "c": "amber",
+     "at": 2
+    },
+    {
+     "t": "Kích hoạt sớm",
+     "c": "teal",
+     "at": 3
+    }
+   ],
+   "note": "Tổng hợp: Standl 2018 · Cannon NEJM 2018 · Moore 2021 · Guyton 2026 · ATLS 11 (2025) · Hướng dẫn châu Âu 2023 · Mutschler 2013",
+   "note_at": 3,
+   "lines": [
+    "Thưa quý đồng nghiệp, chào mừng quý vị đến với loạt bài Sốc giảm thể tích, chuyên đề thứ tư của seri Sốc trên Thư Viện Y Khoa Online.",
+    "Một người bị tai nạn vào viện với huyết áp 110 trên 70. Câu hỏi đầu tiên là: huyết áp đó có cho phép chúng ta yên tâm không? Phần một sẽ trả lời câu hỏi này bằng sinh lý.",
+    "Chúng ta sẽ đi qua bốn phân nhóm của sốc giảm thể tích, cơ chế bù trừ, tam giác chết và rối loạn đông máu do chấn thương, rồi tới thay đổi lớn nhất của ATLS bản 11: bỏ bảng phân độ bốn mức theo phần trăm máu mất.",
+    "Cuối cùng là các công cụ thay thế: chỉ số sốc, kiềm thiếu và điểm ABC để quyết định kích hoạt truyền máu khối lượng lớn."
+   ],
+   "id": "s01"
+  },
+  {
+   "layout": "stats",
+   "chapter": "Gánh nặng",
+   "title": "Vì sao sốc mất máu là cuộc đua với thời gian",
+   "ref": "Cannon, NEJM 2018, tr. 370, 373 · Moore, Nat Rev Dis Primers 2021, pdf 2–3",
+   "tiles": [
+    {
+     "tag": "TOÀN CẦU",
+     "v": 1.9,
+     "dec": 1,
+     "suf": " triệu",
+     "l": "Tử vong mỗi năm do chảy máu",
+     "d": "1,5 triệu do chấn thương",
+     "c": "coral",
+     "at": 0
+    },
+    {
+     "tag": "CHẤN THƯƠNG",
+     "v": 25,
+     "suf": "%",
+     "l": "Tử vong do chảy máu không kiểm soát",
+     "d": "40–80% tử vong có thể phòng tránh",
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "tag": "THỜI GIAN",
+     "v": 2,
+     "suf": " giờ",
+     "l": "Trung vị từ khởi phát tới tử vong",
+     "d": "Phần lớn trong 3–6 giờ đầu",
+     "c": "teal",
+     "at": 2
+    },
+    {
+     "tag": "ĐÔNG MÁU",
+     "v": 25,
+     "suf": "%",
+     "l": "Rối loạn đông máu do chấn thương",
+     "d": "Ở chấn thương nặng · tử vong 35–50%",
+     "c": "violet",
+     "at": 3
+    }
+   ],
+   "cols": 4,
+   "lines": [
+    "Theo Cannon, chảy máu gây khoảng 1,9 triệu ca tử vong mỗi năm trên thế giới, trong đó 1,5 triệu do chấn thương.",
+    "Chảy máu không kiểm soát chiếm khoảng một phần tư tử vong do chấn thương, và 40 đến 80% các ca tử vong có thể phòng tránh.",
+    "Điều làm sốc mất máu khác các thể sốc khác là tốc độ: thời gian trung vị từ khởi phát tới tử vong chỉ khoảng 2 giờ, và phần lớn tử vong do chảy máu xảy ra trong 3 đến 6 giờ đầu.",
+    "Và rối loạn đông máu do chấn thương gặp ở khoảng một phần tư người chấn thương nặng, đi kèm tử vong 35 đến 50%. Cửa sổ để thay đổi kết cục rất hẹp."
+   ],
+   "id": "s02"
+  },
+  {
+   "layout": "cards",
+   "chapter": "Định nghĩa",
+   "title": "Bốn phân nhóm sốc giảm thể tích",
+   "ref": "Standl, Dtsch Arztebl Int 2018, tr. 758 · TCC 8e ch. 141, tr. 1135",
+   "cards": [
+    {
+     "tag": "MẤT MÁU",
+     "t": "Sốc mất máu",
+     "d": "Chảy máu cấp, không tổn thương mô mềm lớn · tiêu hoá, sản khoa, vỡ mạch",
+     "c": "coral",
+     "at": 1
+    },
+    {
+     "tag": "MẤT MÁU + MÔ",
+     "t": "Sốc mất máu do chấn thương",
+     "d": "Chảy máu kèm tổn thương mô mềm, hoạt hoá miễn dịch",
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "tag": "MẤT HUYẾT TƯƠNG",
+     "t": "Giảm thể tích theo nghĩa hẹp",
+     "d": "Nôn, tiêu chảy, mất qua thận, sốt, tắc ruột, xơ gan",
+     "c": "teal",
+     "at": 2
+    },
+    {
+     "tag": "HUYẾT TƯƠNG + MÔ",
+     "t": "Giảm thể tích do chấn thương",
+     "d": "Bỏng rộng, bỏng hoá chất, tổn thương da sâu",
+     "c": "violet",
+     "at": 2
+    }
+   ],
+   "lines": [
+    "Nhóm chuyên gia Đức của Standl định nghĩa sốc giảm thể tích là tình trạng tưới máu cơ quan không đầy đủ do mất thể tích nội mạch, thường cấp tính. Tiền tải giảm tới mức tới hạn, cả đại tuần hoàn lẫn vi tuần hoàn suy giảm.",
+    "Từ đó chia bốn phân nhóm theo hai câu hỏi. Có chảy máu cấp hay không: sốc mất máu và sốc mất máu do chấn thương, khác nhau ở chỗ có tổn thương mô mềm kèm hoạt hoá miễn dịch.",
+    "Không chảy máu: giảm thể tích theo nghĩa hẹp, do mất huyết tương qua tiêu hoá, thận, da; và giảm thể tích do chấn thương, điển hình là bỏng rộng.",
+    "Ý nghĩa điều trị rất rõ: giảm thể tích không mất máu chủ yếu bù dịch, còn sốc mất máu cần cầm máu, thay máu và sửa rối loạn đông máu."
+   ],
+   "id": "s03"
+  },
+  {
+   "layout": "curve",
+   "chapter": "Bù trừ",
+   "title": "Cung lượng tim giảm trước huyết áp",
+   "ref": "Vẽ lại theo Guyton & Hall 15e, Hình 24.1, tr. 298 · ATLS 11, tr. 10 · minh hoạ định tính",
+   "xl": "Thể tích máu mất (0 → 50%)",
+   "yl": "% so với bình thường",
+   "curves": [
+    {
+     "pts": [
+      [
+       0,
+       100
+      ],
+      [
+       20,
+       98
+      ],
+      [
+       40,
+       72
+      ],
+      [
+       60,
+       40
+      ],
+      [
+       76,
+       10
+      ]
+     ],
+     "c": "coral",
+     "label": "Cung lượng tim",
+     "at": 1
+    },
+    {
+     "pts": [
+      [
+       0,
+       100
+      ],
+      [
+       20,
+       100
+      ],
+      [
+       40,
+       94
+      ],
+      [
+       60,
+       78
+      ],
+      [
+       80,
+       42
+      ],
+      [
+       94,
+       14
+      ]
+     ],
+     "c": "teal",
+     "label": "Huyết áp",
+     "at": 2,
+     "dash": true
+    }
+   ],
+   "points": [
+    {
+     "x": 60,
+     "y": 78,
+     "t": "~30%: HA tâm thu mới giảm",
+     "c": "amber",
+     "at": 3,
+     "dx": 40,
+     "dy": -70
+    }
+   ],
+   "notes": [
+    {
+     "tag": "~10%",
+     "t": "Gần như không đổi · 40–45%: cả hai về 0",
+     "at": 1,
+     "c": "blue"
+    },
+    {
+     "tag": "VÌ SAO",
+     "t": "Phản xạ áp cảm thụ quan · co mạch · nhịp nhanh giữ huyết áp",
+     "at": 2,
+     "c": "teal"
+    },
+    {
+     "tag": "HỆ QUẢ",
+     "t": "HA bình thường không loại trừ sốc",
+     "at": 3,
+     "c": "coral"
+    },
+    {
+     "tag": "DẤU SỚM",
+     "t": "Nhịp nhanh · thở nhanh · CRT kéo dài · lo âu · khát",
+     "at": 4,
+     "c": "amber"
+    }
+   ],
+   "lines": [
+    "Hình kinh điển trong sách sinh lý của Guyton cho thấy điều quan trọng nhất của sốc mất máu.",
+    "Mất khoảng 10% thể tích máu gần như không làm thay đổi gì. Mất nhiều hơn thì cung lượng tim giảm trước,",
+    "trong khi huyết áp động mạch được giữ lâu hơn nhờ phản xạ áp cảm thụ quan, co mạch và nhịp nhanh.",
+    "ATLS bản 11 nhấn mạnh: huyết áp tâm thu có thể chưa giảm cho tới khi mất khoảng 30% thể tích máu. Nói cách khác, huyết áp bình thường không loại trừ sốc.",
+    "Cả hai đường giảm về không khi mất khoảng 40 đến 45%. Dấu hiệu sớm phải tìm là nhịp nhanh, thở nhanh, đổ đầy mao mạch kéo dài, lo âu và khát."
+   ],
+   "id": "s04"
+  },
+  {
+   "layout": "flow",
+   "chapter": "Thần kinh",
+   "title": "Hai pha thần kinh của sốc mất máu",
+   "ref": "Vẽ lại theo Richards, Anesth Analg 2021, Hình 1–2, tr. 70–71 · ATLS 11, tr. 81 · tổng hợp, không phải hình gốc",
+   "nodes": [
+    {
+     "id": "a",
+     "t": "Mất máu",
+     "d": "Giảm hồi lưu tĩnh mạch · giảm tiền tải",
+     "x": 888,
+     "y": 160,
+     "w": 520,
+     "h": 100,
+     "c": "blue",
+     "at": 0
+    },
+    {
+     "id": "b",
+     "t": "Pha kích thích giao cảm",
+     "d": "Nhịp nhanh · co động mạch, co tĩnh mạch · catecholamine, vasopressin, angiotensin II",
+     "x": 470,
+     "y": 380,
+     "w": 620,
+     "h": 130,
+     "c": "teal",
+     "at": 1
+    },
+    {
+     "id": "c",
+     "t": "Pha ức chế giao cảm",
+     "d": "Mất máu nặng · tăng phế vị · giãn mạch · nhịp chậm tương đối",
+     "x": 1306,
+     "y": 380,
+     "w": 620,
+     "h": 130,
+     "c": "coral",
+     "at": 2
+    },
+    {
+     "id": "d",
+     "t": "Huyết áp còn giữ",
+     "d": "Che giấu mức mất máu",
+     "x": 470,
+     "y": 600,
+     "w": 460,
+     "h": 100,
+     "c": "teal",
+     "at": 1
+    },
+    {
+     "id": "e",
+     "t": "Trụy tuần hoàn",
+     "d": "Nhịp chậm là dấu báo trước, không phải dấu yên tâm",
+     "x": 1306,
+     "y": 600,
+     "w": 560,
+     "h": 100,
+     "c": "coral",
+     "at": 3
+    }
+   ],
+   "edges": [
+    {
+     "a": "a",
+     "b": "b",
+     "at": 1
+    },
+    {
+     "a": "b",
+     "b": "c",
+     "at": 2,
+     "label": "mất máu tiếp"
+    },
+    {
+     "a": "b",
+     "b": "d",
+     "at": 1
+    },
+    {
+     "a": "c",
+     "b": "e",
+     "at": 3
+    }
+   ],
+   "lines": [
+    "Mất máu làm giảm hồi lưu tĩnh mạch và tiền tải. Richards và cộng sự mô tả hai pha đáp ứng thần kinh.",
+    "Pha đầu là kích thích giao cảm: nhịp nhanh, co động mạch và co tĩnh mạch, phóng thích catecholamine, vasopressin và angiotensin hai. Pha này giữ được huyết áp, nhưng cũng chính là thứ che giấu mức độ mất máu.",
+    "Khi mất máu tiếp tục và nặng lên, đáp ứng chuyển sang pha ức chế giao cảm: tăng hoạt động phế vị, giãn mạch, có thể kèm nhịp chậm tương đối.",
+    "ATLS bản 11 mô tả rằng khi năng lượng tế bào gần như kiệt quệ, nhịp chậm và trụy tuần hoàn xuất hiện. Vì vậy, một người đang mất máu mà nhịp chậm lại là dấu báo trước, không phải dấu hiệu yên tâm."
+   ],
+   "id": "s05"
+  },
+  {
+   "layout": "cycle",
+   "chapter": "Tam giác chết",
+   "title": "Vòng xoắn tam giác chết",
+   "ref": "Vẽ lại theo Cannon, NEJM 2018, Hình 1, tr. 372 · Moore 2021, pdf 5 · Hướng dẫn châu Âu 2023, KC 31 · tổng hợp",
+   "cx": 520,
+   "cy": 350,
+   "r": 270,
+   "center": "",
+   "center_at": 0,
+   "nodes": [
+    {
+     "t": "Rối loạn đông máu",
+     "d": "Mất, pha loãng yếu tố · tăng tiêu sợi huyết",
+     "c": "coral",
+     "at": 1
+    },
+    {
+     "t": "Hạ thân nhiệt",
+     "d": "Dịch lạnh · enzym, tiểu cầu giảm hoạt tính",
+     "c": "blue",
+     "at": 2
+    },
+    {
+     "t": "Toan chuyển hoá",
+     "d": "Giảm tưới máu · dịch có tính acid",
+     "c": "amber",
+     "at": 2
+    },
+    {
+     "t": "Hạ canxi",
+     "d": "Citrat trong chế phẩm máu",
+     "c": "violet",
+     "at": 3
+    }
+   ],
+   "side": [
+    {
+     "tag": "pH 7,4 → 7,2",
+     "t": "Hoạt tính mỗi enzym đông máu giảm hơn một nửa",
+     "at": 2,
+     "c": "amber"
+    },
+    {
+     "tag": "< 33 °C",
+     "t": "Chức năng tiểu cầu, enzym giảm rõ (thí nghiệm)",
+     "at": 2,
+     "c": "blue"
+    },
+    {
+     "tag": "CANXI ION",
+     "t": "Cần cho đông máu, co bóp cơ tim, trương lực mạch",
+     "at": 3,
+     "c": "violet"
+    },
+    {
+     "tag": "BÀI HỌC",
+     "t": "Dịch tinh thể nhiều, lạnh tự đẩy nhanh vòng xoắn",
+     "at": 4,
+     "c": "coral"
+    }
+   ],
+   "lines": [
+    "Trong sốc mất máu, rối loạn đông máu không chỉ là hậu quả mà còn là động lực làm chảy máu nặng thêm. Cannon mô tả vòng xoắn tam giác chết.",
+    "Mất máu kéo theo mất và pha loãng yếu tố đông máu, cục máu hình thành kém.",
+    "Dịch lạnh làm hạ thân nhiệt, giảm hoạt tính enzym và tiểu cầu; giảm tưới máu và dịch có tính acid làm toan nặng hơn. Theo Moore, khi pH giảm từ 7,4 xuống 7,2, hoạt tính mỗi enzym đông máu giảm hơn một nửa.",
+    "Hạ canxi máu do citrat trong chế phẩm máu làm vòng xoắn nặng thêm, vì canxi ion cần cho đông máu, co bóp cơ tim và trương lực mạch.",
+    "Bài học lâm sàng là: truyền nhiều dịch tinh thể, nhất là dịch lạnh, tự nó đẩy nhanh vòng xoắn. Đây là nền tảng của hồi sức kiểm soát tổn thương ở phần hai."
+   ],
+   "id": "s06"
+  },
+  {
+   "layout": "compare",
+   "chapter": "Rối loạn đông máu",
+   "title": "Rối loạn đông máu do chấn thương: sớm và muộn",
+   "ref": "Moore, Nat Rev Dis Primers 2021, pdf 1–2 · Maier, ICM 2024, pdf 2 · Cannon 2018, tr. 371",
+   "head": [
+    "",
+    "Giai đoạn sớm",
+    "Giai đoạn muộn"
+   ],
+   "widths": "0.9fr 1.6fr 1.6fr",
+   "rows": [
+    {
+     "cells": [
+      "Thời điểm",
+      "Thường trong 6 giờ đầu",
+      "Thường sau 24 giờ"
+     ],
+     "at": 1,
+     "c": "teal"
+    },
+    {
+     "cells": [
+      "Kiểu hình",
+      "Cục máu kém · tăng tiêu sợi huyết",
+      "Tăng đông · huyết khối"
+     ],
+     "at": 1,
+     "c": "coral"
+    },
+    {
+     "cells": [
+      "Cơ chế",
+      "Tổn thương nội mô, glycocalyx · protein C hoạt hoá · fibrinogen giảm sớm nhất",
+      "Ngừng tiêu sợi huyết · tiền đông"
+     ],
+     "at": 2,
+     "c": "amber"
+    },
+    {
+     "cells": [
+      "Điều trị",
+      "Chế phẩm sớm · acid tranexamic · fibrinogen theo đích",
+      "Dự phòng huyết khối sớm sau cầm máu"
+     ],
+     "at": 3,
+     "c": "blue"
+    }
+   ],
+   "lines": [
+    "Rối loạn đông máu do chấn thương khác với pha loãng đơn thuần. Moore và cộng sự nhấn mạnh chưa có định nghĩa chuẩn, và đây là một phổ từ giảm đông tới tăng đông.",
+    "Giai đoạn sớm, thường trong 6 giờ đầu, có cục máu hình thành kém và tăng tiêu sợi huyết. Giai đoạn muộn, thường sau 24 giờ, chuyển sang tăng đông với nguy cơ huyết khối.",
+    "Cơ chế gồm tổn thương nội mô và bong lớp glycocalyx, protein C hoạt hoá, rối loạn tiêu sợi huyết, rối loạn chức năng tiểu cầu; fibrinogen thường là yếu tố giảm sớm nhất. Điều đáng chú ý là gần một nửa người chấn thương lại có kiểu hình ngừng tiêu sợi huyết, theo Cannon.",
+    "Hệ quả: chế phẩm và thuốc cầm máu nên dùng có đích, theo diễn tiến; và khi đã cầm máu, dự phòng huyết khối phải bắt đầu sớm."
+   ],
+   "id": "s07"
+  },
+  {
+   "layout": "compare",
+   "chapter": "ATLS 11",
+   "title": "Từ Class I–IV tới dải mức độ của ATLS bản 11",
+   "ref": "Cannon 2018, Bảng 2, tr. 375 · ATLS 11, Bảng 6-2, tr. 81 (vẽ lại)",
+   "head": [
+    "",
+    "ATLS cũ (Class I–IV)",
+    "ATLS 11 (2025)"
+   ],
+   "widths": "0.9fr 1.7fr 1.7fr",
+   "rows": [
+    {
+     "cells": [
+      "Trục chính",
+      "% thể tích máu mất (&lt;15 · 15–30 · 30–40 · &gt;40%)",
+      "Không còn % máu mất · nhẹ → trung bình → nặng"
+     ],
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "cells": [
+      "Thông số",
+      "Mạch · HA · hiệu áp · nhịp thở · ý thức",
+      "Thêm <b>kiềm thiếu</b> (0/−2/−6/−10), nhu cầu máu, cần mổ"
+     ],
+     "at": 2,
+     "c": "teal"
+    },
+    {
+     "cells": [
+      "Mức nặng nhất",
+      "Mạch &gt;140 · HA giảm · lơ mơ",
+      "Mạch &gt;120 · HA &lt;90 · kiềm thiếu ≤ −10 · quy trình truyền máu khối lượng lớn"
+     ],
+     "at": 2,
+     "c": "coral"
+    },
+    {
+     "cells": [
+      "Tinh thần",
+      "Đợi dấu hiệu \"đúng độ\"",
+      "<b>Đáp ứng với hồi sức</b> phụ thuộc việc còn chảy máu"
+     ],
+     "at": 3,
+     "c": "blue"
+    }
+   ],
+   "lines": [
+    "Trong nhiều thập kỷ, sốc mất máu được dạy theo bảng bốn mức của ATLS: độ một mất dưới 15% thể tích máu, độ hai 15 đến 30%, độ ba 30 đến 40%, độ bốn trên 40%, với mạch, huyết áp, nhịp thở và ý thức thay đổi theo từng bậc.",
+    "ATLS bản 11 năm 2025 thay bằng một bảng mới. Không còn cột phần trăm máu mất, không còn chữ Class, mà là một dải mức độ nặng tăng dần từ nhẹ tới nặng.",
+    "Bảng mới thêm kiềm thiếu với các mốc 0, trừ 2, trừ 6, trừ 10; thêm nhu cầu chế phẩm máu và khả năng cần cầm máu bằng phẫu thuật. Ở mức nặng nhất: mạch trên 120, huyết áp tâm thu dưới 90, kiềm thiếu từ trừ 10 trở xuống, và cần quy trình truyền máu khối lượng lớn.",
+    "Chú thích của bảng nói rõ tinh thần thay đổi: đáp ứng với hồi sức phụ thuộc vào việc còn chảy máu hay không, chứ không phụ thuộc một lượng máu mất cụ thể."
+   ],
+   "id": "s08"
+  },
+  {
+   "layout": "bars",
+   "chapter": "Vì sao bỏ",
+   "title": "Guly 2011: sinh hiệu không đi theo bảng ATLS",
+   "ref": "Guly, Resuscitation 2011, tóm tắt · Mutschler, Resuscitation 2013, tóm tắt",
+   "groups": [
+    {
+     "t": "Mạch trung vị (lần/phút)",
+     "d": "Độ 1 → độ 4 ước tính",
+     "at": 1,
+     "c": "coral",
+     "bars": [
+      {
+       "k": "Độ 4",
+       "v": 95,
+       "lab": "95"
+      },
+      {
+       "k": "Độ 1",
+       "v": 82,
+       "lab": "82"
+      }
+     ]
+    },
+    {
+     "t": "HA tâm thu trung vị (mmHg)",
+     "d": "Độ 1 → độ 4 ước tính",
+     "at": 2,
+     "c": "teal",
+     "bars": [
+      {
+       "k": "Độ 4",
+       "v": 120,
+       "lab": "120"
+      },
+      {
+       "k": "Độ 1",
+       "v": 135,
+       "lab": "135"
+      }
+     ]
+    }
+   ],
+   "max": 150,
+   "notes": [
+    {
+     "tag": "GULY 2011",
+     "t": "Sổ bộ chấn thương Anh · nhịp thở, Glasgow không đổi có ý nghĩa",
+     "at": 0,
+     "c": "blue"
+    },
+    {
+     "tag": "MUTSCHLER 2013",
+     "t": "36.504 người · chỉ 9,3% xếp đúng một độ ATLS",
+     "at": 3,
+     "c": "amber"
+    },
+    {
+     "tag": "BÀI HỌC",
+     "t": "Đừng chờ dấu hiệu \"đúng độ\"",
+     "at": 4,
+     "c": "coral"
+    }
+   ],
+   "notes_w": 470,
+   "lines": [
+    "Vì sao bỏ bảng cũ? Guly và cộng sự phân tích sổ bộ chấn thương Anh, so sinh hiệu với lượng máu mất ước tính.",
+    "Khi máu mất tăng từ độ một tới độ bốn, mạch trung vị chỉ tăng từ 82 lên 95 lần mỗi phút, trong khi bảng ATLS dự đoán trên 140.",
+    "Huyết áp tâm thu trung vị chỉ giảm từ 135 xuống 120 mi li mét thuỷ ngân; nhịp thở và điểm Glasgow không thay đổi có ý nghĩa.",
+    "Mutschler và cộng sự phân tích 36.504 người bệnh trong sổ bộ chấn thương Đức: chỉ 3.411 người, tức 9,3%, xếp đúng được vào một độ ATLS khi đòi hỏi đủ cả ba tiêu chí.",
+    "Bài học: bảng cũ dễ khiến người thầy thuốc chờ các dấu hiệu đúng độ, trong khi người bệnh đã mất nhiều máu."
+   ],
+   "id": "s09"
+  },
+  {
+   "layout": "compare",
+   "chapter": "Thang thay thế",
+   "title": "Phân độ theo kiềm thiếu và theo chỉ số sốc",
+   "ref": "Mutschler, Crit Care 2013;17:R42 và R172 · ATLS 11, tr. 83 · Hướng dẫn châu Âu 2023, KC 5",
+   "head": [
+    "Nhóm",
+    "Kiềm thiếu (mmol/L)",
+    "Chỉ số sốc",
+    "Tử vong"
+   ],
+   "widths": "1fr 1.3fr 1.3fr 1.6fr",
+   "rows": [
+    {
+     "cells": [
+      "I · không sốc",
+      "≤ 2",
+      "&lt; 0,6",
+      "7,4% (kiềm thiếu) · 10,9% (chỉ số sốc)"
+     ],
+     "at": 1,
+     "c": "green"
+    },
+    {
+     "cells": [
+      "II · nhẹ",
+      "&gt; 2 – 6",
+      "0,6 – &lt; 1,0",
+      ""
+     ],
+     "at": 1,
+     "c": "teal"
+    },
+    {
+     "cells": [
+      "III · vừa",
+      "&gt; 6 – 10",
+      "1,0 – &lt; 1,4",
+      "≥ 10 đơn vị máu: 31% (nhóm III chỉ số sốc)"
+     ],
+     "at": 2,
+     "c": "amber"
+    },
+    {
+     "cells": [
+      "IV · nặng",
+      "&gt; 10",
+      "≥ 1,4",
+      "51,5% · 39,8% · truyền khối lượng lớn 52%"
+     ],
+     "at": 2,
+     "c": "coral"
+    }
+   ],
+   "lines": [
+    "Mutschler đề xuất hai thang thay thế. Thang theo kiềm thiếu: độ một từ 2 mi li mol mỗi lít trở xuống là không sốc, độ hai trên 2 tới 6, độ ba trên 6 tới 10, độ bốn trên 10. Thang theo chỉ số sốc, tức tần số tim chia huyết áp tâm thu: dưới 0,6, rồi 0,6 tới dưới 1,0, 1,0 tới dưới 1,4, và từ 1,4 trở lên.",
+    "Đi từ nhóm một tới nhóm bốn, tử vong tăng từ 7,4 lên 51,5% theo thang kiềm thiếu, và từ 10,9 lên 39,8% theo thang chỉ số sốc. Tỉ lệ truyền máu khối lượng lớn tăng từ 5 lên 52%.",
+    "Thang chỉ số sốc phân biệt nhu cầu truyền máu ngang thang kiềm thiếu, nên dùng được ngay khi chưa có khí máu. ATLS bản 11 ghi chỉ số sốc bình thường từ 0,7 trở xuống, từ 0,8 liên quan truyền máu và mổ cấp cứu, từ 1 liên quan tử vong cao hơn. Hướng dẫn châu Âu khuyến cáo dùng chỉ số sốc và, hoặc hiệu áp để đánh giá mức sốc, mức 1C."
+   ],
+   "id": "s10"
+  },
+  {
+   "layout": "gauge",
+   "chapter": "Điểm ABC",
+   "title": "Điểm ABC: khi nào kích hoạt truyền máu khối lượng lớn",
+   "ref": "Nunez, J Trauma 2009, tóm tắt · TCC 8e ch. 141, tr. 1135 · ví dụ minh hoạ",
+   "max": 4,
+   "zones": [
+    {
+     "to": 2,
+     "t": "< 2",
+     "c": "green"
+    },
+    {
+     "to": 4,
+     "t": "≥ 2: kích hoạt",
+     "c": "coral"
+    }
+   ],
+   "parts": [
+    {
+     "t": "HA tâm thu ≤ 90",
+     "v": 1,
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "t": "Mạch ≥ 120",
+     "v": 1,
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "t": "FAST dương tính",
+     "v": 1,
+     "at": 2,
+     "c": "teal"
+    },
+    {
+     "t": "Cơ chế xuyên thấu",
+     "v": 0,
+     "at": 2,
+     "c": "violet"
+    }
+   ],
+   "chip_cols": 4,
+   "verdict": "3 điểm → kích hoạt quy trình truyền máu khối lượng lớn ngay",
+   "verdict_at": 3,
+   "lines": [
+    "Quyết định kích hoạt truyền máu khối lượng lớn phải đưa ra trong vài phút, khi chưa có xét nghiệm. Điểm ABC của Nunez dùng bốn tiêu chí, mỗi tiêu chí một điểm: cơ chế xuyên thấu, huyết áp tâm thu từ 90 trở xuống, mạch từ 120 trở lên ở cấp cứu, và FAST dương tính.",
+    "Ví dụ một người chấn thương kín: huyết áp 86, mạch 128, mỗi tiêu chí một điểm.",
+    "FAST có dịch, thêm một điểm; cơ chế kín, không có điểm xuyên thấu.",
+    "Tổng 3 điểm. Ở 596 người bệnh, ABC từ 2 trở lên có độ nhạy 75%, độ đặc hiệu 86%, giá trị dự báo âm khoảng 97%. Điều quan trọng hơn chọn thang nào là kích hoạt sớm: Cannon ghi nhận mọi chậm trễ kích hoạt đều liên quan tăng tử vong."
+   ],
+   "id": "s11"
+  },
+  {
+   "layout": "quiz",
+   "chapter": "Tình huống",
+   "title": "Tình huống: huyết áp còn 104",
+   "ref": "Ca minh hoạ · ATLS 11 · Mutschler 2013 · Hướng dẫn châu Âu 2023, KC 9–10",
+   "case": "Nam 28 tuổi, ngã xe máy 30 phút. Tỉnh, lo âu, khát. HA 104/86, mạch 124, thở 26, chi lạnh. Hb 13,8 g/dL. Khí máu: kiềm thiếu −7, lactate 4,6 mmol/L. FAST: dịch quanh lách.",
+   "case_at": 0,
+   "q": "Nhận định nào đúng?",
+   "q_at": 1,
+   "options": [
+    "Chưa sốc vì HA tâm thu > 90 và Hb bình thường",
+    "Sốc mất máu mức vừa – nặng: SI ≈ 1,2, kiềm thiếu −7, hiệu áp hẹp → kích hoạt quy trình, tìm cầm máu",
+    "Chỉ cần truyền 2 lít dịch rồi đánh giá lại",
+    "Chờ Hb lần 2 sau 6 giờ để quyết định"
+   ],
+   "answer": 1,
+   "answer_at": 3,
+   "countdown": {
+    "after": 2,
+    "s": 8
+   },
+   "explain": "HA là dấu muộn · SI 124/104 ≈ 1,2 (nhóm III) · kiềm thiếu −7 (độ III) · hiệu áp 18 · Hb ban đầu bình thường không loại trừ chảy máu (1B)",
+   "lines": [
+    "Tình huống. Nam 28 tuổi, ngã xe máy 30 phút trước. Tỉnh, lo âu, kêu khát. Huyết áp 104 trên 86, mạch 124, thở 26, chi lạnh. Hemoglobin 13,8 gam mỗi đề xi lít. Kiềm thiếu trừ 7, lactate 4,6. FAST có dịch quanh lách.",
+    "Nhận định nào đúng?",
+    "Quý vị có thể tạm dừng video để suy nghĩ.",
+    "Đáp án là B. Huyết áp tâm thu trên 90 không loại trừ sốc. Chỉ số sốc khoảng 1,2, thuộc nhóm ba theo Mutschler; kiềm thiếu trừ 7 thuộc độ ba; hiệu áp chỉ 18. Hemoglobin ban đầu bình thường có thể che giấu chảy máu sớm, nên hướng dẫn châu Âu khuyến cáo đo lặp lại, mức 1B. Cần kích hoạt quy trình truyền máu và tìm cầm máu ngay, không chờ."
+   ],
+   "id": "s12"
+  },
+  {
+   "layout": "summary",
+   "chapter": "Tổng kết",
+   "title": "Năm thông điệp mang về",
+   "dense": true,
+   "items": [
+    {
+     "t": "Bốn phân nhóm",
+     "d": "Mất máu có hay không · tổn thương mô có hay không",
+     "c": "teal",
+     "at": 0
+    },
+    {
+     "t": "Huyết áp là dấu muộn",
+     "d": "Cung lượng tim giảm trước · HA có thể giữ tới ~30%",
+     "c": "coral",
+     "at": 1
+    },
+    {
+     "t": "Tam giác chết",
+     "d": "Đông máu · hạ nhiệt · toan · hạ canxi",
+     "c": "amber",
+     "at": 2
+    },
+    {
+     "t": "ATLS 11 bỏ Class I–IV",
+     "d": "Sinh lý · kiềm thiếu · đáp ứng hồi sức",
+     "c": "blue",
+     "at": 3
+    },
+    {
+     "t": "Kích hoạt sớm",
+     "d": "Chỉ số sốc · kiềm thiếu · ABC ≥ 2",
+     "c": "violet",
+     "at": 4
+    }
+   ],
+   "lines": [
+    "Tóm lại, thứ nhất: sốc giảm thể tích có bốn phân nhóm, quyết định bù dịch hay cầm máu và thay máu.",
+    "Thứ hai: cung lượng tim giảm trước huyết áp; huyết áp có thể giữ tới khi mất khoảng 30% thể tích máu.",
+    "Thứ ba: tam giác chết gồm rối loạn đông máu, hạ thân nhiệt, toan, cộng thêm hạ canxi; dịch nhiều và lạnh đẩy nhanh vòng xoắn.",
+    "Thứ tư: ATLS bản 11 bỏ phân độ theo phần trăm máu mất, chuyển sang sinh lý, kiềm thiếu và đáp ứng với hồi sức.",
+    "Thứ năm: dùng chỉ số sốc, kiềm thiếu và điểm ABC để kích hoạt sớm. Phần hai: hồi sức ban đầu, cầm máu, đích huyết áp, dịch và thuốc vận mạch. Cảm ơn quý đồng nghiệp đã theo dõi Thư Viện Y Khoa Online."
+   ],
+   "id": "s13"
+  }
+ ]
+}
