@@ -1,0 +1,547 @@
+1
+00:00:04,900 --> 00:00:08,772
+Thưa quý đồng nghiệp, chào mừng quý vị đến với loạt bài Sốc giảm thể tích,
+
+2
+00:00:08,622 --> 00:00:11,690
+chuyên đề thứ tư của seri Sốc trên Thư Viện Y Khoa Online.
+
+3
+00:00:11,890 --> 00:00:16,429
+Một người bị tai nạn vào viện với huyết áp 110 trên 70. Câu hỏi đầu tiên là:
+
+4
+00:00:16,279 --> 00:00:21,800
+huyết áp đó có cho phép chúng ta yên tâm không? Phần một sẽ trả lời câu hỏi này bằng sinh lý.
+
+5
+00:00:22,000 --> 00:00:26,223
+Chúng ta sẽ đi qua bốn phân nhóm của sốc giảm thể tích, cơ chế bù trừ,
+
+6
+00:00:26,073 --> 00:00:29,132
+tam giác chết và rối loạn đông máu do chấn thương,
+
+7
+00:00:28,982 --> 00:00:31,575
+rồi tới thay đổi lớn nhất của ATLS bản 11:
+
+8
+00:00:31,425 --> 00:00:34,310
+bỏ bảng phân độ bốn mức theo phần trăm máu mất.
+
+9
+00:00:34,510 --> 00:00:37,289
+Cuối cùng là các công cụ thay thế: chỉ số sốc,
+
+10
+00:00:37,139 --> 00:00:41,460
+kiềm thiếu và điểm ABC để quyết định kích hoạt truyền máu khối lượng lớn.
+
+11
+00:00:42,910 --> 00:00:47,427
+Theo Cannon, chảy máu gây khoảng 1,9 triệu ca tử vong mỗi năm trên thế giới,
+
+12
+00:00:47,277 --> 00:00:49,380
+trong đó 1,5 triệu do chấn thương.
+
+13
+00:00:49,580 --> 00:00:54,026
+Chảy máu không kiểm soát chiếm khoảng một phần tư tử vong do chấn thương,
+
+14
+00:00:53,876 --> 00:00:56,850
+và 40 đến 80% các ca tử vong có thể phòng tránh.
+
+15
+00:00:57,050 --> 00:01:00,277
+Điều làm sốc mất máu khác các thể sốc khác là tốc độ:
+
+16
+00:01:00,127 --> 00:01:03,819
+thời gian trung vị từ khởi phát tới tử vong chỉ khoảng 2 giờ,
+
+17
+00:01:03,669 --> 00:01:07,360
+và phần lớn tử vong do chảy máu xảy ra trong 3 đến 6 giờ đầu.
+
+18
+00:01:07,560 --> 00:01:12,451
+Và rối loạn đông máu do chấn thương gặp ở khoảng một phần tư người chấn thương nặng,
+
+19
+00:01:12,301 --> 00:01:15,950
+đi kèm tử vong 35 đến 50%. Cửa sổ để thay đổi kết cục rất hẹp.
+
+20
+00:01:17,400 --> 00:01:22,073
+Nhóm chuyên gia Đức của Standl định nghĩa sốc giảm thể tích là tình trạng tưới máu cơ
+
+21
+00:01:21,923 --> 00:01:24,361
+quan không đầy đủ do mất thể tích nội mạch,
+
+22
+00:01:24,211 --> 00:01:26,862
+thường cấp tính. Tiền tải giảm tới mức tới hạn,
+
+23
+00:01:26,712 --> 00:01:29,150
+cả đại tuần hoàn lẫn vi tuần hoàn suy giảm.
+
+24
+00:01:29,350 --> 00:01:33,212
+Từ đó chia bốn phân nhóm theo hai câu hỏi. Có chảy máu cấp hay không:
+
+25
+00:01:33,062 --> 00:01:35,472
+sốc mất máu và sốc mất máu do chấn thương,
+
+26
+00:01:35,322 --> 00:01:38,700
+khác nhau ở chỗ có tổn thương mô mềm kèm hoạt hoá miễn dịch.
+
+27
+00:01:38,900 --> 00:01:43,499
+Không chảy máu: giảm thể tích theo nghĩa hẹp, do mất huyết tương qua tiêu hoá, thận, da;
+
+28
+00:01:43,349 --> 00:01:46,330
+và giảm thể tích do chấn thương, điển hình là bỏng rộng.
+
+29
+00:01:46,530 --> 00:01:50,318
+Ý nghĩa điều trị rất rõ: giảm thể tích không mất máu chủ yếu bù dịch,
+
+30
+00:01:50,168 --> 00:01:53,640
+còn sốc mất máu cần cầm máu, thay máu và sửa rối loạn đông máu.
+
+31
+00:01:55,090 --> 00:01:59,960
+Hình kinh điển trong sách sinh lý của Guyton cho thấy điều quan trọng nhất của sốc mất máu.
+
+32
+00:02:00,160 --> 00:02:05,670
+Mất khoảng 10% thể tích máu gần như không làm thay đổi gì. Mất nhiều hơn thì cung lượng tim giảm trước,
+
+33
+00:02:05,870 --> 00:02:10,028
+trong khi huyết áp động mạch được giữ lâu hơn nhờ phản xạ áp cảm thụ quan,
+
+34
+00:02:09,878 --> 00:02:11,220
+co mạch và nhịp nhanh.
+
+35
+00:02:11,420 --> 00:02:12,922
+ATLS bản 11 nhấn mạnh:
+
+36
+00:02:12,772 --> 00:02:18,392
+huyết áp tâm thu có thể chưa giảm cho tới khi mất khoảng 30% thể tích máu. Nói cách khác,
+
+37
+00:02:18,242 --> 00:02:20,850
+huyết áp bình thường không loại trừ sốc.
+
+38
+00:02:21,050 --> 00:02:26,909
+Cả hai đường giảm về không khi mất khoảng 40 đến 45%. Dấu hiệu sớm phải tìm là nhịp nhanh,
+
+39
+00:02:26,759 --> 00:02:30,080
+thở nhanh, đổ đầy mao mạch kéo dài, lo âu và khát.
+
+40
+00:02:31,530 --> 00:02:37,680
+Mất máu làm giảm hồi lưu tĩnh mạch và tiền tải. Richards và cộng sự mô tả hai pha đáp ứng thần kinh.
+
+41
+00:02:37,880 --> 00:02:42,197
+Pha đầu là kích thích giao cảm: nhịp nhanh, co động mạch và co tĩnh mạch,
+
+42
+00:02:42,047 --> 00:02:47,050
+phóng thích catecholamine, vasopressin và angiotensin hai. Pha này giữ được huyết áp,
+
+43
+00:02:46,900 --> 00:02:49,790
+nhưng cũng chính là thứ che giấu mức độ mất máu.
+
+44
+00:02:49,990 --> 00:02:53,888
+Khi mất máu tiếp tục và nặng lên, đáp ứng chuyển sang pha ức chế giao cảm:
+
+45
+00:02:53,738 --> 00:02:57,180
+tăng hoạt động phế vị, giãn mạch, có thể kèm nhịp chậm tương đối.
+
+46
+00:02:57,380 --> 00:03:01,339
+ATLS bản 11 mô tả rằng khi năng lượng tế bào gần như kiệt quệ,
+
+47
+00:03:01,189 --> 00:03:04,166
+nhịp chậm và trụy tuần hoàn xuất hiện. Vì vậy,
+
+48
+00:03:04,016 --> 00:03:09,450
+một người đang mất máu mà nhịp chậm lại là dấu báo trước, không phải dấu hiệu yên tâm.
+
+49
+00:03:10,900 --> 00:03:11,992
+Trong sốc mất máu,
+
+50
+00:03:11,842 --> 00:03:16,233
+rối loạn đông máu không chỉ là hậu quả mà còn là động lực làm chảy máu nặng thêm.
+
+51
+00:03:16,083 --> 00:03:18,170
+Cannon mô tả vòng xoắn tam giác chết.
+
+52
+00:03:18,370 --> 00:03:22,520
+Mất máu kéo theo mất và pha loãng yếu tố đông máu, cục máu hình thành kém.
+
+53
+00:03:22,720 --> 00:03:26,804
+Dịch lạnh làm hạ thân nhiệt, giảm hoạt tính enzym và tiểu cầu;
+
+54
+00:03:26,654 --> 00:03:30,928
+giảm tưới máu và dịch có tính acid làm toan nặng hơn. Theo Moore,
+
+55
+00:03:30,778 --> 00:03:35,750
+khi pH giảm từ 7,4 xuống 7,2, hoạt tính mỗi enzym đông máu giảm hơn một nửa.
+
+56
+00:03:35,950 --> 00:03:39,837
+Hạ canxi máu do citrat trong chế phẩm máu làm vòng xoắn nặng thêm,
+
+57
+00:03:39,687 --> 00:03:43,460
+vì canxi ion cần cho đông máu, co bóp cơ tim và trương lực mạch.
+
+58
+00:03:43,660 --> 00:03:47,291
+Bài học lâm sàng là: truyền nhiều dịch tinh thể, nhất là dịch lạnh,
+
+59
+00:03:47,141 --> 00:03:51,810
+tự nó đẩy nhanh vòng xoắn. Đây là nền tảng của hồi sức kiểm soát tổn thương ở phần hai.
+
+60
+00:03:53,260 --> 00:03:57,890
+Rối loạn đông máu do chấn thương khác với pha loãng đơn thuần. Moore và cộng sự nhấn
+
+61
+00:03:57,740 --> 00:03:59,490
+mạnh chưa có định nghĩa chuẩn,
+
+62
+00:03:59,340 --> 00:04:01,890
+và đây là một phổ từ giảm đông tới tăng đông.
+
+63
+00:04:02,090 --> 00:04:04,424
+Giai đoạn sớm, thường trong 6 giờ đầu,
+
+64
+00:04:04,274 --> 00:04:09,253
+có cục máu hình thành kém và tăng tiêu sợi huyết. Giai đoạn muộn, thường sau 24 giờ,
+
+65
+00:04:09,103 --> 00:04:11,840
+chuyển sang tăng đông với nguy cơ huyết khối.
+
+66
+00:04:12,040 --> 00:04:16,145
+Cơ chế gồm tổn thương nội mô và bong lớp glycocalyx, protein C hoạt hoá,
+
+67
+00:04:15,995 --> 00:04:19,056
+rối loạn tiêu sợi huyết, rối loạn chức năng tiểu cầu;
+
+68
+00:04:18,906 --> 00:04:23,669
+fibrinogen thường là yếu tố giảm sớm nhất. Điều đáng chú ý là gần một nửa người chấn
+
+69
+00:04:23,519 --> 00:04:26,141
+thương lại có kiểu hình ngừng tiêu sợi huyết,
+
+70
+00:04:25,991 --> 00:04:26,800
+theo Cannon.
+
+71
+00:04:27,000 --> 00:04:31,681
+Hệ quả: chế phẩm và thuốc cầm máu nên dùng có đích, theo diễn tiến; và khi đã cầm máu,
+
+72
+00:04:31,531 --> 00:04:33,630
+dự phòng huyết khối phải bắt đầu sớm.
+
+73
+00:04:35,080 --> 00:04:40,168
+Trong nhiều thập kỷ, sốc mất máu được dạy theo bảng bốn mức của ATLS:
+
+74
+00:04:40,018 --> 00:04:46,393
+độ một mất dưới 15% thể tích máu, độ hai 15 đến 30%, độ ba 30 đến 40%, độ bốn trên 40%,
+
+75
+00:04:46,243 --> 00:04:50,830
+với mạch, huyết áp, nhịp thở và ý thức thay đổi theo từng bậc.
+
+76
+00:04:51,030 --> 00:04:55,934
+ATLS bản 11 năm 2025 thay bằng một bảng mới. Không còn cột phần trăm máu mất,
+
+77
+00:04:55,784 --> 00:05:00,380
+không còn chữ Class, mà là một dải mức độ nặng tăng dần từ nhẹ tới nặng.
+
+78
+00:05:00,580 --> 00:05:04,202
+Bảng mới thêm kiềm thiếu với các mốc 0, trừ 2, trừ 6, trừ 10;
+
+79
+00:05:04,052 --> 00:05:08,925
+thêm nhu cầu chế phẩm máu và khả năng cần cầm máu bằng phẫu thuật. Ở mức nặng nhất:
+
+80
+00:05:08,775 --> 00:05:13,023
+mạch trên 120, huyết áp tâm thu dưới 90, kiềm thiếu từ trừ 10 trở xuống,
+
+81
+00:05:12,873 --> 00:05:15,470
+và cần quy trình truyền máu khối lượng lớn.
+
+82
+00:05:15,670 --> 00:05:18,141
+Chú thích của bảng nói rõ tinh thần thay đổi:
+
+83
+00:05:17,991 --> 00:05:21,339
+đáp ứng với hồi sức phụ thuộc vào việc còn chảy máu hay không,
+
+84
+00:05:21,189 --> 00:05:23,660
+chứ không phụ thuộc một lượng máu mất cụ thể.
+
+85
+00:05:25,110 --> 00:05:28,967
+Vì sao bỏ bảng cũ? Guly và cộng sự phân tích sổ bộ chấn thương Anh,
+
+86
+00:05:28,817 --> 00:05:31,180
+so sinh hiệu với lượng máu mất ước tính.
+
+87
+00:05:31,380 --> 00:05:37,894
+Khi máu mất tăng từ độ một tới độ bốn, mạch trung vị chỉ tăng từ 82 lên 95 lần mỗi phút,
+
+88
+00:05:37,744 --> 00:05:40,570
+trong khi bảng ATLS dự đoán trên 140.
+
+89
+00:05:40,770 --> 00:05:45,556
+Huyết áp tâm thu trung vị chỉ giảm từ 135 xuống 120 mi li mét thuỷ ngân;
+
+90
+00:05:45,406 --> 00:05:48,840
+nhịp thở và điểm Glasgow không thay đổi có ý nghĩa.
+
+91
+00:05:49,040 --> 00:05:55,388
+Mutschler và cộng sự phân tích 36.504 người bệnh trong sổ bộ chấn thương Đức:
+
+92
+00:05:55,238 --> 00:06:02,390
+chỉ 3.411 người, tức 9,3%, xếp đúng được vào một độ ATLS khi đòi hỏi đủ cả ba tiêu chí.
+
+93
+00:06:02,590 --> 00:06:06,281
+Bài học: bảng cũ dễ khiến người thầy thuốc chờ các dấu hiệu đúng độ,
+
+94
+00:06:06,131 --> 00:06:08,260
+trong khi người bệnh đã mất nhiều máu.
+
+95
+00:06:09,710 --> 00:06:13,786
+Mutschler đề xuất hai thang thay thế. Thang theo kiềm thiếu:
+
+96
+00:06:13,636 --> 00:06:18,628
+độ một từ 2 mi li mol mỗi lít trở xuống là không sốc, độ hai trên 2 tới 6,
+
+97
+00:06:18,478 --> 00:06:22,489
+độ ba trên 6 tới 10, độ bốn trên 10. Thang theo chỉ số sốc,
+
+98
+00:06:22,339 --> 00:06:28,182
+tức tần số tim chia huyết áp tâm thu: dưới 0,6, rồi 0,6 tới dưới 1,0, 1,0 tới dưới 1,4,
+
+99
+00:06:28,032 --> 00:06:29,360
+và từ 1,4 trở lên.
+
+100
+00:06:29,560 --> 00:06:35,847
+Đi từ nhóm một tới nhóm bốn, tử vong tăng từ 7,4 lên 51,5% theo thang kiềm thiếu,
+
+101
+00:06:35,697 --> 00:06:42,970
+và từ 10,9 lên 39,8% theo thang chỉ số sốc. Tỉ lệ truyền máu khối lượng lớn tăng từ 5 lên 52%.
+
+102
+00:06:43,170 --> 00:06:47,637
+Thang chỉ số sốc phân biệt nhu cầu truyền máu ngang thang kiềm thiếu,
+
+103
+00:06:47,487 --> 00:06:53,643
+nên dùng được ngay khi chưa có khí máu. ATLS bản 11 ghi chỉ số sốc bình thường từ 0,7 trở xuống,
+
+104
+00:06:53,493 --> 00:06:56,270
+từ 0,8 liên quan truyền máu và mổ cấp cứu,
+
+105
+00:06:56,120 --> 00:07:01,275
+từ 1 liên quan tử vong cao hơn. Hướng dẫn châu Âu khuyến cáo dùng chỉ số sốc và,
+
+106
+00:07:01,125 --> 00:07:03,840
+hoặc hiệu áp để đánh giá mức sốc, mức 1C.
+
+107
+00:07:05,290 --> 00:07:09,738
+Quyết định kích hoạt truyền máu khối lượng lớn phải đưa ra trong vài phút,
+
+108
+00:07:09,588 --> 00:07:14,616
+khi chưa có xét nghiệm. Điểm ABC của Nunez dùng bốn tiêu chí, mỗi tiêu chí một điểm:
+
+109
+00:07:14,466 --> 00:07:19,437
+cơ chế xuyên thấu, huyết áp tâm thu từ 90 trở xuống, mạch từ 120 trở lên ở cấp cứu,
+
+110
+00:07:19,287 --> 00:07:20,540
+và FAST dương tính.
+
+111
+00:07:20,740 --> 00:07:25,930
+Ví dụ một người chấn thương kín: huyết áp 86, mạch 128, mỗi tiêu chí một điểm.
+
+112
+00:07:26,130 --> 00:07:30,120
+FAST có dịch, thêm một điểm; cơ chế kín, không có điểm xuyên thấu.
+
+113
+00:07:30,320 --> 00:07:36,326
+Tổng 3 điểm. Ở 596 người bệnh, ABC từ 2 trở lên có độ nhạy 75%, độ đặc hiệu 86%,
+
+114
+00:07:36,176 --> 00:07:42,329
+giá trị dự báo âm khoảng 97%. Điều quan trọng hơn chọn thang nào là kích hoạt sớm:
+
+115
+00:07:42,179 --> 00:07:47,160
+Cannon ghi nhận mọi chậm trễ kích hoạt đều liên quan tăng tử vong.
+
+116
+00:07:48,610 --> 00:07:53,675
+Tình huống. Nam 28 tuổi, ngã xe máy 30 phút trước. Tỉnh, lo âu,
+
+117
+00:07:53,525 --> 00:07:57,497
+kêu khát. Huyết áp 104 trên 86, mạch 124, thở 26,
+
+118
+00:07:57,347 --> 00:08:02,334
+chi lạnh. Hemoglobin 13,8 gam mỗi đề xi lít. Kiềm thiếu trừ 7,
+
+119
+00:08:02,184 --> 00:08:05,220
+lactate 4,6. FAST có dịch quanh lách.
+
+120
+00:08:05,420 --> 00:08:06,850
+Nhận định nào đúng?
+
+121
+00:08:07,050 --> 00:08:10,080
+Quý vị có thể tạm dừng video để suy nghĩ.
+
+122
+00:08:18,680 --> 00:08:23,390
+Đáp án là B. Huyết áp tâm thu trên 90 không loại trừ sốc. Chỉ số sốc khoảng 1,2,
+
+123
+00:08:23,240 --> 00:08:26,753
+thuộc nhóm ba theo Mutschler; kiềm thiếu trừ 7 thuộc độ ba;
+
+124
+00:08:26,603 --> 00:08:31,084
+hiệu áp chỉ 18. Hemoglobin ban đầu bình thường có thể che giấu chảy máu sớm,
+
+125
+00:08:30,934 --> 00:08:33,592
+nên hướng dẫn châu Âu khuyến cáo đo lặp lại,
+
+126
+00:08:33,442 --> 00:08:37,810
+mức 1B. Cần kích hoạt quy trình truyền máu và tìm cầm máu ngay, không chờ.
+
+127
+00:08:39,260 --> 00:08:42,305
+Tóm lại, thứ nhất: sốc giảm thể tích có bốn phân nhóm,
+
+128
+00:08:42,155 --> 00:08:44,610
+quyết định bù dịch hay cầm máu và thay máu.
+
+129
+00:08:44,810 --> 00:08:47,459
+Thứ hai: cung lượng tim giảm trước huyết áp;
+
+130
+00:08:47,309 --> 00:08:50,640
+huyết áp có thể giữ tới khi mất khoảng 30% thể tích máu.
+
+131
+00:08:50,840 --> 00:08:55,267
+Thứ ba: tam giác chết gồm rối loạn đông máu, hạ thân nhiệt, toan, cộng thêm hạ canxi;
+
+132
+00:08:55,117 --> 00:08:57,230
+dịch nhiều và lạnh đẩy nhanh vòng xoắn.
+
+133
+00:08:57,430 --> 00:09:01,984
+Thứ tư: ATLS bản 11 bỏ phân độ theo phần trăm máu mất, chuyển sang sinh lý,
+
+134
+00:09:01,834 --> 00:09:03,980
+kiềm thiếu và đáp ứng với hồi sức.
+
+135
+00:09:04,180 --> 00:09:08,660
+Thứ năm: dùng chỉ số sốc, kiềm thiếu và điểm ABC để kích hoạt sớm. Phần hai:
+
+136
+00:09:08,510 --> 00:09:10,938
+hồi sức ban đầu, cầm máu, đích huyết áp,
+
+137
+00:09:10,788 --> 00:09:15,610
+dịch và thuốc vận mạch. Cảm ơn quý đồng nghiệp đã theo dõi Thư Viện Y Khoa Online.

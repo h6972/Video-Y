@@ -1,0 +1,555 @@
+1
+00:00:04,900 --> 00:00:06,077
+Thưa quý đồng nghiệp,
+
+2
+00:00:05,927 --> 00:00:09,450
+chào mừng quý vị trở lại với phần hai của loạt bài Sốc giảm thể tích.
+
+3
+00:00:09,650 --> 00:00:10,404
+Ở phần một,
+
+4
+00:00:10,254 --> 00:00:16,004
+chúng ta thấy huyết áp là dấu hiệu muộn và cơ thể bù trừ rất giỏi. Phần hai trả lời câu hỏi tiếp theo:
+
+5
+00:00:15,854 --> 00:00:18,200
+trong giờ đầu, làm gì trước, làm gì sau.
+
+6
+00:00:18,400 --> 00:00:22,143
+Thông điệp xuyên suốt là: cầm máu mới là điều trị; trước khi cầm máu,
+
+7
+00:00:21,993 --> 00:00:24,070
+chấp nhận huyết áp thấp có kiểm soát.
+
+8
+00:00:24,270 --> 00:00:27,044
+Chúng ta sẽ đi qua thứ tự ưu tiên xABCDE,
+
+9
+00:00:26,894 --> 00:00:32,100
+bằng chứng và khuyến cáo về hạ huyết áp cho phép, chọn loại dịch và lượng dịch,
+
+10
+00:00:31,950 --> 00:00:34,020
+và vai trò của thuốc vận mạch.
+
+11
+00:00:35,470 --> 00:00:36,638
+Trong nhiều thập kỷ,
+
+12
+00:00:36,488 --> 00:00:41,780
+sốc mất máu được xử trí bằng bù dịch tinh thể nhanh để đưa huyết áp về bình thường trước khi cầm máu.
+
+13
+00:00:41,980 --> 00:00:46,466
+Năm 1994, thử nghiệm của Bickell tại Houston đặt câu hỏi về thực hành đó:
+
+14
+00:00:46,316 --> 00:00:49,970
+hoãn truyền dịch tới phòng mổ cho kết quả sống còn tốt hơn.
+
+15
+00:00:50,170 --> 00:00:52,479
+Thập niên 2010 thêm hai trụ cột:
+
+16
+00:00:52,329 --> 00:00:57,135
+acid tranexamic từ CRASH-2 và tỉ lệ chế phẩm cao từ PROPPR. Năm 2017,
+
+17
+00:00:56,985 --> 00:01:03,680
+EAST khuyến cáo mạnh việc có quy trình truyền máu khối lượng lớn và hồi sức kiểm soát tổn thương.
+
+18
+00:01:03,880 --> 00:01:07,872
+Và giai đoạn 2023 đến 2025: hướng dẫn châu Âu bản 6,
+
+19
+00:01:07,722 --> 00:01:12,748
+hướng dẫn dịch truyền của ESICM và ATLS bản 11 thống nhất ba điều:
+
+20
+00:01:12,598 --> 00:01:17,550
+đích huyết áp thấp có kiểm soát, dịch hạn chế, và máu trước dịch.
+
+21
+00:01:19,000 --> 00:01:21,341
+Câu hỏi đầu tiên không phải là truyền gì,
+
+22
+00:01:21,191 --> 00:01:26,097
+mà là máu đang chảy ở đâu và bao giờ cầm được. Khuyến cáo đầu tiên của hướng dẫn châu Âu:
+
+23
+00:01:25,947 --> 00:01:29,730
+vận chuyển người bị thương nặng thẳng tới cơ sở chấn thương phù hợp,
+
+24
+00:01:29,580 --> 00:01:33,150
+và rút ngắn thời gian từ chấn thương tới cầm máu, cả hai mức 1B.
+
+25
+00:01:33,350 --> 00:01:38,690
+ATLS bản 11 chuyển ABCDE thành xABCDE: chữ x là kiểm soát chảy máu ngoài ồ ạt,
+
+26
+00:01:38,540 --> 00:01:43,414
+làm trước cả đường thở. Ép trực tiếp vết thương và garô chi đều mức 1B;
+
+27
+00:01:43,264 --> 00:01:47,340
+nghi gãy khung chậu thì đặt đai chậu từ trước viện, mức 1C.
+
+28
+00:01:47,540 --> 00:01:51,785
+Về đường thở: đặt nội khí quản khi tắc nghẽn, Glasgow từ 8 trở xuống,
+
+29
+00:01:51,635 --> 00:01:56,890
+giảm thông khí hay thiếu oxy; tránh thiếu oxy là mức 1A, và giữ thông khí bình thường.
+
+30
+00:01:57,090 --> 00:02:01,013
+Tại viện, người có nguồn chảy máu rõ, hoặc sốc cực nặng kèm nghi nguồn,
+
+31
+00:02:00,863 --> 00:02:04,840
+cần can thiệp cầm máu ngay, mức 1B; chưa rõ nguồn thì thăm dò tiếp ngay.
+
+32
+00:02:05,040 --> 00:02:09,838
+Và cùng lúc, theo dõi và hỗ trợ đông máu phải bắt đầu ngay khi người bệnh vào viện,
+
+33
+00:02:09,688 --> 00:02:10,230
+mức 1B.
+
+34
+00:02:11,680 --> 00:02:16,220
+Ý tưởng của hạ huyết áp cho phép là giữ huyết áp đủ để tưới máu các cơ quan sống còn,
+
+35
+00:02:16,070 --> 00:02:19,990
+nhưng không cao tới mức làm chảy máu nặng thêm, cho tới khi cầm máu xong.
+
+36
+00:02:20,190 --> 00:02:24,744
+Bickell và cộng sự nghiên cứu 598 người có vết thương xuyên thân mình,
+
+37
+00:02:24,594 --> 00:02:30,281
+huyết áp tâm thu từ 90 trở xuống. Nhóm hoãn dịch tới phòng mổ có tỉ lệ sống ra viện 70%,
+
+38
+00:02:30,131 --> 00:02:35,441
+so với 62% ở nhóm truyền dịch ngay, P bằng 0,04. Cần đọc đúng bối cảnh: thành phố,
+
+39
+00:02:35,291 --> 00:02:37,580
+vận chuyển ngắn, vết thương xuyên.
+
+40
+00:02:37,780 --> 00:02:42,592
+Thử nghiệm thí điểm của Schreiber thuộc mạng lưới ROC trên 192 người:
+
+41
+00:02:42,442 --> 00:02:46,578
+hồi sức có kiểm soát dùng 1 lít dịch tinh thể so với 2 lít;
+
+42
+00:02:46,428 --> 00:02:50,970
+tử vong 24 giờ 5% so với 15%, nhưng khoảng tin cậy còn cắt qua 1.
+
+43
+00:02:51,170 --> 00:02:55,270
+Riêng chấn thương kín, 3% so với 18%, tỉ số chênh 0,17;
+
+44
+00:02:55,120 --> 00:02:57,640
+chấn thương xuyên thì không khác.
+
+45
+00:02:57,840 --> 00:03:04,499
+Còn thử nghiệm của Carrick so sánh huyết áp trung bình 50 với 65 trong khi mổ phải dừng sớm,
+
+46
+00:03:04,349 --> 00:03:08,390
+và huyết áp thực tế chỉ khác nhau ít, 65,5 so với 69,1.
+
+47
+00:03:08,590 --> 00:03:13,510
+Tổng quan hệ thống năm 2026 của Indorewala gồm 11 nghiên cứu,
+
+48
+00:03:13,360 --> 00:03:15,700
+nhưng không thể gộp số liệu.
+
+49
+00:03:17,150 --> 00:03:22,173
+Các hội đồng thuận về hướng nhưng khác nhau về con số. Hướng dẫn châu Âu khuyến cáo
+
+50
+00:03:22,023 --> 00:03:26,106
+chiến lược bù thể tích hạn chế với đích huyết áp tâm thu 80 đến 90,
+
+51
+00:03:25,956 --> 00:03:30,157
+tức huyết áp trung bình 50 đến 60, cho tới khi cầm được chảy máu lớn,
+
+52
+00:03:30,007 --> 00:03:32,036
+ở người không có tổn thương não,
+
+53
+00:03:31,886 --> 00:03:36,850
+mức 1B. Chấn thương sọ não nặng thì giữ huyết áp trung bình từ 80 trở lên, mức 1C.
+
+54
+00:03:37,050 --> 00:03:41,708
+ESICM năm 2025 gợi ý chiến lược dịch hạn chế trong hạ huyết áp cho phép,
+
+55
+00:03:41,558 --> 00:03:43,210
+khuyến cáo có điều kiện;
+
+56
+00:03:43,060 --> 00:03:48,407
+mức chắc chắn trung bình ở chấn thương xuyên và thấp ở chấn thương kín. ESICM lưu ý
+
+57
+00:03:48,257 --> 00:03:51,850
+không áp dụng trong mổ hay sau khi đã cầm máu dứt điểm.
+
+58
+00:03:52,050 --> 00:03:54,716
+ATLS bản 11 cụ thể hơn: ở chấn thương kín,
+
+59
+00:03:54,566 --> 00:03:59,509
+đích huyết áp tâm thu 90 bằng các lần truyền 100 đến 200 mi li lít chế phẩm máu,
+
+60
+00:03:59,359 --> 00:04:02,265
+hoặc dịch nếu chưa có máu; có chấn thương đầu,
+
+61
+00:04:02,115 --> 00:04:05,560
+tổn thương tủy hoặc tiền sử tăng huyết áp thì đích 110.
+
+62
+00:04:05,760 --> 00:04:07,911
+Với xuất huyết không do chấn thương,
+
+63
+00:04:07,761 --> 00:04:12,525
+ESICM không đưa con số cụ thể mà khuyến cáo truyền dịch theo thông số huyết động và
+
+64
+00:04:12,375 --> 00:04:14,470
+sinh hoá trong bối cảnh bệnh chính.
+
+65
+00:04:15,920 --> 00:04:18,449
+Hạ huyết áp cho phép là chiến lược tạm thời,
+
+66
+00:04:18,299 --> 00:04:23,206
+không phải đích điều trị. ATLS bản 11 nói rõ nó không thay thế can thiệp cầm máu sẵn có,
+
+67
+00:04:23,056 --> 00:04:27,964
+không phải lý do để điều trị bảo tồn, không dùng khi vận chuyển không có người giám sát,
+
+68
+00:04:27,814 --> 00:04:31,910
+và không dùng cho chấn thương kín đã rõ nguồn ở trung tâm đủ phương tiện.
+
+69
+00:04:32,110 --> 00:04:36,718
+Thận trọng ở người chấn thương sọ não và tủy, vì phần lớn thử nghiệm đã loại nhóm này;
+
+70
+00:04:36,568 --> 00:04:38,740
+ở người già và người tăng huyết áp mạn.
+
+71
+00:04:38,940 --> 00:04:43,308
+Trong lúc chờ cầm máu, theo dõi ý thức, mạch quay, huyết áp động mạch xâm lấn,
+
+72
+00:04:43,158 --> 00:04:44,930
+lactate và kiềm thiếu lặp lại.
+
+73
+00:04:45,130 --> 00:04:48,928
+Nước tiểu 0,5 mi li lít mỗi ký mỗi giờ gợi ý tưới máu đủ,
+
+74
+00:04:48,778 --> 00:04:52,320
+nhưng thay đổi chậm nên ít giá trị trong hồi sức cấp.
+
+75
+00:04:53,770 --> 00:04:58,624
+Các hướng dẫn thống nhất dịch tinh thể đẳng trương là lựa chọn ban đầu. Hướng dẫn châu
+
+76
+00:04:58,474 --> 00:05:04,257
+Âu khuyến cáo bắt đầu bằng nước muối 0,9% hoặc dịch tinh thể cân bằng ở người chảy máu có tụt huyết áp,
+
+77
+00:05:04,107 --> 00:05:04,640
+mức 1B.
+
+78
+00:05:04,840 --> 00:05:10,183
+Ở người chấn thương đầu nặng, tránh dung dịch nhược trương như Ringer lactate,
+
+79
+00:05:10,033 --> 00:05:13,778
+mức 1B. ESICM cũng gợi ý nước muối thay dịch cân bằng,
+
+80
+00:05:13,628 --> 00:05:16,708
+và nước muối thay albumin ở nhóm này. Lý do:
+
+81
+00:05:16,558 --> 00:05:22,500
+trong phân nhóm chấn thương sọ não của SAFE, albumin đi kèm tử vong 26,1% so với 15,7%.
+
+82
+00:05:22,700 --> 00:05:27,699
+Ở người đang chảy máu hoặc quanh phẫu thuật, ESICM gợi ý tinh thể thay albumin,
+
+83
+00:05:27,549 --> 00:05:32,610
+và hướng dẫn châu Âu khuyến cáo hạn chế dịch keo vì tác hại lên cầm máu, mức 1C.
+
+84
+00:05:32,810 --> 00:05:37,831
+Ở người bệnh nặng nói chung, ESICM gợi ý dịch tinh thể cân bằng thay nước muối;
+
+85
+00:05:37,681 --> 00:05:42,640
+và với băng huyết sau sinh, WHO khuyến cáo tinh thể đẳng trương thay dịch keo.
+
+86
+00:05:44,090 --> 00:05:48,969
+Thử nghiệm lớn chọn đúng quần thể sốc giảm thể tích là CRISTAL của Annane,
+
+87
+00:05:48,819 --> 00:05:52,548
+trên 2.857 người bệnh, so dịch keo gồm gelatin, dextran,
+
+88
+00:05:52,398 --> 00:05:55,040
+tinh bột hay albumin với dịch tinh thể.
+
+89
+00:05:55,240 --> 00:06:02,702
+Kết cục chính, tử vong 28 ngày, không khác: 25,4% so với 27,0%, nguy cơ tương đối 0,96,
+
+90
+00:06:02,552 --> 00:06:03,710
+P bằng 0,26.
+
+91
+00:06:03,910 --> 00:06:10,780
+Tử vong 90 ngày thấp hơn ở nhóm dịch keo, 30,7% so với 34,2%, nhưng đây là kết cục phụ,
+
+92
+00:06:10,630 --> 00:06:13,020
+cần thận trọng khi diễn giải.
+
+93
+00:06:13,220 --> 00:06:18,116
+SAFE so albumin 4% với nước muối ở 6.997 người bệnh hồi sức,
+
+94
+00:06:17,966 --> 00:06:20,410
+không thấy khác biệt tử vong.
+
+95
+00:06:20,610 --> 00:06:23,961
+Còn tinh bột hydroxyethyl làm tăng điều trị thay thế thận,
+
+96
+00:06:23,811 --> 00:06:27,880
+và ở một thử nghiệm Bắc Âu tăng cả tử vong, nên đã bị bỏ trong hồi sức.
+
+97
+00:06:29,330 --> 00:06:33,085
+Bao nhiêu dịch là đủ? ATLS bản 11 nói thẳng: khi đang chảy máu,
+
+98
+00:06:32,935 --> 00:06:37,720
+thay máu mất bằng chế phẩm máu hoặc máu toàn phần được ưu tiên hơn dịch tinh thể.
+
+99
+00:06:37,920 --> 00:06:43,086
+Về con số, Cannon đề xuất giới hạn dịch tinh thể khoảng 3 lít trong 6 giờ đầu tại viện,
+
+100
+00:06:42,936 --> 00:06:44,470
+không tính chế phẩm máu.
+
+101
+00:06:44,670 --> 00:06:49,094
+Marino khuyên giới hạn 1 đến 2 lít trước khi chuyển sang chế phẩm nếu có thể,
+
+102
+00:06:48,944 --> 00:06:52,258
+làm ấm dịch tới 37 độ, và đặt đường truyền ngoại vi ngắn,
+
+103
+00:06:52,108 --> 00:06:55,700
+lòng lớn vì lưu lượng tăng theo bán kính, giảm theo chiều dài.
+
+104
+00:06:55,900 --> 00:07:00,550
+Lý do sinh lý: bù bằng nước muối phục hồi thể tích nhưng làm loãng hồng cầu,
+
+105
+00:07:00,400 --> 00:07:04,280
+trong hình minh hoạ của Marino hematocrit giảm từ 45 xuống 27%;
+
+106
+00:07:04,130 --> 00:07:06,530
+máu toàn phần thì giữ được hematocrit.
+
+107
+00:07:07,980 --> 00:07:12,840
+Thuốc vận mạch trong sốc mất máu từng bị xem là điều không bao giờ được làm. Hướng dẫn
+
+108
+00:07:12,690 --> 00:07:18,700
+châu Âu khuyến cáo thêm norepinephrine vào dịch khi chiến lược bù thể tích hạn chế không đạt huyết áp đích,
+
+109
+00:07:18,550 --> 00:07:22,150
+mức 1C, và dobutamine khi có rối loạn chức năng cơ tim, mức 1C.
+
+110
+00:07:22,350 --> 00:07:26,948
+Richards và cộng sự giải thích cơ chế: sốc mất máu có pha ức chế giao cảm với giãn mạch;
+
+111
+00:07:26,798 --> 00:07:31,648
+thuốc mê và tổn thương nội mô làm trương lực mạch giảm thêm. Norepinephrine còn co tĩnh mạch,
+
+112
+00:07:31,498 --> 00:07:34,580
+huy động thể tích không gây áp lực về tuần hoàn trung tâm.
+
+113
+00:07:34,780 --> 00:07:40,469
+Thử nghiệm của Sims trên 100 người sốc mất máu cho thấy vasopressin liều thấp giảm nhu
+
+114
+00:07:40,319 --> 00:07:42,401
+cầu chế phẩm máu trong 48 giờ,
+
+115
+00:07:42,251 --> 00:07:45,170
+1,4 so với 2,9 lít, nhưng tử vong như nhau.
+
+116
+00:07:45,370 --> 00:07:50,365
+Richards kết luận vẫn còn cân bằng lâm sàng và cần thử nghiệm đủ lực. Điều chắc chắn là
+
+117
+00:07:50,215 --> 00:07:55,154
+thuốc vận mạch không thay thế thể tích và cầm máu. Liều norepinephrine và vasopressin,
+
+118
+00:07:55,004 --> 00:07:56,880
+xin xem chuyên đề Tiếp cận sốc.
+
+119
+00:07:58,330 --> 00:08:02,048
+Tình huống. Nam 45 tuổi, tai nạn ô tô. Glasgow 7,
+
+120
+00:08:01,898 --> 00:08:04,887
+đồng tử phải giãn. Huyết áp 78 trên 50,
+
+121
+00:08:04,737 --> 00:08:08,600
+mạch 130. FAST có dịch ổ bụng. Đang chờ máu nhóm O,
+
+122
+00:08:08,450 --> 00:08:11,440
+đã truyền 500 mi li lít Ringer lactate.
+
+123
+00:08:11,640 --> 00:08:14,670
+Xử trí dịch và đích huyết áp nào hợp lý?
+
+124
+00:08:14,870 --> 00:08:17,740
+Quý vị có thể tạm dừng video để suy nghĩ.
+
+125
+00:08:26,340 --> 00:08:30,563
+Đáp án là B. Người bệnh có chấn thương sọ não nặng, Glasgow 7,
+
+126
+00:08:30,413 --> 00:08:33,125
+nên hạ huyết áp cho phép không áp dụng:
+
+127
+00:08:32,975 --> 00:08:37,527
+hướng dẫn châu Âu khuyến cáo giữ huyết áp trung bình từ 80 trở lên,
+
+128
+00:08:37,377 --> 00:08:41,469
+mức 1C. Tránh Ringer lactate ở chấn thương đầu nặng, mức 1B;
+
+129
+00:08:41,319 --> 00:08:45,411
+ESICM gợi ý nước muối thay albumin. Ưu tiên máu ngay khi có,
+
+130
+00:08:45,261 --> 00:08:48,170
+và thêm norepinephrine nếu không đạt đích.
+
+131
+00:08:49,620 --> 00:08:53,254
+Tóm lại, thứ nhất: cầm máu là điều trị; kiểm soát chảy máu ngoài trước,
+
+132
+00:08:53,104 --> 00:08:55,610
+vận chuyển thẳng và can thiệp ngay khi rõ nguồn.
+
+133
+00:08:55,810 --> 00:09:01,377
+Thứ hai: trước khi cầm máu, huyết áp tâm thu 80 đến 90 theo hướng dẫn châu Âu,
+
+134
+00:09:01,227 --> 00:09:02,280
+90 theo ATLS.
+
+135
+00:09:02,480 --> 00:09:06,509
+Thứ ba: chấn thương sọ não là ngoại lệ: huyết áp trung bình từ 80,
+
+136
+00:09:06,359 --> 00:09:08,390
+tránh Ringer lactate và albumin.
+
+137
+00:09:08,590 --> 00:09:13,300
+Thứ tư: dịch tinh thể đẳng trương, lượng ít, máu trước dịch, bỏ tinh bột hydroxyethyl.
+
+138
+00:09:13,500 --> 00:09:17,417
+Thứ năm: norepinephrine khi dịch hạn chế không đạt đích. Phần ba: máu,
+
+139
+00:09:17,267 --> 00:09:22,690
+chế phẩm và điều trị rối loạn đông máu. Cảm ơn quý đồng nghiệp đã theo dõi Thư Viện Y Khoa Online.

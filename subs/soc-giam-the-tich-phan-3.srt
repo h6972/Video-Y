@@ -1,0 +1,651 @@
+1
+00:00:04,900 --> 00:00:09,210
+Thưa quý đồng nghiệp, chào mừng quý vị đến với phần ba của loạt bài Sốc giảm thể tích.
+
+2
+00:00:09,410 --> 00:00:13,937
+Ở phần hai, chúng ta đã thống nhất: máu trước dịch. Phần ba trả lời câu hỏi máu gì,
+
+3
+00:00:13,787 --> 00:00:16,680
+tỉ lệ nào, khi nào, và sửa rối loạn đông máu ra sao.
+
+4
+00:00:16,880 --> 00:00:21,263
+Chúng ta sẽ đi qua hồng cầu và quy trình truyền máu khối lượng lớn,
+
+5
+00:00:21,113 --> 00:00:26,507
+bằng chứng của PROPPR, máu trước viện và máu toàn phần với hai thử nghiệm năm 2026,
+
+6
+00:00:26,357 --> 00:00:30,550
+rồi acid tranexamic, xét nghiệm đàn hồi nhớt, fibrinogen, canxi,
+
+7
+00:00:30,750 --> 00:00:36,020
+và cuối cùng là đảo ngược thuốc chống đông, với một cập nhật quan trọng cuối năm 2025.
+
+8
+00:00:37,470 --> 00:00:42,617
+Hồng cầu là thành phần duy nhất phục hồi khả năng vận chuyển oxy. Hướng dẫn châu Âu
+
+9
+00:00:42,467 --> 00:00:46,470
+khuyến cáo đích hemoglobin 70 đến 90 gam mỗi lít khi cần truyền,
+
+10
+00:00:46,320 --> 00:00:50,022
+mức 1C; Hội Huyết học Anh dùng ngưỡng 70 và đích 70 đến 90,
+
+11
+00:00:49,872 --> 00:00:54,417
+mức 1B. Nhưng khi đang chảy máu ồ ạt, quyết định truyền dựa vào lâm sàng,
+
+12
+00:00:54,267 --> 00:00:55,440
+không chờ con số.
+
+13
+00:00:55,640 --> 00:00:57,841
+Hồng cầu nhóm O phải luôn sẵn có;
+
+14
+00:00:57,691 --> 00:01:02,750
+nhóm O RhD âm và K âm ưu tiên cho phụ nữ dưới 50 tuổi và khi chưa rõ giới tính.
+
+15
+00:01:02,950 --> 00:01:06,301
+Quy trình truyền máu khối lượng lớn là một quy trình tổ chức:
+
+16
+00:01:06,151 --> 00:01:09,134
+Hội Huyết học Anh yêu cầu có đầu mối liên lạc rõ ràng,
+
+17
+00:01:08,984 --> 00:01:13,489
+nhân viên được huấn luyện để nhận diện sớm, biết khi nào kích hoạt và khi nào dừng,
+
+18
+00:01:13,339 --> 00:01:16,060
+và xét nghiệm cầm máu lặp lại mỗi 30 đến 60 phút.
+
+19
+00:01:16,260 --> 00:01:20,905
+Và Maier nhấn mạnh quy trình phải được kích hoạt song song với các biện pháp cầm máu:
+
+20
+00:01:20,755 --> 00:01:22,650
+phẫu thuật, nội soi hay nút mạch.
+
+21
+00:01:24,100 --> 00:01:29,564
+PROPPR là thử nghiệm ngẫu nhiên chính về tỉ lệ chế phẩm, so sánh huyết tương, tiểu cầu,
+
+22
+00:01:29,414 --> 00:01:35,610
+hồng cầu theo tỉ lệ 1:1:1 với 1:1:2 ở người chấn thương nặng dự kiến cần truyền máu khối lượng lớn.
+
+23
+00:01:35,810 --> 00:01:41,376
+Kết cục chính âm tính: tử vong ở 24 giờ 12,7% so với 17,0%,
+
+24
+00:01:41,226 --> 00:01:47,160
+và ở 30 ngày 22,4% so với 26,1%, đều không có ý nghĩa thống kê.
+
+25
+00:01:47,360 --> 00:01:53,899
+Tuy vậy, tử vong do mất máu trong 24 giờ đầu, nguyên nhân chết hàng đầu giai đoạn này,
+
+26
+00:01:53,749 --> 00:01:56,870
+giảm rõ ở nhóm 1:1:1, 9,2% so với 14,6%.
+
+27
+00:01:57,070 --> 00:02:00,269
+Tỉ lệ cầm được máu cao hơn, 86% so với 78%,
+
+28
+00:02:00,119 --> 00:02:06,580
+và nhóm 1:1:1 không tăng bất kỳ biến chứng nào dù nhận nhiều huyết tương và tiểu cầu hơn.
+
+29
+00:02:06,780 --> 00:02:10,074
+EAST gộp 15 nghiên cứu với 5.292 người,
+
+30
+00:02:09,924 --> 00:02:15,072
+tử vong 30,5% ở nhóm tỉ lệ cao so với 38,4% ở nhóm tỉ lệ thấp;
+
+31
+00:02:14,922 --> 00:02:17,410
+phần lớn là số liệu quan sát.
+
+32
+00:02:18,860 --> 00:02:23,542
+Các hội đồng thuận rằng trong chảy máu ồ ạt do chấn thương cần truyền huyết tương sớm
+
+33
+00:02:23,392 --> 00:02:27,115
+với tỉ lệ cao. Hướng dẫn châu Âu đưa ra hai chiến lược tương đương:
+
+34
+00:02:26,965 --> 00:02:29,568
+fibrinogen cô đặc hoặc tủa lạnh cùng hồng cầu,
+
+35
+00:02:29,418 --> 00:02:33,834
+hoặc huyết tương với tỉ lệ huyết tương trên hồng cầu ít nhất 1:2, cả hai mức 1C;
+
+36
+00:02:33,684 --> 00:02:35,540
+thêm tỉ lệ tiểu cầu cao, mức 2B.
+
+37
+00:02:35,740 --> 00:02:38,739
+ESICM gợi ý tỉ lệ cao ở chảy máu ồ ạt do chấn thương,
+
+38
+00:02:38,589 --> 00:02:42,017
+nhưng không đưa khuyến cáo cho chảy máu không do chấn thương,
+
+39
+00:02:41,867 --> 00:02:46,210
+vì bằng chứng rất thấp. Không đưa khuyến cáo, chứ không phải khuyến cáo chống.
+
+40
+00:02:46,410 --> 00:02:50,659
+Hội Huyết học Anh khuyến cáo huyết tương sớm, tỉ lệ 1:1, không quá 1:2,
+
+41
+00:02:50,509 --> 00:02:53,200
+trong chấn thương cho tới khi có xét nghiệm.
+
+42
+00:02:53,400 --> 00:02:55,314
+EAST khuyến cáo mạnh tỉ lệ cao,
+
+43
+00:02:55,164 --> 00:02:58,955
+tốt nhất truyền bằng nhau ba thành phần ở giai đoạn kinh nghiệm;
+
+44
+00:02:58,805 --> 00:03:01,117
+một gói ví dụ là 6 đơn vị huyết tương,
+
+45
+00:03:00,967 --> 00:03:06,750
+1 đơn vị tiểu cầu gạn tách và 6 đơn vị hồng cầu. Gói cụ thể phụ thuộc cách điều chế tại từng cơ sở.
+
+46
+00:03:08,200 --> 00:03:09,843
+Nếu truyền máu sớm có lợi,
+
+47
+00:03:09,693 --> 00:03:14,436
+truyền từ trước viện có lợi hơn không? PAMPer là thử nghiệm dương tính duy nhất:
+
+48
+00:03:14,286 --> 00:03:20,350
+huyết tương truyền trong khi vận chuyển bằng đường không làm giảm tử vong 30 ngày từ 33,0% xuống 23,2%.
+
+49
+00:03:20,550 --> 00:03:24,957
+COMBAT, làm ở một thành phố với thời gian vận chuyển trung vị chỉ 16 đến 19 phút,
+
+50
+00:03:24,807 --> 00:03:29,530
+không thấy lợi ích và dừng vì vô ích. Khác biệt thời gian vận chuyển là cách giải thích
+
+51
+00:03:29,380 --> 00:03:31,580
+hợp lý nhất cho hai kết quả trái ngược.
+
+52
+00:03:31,780 --> 00:03:36,152
+RePHILL, so hồng cầu kèm huyết tương đông khô với nước muối, không khác kết cục gộp,
+
+53
+00:03:36,002 --> 00:03:37,610
+và phải dừng sớm do đại dịch.
+
+54
+00:03:37,810 --> 00:03:44,150
+Hai thử nghiệm năm 2026 hỏi về máu toàn phần. SWiFT tại 10 dịch vụ cứu thương đường
+
+55
+00:03:44,000 --> 00:03:47,059
+không ở Anh cho 2 đơn vị máu toàn phần:
+
+56
+00:03:46,909 --> 00:03:52,130
+tử vong hoặc truyền máu khối lượng lớn 24 giờ là 48,7% so với 47,7%.
+
+57
+00:03:52,330 --> 00:03:55,884
+TOWAR so máu toàn phần nhóm O với chế phẩm thành phần:
+
+58
+00:03:55,734 --> 00:03:58,091
+tử vong 30 ngày 25,9% so với 20,5%,
+
+59
+00:03:57,941 --> 00:04:04,080
+không có ý nghĩa thống kê. Hai thử nghiệm này không ủng hộ ưu thế của máu toàn phần trước viện.
+
+60
+00:04:04,280 --> 00:04:07,796
+Hướng dẫn châu Âu năm 2023, viết trước hai thử nghiệm này,
+
+61
+00:04:07,646 --> 00:04:13,310
+chưa đưa khuyến cáo. Ưu tiên vẫn là đưa người bệnh nhanh tới nơi có máu và có khả năng cầm máu.
+
+62
+00:04:14,760 --> 00:04:21,006
+CRASH-2 phân bổ ngẫu nhiên 20.211 người chấn thương đang chảy máu hoặc có nguy cơ,
+
+63
+00:04:20,856 --> 00:04:28,440
+ở 274 bệnh viện thuộc 40 nước. Acid tranexamic giảm tử vong do mọi nguyên nhân từ 16,0% xuống 14,5%,
+
+64
+00:04:28,290 --> 00:04:30,150
+nguy cơ tương đối 0,91.
+
+65
+00:04:30,350 --> 00:04:34,406
+Phân tích theo thời điểm năm 2011 cho thấy điều quan trọng nhất:
+
+66
+00:04:34,256 --> 00:04:38,740
+dùng trong giờ đầu giảm tử vong do chảy máu với nguy cơ tương đối 0,68,
+
+67
+00:04:38,940 --> 00:04:41,730
+dùng trong 1 đến 3 giờ là 0,79,
+
+68
+00:04:41,930 --> 00:04:46,960
+nhưng dùng sau 3 giờ lại làm tăng tử vong do chảy máu, nguy cơ tương đối 1,44.
+
+69
+00:04:47,160 --> 00:04:52,030
+Bài học thực hành: ghi lại giờ chấn thương, và không dùng acid tranexamic sau 3 giờ.
+
+70
+00:04:53,480 --> 00:04:59,298
+Hướng dẫn châu Âu khuyến cáo acid tranexamic cho người chấn thương đang chảy máu hoặc có nguy cơ,
+
+71
+00:04:59,148 --> 00:05:03,272
+càng sớm càng tốt, trong 3 giờ: liều nạp 1 gam truyền trong 10 phút,
+
+72
+00:05:03,122 --> 00:05:05,610
+sau đó 1 gam truyền trong 8 giờ, mức 1A,
+
+73
+00:05:05,460 --> 00:05:10,168
+và không chờ xét nghiệm đàn hồi nhớt. Các thử nghiệm trước viện khiêm tốn hơn:
+
+74
+00:05:10,018 --> 00:05:15,310
+PATCH giảm tử vong 28 ngày nhưng không cải thiện chức năng ở 6 tháng, STAAMP không khác.
+
+75
+00:05:15,510 --> 00:05:21,291
+Ở chấn thương sọ não, CRASH-3 cho nguy cơ tương đối 0,94 với khoảng tin cậy chạm 1;
+
+76
+00:05:21,141 --> 00:05:24,140
+ESICM gợi ý dùng, khuyến cáo có điều kiện.
+
+77
+00:05:24,340 --> 00:05:30,185
+Ở băng huyết sau sinh, WOMAN cho thấy giảm tử vong do chảy máu, 1,5% so với 1,9%,
+
+78
+00:05:30,035 --> 00:05:33,770
+dù kết cục gộp tử vong hoặc cắt tử cung không giảm.
+
+79
+00:05:33,970 --> 00:05:35,608
+Và bài học quan trọng nhất:
+
+80
+00:05:35,458 --> 00:05:40,346
+HALT-IT trên 12.009 người xuất huyết tiêu hoá không thấy lợi ích. Hội Huyết học Anh và
+
+81
+00:05:40,196 --> 00:05:45,250
+ESGE đều khuyến cáo không dùng acid tranexamic trong xuất huyết tiêu hoá. Cùng một thuốc,
+
+82
+00:05:45,100 --> 00:05:47,840
+lợi ích phụ thuộc cơ chế chảy máu và thời điểm.
+
+83
+00:05:49,290 --> 00:05:53,770
+Sau giai đoạn kinh nghiệm, hướng dẫn châu Âu khuyến cáo tiếp tục hồi sức theo đích,
+
+84
+00:05:53,620 --> 00:05:57,578
+dựa trên xét nghiệm đông máu thường quy và, hoặc xét nghiệm đàn hồi nhớt,
+
+85
+00:05:57,428 --> 00:06:01,229
+mức 1B. Xét nghiệm đàn hồi nhớt đánh giá toàn bộ quá trình hình thành,
+
+86
+00:06:01,079 --> 00:06:03,420
+độ bền và tan cục máu trong máu toàn phần.
+
+87
+00:06:03,620 --> 00:06:08,413
+Bảng minh hoạ của Marino: thời gian phản ứng R kéo dài thì truyền huyết tương;
+
+88
+00:06:08,263 --> 00:06:11,210
+góc anpha nhỏ thì cho fibrinogen hoặc tủa lạnh;
+
+89
+00:06:11,410 --> 00:06:16,360
+biên độ tối đa thấp thì truyền tiểu cầu; ly giải cục máu tăng thì cho acid tranexamic.
+
+90
+00:06:16,560 --> 00:06:17,227
+Tuy vậy,
+
+91
+00:06:17,077 --> 00:06:24,008
+thử nghiệm ITACTIC trên 396 người không thấy phác đồ dựa trên đàn hồi nhớt tốt hơn xét nghiệm thường quy:
+
+92
+00:06:23,858 --> 00:06:29,433
+còn sống và không cần truyền máu khối lượng lớn ở 24 giờ là 67% so với 64%. ESICM vì
+
+93
+00:06:29,283 --> 00:06:33,825
+vậy gợi ý dùng loại nào cũng được. Ngưỡng cụ thể phụ thuộc thiết bị,
+
+94
+00:06:33,675 --> 00:06:36,150
+phải theo thuật toán của từng cơ sở.
+
+95
+00:06:37,600 --> 00:06:39,809
+Fibrinogen là yếu tố giảm sớm nhất,
+
+96
+00:06:39,659 --> 00:06:44,810
+nên được bù có đích. Hướng dẫn châu Âu khuyến cáo bù khi chảy máu nặng kèm fibrinogen
+
+97
+00:06:44,660 --> 00:06:46,516
+từ 1,5 gam mỗi lít trở xuống,
+
+98
+00:06:46,366 --> 00:06:50,340
+hoặc xét nghiệm đàn hồi nhớt cho thấy thiếu fibrinogen chức năng;
+
+99
+00:06:50,190 --> 00:06:51,870
+liều khởi đầu 3 đến 4 gam,
+
+100
+00:06:51,720 --> 00:06:56,988
+tương đương 15 đến 20 đơn vị tủa lạnh đơn người cho. Không dùng huyết tương để sửa giảm
+
+101
+00:06:56,838 --> 00:06:59,930
+fibrinogen khi có fibrinogen cô đặc hoặc tủa lạnh.
+
+102
+00:07:00,130 --> 00:07:06,852
+Có nên cho sớm trước khi có xét nghiệm? CRYOSTAT-2 trên 1.604 người không thấy tủa lạnh
+
+103
+00:07:06,702 --> 00:07:09,119
+liều cao sớm làm giảm tử vong:
+
+104
+00:07:08,969 --> 00:07:14,180
+25,3% so với 26,1%. Fibrinogen nên cho theo đích, không cho tất cả.
+
+105
+00:07:14,380 --> 00:07:19,613
+Phức hợp prothrombin được gợi ý khi fibrinogen bình thường và xét nghiệm đàn hồi nhớt
+
+106
+00:07:19,463 --> 00:07:21,587
+cho thấy chậm khởi động đông máu,
+
+107
+00:07:21,437 --> 00:07:26,850
+mức 2C. PROCOAG không thấy phức hợp prothrombin sớm làm giảm tổng chế phẩm trong 24 giờ.
+
+108
+00:07:27,050 --> 00:07:30,457
+Tiểu cầu được giữ trên 50 giga mỗi lít khi đang chảy máu,
+
+109
+00:07:30,307 --> 00:07:32,457
+trên 100 khi có chấn thương sọ não,
+
+110
+00:07:32,307 --> 00:07:35,600
+với liều khởi đầu 4 đến 8 đơn vị hoặc một túi gạn tách.
+
+111
+00:07:35,800 --> 00:07:39,487
+Và yếu tố bảy hoạt hoá tái tổ hợp không dùng đầu tay, mức 1B;
+
+112
+00:07:39,337 --> 00:07:42,270
+chỉ cân nhắc khi mọi biện pháp khác đã thất bại.
+
+113
+00:07:43,720 --> 00:07:49,593
+Hạ canxi máu do citrat trong chế phẩm máu rất hay gặp khi truyền nhiều. Hướng dẫn châu
+
+114
+00:07:49,443 --> 00:07:54,051
+Âu khuyến cáo theo dõi canxi ion và giữ trong giới hạn bình thường,
+
+115
+00:07:53,901 --> 00:07:57,977
+1,1 đến 1,3 mi li mol mỗi lít, và dùng calci clorid để sửa,
+
+116
+00:07:57,827 --> 00:08:01,371
+mức 1C. Lý do ưu tiên calci clorid nằm ở hàm lượng:
+
+117
+00:08:01,221 --> 00:08:05,697
+10 mi li lít calci clorid 10% chứa 270 mi li gam calci nguyên tố,
+
+118
+00:08:05,547 --> 00:08:09,290
+trong khi 10 mi li lít calci gluconat 10% chỉ chứa 90.
+
+119
+00:08:09,490 --> 00:08:10,408
+Nói cách khác,
+
+120
+00:08:10,258 --> 00:08:15,458
+cần khoảng 30 mi li lít calci gluconat để có cùng lượng calci như 10 mi li lít calci clorid;
+
+121
+00:08:15,308 --> 00:08:17,160
+nhầm lọ là sai lệch gấp ba lần.
+
+122
+00:08:17,360 --> 00:08:23,670
+Canxi ion phụ thuộc pH: pH tăng 0,1 làm canxi ion giảm khoảng 0,05 mi li mol mỗi lít.
+
+123
+00:08:23,870 --> 00:08:26,188
+Về liều, Cannon nêu một ví dụ thực hành:
+
+124
+00:08:26,038 --> 00:08:29,441
+1 gam calci clorid tĩnh mạch sau 4 đơn vị chế phẩm đầu tiên,
+
+125
+00:08:29,291 --> 00:08:33,940
+kèm đo điện giải thường xuyên. Đây là ý kiến tác giả, chưa phải liều đã thử nghiệm.
+
+126
+00:08:34,140 --> 00:08:36,522
+Và cần nói rõ: hạ canxi liên quan tử vong,
+
+127
+00:08:36,372 --> 00:08:39,498
+nhưng chưa có bằng chứng bổ sung canxi làm giảm tử vong;
+
+128
+00:08:39,348 --> 00:08:41,730
+hướng dẫn châu Âu tự nêu khoảng trống này.
+
+129
+00:08:43,180 --> 00:08:49,578
+Người đang dùng thuốc chống đông mà chảy máu cần được đảo ngược nhanh. Với thuốc kháng vitamin K,
+
+130
+00:08:49,428 --> 00:08:55,891
+hướng dẫn châu Âu khuyến cáo phức hợp prothrombin sớm kèm vitamin K1 5 đến 10 mi li gam tĩnh mạch,
+
+131
+00:08:55,741 --> 00:08:59,499
+mức 1A. Phức hợp prothrombin 4 yếu tố dùng theo bậc INR:
+
+132
+00:08:59,349 --> 00:09:04,330
+25 đơn vị mỗi ký khi INR 2 đến 4, 35 khi INR 4 đến 6, và 50 khi INR trên 6.
+
+133
+00:09:04,530 --> 00:09:06,759
+Với apixaban hoặc rivaroxaban,
+
+134
+00:09:06,609 --> 00:09:11,263
+hướng dẫn gợi ý andexanet alfa. Nhưng một cập nhật sau hướng dẫn:
+
+135
+00:09:11,113 --> 00:09:16,390
+ngày 18 tháng 12 năm 2025, FDA ra thông báo an toàn về biến cố huyết khối,
+
+136
+00:09:16,240 --> 00:09:20,755
+và nhà sản xuất ngừng bán thuốc tại Mỹ. Khi không có andexanet,
+
+137
+00:09:20,605 --> 00:09:25,190
+hướng dẫn đã gợi ý phức hợp prothrombin 25 đến 50 đơn vị mỗi ký.
+
+138
+00:09:25,390 --> 00:09:31,346
+Với edoxaban, phức hợp prothrombin, khởi đầu 25 đơn vị mỗi ký. Với dabigatran,
+
+139
+00:09:31,196 --> 00:09:34,100
+idarucizumab 5 gam tĩnh mạch, mức 1C.
+
+140
+00:09:34,300 --> 00:09:38,795
+Với thuốc kháng tiểu cầu, không truyền tiểu cầu thường quy ở người đang chảy máu,
+
+141
+00:09:38,645 --> 00:09:39,170
+mức 1C.
+
+142
+00:09:40,620 --> 00:09:45,346
+Tình huống. Nam 34 tuổi, chấn thương kín, đang mổ kiểm soát tổn thương,
+
+143
+00:09:45,196 --> 00:09:50,502
+đã truyền 8 đơn vị hồng cầu và 6 đơn vị huyết tương. Fibrinogen 1,2 gam mỗi lít,
+
+144
+00:09:50,352 --> 00:09:55,594
+tiểu cầu 45, canxi ion 0,92. Không có chấn thương sọ não. Chấn thương đã 4 giờ,
+
+145
+00:09:55,444 --> 00:09:57,270
+chưa dùng acid tranexamic.
+
+146
+00:09:57,470 --> 00:09:59,220
+Xử trí đông máu nào đúng?
+
+147
+00:09:59,420 --> 00:10:02,130
+Quý vị có thể tạm dừng video để suy nghĩ.
+
+148
+00:10:10,730 --> 00:10:16,691
+Đáp án là B. Fibrinogen dưới ngưỡng 1,5 nên bù 3 đến 4 gam fibrinogen cô đặc hoặc tủa lạnh,
+
+149
+00:10:16,541 --> 00:10:20,906
+không dùng huyết tương để sửa. Tiểu cầu dưới 50 khi đang chảy máu:
+
+150
+00:10:20,756 --> 00:10:26,206
+một túi gạn tách. Canxi ion thấp: calci clorid. Và vì đã quá 3 giờ sau chấn thương,
+
+151
+00:10:26,056 --> 00:10:28,122
+không bắt đầu acid tranexamic,
+
+152
+00:10:27,972 --> 00:10:31,890
+vì CRASH-2 cho thấy dùng muộn làm tăng tử vong do chảy máu.
+
+153
+00:10:33,340 --> 00:10:37,354
+Tóm lại, thứ nhất: huyết tương sớm với tỉ lệ cao, hoặc chiến lược fibrinogen,
+
+154
+00:10:37,204 --> 00:10:39,010
+rồi chuyển sang truyền theo đích.
+
+155
+00:10:39,210 --> 00:10:43,520
+Thứ hai: chế phẩm và máu toàn phần trước viện chưa có lợi ích nhất quán;
+
+156
+00:10:43,370 --> 00:10:45,600
+hai thử nghiệm năm 2026 đều âm tính.
+
+157
+00:10:45,800 --> 00:10:50,150
+Thứ ba: acid tranexamic trong 3 giờ cho chấn thương và băng huyết sau sinh,
+
+158
+00:10:50,000 --> 00:10:52,110
+không dùng cho xuất huyết tiêu hoá.
+
+159
+00:10:52,310 --> 00:10:56,940
+Thứ tư: fibrinogen, tiểu cầu, phức hợp prothrombin dùng có đích, không theo công thức.
+
+160
+00:10:57,140 --> 00:10:59,626
+Thứ năm: giữ canxi ion bằng calci clorid,
+
+161
+00:10:59,476 --> 00:11:02,818
+và đảo ngược thuốc chống đông theo từng thuốc. Phần bốn:
+
+162
+00:11:02,668 --> 00:11:04,641
+các bệnh cảnh ngoài chấn thương,
+
+163
+00:11:04,491 --> 00:11:09,770
+sốc bỏng và áp dụng tại giường. Cảm ơn quý đồng nghiệp đã theo dõi Thư Viện Y Khoa Online.

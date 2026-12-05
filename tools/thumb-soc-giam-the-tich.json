@@ -1,0 +1,59 @@
+[
+ {
+  "out": "thumbs/soc-giam-the-tich-phan-1.png",
+  "hook": "HA 110/70<br>VẪN SỐC?",
+  "line2": "ATLS 11 bỏ Class I–IV",
+  "chips": [
+   "Chỉ số sốc",
+   "Kiềm thiếu",
+   "ABC ≥ 2"
+  ],
+  "badge": "PHẦN 1/4",
+  "tag": "Sinh lý · phân độ",
+  "img": null,
+  "c": "coral",
+  "art": "<svg width=\"560\" height=\"560\" viewBox=\"0 0 560 560\"><defs><linearGradient id=\"g\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#fb7185\"/><stop offset=\"1\" stop-color=\"#9f1239\"/></linearGradient></defs><path d=\"M300 40 C300 40 140 250 140 350 C140 440 212 510 300 510 C388 510 460 440 460 350 C460 250 300 40 300 40 Z\" fill=\"url(#g)\" opacity=\".85\" stroke=\"#fda4af\" stroke-width=\"6\"/><path d=\"M210 360 C215 420 255 460 300 465\" fill=\"none\" stroke=\"#fff\" stroke-opacity=\".5\" stroke-width=\"14\" stroke-linecap=\"round\"/><polyline points=\"20,300 120,300 150,240 180,370 210,300 300,300 330,330 360,330 390,420 420,440 540,450\" fill=\"none\" stroke=\"#60a5fa\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>"
+ },
+ {
+  "out": "thumbs/soc-giam-the-tich-phan-2.png",
+  "hook": "BÙ DỊCH<br>CHO ĐỦ HA?",
+  "line2": "Hạ huyết áp cho phép",
+  "chips": [
+   "HA 80–90",
+   "Máu trước dịch"
+  ],
+  "badge": "PHẦN 2/4",
+  "tag": "Hồi sức ban đầu",
+  "img": null,
+  "c": "amber",
+  "art": "<svg width=\"560\" height=\"560\" viewBox=\"0 0 560 560\"><defs><linearGradient id=\"g\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#fb7185\"/><stop offset=\"1\" stop-color=\"#9f1239\"/></linearGradient></defs><path d=\"M300 40 C300 40 140 250 140 350 C140 440 212 510 300 510 C388 510 460 440 460 350 C460 250 300 40 300 40 Z\" fill=\"url(#g)\" opacity=\".85\" stroke=\"#fda4af\" stroke-width=\"6\"/><path d=\"M210 360 C215 420 255 460 300 465\" fill=\"none\" stroke=\"#fff\" stroke-opacity=\".5\" stroke-width=\"14\" stroke-linecap=\"round\"/><polyline points=\"20,300 120,300 150,240 180,370 210,300 300,300 330,330 360,330 390,420 420,440 540,450\" fill=\"none\" stroke=\"#60a5fa\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>"
+ },
+ {
+  "out": "thumbs/soc-giam-the-tich-phan-3.png",
+  "hook": "SAU 3 GIỜ<br>LẠI HẠI?",
+  "line2": "Acid tranexamic · máu",
+  "chips": [
+   "1:1:1",
+   "SWiFT · TOWAR"
+  ],
+  "badge": "PHẦN 3/4",
+  "tag": "Máu · đông máu",
+  "img": null,
+  "c": "teal",
+  "art": "<svg width=\"560\" height=\"560\" viewBox=\"0 0 560 560\"><defs><linearGradient id=\"g\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#fb7185\"/><stop offset=\"1\" stop-color=\"#9f1239\"/></linearGradient></defs><path d=\"M300 40 C300 40 140 250 140 350 C140 440 212 510 300 510 C388 510 460 440 460 350 C460 250 300 40 300 40 Z\" fill=\"url(#g)\" opacity=\".85\" stroke=\"#fda4af\" stroke-width=\"6\"/><path d=\"M210 360 C215 420 255 460 300 465\" fill=\"none\" stroke=\"#fff\" stroke-opacity=\".5\" stroke-width=\"14\" stroke-linecap=\"round\"/><polyline points=\"20,300 120,300 150,240 180,370 210,300 300,300 330,330 360,330 390,420 420,440 540,450\" fill=\"none\" stroke=\"#60a5fa\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>"
+ },
+ {
+  "out": "thumbs/soc-giam-the-tich-phan-4.png",
+  "hook": "300 mL<br>LÀ ĐỦ?",
+  "line2": "Băng huyết sau sinh · bỏng",
+  "chips": [
+   "Hb 7",
+   "2 mL/kg/%"
+  ],
+  "badge": "PHẦN 4/4",
+  "tag": "Ngoài chấn thương",
+  "img": null,
+  "c": "violet",
+  "art": "<svg width=\"560\" height=\"560\" viewBox=\"0 0 560 560\"><defs><linearGradient id=\"g\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#fb7185\"/><stop offset=\"1\" stop-color=\"#9f1239\"/></linearGradient></defs><path d=\"M300 40 C300 40 140 250 140 350 C140 440 212 510 300 510 C388 510 460 440 460 350 C460 250 300 40 300 40 Z\" fill=\"url(#g)\" opacity=\".85\" stroke=\"#fda4af\" stroke-width=\"6\"/><path d=\"M210 360 C215 420 255 460 300 465\" fill=\"none\" stroke=\"#fff\" stroke-opacity=\".5\" stroke-width=\"14\" stroke-linecap=\"round\"/><polyline points=\"20,300 120,300 150,240 180,370 210,300 300,300 330,330 360,330 390,420 420,440 540,450\" fill=\"none\" stroke=\"#60a5fa\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>"
+ }
+]

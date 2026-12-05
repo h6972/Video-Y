@@ -1,0 +1,71 @@
+{
+ "phan-1": {
+  "phut": 10,
+  "ch": [
+   "00:00 Mở đầu",
+   "00:42 Vì sao sốc mất máu là cuộc đua với thời gian",
+   "01:16 Bốn phân nhóm sốc giảm thể tích",
+   "01:54 Cung lượng tim giảm trước huyết áp",
+   "02:30 Hai pha thần kinh của sốc mất máu",
+   "03:10 Vòng xoắn tam giác chết",
+   "03:52 Rối loạn đông máu do chấn thương: sớm và muộn",
+   "04:34 Từ Class I–IV tới dải mức độ của ATLS bản 11",
+   "05:24 Guly 2011: sinh hiệu không đi theo bảng ATLS",
+   "06:09 Phân độ theo kiềm thiếu và theo chỉ số sốc",
+   "07:04 Điểm ABC: khi nào kích hoạt truyền máu khối lượng lớn",
+   "07:47 Tình huống: huyết áp còn 104",
+   "08:38 Năm thông điệp mang về"
+  ]
+ },
+ "phan-2": {
+  "phut": 10,
+  "ch": [
+   "00:00 Mở đầu",
+   "00:34 Từ bù dịch nhanh tới hồi sức kiểm soát tổn thương",
+   "01:18 Giờ đầu: cầm máu trước, đường thở sau",
+   "02:10 Hạ huyết áp cho phép: bằng chứng",
+   "03:16 Đích huyết áp trước khi cầm máu",
+   "04:15 Khi nào không dùng hạ huyết áp cho phép",
+   "04:53 Chọn loại dịch trong sốc giảm thể tích",
+   "05:43 CRISTAL: dịch keo so với tinh thể trong sốc giảm thể tích",
+   "06:28 Máu trước dịch: dịch tinh thể chỉ là cầu nối",
+   "07:07 Thuốc vận mạch trong sốc mất máu",
+   "07:57 Tình huống: đích huyết áp nào?",
+   "08:48 Năm thông điệp mang về"
+  ]
+ },
+ "phan-3": {
+  "phut": 11,
+  "ch": [
+   "00:00 Mở đầu",
+   "00:36 Hồng cầu và tổ chức truyền máu khối lượng lớn",
+   "01:23 PROPPR: tỉ lệ 1:1:1 so với 1:1:2",
+   "02:18 Tỉ lệ chế phẩm theo các hội",
+   "03:07 Máu và huyết tương trước viện: 5 thử nghiệm",
+   "04:14 CRASH-2: thời điểm quyết định lợi hay hại",
+   "04:52 Acid tranexamic: ở đâu có lợi, ở đâu không",
+   "05:48 Hồi sức theo đích: đọc xét nghiệm đàn hồi nhớt",
+   "06:36 Fibrinogen, phức hợp prothrombin, tiểu cầu",
+   "07:43 Canxi: calci clorid, và đừng nhầm lọ",
+   "08:42 Đảo ngược thuốc chống đông ở người đang chảy máu",
+   "09:39 Tình huống: bù gì, bao nhiêu?",
+   "10:32 Năm thông điệp mang về"
+  ]
+ },
+ "phan-4": {
+  "phut": 10,
+  "ch": [
+   "00:00 Mở đầu",
+   "00:36 Kiểm soát nguồn chảy máu: người hồi sức cần biết",
+   "01:32 Xuất huyết tiêu hoá trên không do giãn tĩnh mạch",
+   "02:28 Băng huyết sau sinh: ngưỡng mới của WHO 2025",
+   "03:33 Fibrinogen trong sản khoa và chảy máu chu phẫu",
+   "04:25 Sốc bỏng theo ABA 2024",
+   "05:25 Mất máu hay mất huyết tương: hai cách bù khác nhau",
+   "06:06 Giờ đầu sốc mất máu do chấn thương: 10 bước",
+   "07:10 Những thực hành đã bị thay thế",
+   "07:45 Tình huống: sốc ở người tiêu chảy",
+   "08:38 Tổng kết loạt bài Sốc giảm thể tích"
+  ]
+ }
+}

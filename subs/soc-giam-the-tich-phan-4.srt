@@ -1,0 +1,607 @@
+1
+00:00:04,900 --> 00:00:09,370
+Thưa quý đồng nghiệp, chào mừng quý vị đến với phần cuối của loạt bài Sốc giảm thể tích.
+
+2
+00:00:09,570 --> 00:00:13,033
+Ba phần trước xoay quanh chấn thương. Phần bốn trả lời câu hỏi:
+
+3
+00:00:12,883 --> 00:00:16,557
+khi nguồn chảy máu nằm ở đường tiêu hoá, ở tử cung, trong phòng mổ,
+
+4
+00:00:16,407 --> 00:00:21,080
+hoặc khi thứ bị mất là huyết tương chứ không phải máu, thì luật chơi thay đổi thế nào.
+
+5
+00:00:21,280 --> 00:00:25,794
+Chúng ta sẽ đi qua kiểm soát nguồn chảy máu, xuất huyết tiêu hoá trên,
+
+6
+00:00:25,644 --> 00:00:30,470
+băng huyết sau sinh theo hướng dẫn mới của WHO năm 2025, chảy máu chu phẫu,
+
+7
+00:00:30,670 --> 00:00:33,142
+sốc giảm thể tích không mất máu và sốc bỏng,
+
+8
+00:00:32,992 --> 00:00:35,940
+rồi gói tất cả lại thành trình tự giờ đầu tại giường.
+
+9
+00:00:37,390 --> 00:00:40,279
+Người làm hồi sức không trực tiếp mổ hay nút mạch,
+
+10
+00:00:40,129 --> 00:00:42,580
+nhưng cần biết khi nào gọi và chuẩn bị gì.
+
+11
+00:00:42,780 --> 00:00:44,661
+Phẫu thuật kiểm soát tổn thương,
+
+12
+00:00:44,511 --> 00:00:49,475
+tức mổ ngắn để cầm máu rồi đưa về hồi sức sửa các rối loạn sinh lý trước khi mổ dứt điểm,
+
+13
+00:00:49,325 --> 00:00:53,153
+được khuyến cáo ở người sốc mất máu còn chảy máu, rối loạn đông máu,
+
+14
+00:00:53,003 --> 00:00:55,425
+hoặc tổn thương mạch bụng kèm tuỵ, mức 1B;
+
+15
+00:00:55,275 --> 00:00:58,130
+hạ thân nhiệt và toan cũng là lý do chọn cách này.
+
+16
+00:00:58,330 --> 00:01:02,930
+Với chảy máu chậu: đai chậu từ trước viện, đóng và cố định vòng chậu sớm khi có sốc,
+
+17
+00:01:02,780 --> 00:01:06,320
+và chèn gạc ngoài phúc mạc khi còn chảy hoặc không nút mạch kịp.
+
+18
+00:01:06,520 --> 00:01:13,042
+Bóng chẹn động mạch chủ là ví dụ về một can thiệp hợp lý về sinh lý nhưng chưa vượt qua
+
+19
+00:01:12,892 --> 00:01:16,998
+thử nghiệm. Hướng dẫn châu Âu năm 2023 gợi ý cân nhắc,
+
+20
+00:01:16,848 --> 00:01:22,564
+mức 2C; cùng năm, UK-REBOA trên 90 người cho tử vong 90 ngày 54% so với 42%,
+
+21
+00:01:22,414 --> 00:01:26,300
+với xác suất 86,9% rằng bóng chẹn làm tăng tử vong.
+
+22
+00:01:26,500 --> 00:01:29,154
+Việc của hồi sức là kích hoạt sớm, chuẩn bị máu,
+
+23
+00:01:29,004 --> 00:01:31,450
+gọi ngoại khoa và can thiệp mạch theo nguồn.
+
+24
+00:01:32,900 --> 00:01:37,512
+Xuất huyết tiêu hoá là nguyên nhân quan trọng của sốc mất máu ngoài chấn thương ở hồi
+
+25
+00:01:37,362 --> 00:01:39,926
+sức. ESGE khuyến cáo đánh giá huyết động ngay,
+
+26
+00:01:39,776 --> 00:01:43,128
+và bù thể tích nội mạch kịp thời, ban đầu bằng dịch tinh thể,
+
+27
+00:01:42,978 --> 00:01:44,650
+khi huyết động không ổn định.
+
+28
+00:01:44,850 --> 00:01:47,907
+Khác với đích 70 đến 90 gam mỗi lít của chấn thương,
+
+29
+00:01:47,757 --> 00:01:49,976
+các hội tiêu hoá dùng ngưỡng hạn chế:
+
+30
+00:01:49,826 --> 00:01:54,448
+truyền khi hemoglobin từ 7 gam mỗi đề xi lít trở xuống, đích sau truyền 7 đến 9;
+
+31
+00:01:54,298 --> 00:01:56,126
+có bệnh tim mạch thì ngưỡng 8,
+
+32
+00:01:55,976 --> 00:02:00,990
+đích từ 10. ACG lưu ý các thử nghiệm đã loại người chảy máu ồ ạt, nên ở người đang sốc,
+
+33
+00:02:00,840 --> 00:02:03,170
+quyết định truyền vẫn dựa vào lâm sàng.
+
+34
+00:02:03,370 --> 00:02:08,000
+Phân tầng bằng điểm Glasgow-Blatchford: từ 1 trở xuống là nguy cơ rất thấp.
+
+35
+00:02:08,200 --> 00:02:13,983
+Về nội soi, ESGE khuyến cáo nội soi sớm, trong 24 giờ, sau khi đã hồi sức huyết động,
+
+36
+00:02:13,833 --> 00:02:15,971
+khuyến cáo mạnh, chứng cứ cao;
+
+37
+00:02:15,821 --> 00:02:21,604
+và không khuyến cáo nội soi khẩn trong 12 giờ hay cấp cứu trong 6 giờ. Hồi sức trước,
+
+38
+00:02:21,454 --> 00:02:23,990
+nội soi sau, nhưng không quá 24 giờ.
+
+39
+00:02:24,190 --> 00:02:28,180
+Và điểm khác biệt quan trọng nhất: không dùng acid tranexamic.
+
+40
+00:02:29,630 --> 00:02:34,187
+Băng huyết sau sinh là một trong những nguyên nhân hàng đầu gây tử vong mẹ,
+
+41
+00:02:34,037 --> 00:02:39,709
+và hướng dẫn hợp nhất năm 2025 của WHO thay đổi cách nhận diện. Thay vì chờ mất 500 mi li lít,
+
+42
+00:02:39,559 --> 00:02:46,055
+hành động khi lượng máu mất đo khách quan từ 300 mi li lít trở lên kèm bất kỳ dấu huyết động bất thường nào:
+
+43
+00:02:45,905 --> 00:02:50,990
+mạch trên 100, chỉ số sốc trên 1, huyết áp tâm thu dưới 100 hoặc tâm trương dưới 60.
+
+44
+00:02:51,190 --> 00:02:55,439
+Hoặc khi mất từ 500 mi li lít trở lên, tuỳ điều kiện nào đến trước,
+
+45
+00:02:55,289 --> 00:02:58,620
+trong 24 giờ sau sinh, đặc biệt cảnh giác 2 giờ đầu.
+
+46
+00:02:58,820 --> 00:03:02,692
+Cơ sở là phân tích dữ liệu cá thể của hơn 300.000 phụ nữ ở 23 nước:
+
+47
+00:03:02,542 --> 00:03:07,192
+ngưỡng 300 mi li lít kèm dấu huyết động cân bằng tốt giữa độ nhạy và độ đặc hiệu,
+
+48
+00:03:07,042 --> 00:03:08,970
+tốt hơn ngưỡng 500 truyền thống.
+
+49
+00:03:09,170 --> 00:03:14,364
+Acid tranexamic 1 gam tĩnh mạch trong 10 phút, dùng trong 3 giờ tính từ lúc sinh,
+
+50
+00:03:14,214 --> 00:03:20,280
+nhắc thêm 1 gam nếu còn chảy sau 30 phút hoặc chảy lại trong 24 giờ. Cơ sở là thử nghiệm WOMAN.
+
+51
+00:03:20,480 --> 00:03:24,920
+Và WHO khuyến cáo một gói xử trí làm đồng thời: xoa tử cung, thuốc tăng co,
+
+52
+00:03:24,770 --> 00:03:27,151
+acid tranexamic, dịch truyền tĩnh mạch,
+
+53
+00:03:27,001 --> 00:03:31,326
+khám đường sinh dục và nâng bậc chăm sóc. Dịch dùng tinh thể đẳng trương,
+
+54
+00:03:31,176 --> 00:03:32,470
+không dùng dịch keo.
+
+55
+00:03:33,920 --> 00:03:39,189
+Fibrinogen có vai trò riêng trong sản khoa. Hội Huyết học Anh gợi ý bù fibrinogen khi
+
+56
+00:03:39,039 --> 00:03:42,381
+băng huyết còn chảy và fibrinogen dưới 2 gam mỗi lít,
+
+57
+00:03:42,231 --> 00:03:46,657
+cao hơn ngưỡng 1,5 của chấn thương. ESAIC khuyến cáo không bù dự phòng,
+
+58
+00:03:46,507 --> 00:03:50,210
+nhưng bù khi băng huyết đang tiếp diễn kèm giảm fibrinogen.
+
+59
+00:03:50,410 --> 00:03:54,028
+Maier lưu ý băng huyết sau sinh thường không kèm rối loạn đông máu,
+
+60
+00:03:53,878 --> 00:03:57,445
+trừ khi mất trên 3 lít, hoặc trong thuyên tắc ối và nhau bong non;
+
+61
+00:03:57,295 --> 00:04:01,120
+fibrinogen dưới 2 lúc khởi phát liên quan nhu cầu truyền máu lượng lớn.
+
+62
+00:04:01,320 --> 00:04:03,494
+Với chảy máu nặng trong hoặc sau mổ,
+
+63
+00:04:03,344 --> 00:04:08,216
+áp dụng khuyến cáo chung về hồng cầu và chế phẩm. Hội Huyết học Anh khuyến cáo cho 1
+
+64
+00:04:08,066 --> 00:04:11,870
+gam acid tranexamic trước khi rạch da ở người phẫu thuật nội trú,
+
+65
+00:04:11,720 --> 00:04:14,794
+mức 1A; ESAIC khuyến cáo truyền huyết tương hạn chế,
+
+66
+00:04:14,644 --> 00:04:16,930
+không dùng huyết tương để bù thể tích.
+
+67
+00:04:17,130 --> 00:04:18,383
+Với phẫu thuật tim,
+
+68
+00:04:18,233 --> 00:04:22,913
+Hội Huyết học Anh khuyến cáo dùng xét nghiệm đàn hồi nhớt để hướng dẫn truyền,
+
+69
+00:04:22,763 --> 00:04:25,120
+còn ESICM cho rằng loại nào cũng được.
+
+70
+00:04:26,570 --> 00:04:30,333
+Bỏng rộng là dạng điển hình của sốc giảm thể tích do chấn thương:
+
+71
+00:04:30,183 --> 00:04:35,058
+mất huyết tương kéo dài nhiều giờ qua mao mạch bị tổn thương. Điểm mới nhất của hướng
+
+72
+00:04:34,908 --> 00:04:37,226
+dẫn ABA năm 2024 là công thức khởi đầu:
+
+73
+00:04:37,076 --> 00:04:42,395
+cân nhắc bắt đầu với 2 mi li lít mỗi ký mỗi phần trăm diện tích bỏng để giảm tổng lượng dịch;
+
+74
+00:04:42,245 --> 00:04:45,230
+đây chỉ là mức khởi đầu, sau đó chỉnh theo đáp ứng.
+
+75
+00:04:45,430 --> 00:04:50,540
+Lượng nước tiểu 0,5 mi li lít mỗi ký mỗi giờ là đích chuẩn thường dùng để chỉnh dịch.
+
+76
+00:04:50,740 --> 00:04:54,820
+ABA đề nghị cân nhắc albumin để giảm lượng dịch và cải thiện nước tiểu,
+
+77
+00:04:54,670 --> 00:04:55,927
+nhất là ở bỏng rộng,
+
+78
+00:04:55,777 --> 00:05:00,466
+và dùng albumin như biện pháp cứu vãn khi hồi sức xấu đi dù đã tăng dịch tinh thể;
+
+79
+00:05:00,316 --> 00:05:01,850
+thời điểm tối ưu chưa rõ.
+
+80
+00:05:02,050 --> 00:05:05,601
+Áp lực ổ bụng và áp lực nội nhãn được theo dõi chọn lọc,
+
+81
+00:05:05,451 --> 00:05:10,461
+nhất là khi lượng dịch tiến tới 6 mi li lít mỗi ký mỗi phần trăm diện tích bỏng,
+
+82
+00:05:10,311 --> 00:05:12,040
+hoặc 250 mi li lít mỗi ký.
+
+83
+00:05:12,240 --> 00:05:15,969
+Điều đáng chú ý là nhiều câu hỏi chưa có khuyến cáo: vitamin C liều cao,
+
+84
+00:05:15,819 --> 00:05:18,853
+lọc máu liên tục sớm, chọn norepinephrine hay vasopressin;
+
+85
+00:05:18,703 --> 00:05:23,078
+còn huyết tương tươi đông lạnh chỉ dùng trong nghiên cứu. Cách chia dịch theo giờ nên
+
+86
+00:05:22,928 --> 00:05:24,470
+theo phác đồ bỏng của cơ sở.
+
+87
+00:05:25,920 --> 00:05:28,732
+Sốc giảm thể tích không mất máu có cùng chuỗi huyết động,
+
+88
+00:05:28,582 --> 00:05:32,889
+nhưng thứ bị mất là huyết tương. Kreimeier gọi đây là mất chủ yếu thành phần huyết tương,
+
+89
+00:05:32,739 --> 00:05:34,710
+khác với chấn thương mất máu toàn phần.
+
+90
+00:05:34,910 --> 00:05:39,140
+Nguồn mất gồm tiêu chảy, nôn, rò tiêu hoá, đa niệu, sốt, bỏng, tắc ruột.
+
+91
+00:05:39,340 --> 00:05:43,602
+Điều trị chủ yếu là bù dịch phục hồi thể tích nội mạch, kèm điều trị nguyên nhân;
+
+92
+00:05:43,452 --> 00:05:44,770
+không cần chế phẩm máu.
+
+93
+00:05:44,970 --> 00:05:46,841
+Chọn dịch tinh thể đẳng trương;
+
+94
+00:05:46,691 --> 00:05:52,449
+ESICM gợi ý dịch cân bằng thay nước muối ở người bệnh nặng. Myburgh nhấn mạnh không có dịch lý tưởng:
+
+95
+00:05:52,299 --> 00:05:57,280
+lựa chọn phải dựa vào loại dịch đã mất, điện giải, toan kiềm và cân bằng dịch tích luỹ.
+
+96
+00:05:57,480 --> 00:06:00,819
+Bẫy cần tránh: nước muối lượng lớn gây toan chuyển hoá tăng clo,
+
+97
+00:06:00,669 --> 00:06:03,060
+và quá tải dịch ở người già. Truyền từng lần,
+
+98
+00:06:02,910 --> 00:06:05,950
+đánh giá đáp ứng theo nguyên tắc ở chuyên đề Tiếp cận sốc.
+
+99
+00:06:07,400 --> 00:06:12,600
+Gói tất cả lại thành trình tự giờ đầu ở sốc mất máu do chấn thương. Đây là trình tự gợi
+
+100
+00:06:12,450 --> 00:06:14,051
+ý do người soạn tổng hợp,
+
+101
+00:06:13,901 --> 00:06:17,591
+và nhiều bước làm song song. Bước một, nhận diện bằng cơ chế,
+
+102
+00:06:17,441 --> 00:06:20,783
+chỉ số sốc từ 0,8 đến 1 trở lên, lactate và kiềm thiếu,
+
+103
+00:06:20,633 --> 00:06:24,730
+không chờ tụt huyết áp. Bước hai, cầm máu ngoài: ép, garô, đai chậu.
+
+104
+00:06:24,930 --> 00:06:28,922
+Bước ba, kích hoạt quy trình truyền máu khối lượng lớn sớm. Bước bốn,
+
+105
+00:06:28,772 --> 00:06:31,985
+acid tranexamic nếu còn trong 3 giờ. Bước năm, máu sớm,
+
+106
+00:06:31,835 --> 00:06:35,994
+hồng cầu nhóm O khi chưa có nhóm, huyết tương trên hồng cầu ít nhất 1:2,
+
+107
+00:06:35,844 --> 00:06:37,720
+dịch tinh thể chỉ từng lần nhỏ.
+
+108
+00:06:37,920 --> 00:06:40,600
+Bước sáu, đích huyết áp tâm thu 80 đến 90,
+
+109
+00:06:40,450 --> 00:06:44,756
+hoặc huyết áp trung bình từ 80 khi chấn thương sọ não nặng. Bước bảy,
+
+110
+00:06:44,606 --> 00:06:48,550
+tìm nguồn bằng siêu âm tại giường, chụp cắt lớp khi đủ ổn định.
+
+111
+00:06:48,750 --> 00:06:53,750
+Bước tám, cầm máu dứt điểm. Bước chín, truyền theo đích: hemoglobin 70 đến 90,
+
+112
+00:06:53,600 --> 00:06:59,035
+fibrinogen trên 1,5, tiểu cầu trên 50, canxi ion bình thường, thân nhiệt bình thường,
+
+113
+00:06:58,885 --> 00:07:00,900
+xét nghiệm mỗi 30 đến 60 phút.
+
+114
+00:07:01,100 --> 00:07:05,126
+Bước mười, sau cầm máu: đánh giá chảy tiếp, nợ oxy, đông máu, điện giải;
+
+115
+00:07:04,976 --> 00:07:07,817
+và dự phòng huyết khối bằng ép hơi ngắt quãng sớm,
+
+116
+00:07:07,667 --> 00:07:09,970
+thêm thuốc trong 24 giờ sau khi cầm máu.
+
+117
+00:07:11,420 --> 00:07:12,049
+Cuối cùng,
+
+118
+00:07:11,899 --> 00:07:16,743
+những thực hành đã bị thay thế. Bù dịch tinh thể nhiều tới huyết áp bình thường trước khi cầm máu:
+
+119
+00:07:16,593 --> 00:07:19,330
+làm chảy máu nặng hơn, pha loãng và rối loạn đông máu.
+
+120
+00:07:19,530 --> 00:07:24,640
+Tinh bột hydroxyethyl và dịch keo thường quy; Ringer lactate ở chấn thương đầu nặng.
+
+121
+00:07:24,840 --> 00:07:28,311
+Acid tranexamic sau 3 giờ, vì làm tăng tử vong do chảy máu;
+
+122
+00:07:28,161 --> 00:07:32,590
+và acid tranexamic trong xuất huyết tiêu hoá, vì HALT-IT không thấy lợi ích.
+
+123
+00:07:32,790 --> 00:07:36,700
+Yếu tố bảy hoạt hoá đầu tay, và bóng chẹn động mạch chủ thường quy.
+
+124
+00:07:36,900 --> 00:07:38,883
+Huyết tương để sửa giảm fibrinogen,
+
+125
+00:07:38,733 --> 00:07:41,764
+truyền tiểu cầu thường quy ở người dùng kháng tiểu cầu,
+
+126
+00:07:41,614 --> 00:07:44,330
+và lọc tĩnh mạch chủ dưới để dự phòng huyết khối.
+
+127
+00:07:45,780 --> 00:07:51,310
+Tình huống. Nữ 78 tuổi, tiêu chảy cấp 3 ngày. Mạch 118, huyết áp 82 trên 50,
+
+128
+00:07:51,160 --> 00:07:52,868
+niêm mạc khô, tiểu ít,
+
+129
+00:07:52,718 --> 00:07:58,249
+creatinin tăng. Hemoglobin 15,6. Siêu âm thấy tĩnh mạch chủ dưới nhỏ và xẹp,
+
+130
+00:07:58,099 --> 00:08:00,160
+thất trái nhỏ, co bóp mạnh.
+
+131
+00:08:00,360 --> 00:08:02,670
+Xử trí ban đầu hợp lý nhất là gì?
+
+132
+00:08:02,870 --> 00:08:05,420
+Quý vị có thể tạm dừng video để suy nghĩ.
+
+133
+00:08:14,020 --> 00:08:18,983
+Đáp án là C. Đây là sốc giảm thể tích theo nghĩa hẹp: mất huyết tương qua tiêu hoá,
+
+134
+00:08:18,833 --> 00:08:19,795
+không mất máu,
+
+135
+00:08:19,645 --> 00:08:24,840
+hemoglobin còn cô đặc. Người bệnh không cần chế phẩm máu hay acid tranexamic. Dịch tinh
+
+136
+00:08:24,690 --> 00:08:26,696
+thể đẳng trương truyền từng lần,
+
+137
+00:08:26,546 --> 00:08:29,769
+đánh giá đáp ứng sau mỗi lần vì người già dễ quá tải;
+
+138
+00:08:29,619 --> 00:08:35,394
+điện giải và toan kiềm sửa theo xét nghiệm và loại dịch đã mất. Không dùng tinh bột hydroxyethyl,
+
+139
+00:08:35,244 --> 00:08:37,540
+và ESICM gợi ý tinh thể thay albumin.
+
+140
+00:08:38,990 --> 00:08:42,848
+Tổng kết toàn loạt bài. Thứ nhất: huyết áp là dấu hiệu muộn;
+
+141
+00:08:42,698 --> 00:08:47,359
+ATLS bản 11 đã bỏ phân độ theo phần trăm máu mất, chuyển sang chỉ số sốc,
+
+142
+00:08:47,209 --> 00:08:49,460
+kiềm thiếu và đáp ứng với hồi sức.
+
+143
+00:08:49,660 --> 00:08:54,153
+Thứ hai: cầm máu là điều trị; trước khi cầm máu, huyết áp tâm thu 80 đến 90,
+
+144
+00:08:54,003 --> 00:08:55,810
+trừ người chấn thương sọ não.
+
+145
+00:08:56,010 --> 00:09:00,657
+Thứ ba: máu trước dịch, tỉ lệ cao rồi chuyển sang truyền theo đích, cùng fibrinogen,
+
+146
+00:09:00,507 --> 00:09:03,120
+tiểu cầu, canxi và đảo ngược thuốc chống đông.
+
+147
+00:09:03,320 --> 00:09:07,561
+Thứ tư: acid tranexamic trong 3 giờ cho chấn thương và băng huyết sau sinh,
+
+148
+00:09:07,411 --> 00:09:09,470
+không dùng cho xuất huyết tiêu hoá.
+
+149
+00:09:09,670 --> 00:09:10,288
+Thứ năm:
+
+150
+00:09:10,138 --> 00:09:15,264
+mỗi bệnh cảnh có luật riêng. Trọn bộ chuyên đề và tóm tắt có tại thuvienykhoa.online.
+
+151
+00:09:15,114 --> 00:09:20,181
+Chuyên đề tiếp theo của seri Sốc là sốc phản vệ. Cảm ơn quý đồng nghiệp đã đồng hành
+
+152
+00:09:20,031 --> 00:09:21,820
+cùng Thư Viện Y Khoa Online.
