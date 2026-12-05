@@ -1,0 +1,909 @@
+{
+ "title": "Sốc giảm thể tích – Phần 3: Máu, chế phẩm và điều trị rối loạn đông máu",
+ "tts": "vieneu",
+ "vieneu": {
+  "voice": "Adam"
+ },
+ "voice": "vi-VN-NamMinhNeural",
+ "rate": "-8%",
+ "series": "THƯ VIỆN Y KHOA ONLINE",
+ "subtitle": "Sốc giảm thể tích · seri Sốc (4)",
+ "part": "Sốc giảm thể tích · Phần 3/4",
+ "source_short": "Nguồn: Hướng dẫn châu Âu chảy máu chấn thương 2023 · ATLS 11 (2025) · ESICM dịch 2024–2025 · ESICM truyền máu 2021 · BSH 2022 · EAST 2017 · WHO 2025 · ESGE, ACG 2021 · ABA 2024 · thử nghiệm gốc · Cannon NEJM 2018 · Marino, Guyton",
+ "sign": "Thư Viện Y Khoa Online",
+ "lexicon": {
+  "Glasgow-Blatchford": "gờ lát gâu blát phớt",
+  "% diện tích bỏng": "phần trăm diện tích bỏng",
+  "Ringer lactate": "rinh gơ lắc tát",
+  "PATCH-Trauma": "pát chờ trô ma",
+  "CRYOSTAT-2": "crai ô xtát hai",
+  "Indorewala": "in đô rê oa la",
+  "Schreiber": "srai bơ",
+  "Mutschler": "mút xlơ",
+  "Kreimeier": "crai mai ơ",
+  "mL/kg/giờ": "mi li lít mỗi ký mỗi giờ",
+  "UK-REBOA": "u ka rê bô a",
+  "Richards": "ri chát",
+  "CRASH-2": "crát hai",
+  "CRASH-3": "crát ba",
+  "RePHILL": "rê phin",
+  "HALT-IT": "hôn ít",
+  "PROCOAG": "prô cô ác",
+  "ITACTIC": "i tác tích",
+  "CRISTAL": "cri xtan",
+  "Bickell": "bích cồn",
+  "Carrick": "ca rích",
+  "Myburgh": "mai bơc",
+  "Glasgow": "gờ lát gâu",
+  "× 10⁹/L": "giga mỗi lít",
+  "PROPPR": "prốp pơ",
+  "PAMPer": "pam pơ",
+  "COMBAT": "com bát",
+  "STAAMP": "xtam",
+  "4F-PCC": "pê xê xê bốn yếu tố",
+  "Standl": "xtan đồ",
+  "Guyton": "gai tơn",
+  "Cannon": "ca nần",
+  "Bouglé": "bu gơ lê",
+  "Annane": "a nan",
+  "Marino": "ma ri nô",
+  "mmol/L": "mi li mol mỗi lít",
+  "SWiFT": "xuýp",
+  "TOWAR": "tô oa",
+  "WOMAN": "u mần",
+  "REBOA": "rê bô a",
+  "ESICM": "e ét i xê em",
+  "ESAIC": "e ét ai xê",
+  "eFAST": "e phát",
+  "ROTEM": "rô tem",
+  "Nunez": "nu nhét",
+  "Maier": "mai ơ",
+  "Moore": "mua",
+  "mL/kg": "mi li lít mỗi ký",
+  "mEq/L": "mi li đương lượng mỗi lít",
+  "10⁹/L": "giga mỗi lít",
+  "SAFE": "xêi",
+  "ATLS": "a tê eo ét",
+  "EAST": "ít",
+  "ESGE": "e ét gờ e",
+  "FAST": "phát",
+  "LY30": "e li ba mươi",
+  "Guly": "gu li",
+  "Sims": "xim",
+  "SpO₂": "SpO hai",
+  "U/kg": "đơn vị mỗi ký",
+  "mmHg": "mi li mét thuỷ ngân",
+  "g/dL": "gam mỗi đề xi lít",
+  "ROC": "rốc",
+  "BSH": "bê ét hát",
+  "ACG": "a xê gờ",
+  "ABA": "a bê a",
+  "FDA": "ép đê a",
+  "TEG": "tê e gờ",
+  "PCC": "pê xê xê",
+  "CO₂": "CO hai",
+  "g/L": "gam mỗi lít"
+ },
+ "brand": {
+  "next": "Phần 4: Ngoài chấn thương, sốc bỏng và áp dụng tại giường"
+ },
+ "scenes": [
+  {
+   "layout": "title",
+   "chapter": "Mở đầu",
+   "kicker": "SỐC GIẢM THỂ TÍCH · PHẦN 3/4",
+   "title": "Máu, chế phẩm<br>và rối loạn đông máu",
+   "subtitle": "Tỉ lệ chế phẩm · máu toàn phần · acid tranexamic · fibrinogen · canxi · đảo ngược chống đông",
+   "badges": [
+    {
+     "t": "Tỉ lệ cao rồi theo đích",
+     "c": "teal",
+     "at": 1
+    },
+    {
+     "t": "Acid tranexamic < 3 giờ",
+     "c": "coral",
+     "at": 2
+    },
+    {
+     "t": "Calci clorid",
+     "c": "amber",
+     "at": 3
+    }
+   ],
+   "note": "Hướng dẫn châu Âu 2023 · ESICM 2021 · BSH 2022 · EAST 2017 · PROPPR · PAMPer · SWiFT · TOWAR · CRASH-2 · HALT-IT · WOMAN · ITACTIC · CRYOSTAT-2 · PROCOAG",
+   "note_at": 3,
+   "lines": [
+    "Thưa quý đồng nghiệp, chào mừng quý vị đến với phần ba của loạt bài Sốc giảm thể tích.",
+    "Ở phần hai, chúng ta đã thống nhất: máu trước dịch. Phần ba trả lời câu hỏi máu gì, tỉ lệ nào, khi nào, và sửa rối loạn đông máu ra sao.",
+    "Chúng ta sẽ đi qua hồng cầu và quy trình truyền máu khối lượng lớn, bằng chứng của PROPPR, máu trước viện và máu toàn phần với hai thử nghiệm năm 2026, rồi acid tranexamic, xét nghiệm đàn hồi nhớt, fibrinogen, canxi,",
+    "và cuối cùng là đảo ngược thuốc chống đông, với một cập nhật quan trọng cuối năm 2025."
+   ],
+   "id": "s01"
+  },
+  {
+   "layout": "cards",
+   "chapter": "Hồng cầu",
+   "title": "Hồng cầu và tổ chức truyền máu khối lượng lớn",
+   "ref": "Hướng dẫn châu Âu 2023, KC 16 · BSH 2022, tr. 3–4, 8 · Maier, ICM 2024, Hình 1",
+   "cards": [
+    {
+     "tag": "ĐÍCH Hb",
+     "t": "70–90 g/L khi cần truyền",
+     "d": "Châu Âu 1C · BSH: ngưỡng 70, đích 70–90 (1B) · đang chảy ồ ạt: quyết định theo lâm sàng",
+     "c": "coral",
+     "at": 0
+    },
+    {
+     "tag": "CẤP CỨU",
+     "t": "Hồng cầu nhóm O sẵn có",
+     "d": "O RhD âm, K âm cho nữ < 50 tuổi và khi chưa rõ giới (2B)",
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "tag": "QUY TRÌNH",
+     "t": "Có quy trình tại mỗi khu lâm sàng",
+     "d": "Đầu mối liên lạc (2C) · huấn luyện kích hoạt và dừng (2B) · xét nghiệm mỗi 30–60 phút (1B)",
+     "c": "teal",
+     "at": 2
+    },
+    {
+     "tag": "SONG SONG",
+     "t": "Kích hoạt cùng lúc với cầm máu",
+     "d": "Phẫu thuật · nội soi · nút mạch",
+     "c": "blue",
+     "at": 3
+    }
+   ],
+   "lines": [
+    "Hồng cầu là thành phần duy nhất phục hồi khả năng vận chuyển oxy. Hướng dẫn châu Âu khuyến cáo đích hemoglobin 70 đến 90 gam mỗi lít khi cần truyền, mức 1C; Hội Huyết học Anh dùng ngưỡng 70 và đích 70 đến 90, mức 1B. Nhưng khi đang chảy máu ồ ạt, quyết định truyền dựa vào lâm sàng, không chờ con số.",
+    "Hồng cầu nhóm O phải luôn sẵn có; nhóm O RhD âm và K âm ưu tiên cho phụ nữ dưới 50 tuổi và khi chưa rõ giới tính.",
+    "Quy trình truyền máu khối lượng lớn là một quy trình tổ chức: Hội Huyết học Anh yêu cầu có đầu mối liên lạc rõ ràng, nhân viên được huấn luyện để nhận diện sớm, biết khi nào kích hoạt và khi nào dừng, và xét nghiệm cầm máu lặp lại mỗi 30 đến 60 phút.",
+    "Và Maier nhấn mạnh quy trình phải được kích hoạt song song với các biện pháp cầm máu: phẫu thuật, nội soi hay nút mạch."
+   ],
+   "id": "s02"
+  },
+  {
+   "layout": "bars",
+   "chapter": "PROPPR",
+   "title": "PROPPR: tỉ lệ 1:1:1 so với 1:1:2",
+   "ref": "Holcomb, JAMA 2015, tóm tắt · Cannon 2017 (EAST), tr. 609",
+   "groups": [
+    {
+     "t": "Tử vong 30 ngày · kết cục chính",
+     "d": "P = 0,26 · không khác",
+     "at": 1,
+     "c": "teal",
+     "bars": [
+      {
+       "k": "1:1:1",
+       "v": 22.4,
+       "lab": "22,4%"
+      },
+      {
+       "k": "1:1:2",
+       "v": 26.1,
+       "lab": "26,1%"
+      }
+     ]
+    },
+    {
+     "t": "Chết do mất máu 24 giờ · kết cục phụ",
+     "d": "P = 0,03",
+     "at": 2,
+     "c": "coral",
+     "bars": [
+      {
+       "k": "1:1:1",
+       "v": 9.2,
+       "lab": "9,2%"
+      },
+      {
+       "k": "1:1:2",
+       "v": 14.6,
+       "lab": "14,6%"
+      }
+     ]
+    },
+    {
+     "t": "Cầm được máu · kết cục phụ",
+     "d": "P = 0,006",
+     "at": 3,
+     "c": "amber",
+     "bars": [
+      {
+       "k": "1:1:1",
+       "v": 86,
+       "lab": "86%"
+      },
+      {
+       "k": "1:1:2",
+       "v": 78,
+       "lab": "78%"
+      }
+     ]
+    }
+   ],
+   "max": 100,
+   "h": 560,
+   "notes": [
+    {
+     "tag": "TỬ VONG 24 GIỜ",
+     "t": "12,7% so với 17,0% · P = 0,12",
+     "at": 1,
+     "c": "teal"
+    },
+    {
+     "tag": "AN TOÀN",
+     "t": "Không tăng biến chứng nào trong 23 biến chứng định trước",
+     "at": 3,
+     "c": "green"
+    },
+    {
+     "tag": "EAST GỘP",
+     "t": "15 nghiên cứu, 5.292 người · tử vong 30,5% vs 38,4% · phần lớn quan sát",
+     "at": 4,
+     "c": "violet"
+    }
+   ],
+   "notes_w": 470,
+   "lines": [
+    "PROPPR là thử nghiệm ngẫu nhiên chính về tỉ lệ chế phẩm, so sánh huyết tương, tiểu cầu, hồng cầu theo tỉ lệ 1:1:1 với 1:1:2 ở người chấn thương nặng dự kiến cần truyền máu khối lượng lớn.",
+    "Kết cục chính âm tính: tử vong ở 24 giờ 12,7% so với 17,0%, và ở 30 ngày 22,4% so với 26,1%, đều không có ý nghĩa thống kê.",
+    "Tuy vậy, tử vong do mất máu trong 24 giờ đầu, nguyên nhân chết hàng đầu giai đoạn này, giảm rõ ở nhóm 1:1:1, 9,2% so với 14,6%.",
+    "Tỉ lệ cầm được máu cao hơn, 86% so với 78%, và nhóm 1:1:1 không tăng bất kỳ biến chứng nào dù nhận nhiều huyết tương và tiểu cầu hơn.",
+    "EAST gộp 15 nghiên cứu với 5.292 người, tử vong 30,5% ở nhóm tỉ lệ cao so với 38,4% ở nhóm tỉ lệ thấp; phần lớn là số liệu quan sát."
+   ],
+   "id": "s03"
+  },
+  {
+   "layout": "compare",
+   "chapter": "Khuyến cáo",
+   "title": "Tỉ lệ chế phẩm theo các hội",
+   "ref": "Hướng dẫn châu Âu 2023, KC 25 · Vlaar (ESICM) 2021 · BSH 2022, tr. 8–9 · EAST 2017, tr. 611, 614",
+   "head": [
+    "Nguồn",
+    "Khuyến cáo",
+    "Mức"
+   ],
+   "widths": "1fr 2.6fr 1.3fr",
+   "rows": [
+    {
+     "cells": [
+      "Châu Âu 2023",
+      "Fibrinogen/tủa lạnh + hồng cầu, <b>hoặc</b> huyết tương/hồng cầu ≥ 1:2 · tỉ lệ tiểu cầu cao",
+      "1C · 1C · 2B"
+     ],
+     "at": 0,
+     "c": "coral"
+    },
+    {
+     "cells": [
+      "ESICM 2021",
+      "Tỉ lệ cao (≥ 1 huyết tương/2 hồng cầu) ở chấn thương · ngoài chấn thương: không đưa khuyến cáo",
+      "Có điều kiện, thấp · rất thấp"
+     ],
+     "at": 1,
+     "c": "teal"
+    },
+    {
+     "cells": [
+      "BSH 2022",
+      "Huyết tương sớm, 1:1 (không quá 1:2) trong chấn thương tới khi có xét nghiệm",
+      "1B"
+     ],
+     "at": 2,
+     "c": "amber"
+    },
+    {
+     "cells": [
+      "EAST 2017",
+      "Tỉ lệ cao · truyền bằng nhau ba thành phần giai đoạn kinh nghiệm · gói ví dụ: 6 huyết tương + 1 tiểu cầu gạn tách + 6 hồng cầu",
+      "Mạnh"
+     ],
+     "at": 3,
+     "c": "blue"
+    }
+   ],
+   "lines": [
+    "Các hội đồng thuận rằng trong chảy máu ồ ạt do chấn thương cần truyền huyết tương sớm với tỉ lệ cao. Hướng dẫn châu Âu đưa ra hai chiến lược tương đương: fibrinogen cô đặc hoặc tủa lạnh cùng hồng cầu, hoặc huyết tương với tỉ lệ huyết tương trên hồng cầu ít nhất 1:2, cả hai mức 1C; thêm tỉ lệ tiểu cầu cao, mức 2B.",
+    "ESICM gợi ý tỉ lệ cao ở chảy máu ồ ạt do chấn thương, nhưng không đưa khuyến cáo cho chảy máu không do chấn thương, vì bằng chứng rất thấp. Không đưa khuyến cáo, chứ không phải khuyến cáo chống.",
+    "Hội Huyết học Anh khuyến cáo huyết tương sớm, tỉ lệ 1:1, không quá 1:2, trong chấn thương cho tới khi có xét nghiệm.",
+    "EAST khuyến cáo mạnh tỉ lệ cao, tốt nhất truyền bằng nhau ba thành phần ở giai đoạn kinh nghiệm; một gói ví dụ là 6 đơn vị huyết tương, 1 đơn vị tiểu cầu gạn tách và 6 đơn vị hồng cầu. Gói cụ thể phụ thuộc cách điều chế tại từng cơ sở."
+   ],
+   "id": "s04"
+  },
+  {
+   "layout": "bars",
+   "chapter": "Máu trước viện",
+   "title": "Máu và huyết tương trước viện: 5 thử nghiệm",
+   "ref": "Sperry, NEJM 2018 · Moore, Lancet 2018 · Crombie, Lancet Haematol 2022 · Smith, NEJM 2026 · Sperry, NEJM 2026",
+   "groups": [
+    {
+     "t": "PAMPer 2018 · tử vong 30 ngày",
+     "d": "Huyết tương · vận chuyển đường không · P = 0,03",
+     "at": 0,
+     "c": "teal",
+     "bars": [
+      {
+       "k": "Huyết tương",
+       "v": 23.2,
+       "lab": "23,2%"
+      },
+      {
+       "k": "Chuẩn",
+       "v": 33.0,
+       "lab": "33,0%"
+      }
+     ]
+    },
+    {
+     "t": "COMBAT 2018 · tử vong 28 ngày",
+     "d": "Xe cứu thương đô thị 16–19 phút · dừng vì vô ích",
+     "at": 1,
+     "c": "amber",
+     "bars": [
+      {
+       "k": "Huyết tương",
+       "v": 15,
+       "lab": "15%"
+      },
+      {
+       "k": "Nước muối",
+       "v": 10,
+       "lab": "10%"
+      }
+     ]
+    },
+    {
+     "t": "SWiFT 2026 · tử vong hoặc truyền khối lượng lớn 24 giờ",
+     "d": "2 đơn vị máu toàn phần · RR 1,02",
+     "at": 3,
+     "c": "coral",
+     "bars": [
+      {
+       "k": "Máu toàn phần",
+       "v": 48.7,
+       "lab": "48,7%"
+      },
+      {
+       "k": "Chuẩn",
+       "v": 47.7,
+       "lab": "47,7%"
+      }
+     ]
+    },
+    {
+     "t": "TOWAR 2026 · tử vong 30 ngày",
+     "d": "Máu toàn phần O so với thành phần · aOR 1,24 · P = 0,24",
+     "at": 4,
+     "c": "violet",
+     "bars": [
+      {
+       "k": "Máu toàn phần",
+       "v": 25.9,
+       "lab": "25,9%"
+      },
+      {
+       "k": "Thành phần",
+       "v": 20.5,
+       "lab": "20,5%"
+      }
+     ]
+    }
+   ],
+   "max": 60,
+   "h": 580,
+   "notes": [
+    {
+     "tag": "RePHILL 2022",
+     "t": "Hồng cầu + huyết tương đông khô so với nước muối · 64% vs 65%",
+     "at": 2,
+     "c": "blue"
+    },
+    {
+     "tag": "CHÂU ÂU 2023",
+     "t": "Chưa đưa khuyến cáo thuận hay chống (viết trước SWiFT, TOWAR)",
+     "at": 5,
+     "c": "amber"
+    }
+   ],
+   "notes_w": 440,
+   "lines": [
+    "Nếu truyền máu sớm có lợi, truyền từ trước viện có lợi hơn không? PAMPer là thử nghiệm dương tính duy nhất: huyết tương truyền trong khi vận chuyển bằng đường không làm giảm tử vong 30 ngày từ 33,0% xuống 23,2%.",
+    "COMBAT, làm ở một thành phố với thời gian vận chuyển trung vị chỉ 16 đến 19 phút, không thấy lợi ích và dừng vì vô ích. Khác biệt thời gian vận chuyển là cách giải thích hợp lý nhất cho hai kết quả trái ngược.",
+    "RePHILL, so hồng cầu kèm huyết tương đông khô với nước muối, không khác kết cục gộp, và phải dừng sớm do đại dịch.",
+    "Hai thử nghiệm năm 2026 hỏi về máu toàn phần. SWiFT tại 10 dịch vụ cứu thương đường không ở Anh cho 2 đơn vị máu toàn phần: tử vong hoặc truyền máu khối lượng lớn 24 giờ là 48,7% so với 47,7%.",
+    "TOWAR so máu toàn phần nhóm O với chế phẩm thành phần: tử vong 30 ngày 25,9% so với 20,5%, không có ý nghĩa thống kê. Hai thử nghiệm này không ủng hộ ưu thế của máu toàn phần trước viện.",
+    "Hướng dẫn châu Âu năm 2023, viết trước hai thử nghiệm này, chưa đưa khuyến cáo. Ưu tiên vẫn là đưa người bệnh nhanh tới nơi có máu và có khả năng cầm máu."
+   ],
+   "id": "s05"
+  },
+  {
+   "layout": "bars",
+   "chapter": "Acid tranexamic",
+   "title": "CRASH-2: thời điểm quyết định lợi hay hại",
+   "ref": "CRASH-2, Lancet 2010 · Roberts, Lancet 2011 (phân tích theo thời điểm)",
+   "groups": [
+    {
+     "t": "Trong giờ đầu",
+     "d": "RR 0,68 (0,57–0,82)",
+     "at": 1,
+     "c": "teal",
+     "bars": [
+      {
+       "k": "RR",
+       "v": 0.68,
+       "lab": "0,68"
+      },
+      {
+       "k": "Mốc 1,0",
+       "v": 1.0,
+       "lab": "1,0"
+      }
+     ]
+    },
+    {
+     "t": "1–3 giờ",
+     "d": "RR 0,79",
+     "at": 2,
+     "c": "amber",
+     "bars": [
+      {
+       "k": "RR",
+       "v": 0.79,
+       "lab": "0,79"
+      },
+      {
+       "k": "Mốc 1,0",
+       "v": 1.0,
+       "lab": "1,0"
+      }
+     ]
+    },
+    {
+     "t": "Sau 3 giờ",
+     "d": "RR 1,44 (1,12–1,84) · tăng tử vong do chảy máu",
+     "at": 3,
+     "c": "coral",
+     "hl": true,
+     "bars": [
+      {
+       "k": "RR",
+       "v": 1.44,
+       "lab": "1,44"
+      },
+      {
+       "k": "Mốc 1,0",
+       "v": 1.0,
+       "lab": "1,0"
+      }
+     ]
+    }
+   ],
+   "max": 1.6,
+   "h": 560,
+   "notes": [
+    {
+     "tag": "CRASH-2",
+     "t": "20.211 người · 274 bệnh viện, 40 nước · tử vong 14,5% vs 16,0% (RR 0,91)",
+     "at": 0,
+     "c": "blue"
+    },
+    {
+     "tag": "KẾT CỤC",
+     "t": "Tử vong do chảy máu theo thời điểm dùng thuốc",
+     "at": 1,
+     "c": "teal"
+    },
+    {
+     "tag": "BÀI HỌC",
+     "t": "Ghi giờ chấn thương · không dùng sau 3 giờ",
+     "at": 4,
+     "c": "coral"
+    }
+   ],
+   "notes_w": 470,
+   "lines": [
+    "CRASH-2 phân bổ ngẫu nhiên 20.211 người chấn thương đang chảy máu hoặc có nguy cơ, ở 274 bệnh viện thuộc 40 nước. Acid tranexamic giảm tử vong do mọi nguyên nhân từ 16,0% xuống 14,5%, nguy cơ tương đối 0,91.",
+    "Phân tích theo thời điểm năm 2011 cho thấy điều quan trọng nhất: dùng trong giờ đầu giảm tử vong do chảy máu với nguy cơ tương đối 0,68,",
+    "dùng trong 1 đến 3 giờ là 0,79,",
+    "nhưng dùng sau 3 giờ lại làm tăng tử vong do chảy máu, nguy cơ tương đối 1,44.",
+    "Bài học thực hành: ghi lại giờ chấn thương, và không dùng acid tranexamic sau 3 giờ."
+   ],
+   "id": "s06"
+  },
+  {
+   "layout": "compare",
+   "chapter": "Acid tranexamic",
+   "title": "Acid tranexamic: ở đâu có lợi, ở đâu không",
+   "ref": "Hướng dẫn châu Âu 2023, KC 23 · Vlaar 2021 · BSH 2022, tr. 9 · PATCH 2023 · STAAMP 2020 · CRASH-3 2019 · WOMAN 2017 · HALT-IT 2020",
+   "head": [
+    "Bệnh cảnh",
+    "Bằng chứng",
+    "Khuyến cáo"
+   ],
+   "widths": "1fr 2.2fr 1.8fr",
+   "rows": [
+    {
+     "cells": [
+      "Chấn thương",
+      "CRASH-2 · PATCH: tử vong 28 ngày 17,3% vs 21,8% nhưng chức năng 6 tháng không khác · STAAMP không khác",
+      "<b>1 g/10 phút + 1 g/8 giờ</b>, < 3 giờ (1A) · không chờ VEM (1B)"
+     ],
+     "at": 0,
+     "c": "teal"
+    },
+    {
+     "cells": [
+      "Chấn thương sọ não",
+      "CRASH-3: tử vong liên quan đầu 18,5% vs 19,8% (RR 0,94; 0,86–1,02)",
+      "ESICM: có điều kiện, trung bình"
+     ],
+     "at": 1,
+     "c": "blue"
+    },
+    {
+     "cells": [
+      "Băng huyết sau sinh",
+      "WOMAN: tử vong do chảy máu 1,5% vs 1,9% (RR 0,81) · kết cục gộp không giảm",
+      "1 g, < 3 giờ sau sinh (WHO 2025)"
+     ],
+     "at": 2,
+     "c": "amber"
+    },
+    {
+     "cells": [
+      "Xuất huyết tiêu hoá",
+      "HALT-IT, 12.009 người: tử vong do chảy máu 4% vs 4% (RR 0,99)",
+      "<b>Không dùng</b> (BSH 1A · ESGE mạnh)"
+     ],
+     "at": 3,
+     "c": "coral"
+    }
+   ],
+   "lines": [
+    "Hướng dẫn châu Âu khuyến cáo acid tranexamic cho người chấn thương đang chảy máu hoặc có nguy cơ, càng sớm càng tốt, trong 3 giờ: liều nạp 1 gam truyền trong 10 phút, sau đó 1 gam truyền trong 8 giờ, mức 1A, và không chờ xét nghiệm đàn hồi nhớt. Các thử nghiệm trước viện khiêm tốn hơn: PATCH giảm tử vong 28 ngày nhưng không cải thiện chức năng ở 6 tháng, STAAMP không khác.",
+    "Ở chấn thương sọ não, CRASH-3 cho nguy cơ tương đối 0,94 với khoảng tin cậy chạm 1; ESICM gợi ý dùng, khuyến cáo có điều kiện.",
+    "Ở băng huyết sau sinh, WOMAN cho thấy giảm tử vong do chảy máu, 1,5% so với 1,9%, dù kết cục gộp tử vong hoặc cắt tử cung không giảm.",
+    "Và bài học quan trọng nhất: HALT-IT trên 12.009 người xuất huyết tiêu hoá không thấy lợi ích. Hội Huyết học Anh và ESGE đều khuyến cáo không dùng acid tranexamic trong xuất huyết tiêu hoá. Cùng một thuốc, lợi ích phụ thuộc cơ chế chảy máu và thời điểm."
+   ],
+   "id": "s07"
+  },
+  {
+   "layout": "flow",
+   "chapter": "Đàn hồi nhớt",
+   "title": "Hồi sức theo đích: đọc xét nghiệm đàn hồi nhớt",
+   "ref": "Vẽ lại theo Marino 5e, Bảng 15.5, pdf 281 (minh hoạ) · Hướng dẫn châu Âu 2023, KC 26 · ITACTIC 2021",
+   "nodes": [
+    {
+     "id": "a",
+     "t": "Thromboelastography",
+     "d": "Hình thành · độ bền · tan cục máu",
+     "x": 888,
+     "y": 170,
+     "w": 560,
+     "h": 100,
+     "c": "blue",
+     "at": 0
+    },
+    {
+     "id": "r",
+     "t": "R kéo dài",
+     "d": "→ huyết tương",
+     "x": 250,
+     "y": 420,
+     "w": 340,
+     "h": 110,
+     "c": "teal",
+     "at": 1
+    },
+    {
+     "id": "g",
+     "t": "Góc α nhỏ",
+     "d": "→ fibrinogen, tủa lạnh",
+     "x": 675,
+     "y": 420,
+     "w": 340,
+     "h": 110,
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "id": "m",
+     "t": "MA thấp",
+     "d": "→ tiểu cầu",
+     "x": 1100,
+     "y": 420,
+     "w": 340,
+     "h": 110,
+     "c": "violet",
+     "at": 2
+    },
+    {
+     "id": "l",
+     "t": "LY30 tăng",
+     "d": "→ acid tranexamic",
+     "x": 1525,
+     "y": 420,
+     "w": 340,
+     "h": 110,
+     "c": "coral",
+     "at": 2
+    }
+   ],
+   "edges": [
+    {
+     "a": "a",
+     "b": "r",
+     "at": 1
+    },
+    {
+     "a": "a",
+     "b": "g",
+     "at": 1
+    },
+    {
+     "a": "a",
+     "b": "m",
+     "at": 2
+    },
+    {
+     "a": "a",
+     "b": "l",
+     "at": 2
+    }
+   ],
+   "note": {
+    "t": "ITACTIC (396 người): VHA không hơn xét nghiệm thường quy · 67% vs 64% sống, không truyền khối lượng lớn · ngưỡng theo thiết bị, thuật toán cơ sở",
+    "at": 3,
+    "c": "amber",
+    "y": 640
+   },
+   "lines": [
+    "Sau giai đoạn kinh nghiệm, hướng dẫn châu Âu khuyến cáo tiếp tục hồi sức theo đích, dựa trên xét nghiệm đông máu thường quy và, hoặc xét nghiệm đàn hồi nhớt, mức 1B. Xét nghiệm đàn hồi nhớt đánh giá toàn bộ quá trình hình thành, độ bền và tan cục máu trong máu toàn phần.",
+    "Bảng minh hoạ của Marino: thời gian phản ứng R kéo dài thì truyền huyết tương; góc anpha nhỏ thì cho fibrinogen hoặc tủa lạnh;",
+    "biên độ tối đa thấp thì truyền tiểu cầu; ly giải cục máu tăng thì cho acid tranexamic.",
+    "Tuy vậy, thử nghiệm ITACTIC trên 396 người không thấy phác đồ dựa trên đàn hồi nhớt tốt hơn xét nghiệm thường quy: còn sống và không cần truyền máu khối lượng lớn ở 24 giờ là 67% so với 64%. ESICM vì vậy gợi ý dùng loại nào cũng được. Ngưỡng cụ thể phụ thuộc thiết bị, phải theo thuật toán của từng cơ sở."
+   ],
+   "id": "s08"
+  },
+  {
+   "layout": "list",
+   "chapter": "Fibrinogen",
+   "title": "Fibrinogen, phức hợp prothrombin, tiểu cầu",
+   "dense": true,
+   "ref": "Hướng dẫn châu Âu 2023, KC 27–30, 32 · CRYOSTAT-2 2023 · PROCOAG 2023 · Vlaar 2021",
+   "items": [
+    {
+     "t": "Fibrinogen ≤ 1,5 g/L → bù",
+     "d": "Khởi đầu <b>3–4 g</b> (≈ 15–20 đơn vị tủa lạnh đơn người cho) (1C, 2C) · không dùng huyết tương để sửa (1C)",
+     "c": "amber",
+     "at": 0
+    },
+    {
+     "t": "CRYOSTAT-2: tủa lạnh sớm theo kinh nghiệm",
+     "d": "1.604 người · tử vong 28 ngày 25,3% vs 26,1% → bù theo đích, không cho tất cả",
+     "c": "coral",
+     "at": 1
+    },
+    {
+     "t": "Phức hợp prothrombin theo VEM",
+     "d": "Khi fibrinogen bình thường (2C) · PROCOAG: không giảm chế phẩm 24 giờ (12 vs 11 đơn vị)",
+     "c": "violet",
+     "at": 2
+    },
+    {
+     "t": "Tiểu cầu > 50 × 10⁹/L",
+     "d": "Chấn thương sọ não > 100 (2C) · liều 4–8 đơn vị hoặc 1 túi gạn tách (2B)",
+     "c": "teal",
+     "at": 3
+    },
+    {
+     "t": "Yếu tố VII hoạt hoá: không đầu tay",
+     "d": "1B · chỉ khi mọi biện pháp khác thất bại (2C)",
+     "c": "blue",
+     "at": 4
+    }
+   ],
+   "lines": [
+    "Fibrinogen là yếu tố giảm sớm nhất, nên được bù có đích. Hướng dẫn châu Âu khuyến cáo bù khi chảy máu nặng kèm fibrinogen từ 1,5 gam mỗi lít trở xuống, hoặc xét nghiệm đàn hồi nhớt cho thấy thiếu fibrinogen chức năng; liều khởi đầu 3 đến 4 gam, tương đương 15 đến 20 đơn vị tủa lạnh đơn người cho. Không dùng huyết tương để sửa giảm fibrinogen khi có fibrinogen cô đặc hoặc tủa lạnh.",
+    "Có nên cho sớm trước khi có xét nghiệm? CRYOSTAT-2 trên 1.604 người không thấy tủa lạnh liều cao sớm làm giảm tử vong: 25,3% so với 26,1%. Fibrinogen nên cho theo đích, không cho tất cả.",
+    "Phức hợp prothrombin được gợi ý khi fibrinogen bình thường và xét nghiệm đàn hồi nhớt cho thấy chậm khởi động đông máu, mức 2C. PROCOAG không thấy phức hợp prothrombin sớm làm giảm tổng chế phẩm trong 24 giờ.",
+    "Tiểu cầu được giữ trên 50 giga mỗi lít khi đang chảy máu, trên 100 khi có chấn thương sọ não, với liều khởi đầu 4 đến 8 đơn vị hoặc một túi gạn tách.",
+    "Và yếu tố bảy hoạt hoá tái tổ hợp không dùng đầu tay, mức 1B; chỉ cân nhắc khi mọi biện pháp khác đã thất bại."
+   ],
+   "id": "s09"
+  },
+  {
+   "layout": "box",
+   "chapter": "Canxi",
+   "title": "Canxi: calci clorid, và đừng nhầm lọ",
+   "ref": "Hướng dẫn châu Âu 2023, KC 31 và phần lý do, tr. 23–24 · Cannon 2018, tr. 376",
+   "box": {
+    "tag": "KC 31 · 1C",
+    "t": "Theo dõi và giữ <b>canxi ion 1,1–1,3 mmol/L</b>, nhất là khi truyền máu khối lượng lớn · sửa bằng <b>calci clorid</b><br><br>10 mL CaCl₂ 10% = <b>270 mg</b> Ca nguyên tố · 10 mL calci gluconat 10% = <b>90 mg</b>",
+    "at": 0,
+    "c": "amber",
+    "size": 32
+   },
+   "notes": [
+    {
+     "tag": "QUY ĐỔI",
+     "t": "10 mL calci clorid 10% ≈ 30 mL calci gluconat 10%",
+     "at": 1,
+     "c": "coral"
+    },
+    {
+     "tag": "pH",
+     "t": "pH tăng 0,1 → canxi ion giảm ~0,05 mmol/L",
+     "at": 2,
+     "c": "blue"
+    },
+    {
+     "tag": "VÍ DỤ (CANNON)",
+     "t": "1 g calci clorid sau 4 đơn vị chế phẩm đầu · ý kiến tác giả",
+     "at": 3,
+     "c": "teal"
+    },
+    {
+     "tag": "BẰNG CHỨNG",
+     "t": "Chưa chứng minh bù canxi giảm tử vong · chưa có RCT công bố",
+     "at": 4,
+     "c": "violet"
+    }
+   ],
+   "lines": [
+    "Hạ canxi máu do citrat trong chế phẩm máu rất hay gặp khi truyền nhiều. Hướng dẫn châu Âu khuyến cáo theo dõi canxi ion và giữ trong giới hạn bình thường, 1,1 đến 1,3 mi li mol mỗi lít, và dùng calci clorid để sửa, mức 1C. Lý do ưu tiên calci clorid nằm ở hàm lượng: 10 mi li lít calci clorid 10% chứa 270 mi li gam calci nguyên tố, trong khi 10 mi li lít calci gluconat 10% chỉ chứa 90.",
+    "Nói cách khác, cần khoảng 30 mi li lít calci gluconat để có cùng lượng calci như 10 mi li lít calci clorid; nhầm lọ là sai lệch gấp ba lần.",
+    "Canxi ion phụ thuộc pH: pH tăng 0,1 làm canxi ion giảm khoảng 0,05 mi li mol mỗi lít.",
+    "Về liều, Cannon nêu một ví dụ thực hành: 1 gam calci clorid tĩnh mạch sau 4 đơn vị chế phẩm đầu tiên, kèm đo điện giải thường xuyên. Đây là ý kiến tác giả, chưa phải liều đã thử nghiệm.",
+    "Và cần nói rõ: hạ canxi liên quan tử vong, nhưng chưa có bằng chứng bổ sung canxi làm giảm tử vong; hướng dẫn châu Âu tự nêu khoảng trống này."
+   ],
+   "id": "s10"
+  },
+  {
+   "layout": "compare",
+   "chapter": "Chống đông",
+   "title": "Đảo ngược thuốc chống đông ở người đang chảy máu",
+   "ref": "Hướng dẫn châu Âu 2023, KC 33–36 và phần lý do, tr. 24–26 · FDA, thông báo an toàn 18/12/2025",
+   "head": [
+    "Thuốc",
+    "Đảo ngược",
+    "Mức"
+   ],
+   "widths": "1.1fr 2.6fr 0.7fr",
+   "rows": [
+    {
+     "cells": [
+      "Kháng vitamin K",
+      "Phức hợp prothrombin 4 yếu tố: <b>25 U/kg</b> (INR 2–4) · <b>35</b> (INR 4–6) · <b>50</b> (INR > 6) + vitamin K1 5–10 mg TM",
+      "1A"
+     ],
+     "at": 0,
+     "c": "teal"
+    },
+    {
+     "cells": [
+      "Apixaban, rivaroxaban",
+      "Andexanet alfa (2C) · <b>đã ngừng bán tại Mỹ 12/2025</b> · không có: phức hợp prothrombin 25–50 U/kg",
+      "2C"
+     ],
+     "at": 1,
+     "c": "coral"
+    },
+    {
+     "cells": [
+      "Edoxaban",
+      "Phức hợp prothrombin 25–50 U/kg, khởi đầu 25",
+      "2C"
+     ],
+     "at": 2,
+     "c": "amber"
+    },
+    {
+     "cells": [
+      "Dabigatran",
+      "Idarucizumab 5 g TM",
+      "1C"
+     ],
+     "at": 2,
+     "c": "blue"
+    },
+    {
+     "cells": [
+      "Kháng tiểu cầu",
+      "Không truyền tiểu cầu thường quy",
+      "1C"
+     ],
+     "at": 3,
+     "c": "violet"
+    }
+   ],
+   "lines": [
+    "Người đang dùng thuốc chống đông mà chảy máu cần được đảo ngược nhanh. Với thuốc kháng vitamin K, hướng dẫn châu Âu khuyến cáo phức hợp prothrombin sớm kèm vitamin K1 5 đến 10 mi li gam tĩnh mạch, mức 1A. Phức hợp prothrombin 4 yếu tố dùng theo bậc INR: 25 đơn vị mỗi ký khi INR 2 đến 4, 35 khi INR 4 đến 6, và 50 khi INR trên 6.",
+    "Với apixaban hoặc rivaroxaban, hướng dẫn gợi ý andexanet alfa. Nhưng một cập nhật sau hướng dẫn: ngày 18 tháng 12 năm 2025, FDA ra thông báo an toàn về biến cố huyết khối, và nhà sản xuất ngừng bán thuốc tại Mỹ. Khi không có andexanet, hướng dẫn đã gợi ý phức hợp prothrombin 25 đến 50 đơn vị mỗi ký.",
+    "Với edoxaban, phức hợp prothrombin, khởi đầu 25 đơn vị mỗi ký. Với dabigatran, idarucizumab 5 gam tĩnh mạch, mức 1C.",
+    "Với thuốc kháng tiểu cầu, không truyền tiểu cầu thường quy ở người đang chảy máu, mức 1C."
+   ],
+   "id": "s11"
+  },
+  {
+   "layout": "quiz",
+   "chapter": "Tình huống",
+   "title": "Tình huống: bù gì, bao nhiêu?",
+   "ref": "Ca minh hoạ · Hướng dẫn châu Âu 2023, KC 23, 29–31",
+   "case": "Nam 34 tuổi, chấn thương kín, đang mổ kiểm soát tổn thương, đã truyền 8 đơn vị hồng cầu và 6 huyết tương. Fibrinogen 1,2 g/L, tiểu cầu 45 × 10⁹/L, canxi ion 0,92 mmol/L. Không chấn thương sọ não. Chấn thương cách đây 4 giờ, chưa dùng acid tranexamic.",
+   "case_at": 0,
+   "q": "Xử trí đông máu nào đúng?",
+   "q_at": 1,
+   "options": [
+    "Acid tranexamic 1 g ngay, thêm huyết tương để sửa fibrinogen",
+    "Fibrinogen 3–4 g, 1 túi tiểu cầu gạn tách, calci clorid; không dùng acid tranexamic",
+    "Yếu tố VII hoạt hoá đầu tay",
+    "Chỉ truyền thêm hồng cầu, chờ xét nghiệm lần sau"
+   ],
+   "answer": 1,
+   "answer_at": 3,
+   "countdown": {
+    "after": 2,
+    "s": 8
+   },
+   "explain": "Fibrinogen ≤ 1,5 → 3–4 g (1C, 2C) · tiểu cầu < 50 → 4–8 đơn vị/1 túi gạn tách · canxi ion thấp → calci clorid (1C) · đã > 3 giờ → không acid tranexamic (CRASH-2: RR 1,44)",
+   "lines": [
+    "Tình huống. Nam 34 tuổi, chấn thương kín, đang mổ kiểm soát tổn thương, đã truyền 8 đơn vị hồng cầu và 6 đơn vị huyết tương. Fibrinogen 1,2 gam mỗi lít, tiểu cầu 45, canxi ion 0,92. Không có chấn thương sọ não. Chấn thương đã 4 giờ, chưa dùng acid tranexamic.",
+    "Xử trí đông máu nào đúng?",
+    "Quý vị có thể tạm dừng video để suy nghĩ.",
+    "Đáp án là B. Fibrinogen dưới ngưỡng 1,5 nên bù 3 đến 4 gam fibrinogen cô đặc hoặc tủa lạnh, không dùng huyết tương để sửa. Tiểu cầu dưới 50 khi đang chảy máu: một túi gạn tách. Canxi ion thấp: calci clorid. Và vì đã quá 3 giờ sau chấn thương, không bắt đầu acid tranexamic, vì CRASH-2 cho thấy dùng muộn làm tăng tử vong do chảy máu."
+   ],
+   "id": "s12"
+  },
+  {
+   "layout": "summary",
+   "chapter": "Tổng kết",
+   "title": "Năm thông điệp mang về",
+   "dense": true,
+   "items": [
+    {
+     "t": "Tỉ lệ cao rồi theo đích",
+     "d": "Huyết tương/hồng cầu ≥ 1:2 hoặc fibrinogen · PROPPR",
+     "c": "teal",
+     "at": 0
+    },
+    {
+     "t": "Máu trước viện chưa nhất quán",
+     "d": "PAMPer dương · COMBAT, RePHILL, SWiFT, TOWAR âm",
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "t": "Acid tranexamic < 3 giờ",
+     "d": "Chấn thương, băng huyết sau sinh · không cho xuất huyết tiêu hoá",
+     "c": "coral",
+     "at": 2
+    },
+    {
+     "t": "Đông máu có đích",
+     "d": "Fibrinogen ≤ 1,5 → 3–4 g · tiểu cầu > 50 (100)",
+     "c": "violet",
+     "at": 3
+    },
+    {
+     "t": "Calci clorid · đảo ngược chống đông",
+     "d": "Ca²⁺ 1,1–1,3 · PCC theo INR · andexanet ngừng bán Mỹ",
+     "c": "blue",
+     "at": 4
+    }
+   ],
+   "lines": [
+    "Tóm lại, thứ nhất: huyết tương sớm với tỉ lệ cao, hoặc chiến lược fibrinogen, rồi chuyển sang truyền theo đích.",
+    "Thứ hai: chế phẩm và máu toàn phần trước viện chưa có lợi ích nhất quán; hai thử nghiệm năm 2026 đều âm tính.",
+    "Thứ ba: acid tranexamic trong 3 giờ cho chấn thương và băng huyết sau sinh, không dùng cho xuất huyết tiêu hoá.",
+    "Thứ tư: fibrinogen, tiểu cầu, phức hợp prothrombin dùng có đích, không theo công thức.",
+    "Thứ năm: giữ canxi ion bằng calci clorid, và đảo ngược thuốc chống đông theo từng thuốc. Phần bốn: các bệnh cảnh ngoài chấn thương, sốc bỏng và áp dụng tại giường. Cảm ơn quý đồng nghiệp đã theo dõi Thư Viện Y Khoa Online."
+   ],
+   "id": "s13"
+  }
+ ]
+}
