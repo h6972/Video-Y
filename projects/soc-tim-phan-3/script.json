@@ -1,0 +1,806 @@
+{
+ "title": "Sốc tim – Phần 3: Tái thông, biến chứng cơ học và sốc thất phải",
+ "tts": "vieneu",
+ "vieneu": {
+  "voice": "Adam"
+ },
+ "voice": "vi-VN-NamMinhNeural",
+ "rate": "-8%",
+ "series": "THƯ VIỆN Y KHOA ONLINE",
+ "subtitle": "Sốc tim · seri Sốc (3)",
+ "part": "Sốc tim · Phần 3/4",
+ "source_short": "Nguồn: ESC suy tim 2026 · ESC ACVC/HFA/EAPCI 2026 · SRLF/SFC 2026 · SCAI 2026 · ACC 2025 · ACC/AHA 2025 · AHA 2018, 2021, 2024 · HFA 2016, 2020 · ELSO 2021 · SHOCK, IABP-SHOCK II, CULPRIT-SHOCK, ECLS-SHOCK, ECMO-CS, DanGer Shock, DOREMI, OptimaCC, Altshock-2 · Thiele 2026",
+ "sign": "Thư Viện Y Khoa Online",
+ "lexicon": {
+  "angiotensin II": "angiotensin hai",
+  "IABP-SHOCK II": "i a bê pê sốc hai",
+  "CULPRIT-SHOCK": "cun prít sốc",
+  "RECOVER RIGHT": "ri ca vơ rai",
+  "DanGer Shock": "đan giơ sốc",
+  "EARLY-UNLOAD": "ơ li ăn lốt",
+  "Impella 5.5": "im pe la năm chấm năm",
+  "Impella 5.0": "im pe la năm chấm không",
+  "TandemHeart": "tan đem hát",
+  "ECLS-SHOCK": "e xê eo ét sốc",
+  "EURO SHOCK": "ơ rô sốc",
+  "Altshock-2": "an sốc hai",
+  "SHOCK-COOL": "sốc cun",
+  "Impella CP": "im pe la xê pê",
+  "Impella RP": "im pe la rờ pê",
+  "Protek Duo": "prô téc đu ô",
+  "µg/kg/phút": "mi crô gam mỗi ký mỗi phút",
+  "WEANILEVO": "uy ni lê vô",
+  "INTERMACS": "in tơ mắc",
+  "Takotsubo": "ta cô xu bô",
+  "Harlequin": "ha lơ quin",
+  "mL/kg/giờ": "mi li lít mỗi ký mỗi giờ",
+  "L/phút/m²": "lít mỗi phút mỗi mét vuông",
+  "OptimaCC": "óp ti ma xê xê",
+  "SRLF/SFC": "hội hồi sức Pháp",
+  "Chioncel": "chi ôn xen",
+  "ST chênh": "ét tê chênh",
+  "ECMO-CS": "ếch mô xê ét",
+  "VA-ECMO": "ếch mô tĩnh mạch động mạch",
+  "Impella": "im pe la",
+  "ACC/AHA": "a xê xê, a hát a",
+  "Hochman": "hốc man",
+  "Jentzer": "giên dơ",
+  "Damluji": "đam lu gi",
+  "Harjola": "hác giô la",
+  "Konstam": "côn xtam",
+  "Léopold": "lê ô pôn",
+  "Tehrani": "tê ha ri",
+  "Shekhar": "sê ca",
+  "µg/phút": "mi crô gam mỗi phút",
+  "S(c)vO₂": "ét xê vê ô hai",
+  "Pv-aCO₂": "chênh áp CO hai tĩnh mạch động mạch",
+  "DOREMI": "đô rê mi",
+  "M-TEER": "kẹp mép van hai lá qua ống thông",
+  "Thiele": "ti lơ",
+  "Møller": "mơ lơ",
+  "U/phút": "đơn vị mỗi phút",
+  "L/phút": "lít mỗi phút",
+  "mmol/L": "mi li mol mỗi lít",
+  "µmol/L": "mi crô mol mỗi lít",
+  "SHOCK": "sốc",
+  "SHARC": "sác",
+  "STEMI": "nhồi máu cơ tim ST chênh lên",
+  "TAPSE": "táp xi",
+  "SGLT2": "ét gờ lờ tê hai",
+  "Fried": "phrít",
+  "Bloom": "blum",
+  "mg/kg": "mi li gam mỗi ký",
+  "µg/kg": "mi crô gam mỗi ký",
+  "mL/kg": "mi li lít mỗi ký",
+  "ScvO₂": "ét xê vê ô hai",
+  "ECMO": "ếch mô",
+  "IABP": "bóng đối xung",
+  "SRLF": "hội hồi sức Pháp",
+  "SCAI": "ét cai",
+  "ELSO": "eo sô",
+  "PAPi": "pa pi",
+  "PCWP": "áp lực mao mạch phổi bít",
+  "LVEF": "phân suất tống máu",
+  "NMCT": "nhồi máu cơ tim",
+  "CABG": "bắc cầu chủ vành",
+  "TAVR": "thay van động mạch chủ qua ống thông",
+  "HFNC": "oxy dòng cao qua mũi",
+  "PEEP": "píp",
+  "NIRS": "quang phổ cận hồng ngoại",
+  "ROSC": "có lại tuần hoàn tự nhiên",
+  "mmHg": "mi li mét thuỷ ngân",
+  "g/dL": "gam mỗi đề xi lít",
+  "SvO₂": "ét vê ô hai",
+  "SpO₂": "SpO hai",
+  "ACC": "a xê xê",
+  "AHA": "a hát a",
+  "ESC": "e ét xê",
+  "HFA": "hát ép a",
+  "CPO": "công suất tim",
+  "CVP": "áp lực tĩnh mạch trung tâm",
+  "MAP": "mắp",
+  "PCI": "can thiệp mạch vành qua da",
+  "NIV": "thông khí không xâm lấn",
+  "VTI": "vê tê i",
+  "GCS": "điểm Glasgow",
+  "CO₂": "CO hai",
+  "V1": "vê một",
+  "V5": "vê năm",
+  "B1": "bê một"
+ },
+ "brand": {
+  "next": "Phần 4: Hỗ trợ tuần hoàn cơ học: IABP, Impella, VA-ECMO và cai"
+ },
+ "scenes": [
+  {
+   "layout": "title",
+   "chapter": "Mở đầu",
+   "kicker": "SỐC TIM · PHẦN 3/4",
+   "title": "Tái thông, biến chứng cơ học<br>và sốc thất phải",
+   "subtitle": "SHOCK · CULPRIT-SHOCK · bốn biến chứng cơ học · bệnh van · thất phải",
+   "badges": [
+    {
+     "t": "Chỉ can thiệp thủ phạm",
+     "c": "coral",
+     "at": 1
+    },
+    {
+     "t": "Cấp cứu ngoại khoa",
+     "c": "amber",
+     "at": 2
+    },
+    {
+     "t": "Thất phải: đừng truyền theo phản xạ",
+     "c": "teal",
+     "at": 3
+    }
+   ],
+   "note": "Tổng hợp: ACC/AHA 2025 · SRLF/SFC 2026 · ESC 2026 · AHA 2021 (Damluji) · AHA 2018 (Konstam) · HFA 2016 (Harjola) · SHOCK 1999 · CULPRIT-SHOCK 2017",
+   "note_at": 3,
+   "lines": [
+    "Thưa quý đồng nghiệp, chào mừng quý vị đến với phần ba của loạt bài Sốc tim.",
+    "Thuốc chỉ mua thời gian; điều trị nguyên nhân mới giải quyết vấn đề. Trong sốc tim do nhồi máu, cơ tim còn sống ở vùng thiếu máu là phần duy nhất có thể lấy lại được.",
+    "Phần này đi qua tái thông mạch vành từ SHOCK đến CULPRIT-SHOCK, bốn biến chứng cơ học sau nhồi máu, bệnh van gây sốc,",
+    "và sốc thất phải, nơi nhiều phản xạ quen thuộc trong hồi sức lại có thể gây hại."
+   ],
+   "id": "s01"
+  },
+  {
+   "layout": "bars",
+   "chapter": "SHOCK",
+   "title": "SHOCK 1999: tái thông cấp cứu",
+   "ref": "Hochman, NEJM 1999, tr. 625",
+   "groups": [
+    {
+     "t": "Tử vong 30 ngày",
+     "d": "Kết cục chính · P = 0,11",
+     "at": 1,
+     "c": "blue",
+     "bars": [
+      {
+       "k": "Tái thông cấp cứu",
+       "v": 46.7,
+       "lab": "46,7%"
+      },
+      {
+       "k": "Ổn định nội khoa",
+       "v": 56.0,
+       "lab": "56,0%"
+      }
+     ]
+    },
+    {
+     "t": "Tử vong 6 tháng",
+     "d": "P = 0,027",
+     "at": 2,
+     "c": "teal",
+     "bars": [
+      {
+       "k": "Tái thông cấp cứu",
+       "v": 50.3,
+       "lab": "50,3%"
+      },
+      {
+       "k": "Ổn định nội khoa",
+       "v": 63.1,
+       "lab": "63,1%"
+      }
+     ]
+    }
+   ],
+   "max": 70,
+   "notes": [
+    {
+     "tag": "SO SÁNH",
+     "t": "Can thiệp hoặc bắc cầu cấp cứu so với ổn định nội khoa ban đầu",
+     "at": 0,
+     "c": "blue"
+    },
+    {
+     "tag": "ĐỌC ĐÚNG",
+     "t": "Kết cục chính âm tính · lợi ích rõ từ tháng thứ 6",
+     "at": 2,
+     "c": "amber"
+    },
+    {
+     "tag": "HỆ QUẢ",
+     "t": "Nền tảng cho tái thông sớm trong mọi hướng dẫn hội chuyên ngành",
+     "at": 3,
+     "c": "green"
+    }
+   ],
+   "notes_w": 470,
+   "lines": [
+    "Năm 1999, thử nghiệm SHOCK so sánh tái thông cấp cứu, bằng can thiệp qua da hoặc bắc cầu, với ổn định nội khoa ban đầu ở người bệnh sốc tim do nhồi máu.",
+    "Ở kết cục chính sau 30 ngày, tử vong là 46,7% so với 56,0%, khác biệt chưa có ý nghĩa thống kê.",
+    "Nhưng sau 6 tháng, tử vong là 50,3% so với 63,1%, có ý nghĩa. Kết cục chính âm tính, lợi ích chỉ hiện rõ khi theo dõi lâu hơn.",
+    "Dù vậy, lợi ích sống còn dài hạn đủ thuyết phục để các hướng dẫn của hội chuyên ngành khuyến cáo mạnh tái thông sớm."
+   ],
+   "id": "s02"
+  },
+  {
+   "layout": "bars",
+   "chapter": "CULPRIT-SHOCK",
+   "title": "CULPRIT-SHOCK: chỉ can thiệp tổn thương thủ phạm",
+   "ref": "Thiele, NEJM 2017, tr. 1",
+   "groups": [
+    {
+     "t": "Tử vong hoặc lọc máu 30 ngày",
+     "d": "Kết cục chính · RR 0,83 (0,71–0,96)",
+     "at": 1,
+     "c": "teal",
+     "bars": [
+      {
+       "k": "Chỉ thủ phạm",
+       "v": 45.9,
+       "lab": "45,9%"
+      },
+      {
+       "k": "Nhiều nhánh ngay",
+       "v": 55.4,
+       "lab": "55,4%"
+      }
+     ]
+    }
+   ],
+   "max": 62,
+   "notes": [
+    {
+     "tag": "QUẦN THỂ",
+     "t": "Sốc tim do nhồi máu, bệnh nhiều nhánh · phân tích 685 người",
+     "at": 0,
+     "c": "blue"
+    },
+    {
+     "tag": "TỬ VONG",
+     "t": "RR 0,84 (0,72–0,98)",
+     "at": 2,
+     "c": "teal"
+    },
+    {
+     "tag": "LỌC MÁU",
+     "t": "RR 0,71 · P = 0,07 · chỉ xu hướng",
+     "at": 2,
+     "c": "amber"
+    },
+    {
+     "tag": "BÀI HỌC",
+     "t": "Trong sốc, làm ít hơn có thể tốt hơn · nhánh khác tái thông theo giai đoạn",
+     "at": 3,
+     "c": "green"
+    }
+   ],
+   "notes_w": 500,
+   "lines": [
+    "Nhiều người bệnh sốc tim do nhồi máu có bệnh nhiều nhánh. Nên can thiệp tất cả các nhánh hẹp ngay trong lần chụp đầu, hay chỉ tổn thương thủ phạm?",
+    "CULPRIT-SHOCK phân ngẫu nhiên hai chiến lược, phân tích 685 người. Kết cục chính, tử vong hoặc suy thận nặng cần lọc máu sau 30 ngày, là 45,9% ở nhóm chỉ can thiệp thủ phạm so với 55,4% ở nhóm can thiệp nhiều nhánh ngay.",
+    "Riêng tử vong cũng thấp hơn, nguy cơ tương đối 0,84; lọc máu chỉ có xu hướng giảm.",
+    "Bài học: trong tình huống sốc, làm ít hơn có thể tốt hơn. Các nhánh không thủ phạm được tái thông theo giai đoạn khi người bệnh đã ổn định."
+   ],
+   "id": "s03"
+  },
+  {
+   "layout": "compare",
+   "chapter": "Khuyến cáo",
+   "title": "Khuyến cáo tái thông",
+   "ref": "ACC/AHA 2025, tr. 52–53 · SRLF 2026, R10–R11, R21, tr. 7–8, 13 · HFA 2020, tr. 22–23",
+   "head": [
+    "Nội dung",
+    "ACC/AHA 2025",
+    "SRLF 2026"
+   ],
+   "widths": "1.3fr 2fr 2fr",
+   "rows": [
+    {
+     "cells": [
+      "Tái thông thủ phạm",
+      "<b>COR 1, B-R</b> · bất kể thời gian khởi phát",
+      "<b>1+</b> · sớm nhất có thể · đến muộn > 12 giờ: nhóm sốc bàn"
+     ],
+     "at": 0,
+     "c": "teal"
+    },
+    {
+     "cells": [
+      "Nhánh không thủ phạm",
+      "<b>COR 3: có hại</b> nếu làm thường quy trong lần đầu",
+      "1+ · hoãn · còn sốc thì cân nhắc theo giai đoạn"
+     ],
+     "at": 1,
+     "c": "coral"
+    },
+    {
+     "cells": [
+      "Tiêu sợi huyết",
+      "—",
+      "Chỉ khi STEMI không tái thông được < 120 phút và đau < 6 giờ"
+     ],
+     "at": 2,
+     "c": "amber"
+    },
+    {
+     "cells": [
+      "Bắc cầu chủ vành",
+      "Nằm trong COR 1 (PCI hoặc CABG)",
+      "2+ · khi không can thiệp được"
+     ],
+     "at": 2,
+     "c": "blue"
+    },
+    {
+     "cells": [
+      "Hỗ trợ cơ học trước hay sau",
+      "—",
+      "Chưa đủ bằng chứng (R21)"
+     ],
+     "at": 3,
+     "c": "violet"
+    }
+   ],
+   "lines": [
+    "Hướng dẫn hội chứng vành cấp ACC/AHA 2025 chỉ định tái thông cấp cứu động mạch thủ phạm ở người bệnh có sốc tim, mức một, bất kể thời gian từ khi khởi phát triệu chứng. Hội Hồi sức Pháp khuyến cáo tương tự, mức 1 cộng; những trường hợp đến muộn trên 12 giờ cần nhóm sốc thảo luận.",
+    "Can thiệp thường quy động mạch không thủ phạm trong lần đầu được xếp là có hại. Nếu người bệnh vẫn còn sốc sau thủ thuật đầu, có thể cân nhắc tái thông theo giai đoạn.",
+    "Tiêu sợi huyết chỉ dùng cho nhồi máu ST chênh lên khi không tiếp cận được tái thông trong 120 phút và đau ngực dưới 6 giờ. Khi không thể can thiệp qua da, bắc cầu chủ vành sớm.",
+    "Còn nên đặt hỗ trợ cơ học trước hay sau can thiệp: chưa đủ bằng chứng để khuyến cáo; nhưng không nên trì hoãn hỗ trợ cơ học một cách không cần thiết ở người bệnh đang xấu đi."
+   ],
+   "id": "s04"
+  },
+  {
+   "layout": "compare",
+   "chapter": "Biến chứng cơ học",
+   "title": "Bốn biến chứng cơ học sau nhồi máu",
+   "ref": "AHA 2021 (Damluji), Bảng 1, e19; e17–e25",
+   "head": [
+    "Biến chứng",
+    "Thời điểm",
+    "Nhận diện",
+    "Tử vong"
+   ],
+   "widths": "1.3fr 1.3fr 2fr 1.4fr",
+   "rows": [
+    {
+     "cells": [
+      "Đứt cơ nhú, hở hai lá cấp",
+      "3–5 ngày · NMCT dưới, bên",
+      "Âm thổi có thể vắng · TEE nhạy hơn",
+      "Nội viện 10–40%"
+     ],
+     "at": 0,
+     "c": "coral"
+    },
+    {
+     "cells": [
+      "Thủng vách liên thất",
+      "3–5 ngày · ≈ 0,3%",
+      "Âm thổi toàn tâm thu mới · bước nhảy oxy",
+      "Không sửa ≈ 80% / 30 ngày · sau mổ ≈ 40%"
+     ],
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "cells": [
+      "Vỡ thành tự do",
+      "3–5 ngày",
+      "Chèn ép, phân ly điện cơ",
+      "Sau mổ > 35%"
+     ],
+     "at": 2,
+     "c": "violet"
+    },
+    {
+     "cells": [
+      "Giả phình thất trái",
+      "Vài tuần – nhiều năm",
+      "Đa phương tiện hình ảnh · cổ hẹp",
+      "Nguy cơ vỡ · mổ khẩn"
+     ],
+     "at": 3,
+     "c": "blue"
+    }
+   ],
+   "lines": [
+    "Biến chứng cơ học hiếm hơn nhiều trong kỷ nguyên tái tưới máu, nhưng tử vong vẫn rất cao, và phần lớn là cấp cứu ngoại khoa. Đứt cơ nhú gây hở hai lá cấp xảy ra ở 0,05 đến 0,26% người bệnh, điển hình 3 đến 5 ngày sau nhồi máu thành dưới hoặc thành bên. Âm thổi có thể vắng, phân suất tống máu bình thường không loại trừ, và siêu âm qua thực quản nhạy hơn qua thành ngực. Tử vong trong bệnh viện 10 đến 40%.",
+    "Thủng vách liên thất khoảng 0,3%, với âm thổi toàn tâm thu mới và bước nhảy bão hoà oxy giữa nhĩ phải và động mạch phổi. Nếu không sửa, tử vong gần 80% sau 30 ngày; sau phẫu thuật vẫn khoảng 40%.",
+    "Vỡ thành tự do biểu hiện bằng chèn ép tim và phân ly điện cơ; tần suất thật không rõ vì thường là đột tử ngoài viện; tử vong sau mổ trên 35%.",
+    "Giả phình thất trái là vỡ tim được màng ngoài tim dính khu trú lại, có thể phát hiện sau vài tuần đến nhiều năm, và cần mổ khẩn vì nguy cơ vỡ tiến triển."
+   ],
+   "id": "s05"
+  },
+  {
+   "layout": "flow",
+   "chapter": "Cầu nối",
+   "title": "Xử trí biến chứng cơ học: cầu nối tới sửa chữa",
+   "ref": "Vẽ lại theo AHA 2021 (Damluji), Hình 6, e29 · ESC 2026, tr. 52 · ACC/AHA 2025, tr. 53, 55 · tổng hợp, không phải hình gốc",
+   "nodes": [
+    {
+     "id": "a",
+     "t": "Nghi biến chứng cơ học",
+     "d": "Siêu âm ngay · hội chẩn phẫu thuật sớm",
+     "x": 888,
+     "y": 150,
+     "w": 600,
+     "h": 96,
+     "c": "coral",
+     "at": 0
+    },
+    {
+     "id": "b",
+     "t": "Chuyển ngay tới cơ sở có phẫu thuật tim",
+     "d": "ACC/AHA COR 1",
+     "x": 888,
+     "y": 310,
+     "w": 640,
+     "h": 96,
+     "c": "blue",
+     "at": 1
+    },
+    {
+     "id": "c",
+     "t": "Cầu nối",
+     "d": "Bóng đối xung · tMCS (IIa/C) · ECMO khi suy đa cơ quan",
+     "x": 450,
+     "y": 500,
+     "w": 520,
+     "h": 120,
+     "c": "amber",
+     "at": 2
+    },
+    {
+     "id": "d",
+     "t": "Lưu ý thiết bị",
+     "d": "Thông liên thất: ECMO tăng shunt trái – phải · vỡ thành: tránh tMCS",
+     "x": 1326,
+     "y": 500,
+     "w": 560,
+     "h": 120,
+     "c": "violet",
+     "at": 3
+    },
+    {
+     "id": "e",
+     "t": "Sửa chữa",
+     "d": "Phẫu thuật · qua da khi nguy cơ mổ quá cao · ghép tim, giảm nhẹ",
+     "x": 888,
+     "y": 660,
+     "w": 760,
+     "h": 80,
+     "c": "teal",
+     "at": 4
+    }
+   ],
+   "edges": [
+    {
+     "a": "a",
+     "b": "b",
+     "at": 1
+    },
+    {
+     "a": "b",
+     "b": "c",
+     "at": 2
+    },
+    {
+     "a": "b",
+     "b": "d",
+     "at": 3
+    },
+    {
+     "a": "c",
+     "b": "e",
+     "at": 4
+    }
+   ],
+   "lines": [
+    "Nguyên tắc đầu tiên: phần lớn biến chứng cơ học là cấp cứu ngoại khoa; thời gian tối ưu nội khoa không được làm chậm hội chẩn phẫu thuật.",
+    "ACC/AHA khuyến cáo điều trị người bệnh tại cơ sở có phẫu thuật tim, mức một.",
+    "Trong lúc chờ, hỗ trợ cơ học ngắn hạn là hợp lý để làm cầu nối. Một chi tiết quan trọng: IABP-SHOCK II đã loại trừ người bệnh có biến chứng cơ học, nên kết quả âm tính của thử nghiệm không phủ định vai trò cầu nối của bóng đối xung. Bóng đối xung giảm hậu tải, giảm phân suất hở và có thể tăng chỉ số tim.",
+    "ESC lưu ý: ở thông liên thất lớn, ếch mô có thể làm tăng luồng thông trái – phải, còn bơm vi trục có thể đảo chiều luồng thông; với vỡ thành tự do, nên tránh hỗ trợ cơ học, trừ ếch mô để đưa người bệnh đi mổ cấp cứu.",
+    "Đích cuối là sửa chữa: phẫu thuật, đóng qua da khi nguy cơ mổ quá cao, hoặc ghép tim, chăm sóc giảm nhẹ khi không thể sửa."
+   ],
+   "id": "s06"
+  },
+  {
+   "layout": "list",
+   "chapter": "Bệnh van",
+   "title": "Bệnh van gây sốc",
+   "ref": "SRLF 2026, R12–R14, tr. 8–10 · HFA 2020, tr. 39",
+   "items": [
+    {
+     "t": "Hẹp chủ",
+     "d": "Can thiệp khẩn sau khi đảo ngược yếu tố thúc đẩy · TAVR ưu tiên khi phù hợp (2+)",
+     "c": "coral",
+     "at": 0
+    },
+    {
+     "t": "Hở chủ",
+     "d": "Nhóm sốc quyết định thời điểm, phương pháp · chống chỉ định bóng đối xung",
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "t": "Hở hai lá nặng",
+     "d": "Bàn can thiệp khẩn · cân nhắc M-TEER sau hội chẩn",
+     "c": "teal",
+     "at": 2
+    },
+    {
+     "t": "Viêm nội tâm mạc gây sốc",
+     "d": "Hở cấp, tắc nghẽn, rò → mổ cấp cứu bất kể nhiễm khuẩn",
+     "c": "violet",
+     "at": 3
+    }
+   ],
+   "lines": [
+    "Với bệnh van gây sốc, sửa chữa cơ học là điều trị duy nhất giải quyết tận gốc, nhưng thời điểm rất khó chọn. Với hẹp van động mạch chủ, Hội Hồi sức Pháp đề nghị can thiệp khẩn sau khi đã đảo ngược các yếu tố thúc đẩy; thay van qua ống thông có lẽ nên được ưu tiên hơn phẫu thuật khi phù hợp.",
+    "Với hở van động mạch chủ, nhóm sốc quyết định thời điểm và phương pháp. Hở chủ đáng kể cũng là chống chỉ định của bóng đối xung.",
+    "Với hở van hai lá nặng, cần bàn can thiệp khẩn, và cân nhắc kẹp mép van qua ống thông sau hội chẩn nhóm tim.",
+    "Riêng viêm nội tâm mạc gây hở cấp nặng, tắc nghẽn hay rò dẫn tới sốc kháng trị: phẫu thuật cấp cứu, bất kể tình trạng nhiễm khuẩn."
+   ],
+   "id": "s07"
+  },
+  {
+   "layout": "cycle",
+   "chapter": "Thất phải",
+   "title": "Sốc thất phải: phụ thuộc liên thất",
+   "ref": "Vẽ lại theo AHA 2018 (Konstam), Hình 6, e7 · HFA 2016 (Harjola) · tổng hợp, không phải hình gốc",
+   "cx": 520,
+   "cy": 350,
+   "r": 270,
+   "center": "",
+   "center_at": 0,
+   "nodes": [
+    {
+     "t": "Áp lực thất phải tăng",
+     "d": "Quá tải dịch hoặc hậu tải tăng",
+     "c": "coral",
+     "at": 1
+    },
+    {
+     "t": "Vách lệch trái",
+     "d": "Màng ngoài tim không giãn",
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "t": "Thất trái đổ đầy kém",
+     "d": "Thất trái hình chữ D",
+     "c": "violet",
+     "at": 2
+    },
+    {
+     "t": "Cung lượng giảm",
+     "d": "Tụt huyết áp",
+     "c": "blue",
+     "at": 2
+    },
+    {
+     "t": "Thiếu máu thất phải",
+     "d": "Co bóp giảm thêm",
+     "c": "teal",
+     "at": 3
+    }
+   ],
+   "side": [
+    {
+     "tag": "DỊCH TỄ",
+     "t": "3–9% suy tim cấp · tử vong nội viện 5–17%",
+     "at": 0,
+     "c": "blue"
+    },
+    {
+     "tag": "NHỒI MÁU",
+     "t": "Thất phải tham gia ở 44% sốc do nhồi máu",
+     "at": 0,
+     "c": "amber"
+    },
+    {
+     "tag": "HỆ QUẢ",
+     "t": "Truyền thêm dịch vào thất phải đã căng có thể giảm cung lượng",
+     "at": 3,
+     "c": "coral"
+    }
+   ],
+   "lines": [
+    "Thất phải thường bị coi là buồng tim phụ, cho tới khi nó suy. Suy thất phải chiếm 3 đến 9% số ca nhập viện vì suy tim cấp, tử vong trong bệnh viện 5 đến 17%, và thất phải tham gia ở 44% người bệnh sốc do nhồi máu.",
+    "Cơ chế then chốt là phụ thuộc liên thất. Khi áp lực đổ đầy thất phải tăng, do màng ngoài tim không giãn, vách liên thất bị đẩy sang trái.",
+    "Thất trái bị ép thành hình chữ D, đổ đầy kém, và cung lượng tim của cả hệ thống giảm.",
+    "Huyết áp tụt làm giảm tưới máu thất phải, co bóp giảm thêm. Hệ quả lâm sàng: truyền thêm dịch vào một thất phải đã căng không làm tăng cung lượng, mà còn có thể làm giảm."
+   ],
+   "id": "s08"
+  },
+  {
+   "layout": "flow",
+   "chapter": "Xử trí thất phải",
+   "title": "Xử trí sốc thất phải theo từng bước",
+   "ref": "Vẽ lại theo HFA 2016 (Harjola), Hình 4 và Bảng 4, tr. 233–234 · Jentzer 2023, tr. 1229 · Vaidy 2024 · tổng hợp, không phải hình gốc",
+   "nodes": [
+    {
+     "id": "a",
+     "t": "1 · Đánh giá, tìm nguyên nhân",
+     "d": "Siêu âm · nhồi máu thất phải → tái tưới máu sớm",
+     "x": 300,
+     "y": 190,
+     "w": 480,
+     "h": 110,
+     "c": "blue",
+     "at": 0
+    },
+    {
+     "id": "b",
+     "t": "2 · Tối ưu dịch",
+     "d": "CVP > 8–12: giải sung huyết · thử > 200 mL chỉ khi CVP bình thường",
+     "x": 888,
+     "y": 190,
+     "w": 500,
+     "h": 110,
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "id": "c",
+     "t": "3 · Giữ huyết áp",
+     "d": "Noradrenaline 0,2–1,0 µg/kg/phút · MAP > áp lực ĐMP trung bình",
+     "x": 1476,
+     "y": 190,
+     "w": 500,
+     "h": 110,
+     "c": "coral",
+     "at": 2
+    },
+    {
+     "id": "d",
+     "t": "4 · Tăng co bóp",
+     "d": "Dobutamine 2–20 · levosimendan 0,1–0,2",
+     "x": 1476,
+     "y": 420,
+     "w": 500,
+     "h": 110,
+     "c": "teal",
+     "at": 3
+    },
+    {
+     "id": "e",
+     "t": "5 · Giảm hậu tải thất phải",
+     "d": "NO hít · tránh thiếu oxy, tăng CO₂, áp lực đường thở cao",
+     "x": 888,
+     "y": 420,
+     "w": 500,
+     "h": 110,
+     "c": "violet",
+     "at": 4
+    },
+    {
+     "id": "f",
+     "t": "6 · Thiết bị",
+     "d": "Không tăng áp phổi nặng: hỗ trợ thất phải · có tăng áp phổi, suy hai thất: VA-ECMO",
+     "x": 300,
+     "y": 420,
+     "w": 500,
+     "h": 130,
+     "c": "blue",
+     "at": 5
+    }
+   ],
+   "edges": [
+    {
+     "a": "a",
+     "b": "b",
+     "at": 1
+    },
+    {
+     "a": "b",
+     "b": "c",
+     "at": 2
+    },
+    {
+     "a": "c",
+     "b": "d",
+     "at": 3
+    },
+    {
+     "a": "d",
+     "b": "e",
+     "at": 4
+    },
+    {
+     "a": "e",
+     "b": "f",
+     "at": 5
+    }
+   ],
+   "note": {
+    "t": "Ngoại lệ: nhồi máu thất phải thường cần áp lực cuối tâm trương thất phải 10–14 mmHg",
+    "at": 6,
+    "c": "amber",
+    "y": 630
+   },
+   "lines": [
+    "Phân hội Suy tim ESC tóm tắt xử trí thành các bước. Bước một: đánh giá mức nặng và điều trị nguyên nhân; nhồi máu thất phải cần tái tưới máu sớm.",
+    "Bước hai: tối ưu dịch. Không bù dịch theo phản xạ; khi áp lực tĩnh mạch trung tâm vượt 8 đến 12, người bệnh thường được lợi từ giải sung huyết; thử dịch trên 200 mi li lít chỉ khi áp lực tĩnh mạch trung tâm bình thường và huyết áp thấp.",
+    "Bước ba: giữ huyết áp bằng noradrenaline 0,2 đến 1,0 mi crô gam mỗi ký mỗi phút, mục tiêu huyết áp trung bình cao hơn áp lực động mạch phổi trung bình để bảo đảm tưới máu vành thất phải.",
+    "Bước bốn: tăng co bóp bằng dobutamine 2 đến 20, hoặc levosimendan 0,1 đến 0,2, không nạp khi huyết áp tâm thu dưới 90.",
+    "Bước năm: giảm hậu tải thất phải: nitric oxide hít, và tránh thiếu oxy, tăng CO hai, toan máu, áp lực đường thở cao. Nên tránh đặt nội khí quản nếu có thể; nếu bắt buộc, chuẩn bị vận mạch trước và sẵn sàng hỗ trợ ngoài cơ thể.",
+    "Bước sáu: thiết bị. Hỗ trợ thất phải qua da dành cho sốc thất phải kháng trị không kèm tăng áp phổi nặng, vì thiết bị không vượt qua được sức cản mạch phổi cao; khi có tăng áp phổi hoặc suy hai thất, ưu tiên ếch mô.",
+    "Ngoại lệ cần nhớ: nhồi máu thất phải thường cần áp lực cuối tâm trương thất phải cao hơn bình thường, khoảng 10 đến 14 mi li mét thuỷ ngân."
+   ],
+   "id": "s09"
+  },
+  {
+   "layout": "quiz",
+   "chapter": "Tình huống",
+   "title": "Tình huống: sốc ngày thứ 4 sau nhồi máu",
+   "ref": "Ca minh hoạ · AHA 2021 (Damluji), e20–e23 · ESC 2026, tr. 52 · SRLF R18B",
+   "case": "Nam 66 tuổi, nhồi máu thành trước đến muộn, ngày thứ 4 đột ngột khó thở, HA 80/50. Âm thổi toàn tâm thu mới ở bờ trái xương ức. Siêu âm: luồng thông trái – phải qua vách liên thất.",
+   "case_at": 0,
+   "q": "Xử trí phù hợp nhất?",
+   "q_at": 1,
+   "options": [
+    "Can thiệp nhánh còn lại rồi theo dõi",
+    "Truyền 1 lít dịch, tăng norepinephrine",
+    "Giảm hậu tải, bóng đối xung làm cầu nối, hội chẩn phẫu thuật ngay",
+    "Chỉ điều trị nội khoa, mổ sau 6 tuần"
+   ],
+   "answer": 2,
+   "answer_at": 3,
+   "countdown": {
+    "after": 2,
+    "s": 8
+   },
+   "explain": "Thủng vách liên thất · không sửa ≈ 80% tử vong 30 ngày · giảm hậu tải + bóng đối xung cầu nối (SRLF R18B) · cơ sở có phẫu thuật tim (COR 1) · mổ cấp cứu nếu sốc kháng trị dù hỗ trợ",
+   "lines": [
+    "Tình huống. Nam 66 tuổi, nhồi máu thành trước đến muộn. Ngày thứ tư đột ngột khó thở, huyết áp 80 trên 50. Nghe được âm thổi toàn tâm thu mới ở bờ trái xương ức. Siêu âm thấy luồng thông trái – phải qua vách liên thất.",
+    "Xử trí phù hợp nhất là gì?",
+    "Quý vị có thể tạm dừng video để suy nghĩ.",
+    "Đáp án là C. Đây là thủng vách liên thất; nếu không sửa, tử vong gần 80% sau 30 ngày. Điều trị ban đầu là giảm hậu tải ngay để giảm luồng thông, bóng đối xung làm cầu nối, chuyển tới cơ sở có phẫu thuật tim và hội chẩn phẫu thuật ngay. Mổ cấp cứu khi sốc và phù phổi kháng trị dù đã có hỗ trợ; trì hoãn chỉ khi người bệnh thật sự ổn định. Truyền dịch nhiều chỉ làm phù phổi nặng hơn."
+   ],
+   "id": "s10"
+  },
+  {
+   "layout": "summary",
+   "chapter": "Tổng kết",
+   "title": "Năm thông điệp mang về",
+   "dense": true,
+   "items": [
+    {
+     "t": "Tái thông thủ phạm, bất kể thời gian",
+     "d": "SHOCK · ACC/AHA COR 1",
+     "c": "teal",
+     "at": 0
+    },
+    {
+     "t": "Không can thiệp nhiều nhánh ngay",
+     "d": "CULPRIT-SHOCK: 45,9% so với 55,4%",
+     "c": "coral",
+     "at": 1
+    },
+    {
+     "t": "Biến chứng cơ học là cấp cứu ngoại khoa",
+     "d": "Bóng đối xung làm cầu nối · chuyển cơ sở có phẫu thuật tim",
+     "c": "amber",
+     "at": 2
+    },
+    {
+     "t": "Bệnh van: sửa chữa khẩn",
+     "d": "TAVR · M-TEER · viêm nội tâm mạc mổ cấp cứu",
+     "c": "blue",
+     "at": 3
+    },
+    {
+     "t": "Thất phải: đừng truyền theo phản xạ",
+     "d": "MAP > áp lực ĐMP · tránh thiếu oxy, áp lực đường thở cao",
+     "c": "violet",
+     "at": 4
+    }
+   ],
+   "lines": [
+    "Tóm lại, thứ nhất: tái thông động mạch thủ phạm là biện pháp có bằng chứng vững nhất, chỉ định bất kể thời gian khởi phát.",
+    "Thứ hai: không can thiệp nhiều nhánh ngay trong lần đầu.",
+    "Thứ ba: biến chứng cơ học là cấp cứu ngoại khoa; bóng đối xung vẫn có vai trò cầu nối.",
+    "Thứ tư: bệnh van gây sốc cần sửa chữa khẩn; viêm nội tâm mạc gây sốc kháng trị thì mổ cấp cứu.",
+    "Thứ năm: ở sốc thất phải, đừng truyền dịch theo phản xạ. Phần cuối: hỗ trợ tuần hoàn cơ học, bóng đối xung, Impella, ếch mô và cách cai. Cảm ơn quý đồng nghiệp đã theo dõi Thư Viện Y Khoa Online."
+   ],
+   "id": "s11"
+  }
+ ]
+}

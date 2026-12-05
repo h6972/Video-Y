@@ -1,0 +1,853 @@
+{
+ "title": "Sốc tim – Phần 1: Định nghĩa 2026, sinh lý bệnh và chẩn đoán ba trụ cột",
+ "theme": "sinh-ly",
+ "tts": "vieneu",
+ "vieneu": {
+  "voice": "Adam"
+ },
+ "voice": "vi-VN-NamMinhNeural",
+ "rate": "-8%",
+ "series": "THƯ VIỆN Y KHOA ONLINE",
+ "subtitle": "Sốc tim · seri Sốc (3)",
+ "part": "Sốc tim · Phần 1/4",
+ "source_short": "Nguồn: ESC suy tim 2026 · ESC ACVC/HFA/EAPCI 2026 · SRLF/SFC 2026 · SCAI 2026 · ACC 2025 · ACC/AHA 2025 · AHA 2018, 2021, 2024 · HFA 2016, 2020 · ELSO 2021 · SHOCK, IABP-SHOCK II, CULPRIT-SHOCK, ECLS-SHOCK, ECMO-CS, DanGer Shock, DOREMI, OptimaCC, Altshock-2 · Thiele 2026",
+ "sign": "Thư Viện Y Khoa Online",
+ "lexicon": {
+  "angiotensin II": "angiotensin hai",
+  "IABP-SHOCK II": "i a bê pê sốc hai",
+  "CULPRIT-SHOCK": "cun prít sốc",
+  "RECOVER RIGHT": "ri ca vơ rai",
+  "DanGer Shock": "đan giơ sốc",
+  "EARLY-UNLOAD": "ơ li ăn lốt",
+  "Impella 5.5": "im pe la năm chấm năm",
+  "Impella 5.0": "im pe la năm chấm không",
+  "TandemHeart": "tan đem hát",
+  "ECLS-SHOCK": "e xê eo ét sốc",
+  "EURO SHOCK": "ơ rô sốc",
+  "Altshock-2": "an sốc hai",
+  "SHOCK-COOL": "sốc cun",
+  "Impella CP": "im pe la xê pê",
+  "Impella RP": "im pe la rờ pê",
+  "Protek Duo": "prô téc đu ô",
+  "µg/kg/phút": "mi crô gam mỗi ký mỗi phút",
+  "WEANILEVO": "uy ni lê vô",
+  "INTERMACS": "in tơ mắc",
+  "Takotsubo": "ta cô xu bô",
+  "Harlequin": "ha lơ quin",
+  "mL/kg/giờ": "mi li lít mỗi ký mỗi giờ",
+  "L/phút/m²": "lít mỗi phút mỗi mét vuông",
+  "OptimaCC": "óp ti ma xê xê",
+  "SRLF/SFC": "hội hồi sức Pháp",
+  "Chioncel": "chi ôn xen",
+  "ST chênh": "ét tê chênh",
+  "ECMO-CS": "ếch mô xê ét",
+  "VA-ECMO": "ếch mô tĩnh mạch động mạch",
+  "Impella": "im pe la",
+  "ACC/AHA": "a xê xê, a hát a",
+  "Hochman": "hốc man",
+  "Jentzer": "giên dơ",
+  "Damluji": "đam lu gi",
+  "Harjola": "hác giô la",
+  "Konstam": "côn xtam",
+  "Léopold": "lê ô pôn",
+  "Tehrani": "tê ha ri",
+  "Shekhar": "sê ca",
+  "µg/phút": "mi crô gam mỗi phút",
+  "S(c)vO₂": "ét xê vê ô hai",
+  "Pv-aCO₂": "chênh áp CO hai tĩnh mạch động mạch",
+  "DOREMI": "đô rê mi",
+  "M-TEER": "kẹp mép van hai lá qua ống thông",
+  "Thiele": "ti lơ",
+  "Møller": "mơ lơ",
+  "U/phút": "đơn vị mỗi phút",
+  "L/phút": "lít mỗi phút",
+  "mmol/L": "mi li mol mỗi lít",
+  "µmol/L": "mi crô mol mỗi lít",
+  "SHOCK": "sốc",
+  "SHARC": "sác",
+  "STEMI": "nhồi máu cơ tim ST chênh lên",
+  "TAPSE": "táp xi",
+  "SGLT2": "ét gờ lờ tê hai",
+  "Fried": "phrít",
+  "Bloom": "blum",
+  "mg/kg": "mi li gam mỗi ký",
+  "µg/kg": "mi crô gam mỗi ký",
+  "mL/kg": "mi li lít mỗi ký",
+  "ScvO₂": "ét xê vê ô hai",
+  "ECMO": "ếch mô",
+  "IABP": "bóng đối xung",
+  "SRLF": "hội hồi sức Pháp",
+  "SCAI": "ét cai",
+  "ELSO": "eo sô",
+  "PAPi": "pa pi",
+  "PCWP": "áp lực mao mạch phổi bít",
+  "LVEF": "phân suất tống máu",
+  "NMCT": "nhồi máu cơ tim",
+  "CABG": "bắc cầu chủ vành",
+  "TAVR": "thay van động mạch chủ qua ống thông",
+  "HFNC": "oxy dòng cao qua mũi",
+  "PEEP": "píp",
+  "NIRS": "quang phổ cận hồng ngoại",
+  "ROSC": "có lại tuần hoàn tự nhiên",
+  "mmHg": "mi li mét thuỷ ngân",
+  "g/dL": "gam mỗi đề xi lít",
+  "SvO₂": "ét vê ô hai",
+  "SpO₂": "SpO hai",
+  "ACC": "a xê xê",
+  "AHA": "a hát a",
+  "ESC": "e ét xê",
+  "HFA": "hát ép a",
+  "CPO": "công suất tim",
+  "CVP": "áp lực tĩnh mạch trung tâm",
+  "MAP": "mắp",
+  "PCI": "can thiệp mạch vành qua da",
+  "NIV": "thông khí không xâm lấn",
+  "VTI": "vê tê i",
+  "GCS": "điểm Glasgow",
+  "CO₂": "CO hai",
+  "V1": "vê một",
+  "V5": "vê năm",
+  "B1": "bê một"
+ },
+ "brand": {
+  "next": "Phần 2: Đánh giá tại giường và điều trị nội khoa"
+ },
+ "scenes": [
+  {
+   "layout": "title",
+   "chapter": "Mở đầu",
+   "kicker": "SỐC TIM · PHẦN 1/4",
+   "title": "Sốc tim là gì?<br>Định nghĩa 2026",
+   "subtitle": "Sinh lý bệnh · tiêu chuẩn ba trụ cột · phân giai đoạn SCAI",
+   "badges": [
+    {
+     "t": "Không ngưỡng huyết áp",
+     "c": "coral",
+     "at": 1
+    },
+    {
+     "t": "Ba trụ cột",
+     "c": "teal",
+     "at": 2
+    },
+    {
+     "t": "SCAI 2026",
+     "c": "amber",
+     "at": 3
+    }
+   ],
+   "note": "Tổng hợp: ESC suy tim 2026 · ESC ACVC/HFA/EAPCI 2026 (Lim) · SCAI 2026 · ACC 2025 · HFA 2020 · Thiele, NEJM 2026",
+   "note_at": 3,
+   "lines": [
+    "Thưa quý đồng nghiệp, chào mừng quý vị đến với loạt bài Sốc tim, chuyên đề thứ ba của seri Sốc trên Thư Viện Y Khoa Online.",
+    "Năm 2026 là năm định nghĩa sốc tim thay đổi rõ nhất: hướng dẫn suy tim ESC bỏ ngưỡng huyết áp khỏi định nghĩa,",
+    "ba phân hội của ESC đề xuất tiêu chuẩn chẩn đoán gồm ba trụ cột,",
+    "và SCAI cập nhật phân giai đoạn. Phần một đi qua định nghĩa, gánh nặng, sinh lý bệnh, cách chẩn đoán và phân giai đoạn; ba phần sau đi vào điều trị."
+   ],
+   "id": "s01"
+  },
+  {
+   "layout": "stats",
+   "chapter": "Gánh nặng",
+   "title": "Gánh nặng của sốc tim",
+   "ref": "Thiele, NEJM 2026, tr. 62–63 · HFA 2020 (Chioncel), tr. 10–11",
+   "tiles": [
+    {
+     "tag": "TỬ VONG 30 NGÀY",
+     "v": 50,
+     "pre": "40–",
+     "suf": "%",
+     "l": "Dù tái thông và hồi sức đã tiến bộ",
+     "c": "coral",
+     "at": 0
+    },
+    {
+     "tag": "TRONG 24 GIỜ ĐẦU",
+     "v": 50,
+     "pre": "≈ ",
+     "suf": "%",
+     "l": "số ca tử vong trong bệnh viện",
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "tag": "DO HỘI CHỨNG VÀNH CẤP",
+     "v": 33,
+     "pre": "≈ ",
+     "suf": "%",
+     "l": "ở các đơn vị hồi sức tim Hoa Kỳ – Canada",
+     "c": "teal",
+     "at": 2
+    },
+    {
+     "tag": "SỐC HỖN HỢP",
+     "v": 48,
+     "suf": "%",
+     "l": "tử vong nội viện cao nhất (n = 8.974)",
+     "c": "violet",
+     "at": 3
+    }
+   ],
+   "cols": 4,
+   "note": {
+    "t": "Tử vong nội viện theo nguyên nhân: hỗn hợp 48% · nhồi máu 41% · suy tim mới 31% · suy tim cấp trên mạn 25%",
+    "at": 3,
+    "c": "blue"
+   },
+   "lines": [
+    "Bắt đầu bằng gánh nặng. Tử vong sau 30 ngày của sốc tim vẫn ở mức 40 đến 50%.",
+    "Gần một nửa số ca tử vong trong bệnh viện xảy ra ngay trong 24 giờ đầu, và tử vong sau một năm khoảng 50 đến 60%.",
+    "Điều đáng chú ý là sốc tim không còn là biến chứng riêng của nhồi máu cơ tim: ở các đơn vị hồi sức tim của Hoa Kỳ và Canada, chỉ khoảng một phần ba số ca liên quan hội chứng vành cấp. Trong khi đó, gần như mọi thử nghiệm ngẫu nhiên lớn chỉ tuyển sốc tim do nhồi máu.",
+    "Tử vong khác nhau rõ theo nguyên nhân: trong một nghiên cứu gần 9.000 người bệnh, sốc hỗn hợp có tử vong nội viện 48%, sốc do nhồi máu 41%, suy tim mới xuất hiện 31%, và suy tim cấp trên nền mạn 25%."
+   ],
+   "id": "s02"
+  },
+  {
+   "layout": "compare",
+   "chapter": "Định nghĩa",
+   "title": "Từ con số huyết áp đến giảm tưới máu",
+   "ref": "ESC 2026, tr. 42, 44 · Lim 2026, tr. 635 · ACC 2025, tr. 1620, 1622",
+   "head": [
+    "Nguồn",
+    "Định nghĩa",
+    "Điểm then chốt"
+   ],
+   "widths": "1fr 2.2fr 1.6fr",
+   "rows": [
+    {
+     "cells": [
+      "Thử nghiệm kinh điển",
+      "Huyết áp tâm thu < 90 mmHg > 30 phút + giảm tưới máu",
+      "Bỏ sót sốc tim huyết áp bình thường"
+     ],
+     "at": 0,
+     "c": "blue"
+    },
+    {
+     "cells": [
+      "ESC suy tim 2026",
+      "<b>Giảm tưới máu cơ quan đích nguy kịch do rối loạn chức năng tim nguyên phát</b>",
+      "Không ngưỡng huyết áp · lactate > 2 mmol/L"
+     ],
+     "at": 1,
+     "c": "coral"
+    },
+    {
+     "cells": [
+      "Lim 2026",
+      "Giảm tưới máu lúc nghỉ · do bất thường huyết động · tương xứng rối loạn chức năng tim",
+      "Phân biệt sốc tim với suy tim nặng"
+     ],
+     "at": 2,
+     "c": "teal"
+    },
+    {
+     "cells": [
+      "ACC 2025 (SHARC)",
+      "Bằng chứng lâm sàng và sinh hoá của giảm tưới máu kéo dài, bất kể huyết áp",
+      "Chẩn đoán ban đầu không cần huyết động xâm lấn"
+     ],
+     "at": 3,
+     "c": "amber"
+    }
+   ],
+   "lines": [
+    "Trong nhiều thập kỷ, sốc tim được nhận diện bằng một con số: huyết áp tâm thu dưới 90 kéo dài trên 30 phút. Cách này thuận tiện cho thử nghiệm, nhưng bỏ sót những người bệnh còn giữ được huyết áp nhờ co mạch bù trừ.",
+    "Hướng dẫn suy tim ESC 2026 định nghĩa sốc tim là giảm tưới máu cơ quan đích nguy kịch do rối loạn chức năng tim nguyên phát. Không có ngưỡng huyết áp nào; điều duy nhất mang tính định lượng là lactate động mạch trên 2 mi li mol mỗi lít. ESC nói rõ: giảm tưới máu không đồng nghĩa với tụt huyết áp.",
+    "Đồng thuận của Lim và cộng sự mô tả ba thành phần: giảm tưới máu lúc nghỉ, chủ yếu do bất thường huyết động, và tương xứng với rối loạn chức năng tim. Chữ lúc nghỉ giúp phân biệt sốc tim với suy tim nặng có sung huyết gan thận.",
+    "ACC 2025 dùng định nghĩa SHARC: bằng chứng lâm sàng và sinh hoá của giảm tưới máu kéo dài, bất kể huyết áp, và chẩn đoán ban đầu không cần huyết động xâm lấn. Các hội đã gặp nhau ở một điểm: giảm tưới máu là cốt lõi."
+   ],
+   "id": "s03"
+  },
+  {
+   "layout": "cards",
+   "chapter": "Tiền sốc",
+   "title": "Tiền sốc khác sốc tim huyết áp bình thường",
+   "ref": "Jentzer 2023, tr. 1223 · ESC 2026, tr. 44 · SCAI 2026, tr. 7",
+   "cards": [
+    {
+     "tag": "TIỀN SỐC · SCAI B",
+     "t": "Huyết áp thấp hoặc nhịp nhanh",
+     "items": [
+      "Chưa giảm tưới máu",
+      "Lactate bình thường",
+      "Tiên lượng tốt hơn sốc tim huyết áp bình thường"
+     ],
+     "c": "amber",
+     "at": 0
+    },
+    {
+     "tag": "SỐC TIM HA BÌNH THƯỜNG · SCAI C",
+     "t": "Giảm tưới máu dù huyết áp còn giữ",
+     "items": [
+      "Co mạch bù trừ che lấp",
+      "Dễ bỏ sót nếu chỉ nhìn máy đo",
+      "Tiên lượng tốt hơn sốc có tụt huyết áp"
+     ],
+     "c": "coral",
+     "at": 1
+    }
+   ],
+   "lines": [
+    "Cách nhìn mới dẫn tới hai khái niệm cần phân biệt. Tiền sốc là huyết áp thấp hoặc nhịp nhanh nhưng chưa giảm tưới máu, tức giai đoạn B của SCAI. Người bệnh tiền sốc có tiên lượng tốt hơn người bệnh sốc tim huyết áp bình thường.",
+    "Sốc tim huyết áp bình thường là giảm tưới máu dù huyết áp còn giữ, và SCAI 2026 xếp nó vào giai đoạn C. So với sốc tim có tụt huyết áp, nhóm này có tiên lượng tốt hơn. Hai nhận xét không mâu thuẫn, vì chúng so sánh hai cặp khác nhau. Điều cần nhớ: cả hai đều dễ bị bỏ sót nếu chỉ nhìn vào máy đo huyết áp."
+   ],
+   "id": "s04"
+  },
+  {
+   "layout": "cycle",
+   "chapter": "Sinh lý bệnh",
+   "title": "Vòng xoắn đi xuống của sốc tim",
+   "ref": "Vẽ lại theo HFA 2020 (Chioncel), tr. 13–15 · Thiele, NEJM 2026, tr. 63 · Bloom 2023 · tổng hợp, không phải hình gốc",
+   "cx": 520,
+   "cy": 350,
+   "r": 270,
+   "center": "",
+   "center_at": 0,
+   "nodes": [
+    {
+     "t": "Co bóp giảm",
+     "d": "Thể tích nhát bóp, cung lượng tim giảm",
+     "c": "coral",
+     "at": 1
+    },
+    {
+     "t": "Tụt huyết áp",
+     "d": "Áp lực cuối tâm trương thất trái tăng",
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "t": "Giảm tưới máu vành",
+     "d": "Thiếu máu cơ tim nặng thêm",
+     "c": "violet",
+     "at": 2
+    },
+    {
+     "t": "Co mạch bù trừ",
+     "d": "Tăng hậu tải · sung huyết phổi",
+     "c": "blue",
+     "at": 2
+    },
+    {
+     "t": "Viêm, giãn mạch",
+     "d": "20–40% ngày 2 · nhiễm khuẩn 20–30%",
+     "c": "teal",
+     "at": 3
+    }
+   ],
+   "side": [
+    {
+     "tag": "VI TUẦN HOÀN",
+     "t": "Có thể rối loạn sớm, độc lập với cung lượng tim và huyết áp",
+     "at": 4,
+     "c": "violet"
+    },
+    {
+     "tag": "HỆ QUẢ",
+     "t": "Nâng đại tuần hoàn bằng thiết bị chưa chắc giảm tử vong",
+     "at": 4,
+     "c": "coral"
+    },
+    {
+     "tag": "DO ĐIỀU TRỊ",
+     "t": "Propofol, chẹn beta, lợi tiểu quá mức, dịch quá tay ở suy thất phải",
+     "at": 5,
+     "c": "amber"
+    }
+   ],
+   "lines": [
+    "Hiểu cơ chế giúp lý giải vì sao nhiều can thiệp làm đẹp con số huyết động mà không cứu được người bệnh.",
+    "Khi co bóp cơ tim giảm, thể tích nhát bóp, cung lượng tim và huyết áp giảm theo, trong khi áp lực cuối tâm trương thất trái tăng.",
+    "Huyết áp thấp làm giảm tưới máu vành, cơ tim thiếu máu nặng hơn và co bóp giảm thêm. Cơ thể co mạch bù trừ, nhưng co mạch làm tăng hậu tải và sung huyết phổi. Đó là vòng xoắn đi xuống.",
+    "Vòng xoắn còn thành phần viêm: viêm biểu hiện rõ ở 20 đến 40% người bệnh vào ngày thứ hai, có thể làm sức cản mạch hệ thống thấp ngay từ đầu, và nhiễm khuẩn biến chứng khoảng 20 đến 30% số ca. Khi đó sốc tim trở thành sốc hỗn hợp.",
+    "Thành phần thứ ba là vi tuần hoàn: rối loạn vi tuần hoàn có thể xuất hiện sớm, độc lập với cung lượng tim và huyết áp. Đây là lý do then chốt khiến thiết bị nâng cung lượng tim không nhất thiết làm giảm tử vong.",
+    "Và chính điều trị cũng có thể làm vòng xoắn nặng hơn: sốc điện, propofol, chẹn beta, lợi tiểu quá mức, hay truyền dịch quá tay ở người bệnh suy thất phải."
+   ],
+   "id": "s05"
+  },
+  {
+   "layout": "curve",
+   "chapter": "Huyết động",
+   "title": "Huyết động của suy bơm",
+   "ref": "Vẽ lại theo Marino, The ICU Book 5e, Hình 16.2 · minh hoạ định tính",
+   "xl": "Áp lực đổ đầy thất",
+   "yl": "Cung lượng tim",
+   "curves": [
+    {
+     "pts": [
+      [
+       0,
+       10
+      ],
+      [
+       15,
+       40
+      ],
+      [
+       30,
+       62
+      ],
+      [
+       45,
+       74
+      ],
+      [
+       65,
+       80
+      ],
+      [
+       90,
+       82
+      ]
+     ],
+     "c": "teal",
+     "label": "Tim bình thường",
+     "at": 0
+    },
+    {
+     "pts": [
+      [
+       0,
+       6
+      ],
+      [
+       20,
+       18
+      ],
+      [
+       40,
+       28
+      ],
+      [
+       60,
+       34
+      ],
+      [
+       80,
+       37
+      ],
+      [
+       95,
+       38
+      ]
+     ],
+     "c": "coral",
+     "label": "Suy bơm",
+     "at": 1,
+     "dash": true
+    }
+   ],
+   "points": [
+    {
+     "x": 30,
+     "y": 62,
+     "t": "Bình thường",
+     "c": "teal",
+     "at": 0,
+     "dx": -200,
+     "dy": -40
+    },
+    {
+     "x": 70,
+     "y": 35,
+     "t": "Cung lượng thấp, áp lực đổ đầy cao",
+     "c": "coral",
+     "at": 2,
+     "dx": -120,
+     "dy": 70
+    }
+   ],
+   "arrows": [
+    {
+     "from": [
+      30,
+      62
+     ],
+     "to": [
+      70,
+      35
+     ],
+     "c": "coral",
+     "at": 2
+    }
+   ],
+   "notes": [
+    {
+     "tag": "KINH ĐIỂN",
+     "t": "Chỉ số tim < 2,2 · áp lực đổ đầy cao · sức cản mạch cao",
+     "at": 2,
+     "c": "coral"
+    },
+    {
+     "tag": "NGOẠI LỆ",
+     "t": "Tới 30% sốc do nhồi máu: áp lực đổ đầy không tăng",
+     "at": 3,
+     "c": "amber"
+    },
+    {
+     "tag": "NGOẠI LỆ",
+     "t": "Khoảng 5% không tụt huyết áp",
+     "at": 3,
+     "c": "blue"
+    }
+   ],
+   "lines": [
+    "Trên đường cong Frank–Starling, tim bình thường tăng cung lượng rõ khi tiền tải tăng.",
+    "Khi tim suy bơm, đường cong dẹt xuống: cùng một mức áp lực đổ đầy chỉ cho cung lượng thấp hơn nhiều.",
+    "Hình ảnh kinh điển của sốc tim vì vậy là cung lượng tim thấp, chỉ số tim thường dưới 2,2 lít mỗi phút mỗi mét vuông, áp lực đổ đầy cao, và sức cản mạch hệ thống cao do co mạch bù trừ.",
+    "Nhưng có ngoại lệ quan trọng: áp lực đổ đầy không tăng ở tới 30% người bệnh sốc do nhồi máu, và khoảng 5% không tụt huyết áp. Không có kiểu huyết động nào là bắt buộc."
+   ],
+   "id": "s06"
+  },
+  {
+   "layout": "flow",
+   "chapter": "Ba trụ cột",
+   "title": "Tiêu chuẩn chẩn đoán sốc tim 2026: đủ cả ba trụ cột",
+   "ref": "Vẽ lại theo Lim, EHJ-ACVC 2026, Bảng 3, tr. 643 · tổng hợp, không phải hình gốc",
+   "nodes": [
+    {
+     "id": "a",
+     "t": "SỐC TIM",
+     "d": "Phải thoả cả ba trụ cột · không cần cùng một thời điểm",
+     "x": 888,
+     "y": 150,
+     "w": 720,
+     "h": 100,
+     "c": "coral",
+     "at": 0
+    },
+    {
+     "id": "b",
+     "t": "1 · Rối loạn chức năng tim",
+     "d": "Thất trái, phải, hai thất nặng · van nặng · biến chứng cơ học · loạn nhịp thất · loại sốc tắc nghẽn",
+     "x": 300,
+     "y": 450,
+     "w": 520,
+     "h": 200,
+     "c": "blue",
+     "at": 1
+    },
+    {
+     "id": "c",
+     "t": "2 · Huyết động: ≥ 2/3",
+     "d": "HA tâm thu < 90 / MAP < 65 > 30 phút hoặc nhờ thuốc · áp lực đổ đầy tăng (CVP > 12, PCWP > 18) · chỉ số tim < 2,2",
+     "x": 888,
+     "y": 450,
+     "w": 540,
+     "h": 200,
+     "c": "amber",
+     "at": 2
+    },
+    {
+     "id": "d",
+     "t": "3 · Giảm tưới máu",
+     "d": "≥ 1 dấu lâm sàng VÀ ≥ 1 chỉ số chuyển hoá (lactate > 2, ScvO₂ < 55%, kiềm dư ≤ −2…)",
+     "x": 1476,
+     "y": 450,
+     "w": 520,
+     "h": 200,
+     "c": "teal",
+     "at": 3
+    }
+   ],
+   "edges": [
+    {
+     "a": "a",
+     "b": "b",
+     "at": 1
+    },
+    {
+     "a": "a",
+     "b": "c",
+     "at": 2
+    },
+    {
+     "a": "a",
+     "b": "d",
+     "at": 3
+    }
+   ],
+   "lines": [
+    "Trước năm 2026, mỗi thử nghiệm dùng một định nghĩa riêng. Đồng thuận châu Âu đặt ra một nguyên tắc: phải thoả cả ba tiêu chuẩn, kết hợp lâm sàng và xét nghiệm tại chỗ, nhưng không cần xuất hiện cùng một thời điểm.",
+    "Trụ cột thứ nhất là rối loạn chức năng tim nặng: thất trái, thất phải hoặc hai thất, bệnh van nặng, biến chứng cơ học, hoặc loạn nhịp thất tái phát. Phải loại trừ sốc tắc nghẽn như chèn ép tim. Không có ngưỡng phân suất tống máu bắt buộc.",
+    "Trụ cột thứ hai là bất thường huyết động, cần ít nhất hai trong ba tiêu chí: huyết áp tâm thu dưới 90 hoặc MAP dưới 65 kéo dài trên 30 phút, hay chỉ đạt được nhờ thuốc vận mạch; áp lực đổ đầy tăng trên lâm sàng, hình ảnh, hoặc đo trực tiếp với áp lực tĩnh mạch trung tâm trên 12 hay áp lực mao mạch phổi bít trên 18; và chỉ số tim dưới 2,2 khi chưa dùng thuốc. Vì chỉ cần hai trong ba, tiêu chuẩn chủ ý cho phép sốc tim huyết áp bình thường.",
+    "Trụ cột thứ ba là giảm tưới máu, cần ít nhất một dấu lâm sàng như da lạnh ẩm, nổi bông, rối loạn tri giác hay thiểu niệu, và ít nhất một chỉ số chuyển hoá như lactate trên 2, bão hoà oxy tĩnh mạch dưới 55%, kiềm dư từ âm 2 trở xuống, creatinine hay men gan tăng."
+   ],
+   "id": "s07"
+  },
+  {
+   "layout": "box",
+   "chapter": "Dấu thận",
+   "title": "Quy tắc dấu thận: chỉ tính một lần",
+   "ref": "Lim 2026, Bảng 3, chú thích a, tr. 643",
+   "box": {
+    "tag": "QUY TẮC",
+    "t": "Thiểu niệu · kiềm dư âm · creatinine tăng<br>đều phản ánh <b>thận</b> → chỉ dùng <b>một</b> trong ba",
+    "at": 0,
+    "c": "coral",
+    "size": 40
+   },
+   "notes": [
+    {
+     "tag": "VÍ DỤ SAI",
+     "t": "Thiểu niệu (lâm sàng) + creatinine tăng (chuyển hoá) = \"đủ\" trụ cột 3",
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "tag": "VÍ DỤ ĐÚNG",
+     "t": "Thiểu niệu + lactate 2,6 · hoặc nổi bông + creatinine tăng",
+     "at": 2,
+     "c": "teal"
+    },
+    {
+     "tag": "CHƯA GIẢI QUYẾT",
+     "t": "Kiểu hình, sốc hỗn hợp giãn mạch, sốc kháng trị, ngừng tim",
+     "at": 3,
+     "c": "blue"
+    }
+   ],
+   "lines": [
+    "Một chi tiết trong tiêu chuẩn thường bị bỏ qua: thiểu niệu, kiềm dư âm và creatinine tăng đều phản ánh cùng một cơ quan là thận, nên chỉ được dùng một trong ba.",
+    "Ví dụ sai là lấy thiểu niệu làm dấu lâm sàng rồi lấy creatinine tăng làm chỉ số chuyển hoá để cho là đủ trụ cột thứ ba. Đó là đếm hai lần cùng một cơ quan.",
+    "Cách dùng đúng là kết hợp với một cơ quan khác: thiểu niệu kèm lactate tăng, hoặc nổi bông kèm creatinine tăng.",
+    "Các tác giả cũng thừa nhận còn nhiều điều chưa giải quyết: kiểu hình, sốc hỗn hợp có giãn mạch, sốc kháng trị và ngừng tim."
+   ],
+   "id": "s08"
+  },
+  {
+   "layout": "compare",
+   "chapter": "SCAI 2026",
+   "title": "Phân giai đoạn SCAI 2026",
+   "ref": "SCAI 2026, Bảng 1–2, tr. 5–6",
+   "head": [
+    "Giai đoạn",
+    "Định nghĩa",
+    "Sinh hoá, huyết động gợi ý"
+   ],
+   "widths": "0.9fr 2fr 1.9fr",
+   "rows": [
+    {
+     "cells": [
+      "A · có nguy cơ",
+      "Chưa có dấu hiệu sốc, có nguy cơ",
+      "Lactate bình thường · HA tâm thu ≥ 100"
+     ],
+     "at": 0,
+     "c": "teal"
+    },
+    {
+     "cells": [
+      "B · bắt đầu",
+      "Bất ổn huyết động, <b>chưa</b> giảm tưới máu",
+      "Lactate bình thường · HA tâm thu < 90 hoặc nhịp ≥ 100"
+     ],
+     "at": 1,
+     "c": "blue"
+    },
+    {
+     "cells": [
+      "C · điển hình",
+      "Giảm tưới máu cần thuốc hoặc thiết bị · <b>không cần tụt áp</b>",
+      "Lactate ≥ 2 · chỉ số tim < 2,2 · PCWP > 15"
+     ],
+     "at": 2,
+     "c": "amber"
+    },
+    {
+     "cells": [
+      "D · xấu đi",
+      "Điều trị ban đầu không phục hồi tưới máu",
+      "Lactate tăng · cần thêm thuốc, thiết bị"
+     ],
+     "at": 3,
+     "c": "coral"
+    },
+    {
+     "cells": [
+      "E · nguy kịch",
+      "Trụy tuần hoàn đang hoặc sắp xảy ra",
+      "Lactate ≥ 8 · pH ≤ 7,2 · tiêm nhanh vận mạch"
+     ],
+     "at": 4,
+     "c": "violet"
+    }
+   ],
+   "lines": [
+    "Tiêu chuẩn chẩn đoán trả lời câu hỏi có sốc tim hay không; phân giai đoạn trả lời câu hỏi nặng đến đâu. Hai việc này không được trộn lẫn. SCAI chia năm giai đoạn. A là có nguy cơ: chưa có dấu hiệu sốc nhưng có nguy cơ, như nhồi máu lớn hay hẹp chủ nặng.",
+    "B là bắt đầu: bất ổn huyết động như tụt huyết áp tương đối hay nhịp nhanh, nhưng chưa giảm tưới máu, lactate còn bình thường.",
+    "C là điển hình: giảm tưới máu cần can thiệp ngoài bù dịch, bằng thuốc hoặc thiết bị, và không cần tụt huyết áp; lactate từ 2 trở lên. SCAI khuyến cáo mạnh đo huyết động xâm lấn ở giai đoạn này.",
+    "D là xấu đi: chiến lược ban đầu không phục hồi được tưới máu, lactate tăng, phải thêm thuốc hoặc thiết bị.",
+    "E là nguy kịch: trụy tuần hoàn đang hoặc sắp xảy ra, lactate từ 8 trở lên, pH từ 7,2 trở xuống, phải tiêm nhanh thuốc vận mạch."
+   ],
+   "id": "s09"
+  },
+  {
+   "layout": "list",
+   "chapter": "Điểm mới",
+   "title": "Bốn điểm mới của SCAI 2026",
+   "dense": true,
+   "ref": "SCAI 2026, tr. 2, 5–11 · Lim 2026, tr. 645 · Thiele 2026, tr. 63",
+   "items": [
+    {
+     "t": "Ranh giới B – C là tưới máu",
+     "d": "Giảm tưới máu dù huyết áp bình thường xếp giai đoạn C",
+     "c": "coral",
+     "at": 0
+    },
+    {
+     "t": "Thiết bị không quyết định giai đoạn",
+     "d": "Đang ECMO mà tưới máu cải thiện có thể xếp lại C",
+     "c": "teal",
+     "at": 1
+    },
+    {
+     "t": "Ký hiệu \"arrest\"",
+     "d": "Ngừng tim kèm hôn mê chưa rõ hồi phục thần kinh · điều chỉnh nguy cơ ở mọi giai đoạn",
+     "c": "violet",
+     "at": 2
+    },
+    {
+     "t": "Đánh giá lại nhiều lần",
+     "d": "Sau 2–3 giờ: xấu đi rõ · 4–6 giờ: không đáp ứng",
+     "c": "amber",
+     "at": 3
+    },
+    {
+     "t": "Không gán một con số tử vong",
+     "d": "Giai đoạn C: tử vong từ < 10% đến > 50% giữa các nghiên cứu",
+     "c": "blue",
+     "at": 4
+    }
+   ],
+   "lines": [
+    "Bản 2026 có bốn điểm mới. Thứ nhất, ranh giới giữa B và C là tưới máu chứ không phải huyết áp.",
+    "Thứ hai, thiết bị đang dùng không tự quyết định giai đoạn: người bệnh đang có hỗ trợ sự sống ngoài cơ thể mà tưới máu cải thiện có thể được xếp lại giai đoạn C.",
+    "Thứ ba, ngừng tim được ghi bằng ký hiệu arrest, thay cho chữ A cũ để tránh nhầm với giai đoạn A, và chỉ dùng khi ngừng tim kèm hôn mê chưa rõ khả năng hồi phục thần kinh.",
+    "Thứ tư, phân giai đoạn có giá trị nhất khi đánh giá nhiều lần: sau 2 đến 3 giờ để nhận ra người bệnh xấu đi rõ, 4 đến 6 giờ để xác định không đáp ứng.",
+    "Một lưu ý: tử vong theo giai đoạn dao động rất rộng; riêng giai đoạn C, từ dưới 10% đến trên 50% giữa các nghiên cứu. Không nên gán một con số tử vong cố định cho từng giai đoạn."
+   ],
+   "id": "s10"
+  },
+  {
+   "layout": "cards",
+   "chapter": "Kiểu hình",
+   "title": "Ngoài mức nặng: kiểu hình",
+   "ref": "Jentzer 2023, tr. 1225 · SCAI 2026, tr. 12 · Thiele 2026, tr. 63",
+   "cards": [
+    {
+     "tag": "THẤT NÀO",
+     "t": "Trái · phải · hai thất",
+     "d": "Thất phải tham gia ở 44% sốc do nhồi máu · ưu thế thất phải chỉ 5%",
+     "c": "blue",
+     "at": 0
+    },
+    {
+     "tag": "ƯỚT HAY KHÔ",
+     "t": "Sung huyết hay không",
+     "d": "Khoảng một phần ba không sung huyết → có thể cần dịch thận trọng",
+     "c": "teal",
+     "at": 1
+    },
+    {
+     "tag": "SỐC HỖN HỢP",
+     "t": "Kèm nguyên nhân sốc khác",
+     "d": "≈ 20% số ca · sức cản mạch < 1000–1200 · tử vong cao nhất",
+     "c": "coral",
+     "at": 2
+    },
+    {
+     "tag": "YẾU TỐ ĐIỀU CHỈNH",
+     "t": "Tuổi · ngừng tim hôn mê · bệnh đồng mắc",
+     "d": "20–30% hôn mê sau hồi sinh tử vong do tổn thương não",
+     "c": "violet",
+     "at": 3
+    }
+   ],
+   "lines": [
+    "Hai người bệnh cùng giai đoạn SCAI có thể cần điều trị khác nhau hoàn toàn, nên cần mô tả thêm kiểu hình. Câu hỏi đầu tiên là thất nào bị suy: thất phải tham gia ở 44% người bệnh sốc do nhồi máu, dù ưu thế thất phải chỉ chiếm 5%.",
+    "Câu hỏi thứ hai là ướt hay khô: khoảng một phần ba người bệnh không có sung huyết, và những người bệnh lạnh – khô này có thể được lợi từ một lượng dịch thận trọng.",
+    "Câu hỏi thứ ba là có thành phần sốc khác không: sốc hỗn hợp chiếm khoảng 20% số ca, gợi ý khi sức cản mạch hệ thống thấp hoặc bình thường, và có tử vong cao nhất.",
+    "Cuối cùng là các yếu tố điều chỉnh nguy cơ: tuổi, ngừng tim kèm hôn mê, bệnh đồng mắc. Khoảng 20 đến 30% người bệnh hôn mê sau hồi sinh tử vong vì tổn thương não chứ không vì suy tuần hoàn; với họ, thiết bị khó thay đổi kết cục."
+   ],
+   "id": "s11"
+  },
+  {
+   "layout": "quiz",
+   "chapter": "Tình huống",
+   "title": "Tình huống: huyết áp 98/70",
+   "ref": "Ca minh hoạ · Lim 2026, Bảng 3 · SCAI 2026, Bảng 2",
+   "case": "Nữ 55 tuổi, bệnh cơ tim giãn, khó thở 5 ngày. HA 98/70, chi lạnh, nổi bông độ 2, tĩnh mạch cổ nổi, nước tiểu 0,3 mL/kg/giờ. Lactate 2,6. Siêu âm: chỉ số tim ước tính 1,6.",
+   "case_at": 0,
+   "q": "Nhận định phù hợp nhất?",
+   "q_at": 1,
+   "options": [
+    "Chưa phải sốc vì huyết áp tâm thu > 90",
+    "Tiền sốc, SCAI B",
+    "Sốc tim huyết áp bình thường, SCAI C",
+    "Sốc tim SCAI E"
+   ],
+   "answer": 2,
+   "answer_at": 3,
+   "countdown": {
+    "after": 2,
+    "s": 8
+   },
+   "explain": "Trụ cột 1: thất trái nặng · trụ cột 2: áp lực đổ đầy tăng + chỉ số tim < 2,2 (2/3) · trụ cột 3: nổi bông + lactate 2,6 · giảm tưới máu dù HA bình thường = SCAI C",
+   "lines": [
+    "Tình huống. Nữ 55 tuổi, bệnh cơ tim giãn, khó thở tăng trong 5 ngày. Huyết áp 98 trên 70, chi lạnh, nổi bông độ 2, tĩnh mạch cổ nổi, nước tiểu 0,3 mi li lít mỗi ký mỗi giờ. Lactate 2,6. Siêu âm ước tính chỉ số tim 1,6.",
+    "Nhận định phù hợp nhất là gì?",
+    "Quý vị có thể tạm dừng video để suy nghĩ.",
+    "Đáp án là C, sốc tim huyết áp bình thường, giai đoạn SCAI C. Người bệnh có rối loạn chức năng thất trái nặng; hai trong ba tiêu chí huyết động là áp lực đổ đầy tăng và chỉ số tim dưới 2,2; giảm tưới máu có nổi bông là dấu lâm sàng và lactate 2,6 là chỉ số chuyển hoá. Thiểu niệu là dấu thận nên ở đây không cần dùng tới. Huyết áp trên 90 không loại trừ sốc tim; đây không phải tiền sốc, vì đã có giảm tưới máu."
+   ],
+   "id": "s12"
+  },
+  {
+   "layout": "summary",
+   "chapter": "Tổng kết",
+   "title": "Năm thông điệp mang về",
+   "dense": true,
+   "items": [
+    {
+     "t": "Giảm tưới máu là cốt lõi",
+     "d": "ESC 2026: không ngưỡng huyết áp · lactate > 2",
+     "c": "coral",
+     "at": 0
+    },
+    {
+     "t": "Ba trụ cột, đủ cả ba",
+     "d": "Tim · huyết động ≥ 2/3 · giảm tưới máu lâm sàng + chuyển hoá",
+     "c": "teal",
+     "at": 1
+    },
+    {
+     "t": "Dấu thận chỉ tính một lần",
+     "d": "Thiểu niệu, kiềm dư, creatinine",
+     "c": "amber",
+     "at": 2
+    },
+    {
+     "t": "SCAI đo mức nặng, không chẩn đoán",
+     "d": "Đánh giá lại sau 2–3 giờ · ký hiệu arrest",
+     "c": "blue",
+     "at": 3
+    },
+    {
+     "t": "Kiểu hình quyết định điều trị",
+     "d": "Thất nào · ướt hay khô · hỗn hợp · nguy cơ não",
+     "c": "violet",
+     "at": 4
+    }
+   ],
+   "lines": [
+    "Tóm lại, thứ nhất: sốc tim được định nghĩa bằng giảm tưới máu, không bằng con số huyết áp; lactate trên 2.",
+    "Thứ hai: chẩn đoán cần đủ ba trụ cột: rối loạn chức năng tim, ít nhất hai trong ba tiêu chí huyết động, và giảm tưới máu gồm cả dấu lâm sàng lẫn chỉ số chuyển hoá.",
+    "Thứ ba: thiểu niệu, kiềm dư và creatinine là dấu thận, chỉ tính một lần.",
+    "Thứ tư: SCAI đo mức nặng chứ không chẩn đoán; đánh giá lại sau 2 đến 3 giờ.",
+    "Thứ năm: kiểu hình mới quyết định điều trị. Phần hai: đánh giá tại giường và điều trị nội khoa. Cảm ơn quý đồng nghiệp đã theo dõi Thư Viện Y Khoa Online."
+   ],
+   "id": "s13"
+  }
+ ]
+}

@@ -1,0 +1,438 @@
+{
+ "title": "Sốc tim – Ca lâm sàng 2: Suy tim mạn mất bù, sốc tim huyết áp bình thường",
+ "theme": "case",
+ "tts": "vieneu",
+ "vieneu": {
+  "voice": "Adam"
+ },
+ "voice": "vi-VN-NamMinhNeural",
+ "rate": "-8%",
+ "series": "THƯ VIỆN Y KHOA ONLINE",
+ "subtitle": "Ca lâm sàng Hồi sức · sốc tim",
+ "part": "Sốc tim · Ca 2/2",
+ "source_short": "Nguồn: ESC suy tim 2026 · ESC ACVC/HFA/EAPCI 2026 · SRLF/SFC 2026 · SCAI 2026 · ACC 2025 · ACC/AHA 2025 · AHA 2018, 2021, 2024 · HFA 2016, 2020 · ELSO 2021 · SHOCK, IABP-SHOCK II, CULPRIT-SHOCK, ECLS-SHOCK, ECMO-CS, DanGer Shock, DOREMI, OptimaCC, Altshock-2 · Thiele 2026",
+ "sign": "Thư Viện Y Khoa Online",
+ "lexicon": {
+  "angiotensin II": "angiotensin hai",
+  "IABP-SHOCK II": "i a bê pê sốc hai",
+  "CULPRIT-SHOCK": "cun prít sốc",
+  "RECOVER RIGHT": "ri ca vơ rai",
+  "DanGer Shock": "đan giơ sốc",
+  "EARLY-UNLOAD": "ơ li ăn lốt",
+  "Impella 5.5": "im pe la năm chấm năm",
+  "Impella 5.0": "im pe la năm chấm không",
+  "TandemHeart": "tan đem hát",
+  "ECLS-SHOCK": "e xê eo ét sốc",
+  "EURO SHOCK": "ơ rô sốc",
+  "Altshock-2": "an sốc hai",
+  "SHOCK-COOL": "sốc cun",
+  "Impella CP": "im pe la xê pê",
+  "Impella RP": "im pe la rờ pê",
+  "Protek Duo": "prô téc đu ô",
+  "µg/kg/phút": "mi crô gam mỗi ký mỗi phút",
+  "WEANILEVO": "uy ni lê vô",
+  "INTERMACS": "in tơ mắc",
+  "Takotsubo": "ta cô xu bô",
+  "Harlequin": "ha lơ quin",
+  "mL/kg/giờ": "mi li lít mỗi ký mỗi giờ",
+  "L/phút/m²": "lít mỗi phút mỗi mét vuông",
+  "OptimaCC": "óp ti ma xê xê",
+  "SRLF/SFC": "hội hồi sức Pháp",
+  "Chioncel": "chi ôn xen",
+  "ST chênh": "ét tê chênh",
+  "ECMO-CS": "ếch mô xê ét",
+  "VA-ECMO": "ếch mô tĩnh mạch động mạch",
+  "Impella": "im pe la",
+  "ACC/AHA": "a xê xê, a hát a",
+  "Hochman": "hốc man",
+  "Jentzer": "giên dơ",
+  "Damluji": "đam lu gi",
+  "Harjola": "hác giô la",
+  "Konstam": "côn xtam",
+  "Léopold": "lê ô pôn",
+  "Tehrani": "tê ha ri",
+  "Shekhar": "sê ca",
+  "µg/phút": "mi crô gam mỗi phút",
+  "S(c)vO₂": "ét xê vê ô hai",
+  "Pv-aCO₂": "chênh áp CO hai tĩnh mạch động mạch",
+  "DOREMI": "đô rê mi",
+  "M-TEER": "kẹp mép van hai lá qua ống thông",
+  "Thiele": "ti lơ",
+  "Møller": "mơ lơ",
+  "U/phút": "đơn vị mỗi phút",
+  "L/phút": "lít mỗi phút",
+  "mmol/L": "mi li mol mỗi lít",
+  "µmol/L": "mi crô mol mỗi lít",
+  "SHOCK": "sốc",
+  "SHARC": "sác",
+  "STEMI": "nhồi máu cơ tim ST chênh lên",
+  "TAPSE": "táp xi",
+  "SGLT2": "ét gờ lờ tê hai",
+  "Fried": "phrít",
+  "Bloom": "blum",
+  "mg/kg": "mi li gam mỗi ký",
+  "µg/kg": "mi crô gam mỗi ký",
+  "mL/kg": "mi li lít mỗi ký",
+  "ScvO₂": "ét xê vê ô hai",
+  "ECMO": "ếch mô",
+  "IABP": "bóng đối xung",
+  "SRLF": "hội hồi sức Pháp",
+  "SCAI": "ét cai",
+  "ELSO": "eo sô",
+  "PAPi": "pa pi",
+  "PCWP": "áp lực mao mạch phổi bít",
+  "LVEF": "phân suất tống máu",
+  "NMCT": "nhồi máu cơ tim",
+  "CABG": "bắc cầu chủ vành",
+  "TAVR": "thay van động mạch chủ qua ống thông",
+  "HFNC": "oxy dòng cao qua mũi",
+  "PEEP": "píp",
+  "NIRS": "quang phổ cận hồng ngoại",
+  "ROSC": "có lại tuần hoàn tự nhiên",
+  "mmHg": "mi li mét thuỷ ngân",
+  "g/dL": "gam mỗi đề xi lít",
+  "SvO₂": "ét vê ô hai",
+  "SpO₂": "SpO hai",
+  "ACC": "a xê xê",
+  "AHA": "a hát a",
+  "ESC": "e ét xê",
+  "HFA": "hát ép a",
+  "CPO": "công suất tim",
+  "CVP": "áp lực tĩnh mạch trung tâm",
+  "MAP": "mắp",
+  "PCI": "can thiệp mạch vành qua da",
+  "NIV": "thông khí không xâm lấn",
+  "VTI": "vê tê i",
+  "GCS": "điểm Glasgow",
+  "CO₂": "CO hai",
+  "V1": "vê một",
+  "V5": "vê năm",
+  "B1": "bê một"
+ },
+ "brand": {
+  "next": "Trọn bộ chuyên đề: thuvienykhoa.online"
+ },
+ "scenes": [
+  {
+   "layout": "title",
+   "chapter": "Mở đầu",
+   "kicker": "Ca lâm sàng hồi sức · Ca 2/2",
+   "title": "Khó thở tăng dần<br>huyết áp vẫn 98/70",
+   "subtitle": "Nữ 55 tuổi · bệnh cơ tim giãn",
+   "badges": [
+    {
+     "t": "HA 98/70",
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "t": "Nổi bông độ 2",
+     "c": "coral",
+     "at": 1
+    },
+    {
+     "t": "4 điểm quyết định",
+     "c": "teal",
+     "at": 1
+    }
+   ],
+   "monitor": {
+    "hr": "112",
+    "bp": "98/70"
+   },
+   "note": "Ca bệnh minh hoạ, do người soạn dựng để học · không phải bệnh án thật",
+   "note_at": 2,
+   "lines": [
+    "Thưa quý đồng nghiệp, đây là ca lâm sàng thứ hai trong loạt bài Sốc tim của Thư Viện Y Khoa Online.",
+    "Một người bệnh nữ 55 tuổi có bệnh cơ tim giãn, khó thở tăng dần, nhưng huyết áp vẫn gần như bình thường. Ca này minh hoạ cái bẫy lớn nhất của sốc tim: chờ tụt huyết áp mới chẩn đoán.",
+    "Đây là ca bệnh minh hoạ do người soạn dựng để học, không phải bệnh án thật."
+   ],
+   "id": "s01"
+  },
+  {
+   "layout": "vitals",
+   "chapter": "Tiếp nhận",
+   "title": "Lúc tiếp nhận",
+   "ref": "Ca minh hoạ",
+   "patient": {
+    "tag": "BỆNH NHÂN",
+    "t": "Nữ 55 tuổi",
+    "d": "Bệnh cơ tim giãn, phân suất tống máu 20% · khó thở tăng 5 ngày · đang dùng chẹn beta, sacubitril/valsartan",
+    "at": 0
+   },
+   "findings": [
+    {
+     "t": "Chi lạnh, nổi bông độ 2",
+     "at": 1,
+     "c": "coral"
+    },
+    {
+     "t": "Tĩnh mạch cổ nổi",
+     "at": 1,
+     "c": "blue"
+    },
+    {
+     "t": "Nước tiểu 0,3 mL/kg/giờ",
+     "at": 2,
+     "c": "amber"
+    }
+   ],
+   "vitals": [
+    {
+     "k": "HUYẾT ÁP",
+     "v": "98/70",
+     "u": "mmHg",
+     "c": "amber",
+     "f": "MAP 79",
+     "at": 0
+    },
+    {
+     "k": "NHỊP TIM",
+     "v": "112",
+     "u": "l/ph",
+     "c": "green",
+     "wave": "ecg",
+     "f": "xoang nhanh",
+     "at": 0
+    },
+    {
+     "k": "SpO₂",
+     "v": "94",
+     "u": "%",
+     "c": "blue",
+     "wave": "pleth",
+     "f": "oxy mũi 3 L/ph",
+     "at": 1
+    },
+    {
+     "k": "LACTATE",
+     "v": "2,6",
+     "u": "mmol/L",
+     "c": "coral",
+     "f": "transaminase × 4",
+     "at": 2,
+     "alarm": true
+    }
+   ],
+   "lines": [
+    "Nữ 55 tuổi, bệnh cơ tim giãn với phân suất tống máu 20%, đang dùng chẹn beta và sacubitril valsartan, khó thở tăng dần 5 ngày. Huyết áp 98 trên 70, nhịp tim 112.",
+    "Chi lạnh, nổi bông độ 2, tĩnh mạch cổ nổi, SpO hai 94% với oxy mũi.",
+    "Nước tiểu 0,3 mi li lít mỗi ký mỗi giờ. Lactate 2,6, transaminase tăng gấp 4 lần. Siêu âm: thất trái giãn, chỉ số tim ước tính 1,6."
+   ],
+   "id": "s02"
+  },
+  {
+   "layout": "decision",
+   "chapter": "Điểm quyết định 1",
+   "title": "Huyết áp bình thường: có phải sốc?",
+   "ref": "Lim 2026, Bảng 3, tr. 643 · SCAI 2026, tr. 7 · ESC 2026, tr. 44",
+   "step": "ĐIỂM QUYẾT ĐỊNH 1",
+   "q": "Nhận định phù hợp nhất?",
+   "q_at": 1,
+   "context": "Phân suất tống máu 20% · tĩnh mạch cổ nổi · chỉ số tim 1,6 · nổi bông độ 2 · lactate 2,6 · thiểu niệu · HA 98/70.",
+   "options": [
+    "Suy tim mất bù, chưa phải sốc",
+    "Tiền sốc, SCAI B",
+    "Sốc tim huyết áp bình thường, SCAI C",
+    "Sốc nhiễm khuẩn"
+   ],
+   "answer": 2,
+   "answer_at": 3,
+   "countdown": {
+    "after": 2,
+    "s": 8
+   },
+   "explain": "Trụ cột 1: thất trái nặng · trụ cột 2: áp lực đổ đầy tăng + chỉ số tim < 2,2 (2/3) · trụ cột 3: nổi bông + lactate · dấu thận chỉ tính một lần · SCAI 2026: giảm tưới máu dù HA bình thường = C",
+   "lines": [
+    "Điểm quyết định thứ nhất. Phân suất tống máu 20%, tĩnh mạch cổ nổi, chỉ số tim 1,6, nổi bông độ 2, lactate 2,6, thiểu niệu, nhưng huyết áp 98 trên 70.",
+    "Nhận định phù hợp nhất là gì?",
+    "Quý vị có thể tạm dừng video để suy nghĩ.",
+    "Đáp án là C. Người bệnh đủ ba trụ cột: rối loạn chức năng thất trái nặng; hai trong ba tiêu chí huyết động là áp lực đổ đầy tăng và chỉ số tim dưới 2,2; giảm tưới máu có nổi bông là dấu lâm sàng và lactate là chỉ số chuyển hoá. Thiểu niệu và creatinine đều là dấu thận nên chỉ tính một lần, và ở đây không cần tới.",
+    "SCAI 2026 xếp giảm tưới máu dù huyết áp bình thường vào giai đoạn C. Đây không phải tiền sốc, vì đã có giảm tưới máu; và lactate chỉ hơi tăng không có nghĩa tưới máu đủ ở người suy tim mạn."
+   ],
+   "id": "s03"
+  },
+  {
+   "layout": "decision",
+   "chapter": "Điểm quyết định 2",
+   "title": "Thuốc nào trước?",
+   "ref": "SRLF R3, R6 · Mathew, NEJM 2021 (DOREMI) · Bloom 2023, tr. 10 · ACC 2025, tr. 1629",
+   "step": "ĐIỂM QUYẾT ĐỊNH 2",
+   "q": "Xử trí thuốc phù hợp nhất?",
+   "q_at": 1,
+   "context": "SCAI C · HA 98/70 · đang chẹn beta, sacubitril/valsartan · creatinine tăng từ 90 lên 160 µmol/L.",
+   "options": [
+    "Norepinephrine liều cao",
+    "Ngừng chẹn beta và thuốc hạ áp, bắt đầu dobutamine",
+    "Milrinone kèm liều nạp",
+    "Tăng liều sacubitril/valsartan"
+   ],
+   "answer": 1,
+   "answer_at": 3,
+   "countdown": {
+    "after": 2,
+    "s": 8
+   },
+   "explain": "Ngừng thuốc suy tim mạn khi sốc (SRLF R3) · HA còn giữ, cung lượng thấp → thuốc tăng co bóp (SRLF 2+) · DOREMI: milrinone ≈ dobutamine · suy thận → ưu tiên dobutamine · liều nạp milrinone gây tụt áp",
+   "lines": [
+    "Điểm quyết định thứ hai. Người bệnh giai đoạn C, huyết áp 98 trên 70, đang dùng chẹn beta và sacubitril valsartan, creatinine tăng từ 90 lên 160 mi crô mol mỗi lít.",
+    "Xử trí thuốc phù hợp nhất là gì?",
+    "Quý vị có thể tạm dừng video để suy nghĩ.",
+    "Đáp án là B. Hội Hồi sức Pháp đề nghị ngừng thuốc suy tim mạn khi đã có sốc, kể cả chẹn beta và thuốc hạ áp. Huyết áp còn giữ mà cung lượng thấp, nên bắt đầu thuốc tăng co bóp; dobutamine và milrinone đều được làm thuốc đầu tay theo DOREMI.",
+    "Vì chức năng thận đang xấu, dobutamine được ưu tiên: milrinone thải qua thận, và liều nạp milrinone dễ gây tụt huyết áp. Norepinephrine chưa cần khi huyết áp còn giữ."
+   ],
+   "id": "s04"
+  },
+  {
+   "layout": "decision",
+   "chapter": "Điểm quyết định 3",
+   "title": "Có nên đặt bóng đối xung?",
+   "ref": "Morici, JACC 2025 (Altshock-2) · ESC 2026, BKC 10 · SRLF R18C",
+   "step": "ĐIỂM QUYẾT ĐỊNH 3",
+   "q": "Đề nghị đặt bóng đối xung thường quy để \"hỗ trợ thêm\"?",
+   "q_at": 1,
+   "context": "Sau 6 giờ dobutamine 5 µg/kg/phút: lactate 2,1, nước tiểu tăng · đồng nghiệp đề nghị đặt bóng đối xung để \"chắc ăn\".",
+   "options": [
+    "Đồng ý, đặt ngay",
+    "Không đặt thường quy; tiếp tục theo dõi, đánh giá lại",
+    "Chuyển sang VA-ECMO",
+    "Thêm epinephrine"
+   ],
+   "answer": 1,
+   "answer_at": 3,
+   "countdown": {
+    "after": 2,
+    "s": 8
+   },
+   "explain": "Altshock-2 (sốc tim do suy tim): sống hoặc cầu nối thành công 81% so với 75%, không khác · ESC III/B1, SRLF 1−: không dùng thường quy · người bệnh đang đáp ứng",
+   "lines": [
+    "Điểm quyết định thứ ba. Sau 6 giờ dobutamine 5, lactate giảm còn 2,1, nước tiểu tăng. Một đồng nghiệp đề nghị đặt bóng đối xung để chắc ăn.",
+    "Có nên đặt bóng đối xung thường quy không?",
+    "Quý vị có thể tạm dừng video để suy nghĩ.",
+    "Đáp án là B. Altshock-2, thử nghiệm ngẫu nhiên ở sốc tim do suy tim, không cho thấy lợi ích: tỉ lệ sống hoặc cầu nối thành công 81% so với 75%, khác biệt không có ý nghĩa. ESC và Hội Hồi sức Pháp đều khuyến cáo không dùng bóng đối xung thường quy.",
+    "Người bệnh đang đáp ứng với thuốc, nên tiếp tục theo dõi và đánh giá lại; thiết bị chỉ thêm biến chứng khi không có chỉ định."
+   ],
+   "id": "s05"
+  },
+  {
+   "layout": "decision",
+   "chapter": "Điểm quyết định 4",
+   "title": "Nếu không cải thiện sau 48 giờ",
+   "ref": "Shekhar 2026, tr. 2590 · ACC 2025, tr. 1631 · ESC 2026, tr. 54–55 · SRLF R19B",
+   "step": "ĐIỂM QUYẾT ĐỊNH 4",
+   "q": "Bước tiếp theo phù hợp nhất?",
+   "q_at": 1,
+   "context": "Giả sử sau 48 giờ: vẫn cần dobutamine, lactate dao động 2–3, creatinine tiếp tục tăng · người bệnh 55 tuổi, chưa có chống chỉ định ghép tim.",
+   "options": [
+    "Cộng thêm milrinone và levosimendan",
+    "Hội chẩn nhóm sốc, suy tim nâng cao: cầu nối (Impella 5.5, LVAD, ghép) và giảm nhẹ",
+    "Tiếp tục y nguyên thêm 1 tuần",
+    "Bóng đối xung thường quy"
+   ],
+   "answer": 1,
+   "answer_at": 3,
+   "countdown": {
+    "after": 2,
+    "s": 8
+   },
+   "explain": "Thuốc tăng co bóp > 48 giờ → đánh giá lại toàn diện · không cộng dồn thuốc tăng co bóp · hội chẩn cầu nối: Impella 5+ (SRLF ý kiến chuyên gia), LVAD, ghép · chăm sóc giảm nhẹ sớm",
+   "lines": [
+    "Điểm quyết định cuối. Giả sử sau 48 giờ, người bệnh vẫn cần dobutamine, lactate dao động 2 đến 3, creatinine tiếp tục tăng. Người bệnh 55 tuổi, chưa có chống chỉ định ghép tim.",
+    "Bước tiếp theo phù hợp nhất là gì?",
+    "Quý vị có thể tạm dừng video để suy nghĩ.",
+    "Đáp án là B. Khi cần thuốc tăng co bóp quá 48 giờ, cần đánh giá lại toàn diện; khi đáp ứng không đủ, nên cân nhắc thiết bị thay vì cộng thêm nhiều thuốc tăng co bóp. Nhóm sốc và nhóm suy tim nâng cao cần bàn cầu nối: Impella 5.0 hoặc 5.5 cho sốc ưu thế suy thất trái, thiết bị hỗ trợ thất trái lâu dài, hay ghép tim.",
+    "Chăm sóc giảm nhẹ cũng nên tham gia sớm, vì không phải người bệnh nào cũng đủ điều kiện cho các lựa chọn này. Bằng chứng về thiết bị ở sốc tim do suy tim còn rất ít, nên quyết định phải dựa vào hội chẩn và chiến lược thoát rõ ràng."
+   ],
+   "id": "s06"
+  },
+  {
+   "layout": "course",
+   "chapter": "Diễn tiến",
+   "title": "Tóm tắt diễn tiến",
+   "ref": "Ca minh hoạ",
+   "events": [
+    {
+     "time": "Vào",
+     "t": "HA 98/70 · nổi bông · lactate 2,6",
+     "d": "Sốc tim huyết áp bình thường, SCAI C",
+     "at": 0,
+     "c": "coral"
+    },
+    {
+     "time": "1 giờ",
+     "t": "Ngừng chẹn beta, thuốc hạ áp",
+     "d": "Dobutamine (suy thận)",
+     "at": 1,
+     "c": "blue"
+    },
+    {
+     "time": "6 giờ",
+     "t": "Lactate 2,1 · nước tiểu tăng",
+     "d": "Không đặt bóng đối xung thường quy",
+     "at": 2,
+     "c": "amber"
+    },
+    {
+     "time": "48 giờ",
+     "t": "Nếu không cải thiện",
+     "d": "Hội chẩn cầu nối · giảm nhẹ sớm",
+     "at": 3,
+     "c": "violet"
+    }
+   ],
+   "lines": [
+    "Tóm tắt diễn tiến. Lúc vào, huyết áp 98 trên 70 nhưng có nổi bông và lactate tăng: sốc tim huyết áp bình thường, giai đoạn C.",
+    "Một giờ sau: ngừng chẹn beta và thuốc hạ áp, bắt đầu dobutamine vì chức năng thận đang xấu.",
+    "Sáu giờ sau: lactate giảm, nước tiểu tăng; không đặt bóng đối xung thường quy.",
+    "Nếu sau 48 giờ không cải thiện: hội chẩn cầu nối và mời chăm sóc giảm nhẹ tham gia sớm."
+   ],
+   "id": "s07"
+  },
+  {
+   "layout": "summary",
+   "chapter": "Bài học",
+   "title": "Bài học từ ca 2",
+   "dense": true,
+   "items": [
+    {
+     "t": "Không chờ tụt huyết áp",
+     "d": "Sốc tim huyết áp bình thường = SCAI C",
+     "c": "coral",
+     "at": 0
+    },
+    {
+     "t": "Dấu thận chỉ tính một lần",
+     "d": "Thiểu niệu, kiềm dư, creatinine",
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "t": "Ngừng thuốc suy tim mạn, chọn dobutamine khi suy thận",
+     "d": "DOREMI: milrinone ≈ dobutamine",
+     "c": "teal",
+     "at": 2
+    },
+    {
+     "t": "Không bóng đối xung thường quy",
+     "d": "Altshock-2",
+     "c": "blue",
+     "at": 3
+    },
+    {
+     "t": "Sốc tim do suy tim khác do nhồi máu",
+     "d": "Ít bằng chứng thiết bị · hội chẩn cầu nối, giảm nhẹ sớm",
+     "c": "violet",
+     "at": 4
+    }
+   ],
+   "lines": [
+    "Bài học thứ nhất: không chờ tụt huyết áp mới chẩn đoán sốc tim; giảm tưới máu dù huyết áp bình thường là giai đoạn C.",
+    "Thứ hai: áp dụng đúng quy tắc chỉ tính dấu thận một lần.",
+    "Thứ ba: ngừng thuốc suy tim mạn khi đã sốc; dobutamine hay milrinone đều được, suy thận thì chọn dobutamine.",
+    "Thứ tư: không đặt bóng đối xung thường quy, kể cả ở sốc tim do suy tim.",
+    "Thứ năm: sốc tim do suy tim mạn khác sốc tim do nhồi máu; bằng chứng về thiết bị còn ít, nên cần hội chẩn cầu nối và chăm sóc giảm nhẹ sớm. Cảm ơn quý đồng nghiệp đã theo dõi trọn loạt bài Sốc tim của Thư Viện Y Khoa Online."
+   ],
+   "id": "s08"
+  }
+ ]
+}
