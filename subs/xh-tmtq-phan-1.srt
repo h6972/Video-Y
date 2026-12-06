@@ -1,0 +1,483 @@
+1
+00:00:04,900 --> 00:00:06,108
+Thưa quý đồng nghiệp,
+
+2
+00:00:05,958 --> 00:00:11,348
+chào mừng quý vị đến với loạt bài Xuất huyết do vỡ giãn tĩnh mạch thực quản trên Thư Viện Y Khoa Online,
+
+3
+00:00:11,198 --> 00:00:14,170
+nhìn từ góc độ hồi sức, từ cửa cấp cứu đến hết sáu tuần.
+
+4
+00:00:14,370 --> 00:00:18,286
+Loạt bài dựa trên đồng thuận Baveno VIII năm 2026,
+
+5
+00:00:18,136 --> 00:00:21,450
+hướng dẫn của hội gan mật Hoa Kỳ năm 2024,
+
+6
+00:00:21,300 --> 00:00:26,120
+hội gan châu Á Thái Bình Dương năm 2025 và các thử nghiệm gốc.
+
+7
+00:00:26,320 --> 00:00:29,187
+Phần một bắt đầu bằng một câu hỏi tưởng như ngược đời:
+
+8
+00:00:29,037 --> 00:00:32,710
+vì sao truyền máu nhiều ở người xơ gan lại làm chảy máu lại nhiều hơn?
+
+9
+00:00:32,910 --> 00:00:37,380
+Để trả lời, chúng ta cần hiểu tăng áp cửa hình thành thế nào, vì sao búi giãn vỡ,
+
+10
+00:00:37,230 --> 00:00:42,660
+và chảy máu ảnh hưởng toàn thân người xơ gan ra sao. Mỗi cơ chế sẽ dẫn thẳng tới một đích điều trị.
+
+11
+00:00:44,110 --> 00:00:48,976
+Giãn tĩnh mạch dạ dày thực quản có ở gần một nửa người xơ gan ngay lúc chẩn đoán,
+
+12
+00:00:48,826 --> 00:00:51,887
+và mỗi năm khoảng 7% hình thành mới hoặc lớn thêm,
+
+13
+00:00:51,737 --> 00:00:54,740
+theo tổng quan của Garcia-Tsao trên tạp chí NEJM.
+
+14
+00:00:54,940 --> 00:00:58,887
+Chảy máu lần đầu khoảng 12% mỗi năm: 5% với búi nhỏ,
+
+15
+00:00:58,737 --> 00:01:04,290
+15% với búi lớn. Khoảng 90% chảy máu xuất phát từ thực quản, 8% từ dạ dày.
+
+16
+00:01:04,490 --> 00:01:09,200
+Sau đợt đầu, nếu không dự phòng, khoảng 60% chảy máu lại trong một năm.
+
+17
+00:01:09,400 --> 00:01:14,559
+Và mỗi đợt chảy máu mang tử vong sáu tuần khoảng 15 đến 20%. Con số này phụ thuộc rất
+
+18
+00:01:14,409 --> 00:01:15,915
+mạnh vào chức năng gan:
+
+19
+00:01:15,765 --> 00:01:17,918
+gần như bằng không ở Child-Pugh A,
+
+20
+00:01:17,768 --> 00:01:22,869
+nhưng khoảng 30% ở Child-Pugh C. Đây là lý do mọi quyết định điều trị trong loạt bài
+
+21
+00:01:22,719 --> 00:01:24,460
+đều xoay quanh mức suy gan.
+
+22
+00:01:25,910 --> 00:01:29,095
+Áp lực tĩnh mạch cửa, cũng như mọi áp lực trong lòng mạch,
+
+23
+00:01:28,945 --> 00:01:33,020
+là tích của sức cản và dòng máu. Tăng áp cửa ở xơ gan có cả hai thành phần.
+
+24
+00:01:33,220 --> 00:01:37,940
+Thứ nhất là sức cản trong gan tăng. Khoảng 70% phần tăng này là cấu trúc,
+
+25
+00:01:37,790 --> 00:01:43,012
+do xơ hoá và các nốt tái tạo; phần còn lại là động, do rối loạn chức năng nội mô,
+
+26
+00:01:42,862 --> 00:01:46,330
+giảm nitric oxide trong gan và tăng các chất co mạch.
+
+27
+00:01:46,530 --> 00:01:50,518
+Thứ hai là dòng máu vào hệ cửa tăng. Ngoài gan, nitric oxide lại tăng,
+
+28
+00:01:50,368 --> 00:01:51,560
+gây giãn mạch tạng.
+
+29
+00:01:51,760 --> 00:01:54,310
+Hai thành phần cộng lại đẩy áp lực cửa lên.
+
+30
+00:01:54,510 --> 00:01:57,584
+Giãn mạch tạng còn làm giảm thể tích động mạch hiệu dụng,
+
+31
+00:01:57,434 --> 00:02:02,611
+tạo nên tuần hoàn tăng động với sức cản hệ thống thấp. Còn áp lực cửa cao mở ra các đường bàng hệ,
+
+32
+00:02:02,461 --> 00:02:06,869
+trong đó có búi giãn ở thực quản và dạ dày. Chú ý rằng thuốc vận mạch tạng và thuốc
+
+33
+00:02:06,719 --> 00:02:08,356
+chẹn bê-ta tác động vào dòng;
+
+34
+00:02:08,206 --> 00:02:09,690
+TIPS tác động vào sức cản.
+
+35
+00:02:11,140 --> 00:02:13,753
+Chênh áp tĩnh mạch gan, viết tắt HVPG,
+
+36
+00:02:13,603 --> 00:02:17,447
+là hiệu số giữa áp lực bít và áp lực tự do tĩnh mạch gan,
+
+37
+00:02:17,297 --> 00:02:21,530
+đo bằng catheter có bóng. Đây là thước đo gián tiếp áp lực cửa.
+
+38
+00:02:21,730 --> 00:02:24,440
+Trên 5 mi li mét thuỷ ngân là tăng áp cửa.
+
+39
+00:02:24,640 --> 00:02:27,164
+Trên 10 là tăng áp cửa có ý nghĩa lâm sàng,
+
+40
+00:02:27,014 --> 00:02:30,310
+yếu tố dự báo mạnh nhất cho sự hình thành giãn tĩnh mạch.
+
+41
+00:02:30,510 --> 00:02:32,900
+Trên 12 là ngưỡng nguy cơ vỡ lớn nhất.
+
+42
+00:02:33,100 --> 00:02:34,608
+Và khi đang chảy máu,
+
+43
+00:02:34,458 --> 00:02:40,103
+HVPG trên 20 đo trong 24 giờ đầu là yếu tố tiên lượng xấu nhất. Đây chính là cơ sở để
+
+44
+00:02:39,953 --> 00:02:44,046
+Baveno VIII đưa HVPG từ 20 trở lên vào tiêu chí đặt TIPS sớm,
+
+45
+00:02:43,896 --> 00:02:46,050
+chúng ta sẽ gặp lại ở phần bốn.
+
+46
+00:02:46,250 --> 00:02:51,456
+Ngược lại, khi dùng thuốc, đáp ứng huyết động có lợi là HVPG xuống dưới 12,
+
+47
+00:02:51,306 --> 00:02:53,680
+hoặc giảm hơn 20% so với ban đầu.
+
+48
+00:02:55,130 --> 00:02:58,333
+Không phải búi giãn nào cũng vỡ. Theo sách bệnh gan của Hall,
+
+49
+00:02:58,183 --> 00:03:01,236
+yếu tố chính quyết định vỡ là sức căng của thành búi giãn,
+
+50
+00:03:01,086 --> 00:03:05,840
+và sức căng này phụ thuộc vào đường kính búi và áp lực bên trong một mạch có thành rất mỏng.
+
+51
+00:03:06,040 --> 00:03:11,790
+Điều đó giải thích vì sao búi lớn chảy máu nhiều hơn rõ: 15% so với 5% mỗi năm.
+
+52
+00:03:11,990 --> 00:03:15,997
+Các yếu tố nguy cơ chảy máu được Diaz-Soto liệt kê gồm kích thước búi,
+
+53
+00:03:15,847 --> 00:03:20,460
+dấu đỏ trên nội soi, tức dấu hiệu thành mỏng, và mức suy gan Child-Pugh B hoặc C.
+
+54
+00:03:20,660 --> 00:03:25,228
+Từ cơ chế này có hai hướng điều trị bổ sung nhau: giảm áp lực, bằng thuốc hoặc TIPS,
+
+55
+00:03:25,078 --> 00:03:26,333
+và triệt búi tại chỗ,
+
+56
+00:03:26,183 --> 00:03:30,330
+bằng thắt vòng. Thắt vòng cầm máu tại chỗ nhưng không giải quyết áp lực cửa.
+
+57
+00:03:31,780 --> 00:03:36,570
+Chảy máu ở người xơ gan không chỉ là mất máu. Nó khởi động một vòng xoắn nhiều cơ quan.
+
+58
+00:03:36,770 --> 00:03:39,437
+Người xơ gan vừa có viêm nền vừa suy miễn dịch,
+
+59
+00:03:39,287 --> 00:03:44,952
+nên rất dễ nhiễm khuẩn khi chảy máu. Điều đáng chú ý là nhiễm khuẩn và chảy máu lại liên quan với nhau:
+
+60
+00:03:44,802 --> 00:03:49,450
+kháng sinh dự phòng không chỉ giảm nhiễm khuẩn mà còn giảm chảy máu lại gần một nửa,
+
+61
+00:03:49,300 --> 00:03:52,020
+nguy cơ tương đối 0,53, theo phân tích Cochrane.
+
+62
+00:03:52,220 --> 00:03:56,250
+Máu trong ống tiêu hoá là gánh protein lớn, thúc đẩy bệnh não gan;
+
+63
+00:03:56,100 --> 00:04:00,130
+vì vậy Baveno VIII khuyến cáo lactulose để đẩy nhanh đào thải máu.
+
+64
+00:04:00,330 --> 00:04:03,896
+Truyền dịch hoặc truyền máu quá mức làm tăng thể tích, tăng áp cửa,
+
+65
+00:04:03,746 --> 00:04:05,120
+và dẫn tới chảy máu lại.
+
+66
+00:04:05,320 --> 00:04:06,070
+Cuối cùng,
+
+67
+00:04:05,920 --> 00:04:12,490
+viêm hệ thống và stress oxy hoá cùng với tăng áp cửa đẩy người bệnh tới mất bù và suy gan cấp trên nền mạn,
+
+68
+00:04:12,340 --> 00:04:16,870
+ACLF. Trên nền tuần hoàn vốn tăng động, có thể kèm bệnh cơ tim do xơ gan,
+
+69
+00:04:16,720 --> 00:04:19,630
+khả năng chịu đựng của người bệnh rất hạn chế.
+
+70
+00:04:21,080 --> 00:04:26,670
+Bằng chứng trực tiếp cho cơ chế này đến từ thử nghiệm của Villanueva năm 2013.
+
+71
+00:04:26,870 --> 00:04:29,243
+Ở người xơ gan được đo HVPG,
+
+72
+00:04:29,093 --> 00:04:34,958
+nhóm truyền máu tự do có HVPG tăng từ 20,5 lên 21,4 mi li mét thuỷ ngân,
+
+73
+00:04:34,808 --> 00:04:37,340
+khác biệt có ý nghĩa thống kê.
+
+74
+00:04:37,540 --> 00:04:40,490
+Nhóm truyền hạn chế, HVPG không thay đổi.
+
+75
+00:04:40,690 --> 00:04:44,253
+Mức tăng nghe nhỏ, nhưng nó xác nhận điều sách hồi sức đã mô tả:
+
+76
+00:04:44,103 --> 00:04:48,040
+bù thể tích quá mức làm tăng áp cửa, tăng chảy máu lại và tăng tử vong.
+
+77
+00:04:48,240 --> 00:04:52,310
+Chúng ta sẽ xem kết cục lâm sàng đầy đủ của thử nghiệm này ở phần hai.
+
+78
+00:04:53,760 --> 00:04:59,119
+Một hiểu nhầm phổ biến là INR cao ở người xơ gan đồng nghĩa với dễ chảy máu. Hội tiêu
+
+79
+00:04:58,969 --> 00:05:00,958
+hoá Hoa Kỳ năm 2019 nhấn mạnh:
+
+80
+00:05:00,808 --> 00:05:04,083
+INR không phản ánh nguy cơ chảy máu ở người xơ gan,
+
+81
+00:05:03,933 --> 00:05:07,270
+và các ngưỡng sửa INR thường dùng không được ủng hộ.
+
+82
+00:05:07,470 --> 00:05:08,603
+Lý do là ở xơ gan,
+
+83
+00:05:08,453 --> 00:05:13,297
+gan giảm sản xuất cả yếu tố đông máu lẫn các chất chống đông tự nhiên. Hệ đông máu đạt
+
+84
+00:05:13,147 --> 00:05:14,826
+một trạng thái cân bằng mới,
+
+85
+00:05:14,676 --> 00:05:16,900
+mong manh, mà INR chỉ đo được một nửa.
+
+86
+00:05:17,100 --> 00:05:20,232
+Muốn đưa INR về đích tuỳ ý cần lượng huyết tương rất lớn,
+
+87
+00:05:20,082 --> 00:05:23,213
+tác dụng lên khả năng tạo thrombin hầu như không đáng kể,
+
+88
+00:05:23,063 --> 00:05:25,410
+nhưng lại làm tăng thể tích và áp lực cửa.
+
+89
+00:05:25,610 --> 00:05:27,389
+Khi đang chảy máu hoạt động,
+
+90
+00:05:27,239 --> 00:05:32,217
+hội tiêu hoá Hoa Kỳ gợi ý các ngưỡng có thể tối ưu cho tạo cục máu: hematocrit 25%,
+
+91
+00:05:32,067 --> 00:05:33,555
+tiểu cầu trên 50 nghìn,
+
+92
+00:05:33,405 --> 00:05:38,441
+fibrinogen trên 120 mi li gam mỗi đề xi lít. Các xét nghiệm đông máu toàn bộ như đàn
+
+93
+00:05:38,291 --> 00:05:41,350
+hồi đồ cục máu chưa có ngưỡng đích được thẩm định.
+
+94
+00:05:42,800 --> 00:05:47,510
+Bảng này nối toàn bộ sinh lý bệnh với điều trị, và cũng là bản đồ cho bốn phần sau.
+
+95
+00:05:47,710 --> 00:05:50,391
+Dòng tạng tăng là đích của thuốc vận mạch tạng,
+
+96
+00:05:50,241 --> 00:05:55,022
+rồi chẹn bê-ta. Sức cản và áp lực cửa rất cao là đích của TIPS. Thành búi mỏng là đích
+
+97
+00:05:54,872 --> 00:05:56,260
+của thắt vòng hoặc keo.
+
+98
+00:05:56,460 --> 00:06:00,908
+Tăng thể tích do truyền là lý do của chiến lược truyền máu hạn chế và không truyền
+
+99
+00:06:00,758 --> 00:06:04,210
+huyết tương theo INR. Nhiễm khuẩn là lý do kháng sinh dự phòng.
+
+100
+00:06:04,410 --> 00:06:05,584
+Và máu trong ruột,
+
+101
+00:06:05,434 --> 00:06:10,479
+rối loạn ý thức là lý do của lactulose và đặt nội khí quản chọn lọc. Mỗi việc chúng ta
+
+102
+00:06:10,329 --> 00:06:13,040
+làm trong giờ đầu đều có một cơ chế đứng sau.
+
+103
+00:06:14,490 --> 00:06:21,641
+Tình huống. Nam 52 tuổi, xơ gan do rượu, nôn máu đỏ. Sau hồi sức, huyết áp 98 trên 60,
+
+104
+00:06:21,491 --> 00:06:28,480
+mạch 108. Hb 7,6, tiểu cầu 62 nghìn, INR 2,1. Người bệnh đang được chuẩn bị nội soi.
+
+105
+00:06:28,680 --> 00:06:31,710
+Xử trí nào phù hợp với INR 2,1?
+
+106
+00:06:31,910 --> 00:06:34,620
+Quý vị có thể tạm dừng video để suy nghĩ.
+
+107
+00:06:43,220 --> 00:06:44,853
+Đáp án là B. Ở người xơ gan,
+
+108
+00:06:44,703 --> 00:06:49,302
+INR không phản ánh nguy cơ chảy máu. Baveno VIII khuyến cáo không truyền huyết tương
+
+109
+00:06:49,152 --> 00:06:51,792
+thường quy vì không sửa được rối loạn đông máu,
+
+110
+00:06:51,642 --> 00:06:53,699
+gây quá tải thể tích và tăng áp cửa;
+
+111
+00:06:53,549 --> 00:06:56,453
+tiểu cầu và fibrinogen cũng không truyền thường quy,
+
+112
+00:06:56,303 --> 00:06:59,684
+chỉ cân nhắc khi thất bại cầm máu. Hội gan mật Hoa Kỳ nói rõ:
+
+113
+00:06:59,534 --> 00:07:05,140
+không truyền huyết tương hay tiểu cầu theo đích INR hoặc số tiểu cầu. Việc cần làm là nội soi đúng hạn.
+
+114
+00:07:06,590 --> 00:07:09,947
+Tóm lại, thứ nhất: áp lực cửa là tích của sức cản và dòng;
+
+115
+00:07:09,797 --> 00:07:13,540
+thuốc vận mạch tạng tác động vào dòng, TIPS tác động vào sức cản.
+
+116
+00:07:13,740 --> 00:07:19,490
+Thứ hai: nhớ các mốc HVPG 5, 10, 12, và từ 20 trở lên khi đang chảy máu.
+
+117
+00:07:19,690 --> 00:07:24,640
+Thứ ba: búi vỡ do sức căng thành, cao ở búi lớn, có dấu đỏ, Child-Pugh B và C.
+
+118
+00:07:24,840 --> 00:07:28,190
+Thứ tư: truyền quá mức làm tăng áp cửa và chảy máu lại.
+
+119
+00:07:28,390 --> 00:07:32,415
+Thứ năm: INR không đo nguy cơ chảy máu ở người xơ gan. Phần hai: giờ đầu,
+
+120
+00:07:32,265 --> 00:07:34,804
+gồm phân tầng nguy cơ, đường thở, truyền máu,
+
+121
+00:07:34,654 --> 00:07:39,740
+thuốc vận mạch tạng và kháng sinh. Cảm ơn quý đồng nghiệp đã theo dõi Thư Viện Y Khoa Online.

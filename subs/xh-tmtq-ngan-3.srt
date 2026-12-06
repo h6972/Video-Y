@@ -1,0 +1,19 @@
+1
+00:00:00,700 --> 00:00:05,595
+Xuất huyết tiêu hoá do vỡ giãn tĩnh mạch, có nên cho tranexamic acid không?
+
+2
+00:00:07,045 --> 00:00:15,694
+Thử nghiệm HALT-IT trên 12.009 người: tử vong do chảy máu 3,7% so với 3,8%, không khác.
+
+3
+00:00:15,894 --> 00:00:20,161
+Nhưng huyết khối tĩnh mạch tăng 85%, co giật cũng tăng.
+
+4
+00:00:20,361 --> 00:00:26,509
+Baveno VIII không khuyến cáo tranexamic acid trong chảy máu do giãn tĩnh mạch. Trọn bài
+
+5
+00:00:26,359 --> 00:00:28,371
+giảng ở link trong bio nhé!

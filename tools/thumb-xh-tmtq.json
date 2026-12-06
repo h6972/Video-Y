@@ -1,0 +1,72 @@
+[
+ {
+  "out": "thumbs/xh-tmtq-phan-1.png",
+  "hook": "MÁU NHIỀU<br>CÓ HẠI?",
+  "line2": "Sinh lý tăng áp cửa",
+  "chips": [
+   "HVPG ≥ 20",
+   "INR ≠ chảy máu"
+  ],
+  "badge": "PHẦN 1/5",
+  "tag": "Vỡ giãn tĩnh mạch thực quản",
+  "img": null,
+  "c": "violet",
+  "art": "<svg viewBox=\"0 0 760 700\" width=\"640\" height=\"590\"><path d=\"M450 40 V400 M570 40 V365\" stroke=\"#94a3b8\" stroke-width=\"11\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M450 400 C445 500 535 585 650 565 C740 548 765 460 720 392 C686 340 622 345 570 365\" fill=\"rgba(148,163,184,.08)\" stroke=\"#94a3b8\" stroke-width=\"11\"/><path d=\"M478 80 C498 115 466 150 486 185 C506 220 470 255 489 290 C508 325 472 355 490 385\" fill=\"none\" stroke=\"#818cf8\" stroke-width=\"18\" stroke-linecap=\"round\"/><path d=\"M542 90 C522 125 556 160 536 195 C516 230 552 265 532 300 C512 335 548 360 528 380\" fill=\"none\" stroke=\"#818cf8\" stroke-width=\"18\" stroke-linecap=\"round\"/><circle cx=\"510\" cy=\"230\" r=\"32\" fill=\"none\" stroke=\"#2dd4bf\" stroke-width=\"11\"/><path d=\"M497 300 C497 322 477 338 477 356 C477 372 488 381 500 381 C512 381 523 372 523 356 C523 338 503 322 497 300 Z\" fill=\"#fb7185\"/><text x=\"470\" y=\"650\" text-anchor=\"middle\" font-size=\"30\" font-weight=\"700\" fill=\"#94a3b8\" font-family=\"Inter,sans-serif\">Giãn tĩnh mạch thực quản</text></svg>"
+ },
+ {
+  "out": "thumbs/xh-tmtq-phan-2.png",
+  "hook": "INR 2,1<br>CÓ SỬA?",
+  "line2": "Giờ đầu: hồi sức, thuốc",
+  "chips": [
+   "Hb 7–8",
+   "Không tranexamic"
+  ],
+  "badge": "PHẦN 2/5",
+  "tag": "Vỡ giãn tĩnh mạch thực quản",
+  "img": null,
+  "c": "coral",
+  "art": "<svg viewBox=\"0 0 760 700\" width=\"640\" height=\"590\"><path d=\"M450 40 V400 M570 40 V365\" stroke=\"#94a3b8\" stroke-width=\"11\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M450 400 C445 500 535 585 650 565 C740 548 765 460 720 392 C686 340 622 345 570 365\" fill=\"rgba(148,163,184,.08)\" stroke=\"#94a3b8\" stroke-width=\"11\"/><path d=\"M478 80 C498 115 466 150 486 185 C506 220 470 255 489 290 C508 325 472 355 490 385\" fill=\"none\" stroke=\"#818cf8\" stroke-width=\"18\" stroke-linecap=\"round\"/><path d=\"M542 90 C522 125 556 160 536 195 C516 230 552 265 532 300 C512 335 548 360 528 380\" fill=\"none\" stroke=\"#818cf8\" stroke-width=\"18\" stroke-linecap=\"round\"/><circle cx=\"510\" cy=\"230\" r=\"32\" fill=\"none\" stroke=\"#2dd4bf\" stroke-width=\"11\"/><path d=\"M497 300 C497 322 477 338 477 356 C477 372 488 381 500 381 C512 381 523 372 523 356 C523 338 503 322 497 300 Z\" fill=\"#fb7185\"/><text x=\"470\" y=\"650\" text-anchor=\"middle\" font-size=\"30\" font-weight=\"700\" fill=\"#94a3b8\" font-family=\"Inter,sans-serif\">Giãn tĩnh mạch thực quản</text></svg>"
+ },
+ {
+  "out": "thumbs/xh-tmtq-phan-3.png",
+  "hook": "THẮT HAY<br>DÁN KEO?",
+  "line2": "Nội soi · phình vị",
+  "chips": [
+   "≤ 12 giờ",
+   "GOV2: đường riêng"
+  ],
+  "badge": "PHẦN 3/5",
+  "tag": "Vỡ giãn tĩnh mạch thực quản",
+  "img": null,
+  "c": "teal",
+  "art": "<svg viewBox=\"0 0 760 700\" width=\"640\" height=\"590\"><path d=\"M450 40 V400 M570 40 V365\" stroke=\"#94a3b8\" stroke-width=\"11\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M450 400 C445 500 535 585 650 565 C740 548 765 460 720 392 C686 340 622 345 570 365\" fill=\"rgba(148,163,184,.08)\" stroke=\"#94a3b8\" stroke-width=\"11\"/><path d=\"M478 80 C498 115 466 150 486 185 C506 220 470 255 489 290 C508 325 472 355 490 385\" fill=\"none\" stroke=\"#818cf8\" stroke-width=\"18\" stroke-linecap=\"round\"/><path d=\"M542 90 C522 125 556 160 536 195 C516 230 552 265 532 300 C512 335 548 360 528 380\" fill=\"none\" stroke=\"#818cf8\" stroke-width=\"18\" stroke-linecap=\"round\"/><circle cx=\"510\" cy=\"230\" r=\"32\" fill=\"none\" stroke=\"#2dd4bf\" stroke-width=\"11\"/><path d=\"M497 300 C497 322 477 338 477 356 C477 372 488 381 500 381 C512 381 523 372 523 356 C523 338 503 322 497 300 Z\" fill=\"#fb7185\"/><text x=\"470\" y=\"650\" text-anchor=\"middle\" font-size=\"30\" font-weight=\"700\" fill=\"#94a3b8\" font-family=\"Inter,sans-serif\">Giãn tĩnh mạch thực quản</text></svg>"
+ },
+ {
+  "out": "thumbs/xh-tmtq-phan-4.png",
+  "hook": "CẦM RỒI<br>VẪN TIPS?",
+  "line2": "TIPS sớm · kháng trị",
+  "chips": [
+   "≤ 72 giờ",
+   "HR tử vong 0,43"
+  ],
+  "badge": "PHẦN 4/5",
+  "tag": "Vỡ giãn tĩnh mạch thực quản",
+  "img": null,
+  "c": "amber",
+  "art": "<svg viewBox=\"0 0 760 700\" width=\"640\" height=\"590\"><path d=\"M450 40 V400 M570 40 V365\" stroke=\"#94a3b8\" stroke-width=\"11\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M450 400 C445 500 535 585 650 565 C740 548 765 460 720 392 C686 340 622 345 570 365\" fill=\"rgba(148,163,184,.08)\" stroke=\"#94a3b8\" stroke-width=\"11\"/><path d=\"M478 80 C498 115 466 150 486 185 C506 220 470 255 489 290 C508 325 472 355 490 385\" fill=\"none\" stroke=\"#818cf8\" stroke-width=\"18\" stroke-linecap=\"round\"/><path d=\"M542 90 C522 125 556 160 536 195 C516 230 552 265 532 300 C512 335 548 360 528 380\" fill=\"none\" stroke=\"#818cf8\" stroke-width=\"18\" stroke-linecap=\"round\"/><circle cx=\"510\" cy=\"230\" r=\"32\" fill=\"none\" stroke=\"#2dd4bf\" stroke-width=\"11\"/><path d=\"M497 300 C497 322 477 338 477 356 C477 372 488 381 500 381 C512 381 523 372 523 356 C523 338 503 322 497 300 Z\" fill=\"#fb7185\"/><text x=\"470\" y=\"650\" text-anchor=\"middle\" font-size=\"30\" font-weight=\"700\" fill=\"#94a3b8\" font-family=\"Inter,sans-serif\">Giãn tĩnh mạch thực quản</text></svg>"
+ },
+ {
+  "out": "thumbs/xh-tmtq-phan-5.png",
+  "hook": "10 SAI LẦM<br>HAY GẶP",
+  "line2": "Sau đợt cấp · tại giường",
+  "chips": [
+   "Carvedilol + thắt vòng",
+   "Lactulose"
+  ],
+  "badge": "PHẦN 5/5",
+  "tag": "Vỡ giãn tĩnh mạch thực quản",
+  "img": null,
+  "c": "teal",
+  "art": "<svg viewBox=\"0 0 760 700\" width=\"640\" height=\"590\"><path d=\"M450 40 V400 M570 40 V365\" stroke=\"#94a3b8\" stroke-width=\"11\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M450 400 C445 500 535 585 650 565 C740 548 765 460 720 392 C686 340 622 345 570 365\" fill=\"rgba(148,163,184,.08)\" stroke=\"#94a3b8\" stroke-width=\"11\"/><path d=\"M478 80 C498 115 466 150 486 185 C506 220 470 255 489 290 C508 325 472 355 490 385\" fill=\"none\" stroke=\"#818cf8\" stroke-width=\"18\" stroke-linecap=\"round\"/><path d=\"M542 90 C522 125 556 160 536 195 C516 230 552 265 532 300 C512 335 548 360 528 380\" fill=\"none\" stroke=\"#818cf8\" stroke-width=\"18\" stroke-linecap=\"round\"/><circle cx=\"510\" cy=\"230\" r=\"32\" fill=\"none\" stroke=\"#2dd4bf\" stroke-width=\"11\"/><path d=\"M497 300 C497 322 477 338 477 356 C477 372 488 381 500 381 C512 381 523 372 523 356 C523 338 503 322 497 300 Z\" fill=\"#fb7185\"/><text x=\"470\" y=\"650\" text-anchor=\"middle\" font-size=\"30\" font-weight=\"700\" fill=\"#94a3b8\" font-family=\"Inter,sans-serif\">Giãn tĩnh mạch thực quản</text></svg>"
+ }
+]

@@ -1,0 +1,383 @@
+1
+00:00:04,900 --> 00:00:09,354
+Thưa quý đồng nghiệp, phần ba nói về nội soi: khi nào soi, chuẩn bị thế nào,
+
+2
+00:00:09,204 --> 00:00:10,090
+can thiệp gì.
+
+3
+00:00:10,290 --> 00:00:13,468
+Nội soi vừa là công cụ chẩn đoán vừa là điều trị cầm máu,
+
+4
+00:00:13,318 --> 00:00:17,080
+nhưng nó chỉ thành công khi phần hồi sức ở phần hai đã được làm tốt.
+
+5
+00:00:17,280 --> 00:00:19,912
+Baveno VIII có hai thay đổi đáng chú ý ở đây:
+
+6
+00:00:19,762 --> 00:00:22,670
+giãn tĩnh mạch dạ dày loại GOV1 nay chỉ thắt vòng,
+
+7
+00:00:22,520 --> 00:00:26,310
+và giãn tĩnh mạch phình vị được tách thành một đường xử trí riêng.
+
+8
+00:00:26,510 --> 00:00:30,163
+Chúng ta cũng sẽ phân biệt các nguồn chảy máu khác ở người xơ gan,
+
+9
+00:00:30,013 --> 00:00:32,180
+và bàn chuyện thuốc ức chế bơm proton.
+
+10
+00:00:33,630 --> 00:00:37,334
+Baveno VIII khuyến cáo nội soi trong 12 giờ kể từ lúc đến viện,
+
+11
+00:00:37,184 --> 00:00:39,026
+sau khi đã hồi sức huyết động;
+
+12
+00:00:38,876 --> 00:00:43,820
+nếu huyết động không ổn định thì soi sớm nhất có thể tuỳ khả năng. Hội gan mật Hoa Kỳ
+
+13
+00:00:43,670 --> 00:00:46,020
+và hội nội soi châu Âu cùng mốc 12 giờ.
+
+14
+00:00:46,220 --> 00:00:51,636
+Trước soi 30 đến 90 phút, tiêm tĩnh mạch erythromycin 250 mi li gam một liều,
+
+15
+00:00:51,486 --> 00:00:57,313
+nếu không có khoảng QT kéo dài. Mục đích là làm sạch dạ dày để nhìn rõ hơn. Các hội
+
+16
+00:00:57,163 --> 00:00:59,570
+khác dùng cửa sổ 30 đến 120 phút.
+
+17
+00:00:59,770 --> 00:01:06,431
+Phân tích gộp của Bai năm 2011 cho thấy erythromycin làm dạ dày sạch ở 69% so với 37%,
+
+18
+00:01:06,281 --> 00:01:11,200
+và giảm nhu cầu soi lần hai gần một nửa, dù không giảm tử vong.
+
+19
+00:01:11,400 --> 00:01:14,937
+Baveno VIII yêu cầu nơi điều trị có người soi trực 24 trên 7,
+
+20
+00:01:14,787 --> 00:01:19,656
+thành thạo cầm máu giãn tĩnh mạch. Người bệnh cần bảo vệ đường thở hoặc không ổn định
+
+21
+00:01:19,506 --> 00:01:21,710
+nên được soi ngay tại giường hồi sức.
+
+22
+00:01:21,910 --> 00:01:25,295
+Về an thần, propofol hoặc midazolam đều an toàn,
+
+23
+00:01:25,145 --> 00:01:30,080
+propofol được hội gan châu Á ưu tiên. Lưu ý erythromycin ức chế CYP3A4,
+
+24
+00:01:29,930 --> 00:01:33,180
+có thể kéo dài tác dụng midazolam và fentanyl.
+
+25
+00:01:34,630 --> 00:01:36,264
+Với giãn tĩnh mạch thực quản,
+
+26
+00:01:36,114 --> 00:01:40,612
+Baveno VIII khuyến cáo cầm máu ngay bằng thắt vòng. Tiêm xơ từng là điều trị đầu tay,
+
+27
+00:01:40,462 --> 00:01:42,300
+nay chỉ dùng khi không thắt được.
+
+28
+00:01:42,500 --> 00:01:45,130
+Thắt vòng hiệu quả hơn và ít biến chứng hơn.
+
+29
+00:01:45,330 --> 00:01:49,135
+Biến chứng của tiêm xơ gồm loét, sốt, đau ngực và viêm trung thất,
+
+30
+00:01:48,985 --> 00:01:50,520
+theo sách hồi sức của Oh.
+
+31
+00:01:50,720 --> 00:01:55,304
+Một thay đổi của Baveno VIII so với Baveno VII: giãn tĩnh mạch dạ dày loại GOV1,
+
+32
+00:01:55,154 --> 00:02:00,070
+tức kéo dài từ thực quản xuống bờ cong nhỏ, nay chỉ thắt vòng, không còn lựa chọn keo.
+
+33
+00:02:00,270 --> 00:02:01,837
+Clip, chất cầm máu tại chỗ,
+
+34
+00:02:01,687 --> 00:02:06,090
+keo fibrin không dùng làm đầu tay. Bột cầm máu có một thử nghiệm nhỏ đầy hứa hẹn,
+
+35
+00:02:05,940 --> 00:02:10,500
+nhưng nhóm chứng được soi muộn và nặng hơn, nên vai trò hiện tại chỉ là cầu nối tạm.
+
+36
+00:02:11,950 --> 00:02:16,420
+Giãn tĩnh mạch dạ dày được phân loại theo Sarin, và loại quyết định cách xử trí.
+
+37
+00:02:16,620 --> 00:02:22,212
+GOV1 là giãn tĩnh mạch thực quản kéo dài xuống bờ cong nhỏ dạ dày. Xử trí như giãn thực quản,
+
+38
+00:02:22,062 --> 00:02:23,090
+bằng thắt vòng.
+
+39
+00:02:23,290 --> 00:02:27,739
+GOV2, kéo dài về phía phình vị, và IGV1, giãn tĩnh mạch đơn độc ở phình vị,
+
+40
+00:02:27,589 --> 00:02:32,095
+là biến cố nguy cơ cao. Baveno VIII tách chúng thành một đường xử trí riêng,
+
+41
+00:02:31,945 --> 00:02:34,560
+cần nhóm đa chuyên khoa và hành động nhanh.
+
+42
+00:02:34,760 --> 00:02:38,801
+Giãn tĩnh mạch lạc chỗ, ngoài thực quản và dạ dày, được can thiệp nội mạch,
+
+43
+00:02:38,651 --> 00:02:41,550
+tức TIPS hoặc bít tĩnh mạch ngược dòng, hoặc nội soi.
+
+44
+00:02:43,000 --> 00:02:47,601
+Với GOV2 và IGV1, Baveno VIII mô tả điều trị hai pha, có thể làm song song;
+
+45
+00:02:47,451 --> 00:02:51,992
+nếu tuần tự thì giữ khoảng cách ngắn nhất. Nền tảng vẫn là thuốc vận mạch,
+
+46
+00:02:51,842 --> 00:02:53,950
+kháng sinh và truyền máu hạn chế.
+
+47
+00:02:54,150 --> 00:02:58,814
+Pha một là cầm máu tức thời: tiêm keo cyanoacrylate qua nội soi thông thường,
+
+48
+00:02:58,664 --> 00:03:02,155
+hoặc điều trị dưới siêu âm nội soi. Ở nơi có kinh nghiệm,
+
+49
+00:03:02,005 --> 00:03:07,020
+đặt coil kèm keo dưới siêu âm nội soi có thể xoá búi cao hơn và giảm chảy máu muộn.
+
+50
+00:03:07,220 --> 00:03:11,770
+Chụp cắt lớp cản quang để vẽ bản đồ bàng hệ và tìm huyết khối, hướng dẫn pha hai.
+
+51
+00:03:11,970 --> 00:03:16,184
+Pha hai là dứt điểm: TIPS, có hoặc không kèm nút búi giãn, càng sớm càng tốt,
+
+52
+00:03:16,034 --> 00:03:17,240
+là lựa chọn ưu tiên.
+
+53
+00:03:17,440 --> 00:03:20,554
+Nếu chống chỉ định TIPS, có thể bít tĩnh mạch ngược dòng,
+
+54
+00:03:20,404 --> 00:03:24,870
+điều trị nội soi kể cả siêu âm nội soi, hoặc phẫu thuật, tuỳ giải phẫu và hội chẩn.
+
+55
+00:03:26,320 --> 00:03:32,102
+Bằng chứng cho TIPS sớm ở giãn tĩnh mạch phình vị đến từ thử nghiệm GAVAPROSEC tại Pháp,
+
+56
+00:03:31,952 --> 00:03:35,430
+trên 105 người có GOV2 hoặc IGV1, Child đến 13 điểm.
+
+57
+00:03:35,630 --> 00:03:40,500
+TIPS sớm làm tỉ lệ sống không chảy máu lại tăng từ 37 lên 77%.
+
+58
+00:03:40,700 --> 00:03:44,930
+Bệnh não gan sau một năm không khác: 35 so với 32%.
+
+59
+00:03:45,130 --> 00:03:50,000
+Nhưng sống toàn bộ không khác, và 37% nhóm chứng cuối cùng vẫn phải đặt TIPS.
+
+60
+00:03:50,200 --> 00:03:54,194
+Thông tin này lấy từ bài tóm tắt, chưa có toàn văn thử nghiệm. Thông điệp:
+
+61
+00:03:54,044 --> 00:03:58,350
+TIPS giảm chảy máu lại rõ, còn lợi ích sống còn chưa được chứng minh ở nhóm này.
+
+62
+00:03:59,800 --> 00:04:02,119
+Ở người xơ gan chảy máu tiêu hoá,
+
+63
+00:04:01,969 --> 00:04:08,559
+giãn tĩnh mạch là nguồn thường gặp nhất nhưng không phải duy nhất. Trong thử nghiệm của Fernández,
+
+64
+00:04:08,409 --> 00:04:14,080
+giãn tĩnh mạch thực quản chiếm 64%, dạ dày 5%, loét 10%, bệnh dạ dày tăng áp cửa 8%.
+
+65
+00:04:14,280 --> 00:04:17,053
+Loét sau thắt xuất hiện vài ngày sau thắt vòng,
+
+66
+00:04:16,903 --> 00:04:21,070
+nguy cơ cao khi MELD trên 18 hoặc thắt trong cấp cứu; xử trí cá thể hoá.
+
+67
+00:04:21,270 --> 00:04:26,405
+Bệnh dạ dày tăng áp cửa gây rỉ máu lan toả, xử trí bằng hạ áp cửa với chẹn bê-ta,
+
+68
+00:04:26,255 --> 00:04:28,805
+nặng thì TIPS. Giãn mạch hang vị, GAVE,
+
+69
+00:04:28,655 --> 00:04:32,620
+cần truyền máu lặp lại thì thắt vòng tốt hơn đốt plasma argon.
+
+70
+00:04:32,820 --> 00:04:38,592
+Và loét dạ dày tá tràng thì tiếp tục thuốc ức chế bơm proton. Đây là lý do nội soi là bước bắt buộc,
+
+71
+00:04:38,442 --> 00:04:41,290
+không thể đoán nguồn chỉ dựa vào tiền sử xơ gan.
+
+72
+00:04:42,740 --> 00:04:45,999
+Thuốc ức chế bơm proton thường được cho ngay khi người bệnh nôn máu,
+
+73
+00:04:45,849 --> 00:04:47,690
+trước khi biết nguồn. Điều đó hợp lý.
+
+74
+00:04:47,890 --> 00:04:52,415
+Nhưng Baveno VIII khuyến cáo: khi nội soi đã xác nhận chảy máu do tăng áp cửa,
+
+75
+00:04:52,265 --> 00:04:53,088
+ngừng thuốc,
+
+76
+00:04:52,938 --> 00:04:58,360
+trừ khi có chỉ định khác. Cũng chưa đủ bằng chứng để dùng thường quy nhằm phòng loét sau thắt.
+
+77
+00:04:58,560 --> 00:05:03,058
+Hội gan mật Hoa Kỳ có cùng khuyến cáo. Việc để thuốc liều cao kéo dài sau khi đã xác
+
+78
+00:05:02,908 --> 00:05:05,750
+định nguồn giãn tĩnh mạch là một sai lầm thường gặp.
+
+79
+00:05:05,950 --> 00:05:09,540
+Một mẹo thực hành: ghi rõ ngày ngừng trong y lệnh ngay sau nội soi.
+
+80
+00:05:10,990 --> 00:05:16,032
+Tình huống. Nam 61 tuổi, xơ gan do viêm gan B, Child-Pugh B 8 điểm. Nôn máu lượng nhiều,
+
+81
+00:05:15,882 --> 00:05:19,867
+đã cho vận mạch và kháng sinh. Nội soi: giãn tĩnh mạch thực quản nhỏ,
+
+82
+00:05:19,717 --> 00:05:24,370
+và một búi giãn lớn ở phình vị đang rỉ máu, liên tục với búi thực quản, tức GOV2.
+
+83
+00:05:24,570 --> 00:05:26,240
+Hướng xử trí nào đúng nhất?
+
+84
+00:05:26,440 --> 00:05:29,230
+Quý vị có thể tạm dừng video để suy nghĩ.
+
+85
+00:05:37,830 --> 00:05:42,999
+Đáp án là B. GOV2 không xử trí như giãn thực quản. Pha cầm máu dùng keo cyanoacrylate
+
+86
+00:05:42,849 --> 00:05:45,774
+qua nội soi hoặc điều trị dưới siêu âm nội soi;
+
+87
+00:05:45,624 --> 00:05:49,670
+chụp cắt lớp cản quang vẽ bản đồ bàng hệ; và pha dứt điểm là TIPS,
+
+88
+00:05:49,520 --> 00:05:54,630
+có hoặc không nút búi giãn, càng sớm càng tốt. Chỉ GOV1 mới thắt vòng như thực quản.
+
+89
+00:05:56,080 --> 00:05:59,825
+Tóm lại, thứ nhất: nội soi trong 12 giờ sau hồi sức,
+
+90
+00:05:59,675 --> 00:06:03,350
+có erythromycin 250 mi li gam trước 30 đến 90 phút.
+
+91
+00:06:03,550 --> 00:06:07,460
+Thứ hai: thắt vòng là điều trị đầu tay cho giãn thực quản và GOV1.
+
+92
+00:06:07,660 --> 00:06:12,912
+Thứ ba: giãn tĩnh mạch phình vị là một đường riêng: keo hoặc siêu âm nội soi để cầm máu,
+
+93
+00:06:12,762 --> 00:06:14,130
+rồi TIPS để dứt điểm.
+
+94
+00:06:14,330 --> 00:06:17,920
+Thứ tư: luôn tìm các nguồn chảy máu khác ở người xơ gan.
+
+95
+00:06:18,120 --> 00:06:22,277
+Thứ năm: ngừng ức chế bơm proton khi đã rõ nguồn do tăng áp cửa. Phần bốn:
+
+96
+00:06:22,127 --> 00:06:27,150
+TIPS sớm và chảy máu kháng trị. Cảm ơn quý đồng nghiệp đã theo dõi Thư Viện Y Khoa Online.

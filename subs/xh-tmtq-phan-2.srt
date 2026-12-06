@@ -1,0 +1,611 @@
+1
+00:00:04,900 --> 00:00:07,627
+Thưa quý đồng nghiệp, phần hai nói về giờ đầu tiên:
+
+2
+00:00:07,477 --> 00:00:10,810
+từ lúc người xơ gan nôn máu tới khi được đưa vào phòng nội soi.
+
+3
+00:00:11,010 --> 00:00:15,130
+Đây là khoảng thời gian thầy thuốc cấp cứu và hồi sức quyết định nhiều nhất:
+
+4
+00:00:14,980 --> 00:00:18,577
+có đặt nội khí quản không, truyền bao nhiêu máu, có sửa INR không,
+
+5
+00:00:18,427 --> 00:00:20,040
+thuốc nào cho trước nội soi.
+
+6
+00:00:20,240 --> 00:00:24,620
+Câu trả lời của các hướng dẫn hiện hành có nhiều điểm khác với thói quen cũ,
+
+7
+00:00:24,470 --> 00:00:26,790
+và mỗi điểm đều có thử nghiệm đứng sau.
+
+8
+00:00:26,990 --> 00:00:30,712
+Chúng ta sẽ đi qua định nghĩa, phân tầng nguy cơ, đường thở, truyền máu,
+
+9
+00:00:30,562 --> 00:00:33,540
+những biện pháp đã bỏ, thuốc vận mạch tạng và kháng sinh.
+
+10
+00:00:34,990 --> 00:00:38,180
+Trước khi vào chi tiết, hãy nhìn lại những gì đã thay đổi.
+
+11
+00:00:38,380 --> 00:00:41,324
+Tiêm xơ từng là điều trị nội soi đầu tay,
+
+12
+00:00:41,174 --> 00:00:47,864
+nay nhường chỗ cho thắt vòng. Truyền máu tự do tới Hb 9 đến 11 đã được thay bằng truyền hạn chế,
+
+13
+00:00:47,714 --> 00:00:51,680
+Hb đích 7 đến 8, sau thử nghiệm của Villanueva năm 2013.
+
+14
+00:00:51,880 --> 00:00:56,670
+Thói quen truyền huyết tương để sửa INR không còn được ủng hộ. Yếu tố bảy hoạt hoá và
+
+15
+00:00:56,520 --> 00:00:58,744
+tranexamic acid không được khuyến cáo,
+
+16
+00:00:58,594 --> 00:01:01,310
+sau thử nghiệm HALT-IT trên hơn 12 nghìn người.
+
+17
+00:01:01,510 --> 00:01:05,956
+TIPS chuyển từ biện pháp cứu vãn thành điều trị dự phòng sớm cho nhóm nguy cơ cao;
+
+18
+00:01:05,806 --> 00:01:10,513
+và stent thực quản kim loại có phủ được ưu tiên hơn bóng chèn làm cầu nối. Hai nội dung
+
+19
+00:01:10,363 --> 00:01:11,980
+cuối là chủ đề của phần bốn.
+
+20
+00:01:13,430 --> 00:01:17,777
+Baveno VIII định nghĩa chảy máu do vỡ giãn tĩnh mạch rộng hơn nhiều người nghĩ:
+
+21
+00:01:17,627 --> 00:01:20,062
+không chỉ khi thấy máu phụt hoặc rỉ từ búi,
+
+22
+00:01:19,912 --> 00:01:23,462
+mà cả khi búi có dấu chảy máu gần đây như cục máu hay núm trắng,
+
+23
+00:01:23,312 --> 00:01:27,500
+và cả khi có búi giãn kèm máu trong dạ dày mà không tìm thấy nguồn nào khác.
+
+24
+00:01:27,700 --> 00:01:32,626
+Chảy máu hoạt động là máu phụt hoặc rỉ từ búi lúc soi. Baveno lưu ý đồng thuận giữa các
+
+25
+00:01:32,476 --> 00:01:34,821
+người soi về dấu hiệu này chỉ ở mức vừa,
+
+26
+00:01:34,671 --> 00:01:38,170
+một điểm quan trọng vì nó là tiêu chí của TIPS sớm ở Child B.
+
+27
+00:01:38,370 --> 00:01:42,600
+Thất bại điều trị là không kiểm soát được chảy máu hoặc chảy máu lại trong 5 ngày.
+
+28
+00:01:42,800 --> 00:01:46,112
+Và kết cục chính khi đánh giá điều trị là tử vong sáu tuần,
+
+29
+00:01:45,962 --> 00:01:50,667
+tính từ thời điểm 0 là lúc khởi phát chảy máu. Hội gan châu Á Thái Bình Dương còn đặt
+
+30
+00:01:50,517 --> 00:01:53,990
+mục tiêu thời gian từ nhà tới cửa bệnh viện lý tưởng là 2 giờ.
+
+31
+00:01:55,440 --> 00:01:59,761
+Tại giường, người chảy máu tiêu hoá trên có tiền sử viêm gan B, C, uống rượu,
+
+32
+00:01:59,611 --> 00:02:04,528
+có vàng da, cổ trướng, lách to, tuần hoàn bàng hệ, tiểu cầu thấp, INR cao, albumin thấp:
+
+33
+00:02:04,378 --> 00:02:07,670
+phải nghĩ tới giãn tĩnh mạch và xử trí ngay theo hướng đó.
+
+34
+00:02:07,870 --> 00:02:12,597
+Xét nghiệm lúc nhập viện cần đủ để tính Child-Pugh và MELD: công thức máu, INR,
+
+35
+00:02:12,447 --> 00:02:14,740
+bilirubin, albumin, creatinin, natri.
+
+36
+00:02:14,940 --> 00:02:18,200
+Natri nền cần cho theo dõi khi dùng terlipressin;
+
+37
+00:02:18,050 --> 00:02:22,770
+điện tim nền trước terlipressin và để kiểm khoảng QT trước erythromycin.
+
+38
+00:02:22,970 --> 00:02:27,120
+Nếu có cổ trướng, chọc dịch chẩn đoán trước khi dùng kháng sinh nếu làm được.
+
+39
+00:02:27,320 --> 00:02:29,304
+Và một điểm mới của Baveno VIII:
+
+40
+00:02:29,154 --> 00:02:34,002
+mọi ca chảy máu do giãn tĩnh mạch nên được chụp cắt lớp có cản quang, CT hoặc MRI,
+
+41
+00:02:33,852 --> 00:02:37,441
+để tìm huyết khối tĩnh mạch cửa, ung thư biểu mô tế bào gan,
+
+42
+00:02:37,291 --> 00:02:39,790
+và vẽ bản đồ bàng hệ hướng dẫn can thiệp.
+
+43
+00:02:41,240 --> 00:02:45,537
+Theo Baveno VIII, yếu tố tiên lượng tử vong sáu tuần là Child-Pugh C,
+
+44
+00:02:45,387 --> 00:02:47,100
+điểm MELD và các biến thể,
+
+45
+00:02:46,950 --> 00:02:52,328
+và việc không kiểm soát được chảy máu. Child-Pugh chia A từ 5 đến 6 điểm, B từ 7 đến 9,
+
+46
+00:02:52,178 --> 00:02:53,230
+C từ 10 đến 15.
+
+47
+00:02:53,430 --> 00:02:56,610
+Hội nội soi châu Âu khuyến cáo phân tầng bằng Child-Pugh,
+
+48
+00:02:56,460 --> 00:03:01,980
+MELD và có hay không chảy máu hoạt động khi soi. Đây cũng chính là các biến số của tiêu chí TIPS sớm.
+
+49
+00:03:02,180 --> 00:03:07,549
+Suy gan cấp trên nền mạn, ACLF, theo đồng thuận đa hội năm 2026, đòi hỏi có suy gan,
+
+50
+00:03:07,399 --> 00:03:11,090
+tức INR từ 1,5 và bilirubin từ 5 mi li gam mỗi đề xi lít,
+
+51
+00:03:10,940 --> 00:03:16,432
+kèm suy cơ quan ngoài gan. Baveno VIII nói rõ ACLF không phải chống chỉ định tuyệt đối
+
+52
+00:03:16,282 --> 00:03:21,651
+của TIPS sớm. Thang Rockall hay Glasgow-Blatchford dùng cho xuất huyết tiêu hoá trên
+
+53
+00:03:21,501 --> 00:03:25,130
+nói chung không thay được Child-Pugh và MELD ở nhóm này.
+
+54
+00:03:26,580 --> 00:03:27,430
+Về đường thở,
+
+55
+00:03:27,280 --> 00:03:31,952
+Baveno VIII khuyến cáo đặt nội khí quản trước nội soi khi người bệnh rối loạn ý thức
+
+56
+00:03:31,802 --> 00:03:33,352
+hoặc nôn máu đang diễn ra,
+
+57
+00:03:33,202 --> 00:03:38,090
+và rút ống sớm nhất có thể sau nội soi. Đây là chỉ định chọn lọc, không phải thường quy.
+
+58
+00:03:38,290 --> 00:03:43,166
+Hội gan châu Á Thái Bình Dương thêm các trường hợp giãn tĩnh mạch dạ dày đã biết,
+
+59
+00:03:43,016 --> 00:03:44,450
+khó giữ SpO₂ trên 90%,
+
+60
+00:03:44,300 --> 00:03:49,468
+hoặc cổ trướng lượng lớn. Mọi thao tác đường thở và đặt sonde dạ dày cần thận trọng vì
+
+61
+00:03:49,318 --> 00:03:51,160
+nguy cơ hít sặc và viêm phổi.
+
+62
+00:03:51,360 --> 00:03:55,172
+Về huyết động, mục tiêu là bảo tồn tưới máu cơ quan bằng bù thể tích,
+
+63
+00:03:55,022 --> 00:03:56,392
+nhưng tránh bù quá mức,
+
+64
+00:03:56,242 --> 00:04:01,009
+vì lý do chúng ta đã thấy ở phần một. Người bệnh nên được điều trị tại hồi sức hoặc đơn
+
+65
+00:04:00,859 --> 00:04:02,230
+vị chăm sóc trung gian.
+
+66
+00:04:02,430 --> 00:04:07,130
+Khi sốc, theo sách hồi sức của Hall, norepinephrine là thuốc nâng áp đầu tay,
+
+67
+00:04:06,980 --> 00:04:12,271
+vasopressin liều thấp là hàng hai, và thận trọng với dopamine vì có thể giãn mạch tạng,
+
+68
+00:04:12,121 --> 00:04:12,980
+tăng áp cửa.
+
+69
+00:04:14,430 --> 00:04:20,726
+Villanueva và cộng sự phân ngẫu nhiên 921 người xuất huyết tiêu hoá trên vào hai chiến lược:
+
+70
+00:04:20,576 --> 00:04:25,001
+hạn chế, truyền khi Hb dưới 7, đích 7 đến 9; và tự do, ngưỡng 9,
+
+71
+00:04:24,851 --> 00:04:27,940
+đích 9 đến 11. Khoảng một phần ba là xơ gan.
+
+72
+00:04:28,140 --> 00:04:33,287
+Tử vong 45 ngày giảm gần một nửa với chiến lược hạn chế: 23 so với 41 người,
+
+73
+00:04:33,137 --> 00:04:36,311
+tỉ số nguy cơ 0,55. Chảy máu thêm cũng ít hơn,
+
+74
+00:04:36,161 --> 00:04:39,730
+và quá tải tuần hoàn do truyền máu gần như biến mất.
+
+75
+00:04:39,930 --> 00:04:44,880
+Ở người xơ gan Child A và B, lợi ích rõ, tỉ số nguy cơ tử vong 0,30.
+
+76
+00:04:45,080 --> 00:04:47,305
+Nhưng cần đọc đúng giới hạn: ở Child C,
+
+77
+00:04:47,155 --> 00:04:49,965
+tỉ số nguy cơ là 1,04 với khoảng tin cậy rất rộng,
+
+78
+00:04:49,815 --> 00:04:53,956
+tức không thấy lợi cũng không thấy hại. Thử nghiệm đơn trung tâm, không mù,
+
+79
+00:04:53,806 --> 00:04:56,510
+và loại người chảy máu ồ ạt, hội chứng vành cấp.
+
+80
+00:04:56,710 --> 00:05:01,660
+Từ đó, Baveno VIII khuyến cáo truyền hạn chế, Hb đích 7 đến 8 gam mỗi đề xi lít,
+
+81
+00:05:01,510 --> 00:05:03,820
+cá thể hoá theo bệnh tim mạch, tuổi,
+
+82
+00:05:03,670 --> 00:05:08,380
+huyết động và tình trạng còn chảy máu. Hội gan mật Hoa Kỳ đặt đích khoảng 7.
+
+83
+00:05:09,830 --> 00:05:13,420
+Có những việc không làm cũng quan trọng như những việc phải làm.
+
+84
+00:05:13,620 --> 00:05:16,165
+Không truyền huyết tương thường quy theo INR,
+
+85
+00:05:16,015 --> 00:05:19,359
+vì không sửa được rối loạn đông máu mà gây quá tải thể tích,
+
+86
+00:05:19,209 --> 00:05:22,553
+tăng áp cửa. Không truyền tiểu cầu và fibrinogen thường quy,
+
+87
+00:05:22,403 --> 00:05:25,481
+vì các chỉ số này không liên quan tới thất bại cầm máu;
+
+88
+00:05:25,331 --> 00:05:27,450
+chỉ cân nhắc khi đã thất bại cầm máu.
+
+89
+00:05:27,650 --> 00:05:30,851
+Không dùng yếu tố bảy hoạt hoá tái tổ hợp,
+
+90
+00:05:30,701 --> 00:05:35,063
+và không dùng tranexamic acid. Thử nghiệm HALT-IT, mù đôi,
+
+91
+00:05:34,913 --> 00:05:40,366
+trên 12.009 người xuất huyết tiêu hoá, khoảng 45% nghi do giãn tĩnh mạch:
+
+92
+00:05:40,216 --> 00:05:43,053
+tử vong do chảy máu 3,7% so với 3,8%,
+
+93
+00:05:42,903 --> 00:05:46,830
+nhưng huyết khối tĩnh mạch tăng 85% và co giật tăng.
+
+94
+00:05:47,030 --> 00:05:51,176
+Thuốc chống đông đang dùng thì ngừng tạm cho tới khi kiểm soát được chảy máu,
+
+95
+00:05:51,026 --> 00:05:55,640
+rồi quyết định dùng lại theo mức chỉ định. Cần biết hội gan châu Á Thái Bình Dương vẫn
+
+96
+00:05:55,490 --> 00:05:58,495
+viết tranexamic acid có thể giảm chảy máu lại sau thắt,
+
+97
+00:05:58,345 --> 00:06:01,920
+trái chiều với Baveno VIII; chúng tôi theo Baveno VIII và HALT-IT.
+
+98
+00:06:03,370 --> 00:06:05,430
+Thuốc vận mạch tạng co mạch tạng,
+
+99
+00:06:05,280 --> 00:06:10,349
+giảm dòng vào hệ cửa và giảm áp cửa. Baveno VIII khuyến cáo bắt đầu càng sớm càng tốt
+
+100
+00:06:10,199 --> 00:06:12,433
+khi nghi chảy máu do giãn tĩnh mạch,
+
+101
+00:06:12,283 --> 00:06:13,243
+trước nội soi;
+
+102
+00:06:13,093 --> 00:06:18,799
+hội gan châu Á Thái Bình Dương đặt mốc trong 30 phút. Terlipressin so với giả dược giảm tử vong,
+
+103
+00:06:18,649 --> 00:06:20,130
+nguy cơ tương đối 0,66.
+
+104
+00:06:20,330 --> 00:06:26,028
+Terlipressin: 2 mi li gam tiêm tĩnh mạch mỗi 4 đến 6 giờ trong 24 đến 48 giờ đầu,
+
+105
+00:06:25,878 --> 00:06:31,850
+rồi 1 mi li gam mỗi 4 đến 6 giờ. Hội gan châu Á ưu tiên truyền liên tục 4 đến 6 mi li
+
+106
+00:06:31,700 --> 00:06:35,343
+gam mỗi 24 giờ. Cần điện tim nền và theo dõi natri,
+
+107
+00:06:35,193 --> 00:06:36,850
+tránh dùng ở thai phụ.
+
+108
+00:06:37,050 --> 00:06:40,098
+Somatostatin: bolus 250 mi crô gam,
+
+109
+00:06:39,948 --> 00:06:46,308
+rồi truyền 250 đến 500 mi crô gam mỗi giờ. Octreotide: bolus 50 mi crô gam,
+
+110
+00:06:46,158 --> 00:06:49,040
+rồi 25 đến 50 mi crô gam mỗi giờ.
+
+111
+00:06:49,240 --> 00:06:54,098
+Thời gian 2 đến 5 ngày, hoặc tới khi đặt TIPS. Baveno VIII cho phép liệu trình ngắn,
+
+112
+00:06:53,948 --> 00:06:58,190
+cả 24 giờ, nếu cầm máu nội soi thành công và đã bắt đầu thuốc chẹn bê-ta.
+
+113
+00:06:59,640 --> 00:07:05,790
+Nên chọn thuốc nào? Thử nghiệm của Seo tại Hàn Quốc trên 780 người xơ gan so sánh trực tiếp ba thuốc.
+
+114
+00:07:05,990 --> 00:07:13,761
+Tỉ lệ thành công sau 5 ngày tương đương: 86,2% với terlipressin, 83,4% với somatostatin,
+
+115
+00:07:13,611 --> 00:07:15,580
+83,8% với octreotide.
+
+116
+00:07:15,780 --> 00:07:18,010
+Tử vong 42 ngày cũng không khác.
+
+117
+00:07:18,210 --> 00:07:21,037
+Khác biệt nằm ở tác dụng phụ: hạ natri,
+
+118
+00:07:20,887 --> 00:07:27,010
+định nghĩa là natri giảm ít nhất 5 xuống dưới 130, gặp ở 11,5% người dùng terlipressin,
+
+119
+00:07:26,860 --> 00:07:34,150
+so với khoảng 1% ở hai thuốc kia. Đây là lý do Baveno VIII yêu cầu theo dõi natri khi dùng terlipressin.
+
+120
+00:07:34,350 --> 00:07:39,102
+Thông điệp thực hành: chọn thuốc theo sẵn có và bệnh kèm; quan trọng nhất là cho sớm,
+
+121
+00:07:38,952 --> 00:07:39,860
+trước nội soi.
+
+122
+00:07:41,310 --> 00:07:46,716
+Kháng sinh dự phòng là một trong số ít biện pháp có bằng chứng giảm tử vong. Phân tích
+
+123
+00:07:46,566 --> 00:07:48,978
+Cochrane năm 2010 trên 17 thử nghiệm,
+
+124
+00:07:48,828 --> 00:07:54,356
+gần 1.900 người: tử vong giảm, nguy cơ tương đối 0,79; nhiễm khuẩn giảm gần hai phần ba;
+
+125
+00:07:54,206 --> 00:07:56,190
+chảy máu lại giảm gần một nửa.
+
+126
+00:07:56,390 --> 00:08:01,709
+Baveno VIII khuyến cáo kháng sinh dự phòng ngay khi nhập viện. Thuốc dùng nhiều nhất là
+
+127
+00:08:01,559 --> 00:08:04,027
+ceftriaxone 1 gam tĩnh mạch mỗi 24 giờ,
+
+128
+00:08:03,877 --> 00:08:08,780
+tối đa 5 ngày theo hội gan mật Hoa Kỳ, hoặc tới 7 ngày theo hội nội soi châu Âu.
+
+129
+00:08:08,980 --> 00:08:10,513
+Ở xơ gan tiến triển,
+
+130
+00:08:10,363 --> 00:08:15,423
+thử nghiệm của Fernández cho thấy ceftriaxone tốt hơn norfloxacin uống:
+
+131
+00:08:15,273 --> 00:08:17,290
+nhiễm khuẩn 11% so với 33%.
+
+132
+00:08:17,490 --> 00:08:20,253
+Cephalosporin thế hệ ba thường được ưu tiên,
+
+133
+00:08:20,103 --> 00:08:25,302
+nhưng cần cân nhắc đề kháng tại chỗ. Điểm mới của Baveno VIII là thời gian và nhu cầu
+
+134
+00:08:25,152 --> 00:08:27,856
+có thể cá thể hoá theo nguy cơ nhiễm khuẩn;
+
+135
+00:08:27,706 --> 00:08:29,400
+lợi ích ở Child A chưa rõ.
+
+136
+00:08:30,850 --> 00:08:36,251
+Tình huống. Nữ 58 tuổi, xơ gan do viêm gan C, Child-Pugh B. Nôn máu,
+
+137
+00:08:36,101 --> 00:08:42,816
+đã được cho terlipressin và ceftriaxone. Sau 2 đơn vị hồng cầu, huyết áp 104 trên 62,
+
+138
+00:08:42,666 --> 00:08:46,600
+mạch 96, không còn nôn máu. Hb 7,4. Chưa nội soi.
+
+139
+00:08:46,800 --> 00:08:48,630
+Có truyền tiếp hồng cầu không?
+
+140
+00:08:48,830 --> 00:08:51,620
+Quý vị có thể tạm dừng video để suy nghĩ.
+
+141
+00:09:00,220 --> 00:09:05,208
+Đáp án là B. Hb 7,4 đã nằm trong đích 7 đến 8 của Baveno VIII, huyết động ổn định,
+
+142
+00:09:05,058 --> 00:09:09,514
+không còn chảy máu đang diễn ra. Truyền thêm làm tăng thể tích và áp cửa,
+
+143
+00:09:09,364 --> 00:09:11,048
+tăng nguy cơ chảy máu lại,
+
+144
+00:09:10,898 --> 00:09:16,122
+như Villanueva đã cho thấy. Đích có thể cao hơn ở người có bệnh tim mạch hoặc còn chảy
+
+145
+00:09:15,972 --> 00:09:19,366
+máu ồ ạt. Thuốc vận mạch tạng vẫn duy trì 2 đến 5 ngày,
+
+146
+00:09:19,216 --> 00:09:21,490
+không ngừng chỉ vì huyết động đã ổn.
+
+147
+00:09:22,940 --> 00:09:27,330
+Tóm lại, thứ nhất: thuốc vận mạch tạng và kháng sinh cho ngay khi nghi, trước nội soi.
+
+148
+00:09:27,530 --> 00:09:31,040
+Thứ hai: truyền máu hạn chế, Hb đích 7 đến 8.
+
+149
+00:09:31,240 --> 00:09:34,910
+Thứ ba: không truyền huyết tương, tiểu cầu thường quy để sửa xét nghiệm.
+
+150
+00:09:35,110 --> 00:09:38,700
+Thứ tư: không dùng tranexamic acid và yếu tố bảy hoạt hoá.
+
+151
+00:09:38,900 --> 00:09:39,503
+Thứ năm:
+
+152
+00:09:39,353 --> 00:09:44,085
+đặt nội khí quản chọn lọc khi rối loạn ý thức hoặc nôn máu đang diễn ra. Phần ba:
+
+153
+00:09:43,935 --> 00:09:49,290
+nội soi và giãn tĩnh mạch dạ dày. Cảm ơn quý đồng nghiệp đã theo dõi Thư Viện Y Khoa Online.

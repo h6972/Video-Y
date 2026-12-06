@@ -1,0 +1,423 @@
+1
+00:00:04,900 --> 00:00:08,242
+Thưa quý đồng nghiệp, phần bốn bàn về can thiệp giải áp: TIPS,
+
+2
+00:00:08,092 --> 00:00:10,970
+tức shunt cửa chủ trong gan qua đường tĩnh mạch cảnh.
+
+3
+00:00:11,170 --> 00:00:15,544
+Trong nhiều năm, TIPS chỉ được dùng khi mọi biện pháp khác đã thất bại. Nay,
+
+4
+00:00:15,394 --> 00:00:19,379
+với một nhóm người bệnh nguy cơ cao, TIPS được đặt sớm, trong 72 giờ,
+
+5
+00:00:19,229 --> 00:00:21,880
+dù chảy máu đã cầm, và điều này giảm tử vong.
+
+6
+00:00:22,080 --> 00:00:25,194
+Chúng ta sẽ xem bằng chứng, ba tiêu chí chọn người bệnh,
+
+7
+00:00:25,044 --> 00:00:29,270
+những thay đổi về chống chỉ định, và cách xử trí khi chảy máu không cầm được.
+
+8
+00:00:29,470 --> 00:00:32,750
+Đây cũng là phần có nhiều điểm thực tế nhất với Việt Nam,
+
+9
+00:00:32,600 --> 00:00:36,100
+nơi không phải bệnh viện nào cũng đặt được TIPS trong 72 giờ.
+
+10
+00:00:37,550 --> 00:00:40,820
+TIPS được đặt qua tĩnh mạch cảnh trong, luồn xuống tĩnh mạch gan.
+
+11
+00:00:41,020 --> 00:00:43,780
+Từ đó chọc qua nhu mô gan vào tĩnh mạch cửa,
+
+12
+00:00:43,630 --> 00:00:47,637
+rồi đặt một stent nối hai hệ. Baveno VIII yêu cầu stent phủ PTFE;
+
+13
+00:00:47,487 --> 00:00:51,730
+hội gan châu Âu khuyên stent giãn nở có kiểm soát 8 đến 10 mi li mét.
+
+14
+00:00:51,930 --> 00:00:55,989
+Máu cửa đi thẳng về tim, bỏ qua sức cản trong gan. Đây là giải áp trực tiếp,
+
+15
+00:00:55,839 --> 00:00:57,120
+không phụ thuộc thuốc.
+
+16
+00:00:57,320 --> 00:01:01,446
+Đó là điểm khác căn bản với thắt vòng: thắt vòng chỉ xử lý búi tại chỗ,
+
+17
+00:01:01,296 --> 00:01:04,190
+còn TIPS xử lý chính áp lực cửa, nguyên nhân gốc.
+
+18
+00:01:05,640 --> 00:01:10,740
+Baveno VIII khuyến cáo TIPS sớm với stent phủ cho chảy máu từ giãn thực quản và GOV1,
+
+19
+00:01:10,590 --> 00:01:13,070
+khi người bệnh có một trong ba tiêu chí.
+
+20
+00:01:13,270 --> 00:01:16,140
+Một: Child-Pugh C từ 10 đến 13 điểm.
+
+21
+00:01:16,340 --> 00:01:21,610
+Hai: Child-Pugh B trên 7 điểm, tức 8 hoặc 9, kèm chảy máu hoạt động khi nội soi lần đầu.
+
+22
+00:01:21,810 --> 00:01:26,360
+Ba: HVPG từ 20 mi li mét thuỷ ngân trở lên lúc chảy máu, ở nơi đo được.
+
+23
+00:01:26,560 --> 00:01:31,087
+Thời điểm là trong 72 giờ, lý tưởng dưới 24 giờ. Điểm mới của Baveno VIII:
+
+24
+00:01:30,937 --> 00:01:33,926
+nếu lỡ cửa sổ này, đặt trong 2 tuần với Child C,
+
+25
+00:01:33,776 --> 00:01:37,830
+hoặc 1 tuần với Child B kèm chảy máu hoạt động, vẫn có thể có lợi.
+
+26
+00:01:38,030 --> 00:01:41,236
+Lưu đồ của Baveno còn ghi tuổi dưới 75, creatinin dưới 3,
+
+27
+00:01:41,086 --> 00:01:44,560
+không suy tim. Đây là tiêu chuẩn chọn bệnh của thử nghiệm gốc,
+
+28
+00:01:44,410 --> 00:01:48,420
+nên hiểu là phạm vi của bằng chứng, không phải chống chỉ định tuyệt đối.
+
+29
+00:01:49,870 --> 00:01:54,296
+Thử nghiệm mở đường là của García-Pagán trên tạp chí NEJM năm 2010:
+
+30
+00:01:54,146 --> 00:01:57,679
+63 người Child C hoặc Child B kèm chảy máu hoạt động,
+
+31
+00:01:57,529 --> 00:02:01,700
+phân ngẫu nhiên vào TIPS trong 72 giờ hoặc thuốc kèm thắt vòng.
+
+32
+00:02:01,900 --> 00:02:04,214
+Sống sáu tuần 97% so với 67%,
+
+33
+00:02:04,064 --> 00:02:08,690
+cứ khoảng ba người được đặt TIPS sớm thì cứu thêm một người.
+
+34
+00:02:08,890 --> 00:02:16,160
+Sống một năm 86% so với 61%. Thất bại kiểm soát hoặc chảy máu lại trong một năm chỉ 1 so với 14 người.
+
+35
+00:02:16,360 --> 00:02:21,070
+Điều làm nhiều người bất ngờ: bệnh não gan không tăng, 28 so với 40%.
+
+36
+00:02:21,270 --> 00:02:22,661
+Giới hạn là cỡ mẫu nhỏ,
+
+37
+00:02:22,511 --> 00:02:28,380
+không đủ lực để phân tích dưới nhóm. Các thử nghiệm và phân tích gộp sau đó đã kiểm chứng lại kết quả này.
+
+38
+00:02:29,830 --> 00:02:35,060
+Bức tranh chung đến từ phân tích gộp dữ liệu từng người bệnh, cập nhật năm 2024:
+
+39
+00:02:34,910 --> 00:02:40,140
+8 nghiên cứu, gồm 4 thử nghiệm ngẫu nhiên và 4 nghiên cứu quan sát, 1.389 người.
+
+40
+00:02:40,340 --> 00:02:45,711
+TIPS sớm giảm tử vong một năm từ 34,5% xuống 18,4%, tỉ số nguy cơ 0,43,
+
+41
+00:02:45,561 --> 00:02:49,535
+số cần điều trị là 6. Chảy máu lại giảm gần năm lần,
+
+42
+00:02:49,385 --> 00:02:52,330
+và bệnh não gan không tăng có ý nghĩa.
+
+43
+00:02:52,530 --> 00:02:55,490
+Ở Child C, lợi ích rõ nhất: tỉ số nguy cơ 0,39,
+
+44
+00:02:55,340 --> 00:02:58,360
+cứu một người cho mỗi khoảng năm người được đặt.
+
+45
+00:02:58,560 --> 00:03:02,230
+Ở Child B 8 đến 9, tỉ số nguy cơ 0,38.
+
+46
+00:03:02,430 --> 00:03:05,094
+Nhưng ở Child B 7 điểm, tỉ số nguy cơ 0,96,
+
+47
+00:03:04,944 --> 00:03:09,245
+không thấy lợi ích. Đây chính là lý do Baveno VIII viết Child B trên 7,
+
+48
+00:03:09,095 --> 00:03:13,220
+không phải từ 7 trở lên. Một chi tiết điểm số làm thay đổi chỉ định.
+
+49
+00:03:14,670 --> 00:03:18,740
+Baveno VIII nới rộng đáng kể nhóm người bệnh có thể được đặt TIPS sớm.
+
+50
+00:03:18,940 --> 00:03:23,570
+Suy gan cấp trên nền mạn và bệnh não gan rõ không còn là chống chỉ định tuyệt đối.
+
+51
+00:03:23,770 --> 00:03:26,938
+Bilirubin cao, MELD cao và viêm gan rượu nặng cũng vậy;
+
+52
+00:03:26,788 --> 00:03:32,480
+hội gan châu Âu nói rõ không có ngưỡng bilirubin hay MELD tuyệt đối nào được chứng minh để loại TIPS.
+
+53
+00:03:32,680 --> 00:03:35,644
+Về thận, hội gan châu Âu không coi ngưỡng creatinin,
+
+54
+00:03:35,494 --> 00:03:40,081
+giai đoạn bệnh thận mạn hay lọc máu là chống chỉ định tuyệt đối. Điều này không có
+
+55
+00:03:39,931 --> 00:03:41,542
+nghĩa là đặt cho mọi người,
+
+56
+00:03:41,392 --> 00:03:45,925
+mà là quyết định từng ca, có đánh giá nguy cơ bệnh não gan: tiền sử bệnh não gan,
+
+57
+00:03:45,775 --> 00:03:48,630
+mức suy gan, hạ natri, tuổi cao, teo cơ, suy thận.
+
+58
+00:03:50,080 --> 00:03:55,030
+Cần biết rằng không phải hội nào cũng đồng ý. Hội tiêu hoá Anh năm 2026 viết rõ:
+
+59
+00:03:54,880 --> 00:03:59,650
+TIPS sớm sau chảy máu giãn thực quản hiện không khuyến nghị ngoài nghiên cứu,
+
+60
+00:03:59,500 --> 00:04:01,750
+trong khi chờ thử nghiệm REACT-AVB.
+
+61
+00:04:01,950 --> 00:04:05,263
+Lý do: các nghiên cứu trong phân tích gộp rất không đồng nhất,
+
+62
+00:04:05,113 --> 00:04:09,140
+và phân tích gộp chỉ gồm thử nghiệm ngẫu nhiên cho rằng cần thêm bằng chứng.
+
+63
+00:04:09,340 --> 00:04:12,291
+Một thử nghiệm tại Anh, thiếu lực, không thấy lợi ích,
+
+64
+00:04:12,141 --> 00:04:16,130
+và cho thấy việc đặt TIPS trong 72 giờ khó ngay cả ở trung tâm chuyên sâu.
+
+65
+00:04:16,330 --> 00:04:21,381
+Baveno VIII và hội gan mật Hoa Kỳ vẫn khuyến cáo mạnh. Hội gan mật Hoa Kỳ còn nói thêm:
+
+66
+00:04:21,231 --> 00:04:25,776
+nơi không đặt được TIPS, cân nhắc chuyển người bệnh tới trung tâm có khả năng,
+
+67
+00:04:25,626 --> 00:04:28,480
+và việc này nên làm sớm, trước khi chảy máu lại.
+
+68
+00:04:29,930 --> 00:04:32,025
+Thất bại điều trị, theo Baveno VIII,
+
+69
+00:04:31,875 --> 00:04:36,400
+là không cầm được hoặc chảy máu lại trong 5 ngày dù đã phối hợp thuốc và nội soi.
+
+70
+00:04:36,600 --> 00:04:41,357
+Khi đó cần một cầu nối. Baveno VIII khuyến cáo stent thực quản kim loại tự nở có phủ ưu
+
+71
+00:04:41,207 --> 00:04:44,270
+tiên hơn bóng chèn. Stent có thể giữ tới khoảng 7 ngày.
+
+72
+00:04:44,470 --> 00:04:48,147
+Nếu không có stent, dùng bóng chèn Sengstaken hoặc Minnesota,
+
+73
+00:04:47,997 --> 00:04:50,748
+giữ tối đa 24 giờ để tránh hoại tử thực quản,
+
+74
+00:04:50,598 --> 00:04:55,894
+và bảo vệ đường thở bằng nội khí quản là bắt buộc. Biến chứng có thể tử vong gồm hít sặc,
+
+75
+00:04:55,744 --> 00:04:58,380
+thủng hoặc hoại tử thực quản, di lệch bóng.
+
+76
+00:04:58,580 --> 00:05:02,136
+Đích đến là TIPS cứu vãn. Baveno VIII bỏ các ngưỡng vô ích,
+
+77
+00:05:01,986 --> 00:05:05,945
+khuyên bàn TIPS cứu vãn cho mọi trường hợp kháng trị, bất kể tuổi,
+
+78
+00:05:05,795 --> 00:05:10,506
+Child hay MELD. Hội gan châu Âu vẫn giữ ngưỡng không khuyến cáo khi MELD từ 30,
+
+79
+00:05:10,356 --> 00:05:14,200
+lactate từ 12 hoặc ACLF độ 3b; đây là bất đồng giữa hai văn bản.
+
+80
+00:05:15,650 --> 00:05:20,181
+Bằng chứng cho stent đến từ thử nghiệm nhỏ của Escorsell năm 2016:
+
+81
+00:05:20,031 --> 00:05:22,040
+28 người chảy máu kháng trị.
+
+82
+00:05:22,240 --> 00:05:25,040
+Thành công điều trị, định nghĩa là sống,
+
+83
+00:05:24,890 --> 00:05:30,870
+không chảy máu và không biến cố nặng sau 15 ngày, đạt 66% với stent so với 20% với bóng.
+
+84
+00:05:31,070 --> 00:05:35,620
+Không chảy máu tới ngày 15: 85% so với 47%.
+
+85
+00:05:35,820 --> 00:05:41,647
+Biến cố bất lợi ít hơn hẳn: 31% so với 73%. Năm người dùng bóng bị viêm phổi hít,
+
+86
+00:05:41,497 --> 00:05:44,450
+đều phải thở máy; không ai ở nhóm stent.
+
+87
+00:05:44,650 --> 00:05:50,073
+Sống sáu tuần 54% so với 40%, chưa khác có ý nghĩa vì cỡ mẫu quá nhỏ. Dù vậy,
+
+88
+00:05:49,923 --> 00:05:53,840
+an toàn hơn rõ ràng là lý do Baveno VIII ưu tiên stent.
+
+89
+00:05:55,290 --> 00:05:57,677
+Tình huống. Nam 49 tuổi, xơ gan do rượu,
+
+90
+00:05:57,527 --> 00:06:01,982
+Child-Pugh B 9 điểm. Nội soi giờ thứ 8 thấy búi giãn thực quản đang phụt máu,
+
+91
+00:06:01,832 --> 00:06:06,400
+thắt vòng thành công. Sau soi tỉnh, huyết động ổn. Bệnh viện có can thiệp mạch.
+
+92
+00:06:06,600 --> 00:06:08,750
+Bước tiếp theo phù hợp nhất là gì?
+
+93
+00:06:08,950 --> 00:06:11,580
+Quý vị có thể tạm dừng video để suy nghĩ.
+
+94
+00:06:20,180 --> 00:06:24,948
+Đáp án là B. Child B 9, tức trên 7, kèm chảy máu hoạt động khi soi lần đầu,
+
+95
+00:06:24,798 --> 00:06:30,243
+là tiêu chí TIPS sớm của Baveno VIII. TIPS nên đặt trong 72 giờ, lý tưởng dưới 24 giờ,
+
+96
+00:06:30,093 --> 00:06:33,137
+không chờ chảy máu lại. Ở nhóm Child B 8 đến 9,
+
+97
+00:06:32,987 --> 00:06:39,110
+phân tích gộp cho tỉ số nguy cơ tử vong 0,38. Huyết động ổn sau thắt vòng không làm mất chỉ định.
+
+98
+00:06:40,560 --> 00:06:44,648
+Tóm lại, thứ nhất: ba tiêu chí TIPS sớm là Child C 10 đến 13,
+
+99
+00:06:44,498 --> 00:06:48,070
+Child B trên 7 kèm chảy máu hoạt động, và HVPG từ 20.
+
+100
+00:06:48,270 --> 00:06:52,604
+Thứ hai: đặt trong 72 giờ, lý tưởng dưới 24 giờ, không chờ chảy máu lại;
+
+101
+00:06:52,454 --> 00:06:54,580
+nơi không làm được thì chuyển sớm.
+
+102
+00:06:54,780 --> 00:07:00,530
+Thứ ba: TIPS sớm giảm tử vong, tỉ số nguy cơ 0,43, nhưng không có lợi ở Child B 7.
+
+103
+00:07:00,730 --> 00:07:04,400
+Thứ tư: Baveno VIII thu hẹp chống chỉ định, quyết định từng ca.
+
+104
+00:07:04,600 --> 00:07:08,233
+Thứ năm: chảy máu kháng trị dùng stent thực quản làm cầu nối,
+
+105
+00:07:08,083 --> 00:07:13,143
+hoặc bóng chèn tối đa 24 giờ có nội khí quản, rồi TIPS cứu vãn. Phần năm: sau đợt cấp,
+
+106
+00:07:12,993 --> 00:07:18,510
+sáu tuần đầu và áp dụng tại giường. Cảm ơn quý đồng nghiệp đã theo dõi Thư Viện Y Khoa Online.

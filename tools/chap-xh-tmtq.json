@@ -1,0 +1,79 @@
+{
+ "1": [
+  "00:00 Mở đầu",
+  "00:43 Diễn tiến tự nhiên của giãn tĩnh mạch",
+  "01:25 Tăng áp cửa: sức cản tăng và dòng vào tăng",
+  "02:10 Chênh áp tĩnh mạch gan: các mốc phải nhớ",
+  "02:54 Vì sao búi giãn vỡ",
+  "03:31 Chảy máu ở người xơ gan: một vòng xoắn",
+  "04:20 Truyền máu tự do làm tăng áp lực cửa",
+  "04:53 Đông máu \"tái cân bằng\" ở xơ gan",
+  "05:42 Từ cơ chế đến đích điều trị",
+  "06:13 Tình huống: INR 2,1 trước nội soi",
+  "07:05 Năm thông điệp mang về"
+ ],
+ "2": [
+  "00:00 Mở đầu",
+  "00:34 Thực hành đã thay đổi thế nào",
+  "01:12 Định nghĩa theo Baveno VIII",
+  "01:54 Nhận diện và xét nghiệm lúc nhập viện",
+  "02:40 Phân tầng nguy cơ: Child-Pugh, MELD và ACLF",
+  "03:25 Đường thở và hồi sức huyết động",
+  "04:13 Villanueva 2013: truyền máu hạn chế",
+  "05:09 Những biện pháp KHÔNG làm",
+  "06:02 Thuốc vận mạch tạng: cho càng sớm càng tốt",
+  "06:58 Seo 2014: ba thuốc hiệu quả tương đương",
+  "07:40 Kháng sinh dự phòng: cho mọi người lúc nhập viện",
+  "08:30 Tình huống: Hb 7,4 sau đơn vị máu thứ hai",
+  "09:22 Năm thông điệp mang về"
+ ],
+ "3": [
+  "00:00 Mở đầu",
+  "00:32 Nội soi trong 12 giờ, sau hồi sức",
+  "01:33 Thắt vòng là điều trị nội soi đầu tay",
+  "02:11 Giãn tĩnh mạch dạ dày: phân loại Sarin",
+  "02:42 Giãn tĩnh mạch phình vị: hai pha điều trị",
+  "03:25 GAVAPROSEC: TIPS sớm cho giãn tĩnh mạch phình vị",
+  "03:59 Không phải chảy máu nào ở xơ gan cũng do giãn tĩnh mạch",
+  "04:42 Thuốc ức chế bơm proton: ngừng khi đã rõ nguồn",
+  "05:10 Tình huống: chảy máu từ phình vị",
+  "05:55 Năm thông điệp mang về"
+ ],
+ "4": [
+  "00:00 Mở đầu",
+  "00:36 TIPS giải áp hệ cửa thế nào",
+  "01:04 Ba tiêu chí TIPS sớm theo Baveno VIII",
+  "01:49 García-Pagán 2010: thử nghiệm mở đường",
+  "02:29 Phân tích gộp dữ liệu từng người bệnh 2024",
+  "03:13 Chống chỉ định: Baveno VII so với Baveno VIII",
+  "03:49 Không phải ai cũng đồng ý: Hội tiêu hoá Anh 2026",
+  "04:29 Chảy máu không cầm: cầu nối rồi TIPS cứu vãn",
+  "05:14 Escorsell 2016: stent so với bóng chèn",
+  "05:54 Tình huống: Child B 9, chảy máu hoạt động",
+  "06:39 Năm thông điệp mang về"
+ ],
+ "5": [
+  "00:00 Mở đầu",
+  "00:29 Lưu đồ xử trí một trang",
+  "01:14 Phòng biến chứng trong đợt cấp",
+  "02:07 Dự phòng thứ phát: chẹn bê-ta + thắt vòng",
+  "02:58 Checklist giờ đầu",
+  "03:41 Y lệnh mẫu ngày đầu (người lớn)",
+  "04:30 Mười sai lầm thường gặp (1–5)",
+  "04:51 Mười sai lầm thường gặp (6–10)",
+  "05:13 Tình huống: kháng trị ở tuyến không có TIPS",
+  "06:00 Tổng kết toàn loạt"
+ ],
+ "phut": {
+  "1": 8,
+  "2": 10,
+  "3": 7,
+  "4": 8,
+  "5": 7
+ },
+ "giay": {
+  "n1": 36,
+  "n2": 36,
+  "n3": 33
+ }
+}
