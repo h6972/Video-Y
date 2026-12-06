@@ -1,0 +1,137 @@
+{
+ "title": "Vỡ giãn tĩnh mạch thực quản – video ngắn 1",
+ "tts": "vieneu",
+ "vieneu": {
+  "voice": "Mỹ Duyên",
+  "tempo": 1.15
+ },
+ "voice": "vi-VN-NamMinhNeural",
+ "rate": "-8%",
+ "series": "THƯ VIỆN Y KHOA ONLINE",
+ "subtitle": "Xuất huyết do vỡ giãn tĩnh mạch thực quản",
+ "part": "Vỡ giãn tĩnh mạch thực quản · Video ngắn",
+ "source_short": "Nguồn: Baveno VIII 2026 · AASLD 2024 · APASL 2025 · ESGE 2022 · EASL-TIPS 2025 · BSG 2026 · AGA 2019 · thử nghiệm gốc · Garcia-Tsao NEJM 2010 · Oh's, Hall, TCC",
+ "sign": "Thư Viện Y Khoa Online",
+ "lexicon": {
+  "Nicoară-Farcău": "ni cô a ra phác cau",
+  "García-Pagán": "gác xi a pa gan",
+  "Chavez-Tapia": "cha vét ta pi a",
+  "Baveno VIII": "ba vê nô tám",
+  "Garcia-Tsao": "gác xi a sao",
+  "Baveno VII": "ba vê nô bảy",
+  "GAVAPROSEC": "ga va prô sét",
+  "Child-Pugh": "chai pút",
+  "Villanueva": "vi da nu ê va",
+  "REACT-AVB": "ri ắc a vê bê",
+  "Escorsell": "ét co xen",
+  "Fernández": "phéc nan đét",
+  "Cochrane": "cốc ren",
+  "HALT-IT": "hôn ít",
+  "Ioannou": "i ô a nu",
+  "Baveno": "ba vê nô",
+  "Sharma": "sạc ma",
+  "µg/giờ": "mi crô gam mỗi giờ",
+  "mL/giờ": "mi li lít mỗi giờ",
+  "AASLD": "a a ét eo đê",
+  "APASL": "a pát xồ",
+  "Sarin": "sa rin",
+  "ESGE": "e ét gờ e",
+  "EASL": "i dồ",
+  "SCCM": "ét xê xê em",
+  "TIPS": "típ",
+  "PTFE": "pê tê ép e",
+  "HVPG": "hát vê pê gờ",
+  "MELD": "meo",
+  "ACLF": "a xê eo ép",
+  "GAVE": "ga vơ",
+  "GOV1": "gờ ô vê một",
+  "GOV2": "gờ ô vê hai",
+  "IGV1": "i gờ vê một",
+  "IGV2": "i gờ vê hai",
+  "Oh's": "ô",
+  "mmHg": "mi li mét thuỷ ngân",
+  "g/dL": "gam mỗi đề xi lít",
+  "BSG": "bê ét gờ",
+  "AGA": "a gờ a",
+  "Seo": "xê ô",
+  "Bai": "bai",
+  "INR": "i en a",
+  "MRI": "em a ai",
+  "Lv": "lờ vê",
+  "CT": "xê tê",
+  "QT": "kiu ti",
+  "Hb": "hê mô glô bin",
+  "µg": "mi crô gam"
+ },
+ "brand": {
+  "intro": false,
+  "outro_s": 3.5,
+  "next": "Trọn bài giảng: link ở bio · bình luận ghim"
+ },
+ "format": "vertical",
+ "scenes": [
+  {
+   "layout": "hook",
+   "kicker": "VỠ GIÃN TĨNH MẠCH",
+   "hook": "Hb 7–8,<br>không hơn",
+   "sub": "Truyền máu ở người xơ gan chảy máu",
+   "c": "coral",
+   "lines": [
+    "Người xơ gan nôn máu, Hb 7,5. Bạn có truyền thêm cho lên 10 không?",
+    "Câu trả lời là không."
+   ],
+   "id": "s01"
+  },
+  {
+   "layout": "bars",
+   "chapter": "Villanueva 2013",
+   "title": "Truyền hạn chế so với tự do",
+   "ref": "Villanueva, NEJM 2013 · Baveno VIII 5.4",
+   "groups": [
+    {
+     "t": "Tử vong 45 ngày",
+     "d": "HR 0,55",
+     "at": 0,
+     "c": "teal",
+     "bars": [
+      {
+       "k": "HR",
+       "v": 0.55,
+       "lab": "0,55"
+      },
+      {
+       "k": "Mốc",
+       "v": 1.0,
+       "lab": "1,0"
+      }
+     ]
+    },
+    {
+     "t": "Chảy máu thêm",
+     "d": "HR 0,62",
+     "at": 1,
+     "c": "amber",
+     "bars": [
+      {
+       "k": "HR",
+       "v": 0.62,
+       "lab": "0,62"
+      },
+      {
+       "k": "Mốc",
+       "v": 1.0,
+       "lab": "1,0"
+      }
+     ]
+    }
+   ],
+   "max": 1.3,
+   "lines": [
+    "Thử nghiệm của Villanueva trên 921 người: truyền hạn chế, ngưỡng Hb 7, giảm tử vong 45 ngày gần một nửa.",
+    "Chảy máu thêm cũng ít hơn, vì truyền nhiều làm tăng áp lực tĩnh mạch cửa.",
+    "Baveno VIII khuyến cáo Hb đích 7 đến 8, cá thể hoá nếu có bệnh tim mạch. Xem trọn bài giảng ở link trong bio nhé!"
+   ],
+   "id": "s02"
+  }
+ ]
+}

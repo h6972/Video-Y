@@ -1,0 +1,615 @@
+{
+ "title": "Vỡ giãn tĩnh mạch thực quản – Phần 3: Nội soi và giãn tĩnh mạch dạ dày",
+ "tts": "vieneu",
+ "vieneu": {
+  "voice": "Adam"
+ },
+ "voice": "vi-VN-NamMinhNeural",
+ "rate": "-8%",
+ "series": "THƯ VIỆN Y KHOA ONLINE",
+ "subtitle": "Xuất huyết do vỡ giãn tĩnh mạch thực quản",
+ "part": "Vỡ giãn tĩnh mạch thực quản · Phần 3/5",
+ "source_short": "Nguồn: Baveno VIII 2026 · AASLD 2024 · APASL 2025 · ESGE 2022 · EASL-TIPS 2025 · BSG 2026 · AGA 2019 · thử nghiệm gốc · Garcia-Tsao NEJM 2010 · Oh's, Hall, TCC",
+ "sign": "Thư Viện Y Khoa Online",
+ "lexicon": {
+  "Nicoară-Farcău": "ni cô a ra phác cau",
+  "García-Pagán": "gác xi a pa gan",
+  "Chavez-Tapia": "cha vét ta pi a",
+  "Baveno VIII": "ba vê nô tám",
+  "Garcia-Tsao": "gác xi a sao",
+  "Baveno VII": "ba vê nô bảy",
+  "GAVAPROSEC": "ga va prô sét",
+  "Child-Pugh": "chai pút",
+  "Villanueva": "vi da nu ê va",
+  "REACT-AVB": "ri ắc a vê bê",
+  "Escorsell": "ét co xen",
+  "Fernández": "phéc nan đét",
+  "Cochrane": "cốc ren",
+  "HALT-IT": "hôn ít",
+  "Ioannou": "i ô a nu",
+  "Baveno": "ba vê nô",
+  "Sharma": "sạc ma",
+  "µg/giờ": "mi crô gam mỗi giờ",
+  "mL/giờ": "mi li lít mỗi giờ",
+  "AASLD": "a a ét eo đê",
+  "APASL": "a pát xồ",
+  "Sarin": "sa rin",
+  "ESGE": "e ét gờ e",
+  "EASL": "i dồ",
+  "SCCM": "ét xê xê em",
+  "TIPS": "típ",
+  "PTFE": "pê tê ép e",
+  "HVPG": "hát vê pê gờ",
+  "MELD": "meo",
+  "ACLF": "a xê eo ép",
+  "GAVE": "ga vơ",
+  "GOV1": "gờ ô vê một",
+  "GOV2": "gờ ô vê hai",
+  "IGV1": "i gờ vê một",
+  "IGV2": "i gờ vê hai",
+  "Oh's": "ô",
+  "mmHg": "mi li mét thuỷ ngân",
+  "g/dL": "gam mỗi đề xi lít",
+  "BSG": "bê ét gờ",
+  "AGA": "a gờ a",
+  "Seo": "xê ô",
+  "Bai": "bai",
+  "INR": "i en a",
+  "MRI": "em a ai",
+  "Lv": "lờ vê",
+  "CT": "xê tê",
+  "QT": "kiu ti",
+  "Hb": "hê mô glô bin",
+  "µg": "mi crô gam"
+ },
+ "brand": {
+  "next": "Phần 4: TIPS sớm và chảy máu kháng trị"
+ },
+ "scenes": [
+  {
+   "layout": "title",
+   "chapter": "Mở đầu",
+   "kicker": "VỠ GIÃN TĨNH MẠCH THỰC QUẢN · PHẦN 3/5",
+   "art": "varices",
+   "title": "Nội soi và giãn<br>tĩnh mạch dạ dày",
+   "subtitle": "12 giờ · erythromycin · thắt vòng · phân loại Sarin · keo cyanoacrylate",
+   "badges": [
+    {
+     "t": "Nội soi ≤ 12 giờ",
+     "c": "teal",
+     "at": 1
+    },
+    {
+     "t": "GOV1: chỉ thắt vòng",
+     "c": "amber",
+     "at": 2
+    },
+    {
+     "t": "Phình vị: đường riêng",
+     "c": "coral",
+     "at": 3
+    }
+   ],
+   "note": "Baveno VIII 2026 · AASLD 2024 · ESGE 2022 · APASL 2025 · Bai 2011 · GAVAPROSEC 2025",
+   "note_at": 3,
+   "lines": [
+    "Thưa quý đồng nghiệp, phần ba nói về nội soi: khi nào soi, chuẩn bị thế nào, can thiệp gì.",
+    "Nội soi vừa là công cụ chẩn đoán vừa là điều trị cầm máu, nhưng nó chỉ thành công khi phần hồi sức ở phần hai đã được làm tốt.",
+    "Baveno VIII có hai thay đổi đáng chú ý ở đây: giãn tĩnh mạch dạ dày loại GOV1 nay chỉ thắt vòng, và giãn tĩnh mạch phình vị được tách thành một đường xử trí riêng.",
+    "Chúng ta cũng sẽ phân biệt các nguồn chảy máu khác ở người xơ gan, và bàn chuyện thuốc ức chế bơm proton."
+   ],
+   "id": "s01"
+  },
+  {
+   "layout": "list",
+   "chapter": "Thời điểm",
+   "title": "Nội soi trong 12 giờ, sau hồi sức",
+   "ref": "Baveno VIII 5.18–5.20 · AASLD GS 30 · ESGE KC 7–8 · APASL 4.3–4.6 · Bai 2011",
+   "items": [
+    {
+     "t": "Thời điểm",
+     "d": "Sau hồi sức huyết động, trong 12 giờ từ lúc đến viện · không ổn định: sớm nhất có thể",
+     "c": "teal",
+     "at": 0
+    },
+    {
+     "t": "Erythromycin 250 mg TM",
+     "d": "Liều đơn, 30–90 phút trước soi · chống chỉ định: QT kéo dài",
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "t": "Bằng chứng (Bai 2011)",
+     "d": "Dạ dày sạch 69% so với 37% · giảm soi lần hai RR 0,56",
+     "c": "violet",
+     "at": 2
+    },
+    {
+     "t": "Người soi",
+     "d": "Trực 24/7, thành thạo cầm máu giãn tĩnh mạch · soi tại giường hồi sức nếu cần",
+     "c": "blue",
+     "at": 3
+    },
+    {
+     "t": "An thần",
+     "d": "Propofol hoặc midazolam · propofol được ưu tiên (APASL)",
+     "c": "green",
+     "at": 3
+    }
+   ],
+   "lines": [
+    "Baveno VIII khuyến cáo nội soi trong 12 giờ kể từ lúc đến viện, sau khi đã hồi sức huyết động; nếu huyết động không ổn định thì soi sớm nhất có thể tuỳ khả năng. Hội gan mật Hoa Kỳ và hội nội soi châu Âu cùng mốc 12 giờ.",
+    "Trước soi 30 đến 90 phút, tiêm tĩnh mạch erythromycin 250 mi li gam một liều, nếu không có khoảng QT kéo dài. Mục đích là làm sạch dạ dày để nhìn rõ hơn. Các hội khác dùng cửa sổ 30 đến 120 phút.",
+    "Phân tích gộp của Bai năm 2011 cho thấy erythromycin làm dạ dày sạch ở 69% so với 37%, và giảm nhu cầu soi lần hai gần một nửa, dù không giảm tử vong.",
+    "Baveno VIII yêu cầu nơi điều trị có người soi trực 24 trên 7, thành thạo cầm máu giãn tĩnh mạch. Người bệnh cần bảo vệ đường thở hoặc không ổn định nên được soi ngay tại giường hồi sức.",
+    "Về an thần, propofol hoặc midazolam đều an toàn, propofol được hội gan châu Á ưu tiên. Lưu ý erythromycin ức chế CYP3A4, có thể kéo dài tác dụng midazolam và fentanyl."
+   ],
+   "id": "s02",
+   "dense": true
+  },
+  {
+   "layout": "compare",
+   "chapter": "Thắt vòng",
+   "title": "Thắt vòng là điều trị nội soi đầu tay",
+   "ref": "Baveno VIII 5.28–5.29 · AASLD GS 31 · ESGE KC 9 · Oh's 2026 ch. 52 · Garcia-Tsao 2010, Bảng 3",
+   "head": [
+    "",
+    "Thắt vòng",
+    "Tiêm xơ"
+   ],
+   "widths": "0.9fr 1.6fr 1.6fr",
+   "rows": [
+    {
+     "cells": [
+      "Vị trí",
+      "Thực quản và GOV1",
+      "Chỉ khi không thắt được"
+     ],
+     "at": 1,
+     "c": "teal"
+    },
+    {
+     "cells": [
+      "Hiệu quả",
+      "Cao hơn",
+      "Kém hơn"
+     ],
+     "at": 1,
+     "c": "green"
+    },
+    {
+     "cells": [
+      "Biến chứng",
+      "Ít hơn · loét sau thắt",
+      "Loét, sốt, đau ngực, viêm trung thất"
+     ],
+     "at": 2,
+     "c": "coral"
+    },
+    {
+     "cells": [
+      "Baveno VIII",
+      "GOV1: <b>chỉ</b> thắt vòng (B7: thắt hoặc keo)",
+      "Không phải đầu tay"
+     ],
+     "at": 3,
+     "c": "amber"
+    },
+    {
+     "cells": [
+      "Không đầu tay",
+      "Clip · chất cầm máu tại chỗ · keo fibrin · bột cầm máu",
+      "Bột cầm máu chỉ là cầu nối tạm"
+     ],
+     "at": 4,
+     "c": "violet"
+    }
+   ],
+   "lines": [
+    "Với giãn tĩnh mạch thực quản, Baveno VIII khuyến cáo cầm máu ngay bằng thắt vòng. Tiêm xơ từng là điều trị đầu tay, nay chỉ dùng khi không thắt được.",
+    "Thắt vòng hiệu quả hơn và ít biến chứng hơn.",
+    "Biến chứng của tiêm xơ gồm loét, sốt, đau ngực và viêm trung thất, theo sách hồi sức của Oh.",
+    "Một thay đổi của Baveno VIII so với Baveno VII: giãn tĩnh mạch dạ dày loại GOV1, tức kéo dài từ thực quản xuống bờ cong nhỏ, nay chỉ thắt vòng, không còn lựa chọn keo.",
+    "Clip, chất cầm máu tại chỗ, keo fibrin không dùng làm đầu tay. Bột cầm máu có một thử nghiệm nhỏ đầy hứa hẹn, nhưng nhóm chứng được soi muộn và nặng hơn, nên vai trò hiện tại chỉ là cầu nối tạm."
+   ],
+   "id": "s03"
+  },
+  {
+   "layout": "compare",
+   "chapter": "Phân loại Sarin",
+   "title": "Giãn tĩnh mạch dạ dày: phân loại Sarin",
+   "ref": "Baveno VIII 5.29, 5.38–5.41 · ESGE 2022, tr. 1097 · APASL 2.4 · vẽ lại",
+   "head": [
+    "Loại",
+    "Vị trí",
+    "Xử trí cấp"
+   ],
+   "widths": "0.8fr 2fr 1.8fr",
+   "rows": [
+    {
+     "cells": [
+      "GOV1",
+      "Giãn thực quản kéo dài xuống bờ cong nhỏ",
+      "Như giãn thực quản: <b>thắt vòng</b>"
+     ],
+     "at": 1,
+     "c": "teal"
+    },
+    {
+     "cells": [
+      "GOV2",
+      "Giãn thực quản kéo dài về phía phình vị",
+      "Đường riêng: keo hoặc siêu âm nội soi → TIPS"
+     ],
+     "at": 2,
+     "c": "coral"
+    },
+    {
+     "cells": [
+      "IGV1",
+      "Giãn tĩnh mạch dạ dày đơn độc ở phình vị",
+      "Đường riêng: keo hoặc siêu âm nội soi → TIPS"
+     ],
+     "at": 2,
+     "c": "violet"
+    },
+    {
+     "cells": [
+      "Lạc chỗ",
+      "Ngoài thực quản và dạ dày",
+      "Nội mạch (TIPS, bít ngược dòng) hoặc nội soi"
+     ],
+     "at": 3,
+     "c": "amber"
+    }
+   ],
+   "lines": [
+    "Giãn tĩnh mạch dạ dày được phân loại theo Sarin, và loại quyết định cách xử trí.",
+    "GOV1 là giãn tĩnh mạch thực quản kéo dài xuống bờ cong nhỏ dạ dày. Xử trí như giãn thực quản, bằng thắt vòng.",
+    "GOV2, kéo dài về phía phình vị, và IGV1, giãn tĩnh mạch đơn độc ở phình vị, là biến cố nguy cơ cao. Baveno VIII tách chúng thành một đường xử trí riêng, cần nhóm đa chuyên khoa và hành động nhanh.",
+    "Giãn tĩnh mạch lạc chỗ, ngoài thực quản và dạ dày, được can thiệp nội mạch, tức TIPS hoặc bít tĩnh mạch ngược dòng, hoặc nội soi."
+   ],
+   "id": "s04"
+  },
+  {
+   "layout": "flow",
+   "chapter": "Phình vị",
+   "title": "Giãn tĩnh mạch phình vị: hai pha điều trị",
+   "ref": "Baveno VIII 5.39–5.41 · AASLD GS 44–46 · ESGE KC 12, 14 · tổng hợp, không phải hình gốc",
+   "nodes": [
+    {
+     "id": "a",
+     "t": "GOV2 / IGV1 chảy máu",
+     "d": "Vận mạch · kháng sinh · Hb 7–8 · nhóm đa chuyên khoa",
+     "x": 888,
+     "y": 170,
+     "w": 640,
+     "h": 110,
+     "c": "coral",
+     "at": 0
+    },
+    {
+     "id": "b",
+     "t": "Pha 1: cầm máu",
+     "d": "Keo cyanoacrylate qua nội soi hoặc siêu âm nội soi (coil + keo)",
+     "x": 470,
+     "y": 400,
+     "w": 640,
+     "h": 120,
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "id": "c",
+     "t": "Chụp cắt lớp cản quang",
+     "d": "Bản đồ bàng hệ · huyết khối · shunt",
+     "x": 1306,
+     "y": 400,
+     "w": 580,
+     "h": 120,
+     "c": "blue",
+     "at": 2
+    },
+    {
+     "id": "d",
+     "t": "Pha 2: dứt điểm",
+     "d": "TIPS ± nút búi giãn càng sớm càng tốt",
+     "x": 470,
+     "y": 610,
+     "w": 580,
+     "h": 110,
+     "c": "teal",
+     "at": 3
+    },
+    {
+     "id": "e",
+     "t": "Chống chỉ định TIPS",
+     "d": "Bít tĩnh mạch ngược dòng · nội soi · phẫu thuật",
+     "x": 1306,
+     "y": 610,
+     "w": 600,
+     "h": 110,
+     "c": "violet",
+     "at": 4
+    }
+   ],
+   "edges": [
+    {
+     "a": "a",
+     "b": "b",
+     "at": 1
+    },
+    {
+     "a": "a",
+     "b": "c",
+     "at": 2
+    },
+    {
+     "a": "b",
+     "b": "d",
+     "at": 3
+    },
+    {
+     "a": "d",
+     "b": "e",
+     "at": 4,
+     "label": "nếu không TIPS"
+    }
+   ],
+   "lines": [
+    "Với GOV2 và IGV1, Baveno VIII mô tả điều trị hai pha, có thể làm song song; nếu tuần tự thì giữ khoảng cách ngắn nhất. Nền tảng vẫn là thuốc vận mạch, kháng sinh và truyền máu hạn chế.",
+    "Pha một là cầm máu tức thời: tiêm keo cyanoacrylate qua nội soi thông thường, hoặc điều trị dưới siêu âm nội soi. Ở nơi có kinh nghiệm, đặt coil kèm keo dưới siêu âm nội soi có thể xoá búi cao hơn và giảm chảy máu muộn.",
+    "Chụp cắt lớp cản quang để vẽ bản đồ bàng hệ và tìm huyết khối, hướng dẫn pha hai.",
+    "Pha hai là dứt điểm: TIPS, có hoặc không kèm nút búi giãn, càng sớm càng tốt, là lựa chọn ưu tiên.",
+    "Nếu chống chỉ định TIPS, có thể bít tĩnh mạch ngược dòng, điều trị nội soi kể cả siêu âm nội soi, hoặc phẫu thuật, tuỳ giải phẫu và hội chẩn."
+   ],
+   "id": "s05"
+  },
+  {
+   "layout": "bars",
+   "chapter": "GAVAPROSEC",
+   "title": "GAVAPROSEC: TIPS sớm cho giãn tĩnh mạch phình vị",
+   "ref": "Cervoni, Lancet Gastroenterol Hepatol 2025 (theo bài tóm tắt Rudler 2026, tr. 229) · 105 người, 17 trung tâm Pháp",
+   "groups": [
+    {
+     "t": "Sống không chảy máu lại (%)",
+     "d": "p < 0,001",
+     "at": 1,
+     "c": "teal",
+     "bars": [
+      {
+       "k": "TIPS sớm",
+       "v": 77,
+       "lab": "77"
+      },
+      {
+       "k": "Keo + chẹn bê-ta",
+       "v": 37,
+       "lab": "37"
+      }
+     ]
+    },
+    {
+     "t": "Bệnh não gan 1 năm (%)",
+     "d": "Không khác",
+     "at": 2,
+     "c": "amber",
+     "bars": [
+      {
+       "k": "TIPS sớm",
+       "v": 35,
+       "lab": "35"
+      },
+      {
+       "k": "Keo + chẹn bê-ta",
+       "v": 32,
+       "lab": "32"
+      }
+     ]
+    }
+   ],
+   "max": 100,
+   "notes": [
+    {
+     "tag": "SỐNG CÒN",
+     "t": "Sống toàn bộ không khác",
+     "at": 3,
+     "c": "coral"
+    },
+    {
+     "tag": "NHÓM CHỨNG",
+     "t": "37% vẫn phải đặt TIPS",
+     "at": 3,
+     "c": "violet"
+    },
+    {
+     "tag": "GIỚI HẠN",
+     "t": "Chưa có toàn văn · nhãn mở",
+     "at": 4,
+     "c": "blue"
+    }
+   ],
+   "notes_w": 430,
+   "lines": [
+    "Bằng chứng cho TIPS sớm ở giãn tĩnh mạch phình vị đến từ thử nghiệm GAVAPROSEC tại Pháp, trên 105 người có GOV2 hoặc IGV1, Child đến 13 điểm.",
+    "TIPS sớm làm tỉ lệ sống không chảy máu lại tăng từ 37 lên 77%.",
+    "Bệnh não gan sau một năm không khác: 35 so với 32%.",
+    "Nhưng sống toàn bộ không khác, và 37% nhóm chứng cuối cùng vẫn phải đặt TIPS.",
+    "Thông tin này lấy từ bài tóm tắt, chưa có toàn văn thử nghiệm. Thông điệp: TIPS giảm chảy máu lại rõ, còn lợi ích sống còn chưa được chứng minh ở nhóm này."
+   ],
+   "id": "s06"
+  },
+  {
+   "layout": "compare",
+   "chapter": "Nguồn khác",
+   "title": "Không phải chảy máu nào ở xơ gan cũng do giãn tĩnh mạch",
+   "ref": "Baveno VIII 5.1, 5.14, 5.43–5.44, 5.47 · AASLD GS 44 · Fernández 2006, tr. 1052",
+   "head": [
+    "Nguồn",
+    "Điểm phân biệt",
+    "Xử trí"
+   ],
+   "widths": "1fr 1.6fr 1.6fr",
+   "rows": [
+    {
+     "cells": [
+      "Loét sau thắt",
+      "Vài ngày sau thắt · nguy cơ cao khi MELD &gt; 18 hoặc thắt cấp cứu",
+      "Cá thể hoá: vận mạch, nội soi, stent, TIPS"
+     ],
+     "at": 1,
+     "c": "coral"
+    },
+    {
+     "cells": [
+      "Bệnh dạ dày tăng áp cửa",
+      "Rỉ máu lan toả, thường mạn",
+      "Chẹn bê-ta · nặng: TIPS"
+     ],
+     "at": 2,
+     "c": "amber"
+    },
+    {
+     "cells": [
+      "GAVE",
+      "Thiếu máu mạn, truyền máu lặp lại",
+      "Thắt vòng hơn đốt plasma argon"
+     ],
+     "at": 2,
+     "c": "violet"
+    },
+    {
+     "cells": [
+      "Loét dạ dày tá tràng",
+      "Ổ loét khi soi",
+      "Tiếp tục ức chế bơm proton"
+     ],
+     "at": 3,
+     "c": "teal"
+    }
+   ],
+   "lines": [
+    "Ở người xơ gan chảy máu tiêu hoá, giãn tĩnh mạch là nguồn thường gặp nhất nhưng không phải duy nhất. Trong thử nghiệm của Fernández, giãn tĩnh mạch thực quản chiếm 64%, dạ dày 5%, loét 10%, bệnh dạ dày tăng áp cửa 8%.",
+    "Loét sau thắt xuất hiện vài ngày sau thắt vòng, nguy cơ cao khi MELD trên 18 hoặc thắt trong cấp cứu; xử trí cá thể hoá.",
+    "Bệnh dạ dày tăng áp cửa gây rỉ máu lan toả, xử trí bằng hạ áp cửa với chẹn bê-ta, nặng thì TIPS. Giãn mạch hang vị, GAVE, cần truyền máu lặp lại thì thắt vòng tốt hơn đốt plasma argon.",
+    "Và loét dạ dày tá tràng thì tiếp tục thuốc ức chế bơm proton. Đây là lý do nội soi là bước bắt buộc, không thể đoán nguồn chỉ dựa vào tiền sử xơ gan."
+   ],
+   "id": "s07"
+  },
+  {
+   "layout": "box",
+   "chapter": "Ức chế bơm proton",
+   "title": "Thuốc ức chế bơm proton: ngừng khi đã rõ nguồn",
+   "ref": "Baveno VIII 5.14, 5.48 · AASLD GS 37",
+   "box": {
+    "tag": "BAVENO VIII 5.14",
+    "t": "Nếu đã bắt đầu trước soi, <b>ngừng</b> ức chế bơm proton khi xác nhận chảy máu do tăng áp cửa, trừ khi có chỉ định khác",
+    "at": 0,
+    "c": "teal"
+   },
+   "notes": [
+    {
+     "tag": "LOÉT SAU THẮT",
+     "t": "Chưa đủ bằng chứng dùng thường quy để phòng (5.48)",
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "tag": "VÌ SAO",
+     "t": "Dùng kéo dài ở xơ gan không có lợi khi nguồn là giãn tĩnh mạch",
+     "at": 2,
+     "c": "coral"
+    },
+    {
+     "tag": "THỰC HÀNH",
+     "t": "Ghi rõ ngày ngừng trong y lệnh sau nội soi",
+     "at": 3,
+     "c": "blue"
+    }
+   ],
+   "lines": [
+    "Thuốc ức chế bơm proton thường được cho ngay khi người bệnh nôn máu, trước khi biết nguồn. Điều đó hợp lý.",
+    "Nhưng Baveno VIII khuyến cáo: khi nội soi đã xác nhận chảy máu do tăng áp cửa, ngừng thuốc, trừ khi có chỉ định khác. Cũng chưa đủ bằng chứng để dùng thường quy nhằm phòng loét sau thắt.",
+    "Hội gan mật Hoa Kỳ có cùng khuyến cáo. Việc để thuốc liều cao kéo dài sau khi đã xác định nguồn giãn tĩnh mạch là một sai lầm thường gặp.",
+    "Một mẹo thực hành: ghi rõ ngày ngừng trong y lệnh ngay sau nội soi."
+   ],
+   "id": "s08"
+  },
+  {
+   "layout": "quiz",
+   "chapter": "Tình huống",
+   "title": "Tình huống: chảy máu từ phình vị",
+   "ref": "Ca minh hoạ · Baveno VIII 5.29, 5.39–5.41 · AASLD GS 44",
+   "case": "Nam 61 tuổi, xơ gan viêm gan B, Child B 8. Nôn máu lượng nhiều. Đã cho vận mạch, kháng sinh. Nội soi: giãn tĩnh mạch thực quản nhỏ, búi giãn lớn ở phình vị đang rỉ máu, liên tục với búi thực quản (GOV2).",
+   "case_at": 0,
+   "q": "Hướng xử trí nào đúng nhất?",
+   "q_at": 1,
+   "options": [
+    "Thắt vòng búi phình vị như giãn thực quản",
+    "Cầm máu bằng keo cyanoacrylate (hoặc siêu âm nội soi), chụp cắt lớp vẽ bàng hệ, hội chẩn TIPS ± nút búi giãn sớm",
+    "Tiêm xơ búi phình vị",
+    "Chỉ dùng thuốc vận mạch, không can thiệp nội soi"
+   ],
+   "answer": 1,
+   "answer_at": 3,
+   "countdown": {
+    "after": 2,
+    "s": 8
+   },
+   "explain": "GOV2 là đường riêng · cầm máu: keo hoặc siêu âm nội soi (5.40) · dứt điểm: TIPS ± nút mạch sớm (5.41) · GOV1 mới thắt vòng",
+   "lines": [
+    "Tình huống. Nam 61 tuổi, xơ gan do viêm gan B, Child-Pugh B 8 điểm. Nôn máu lượng nhiều, đã cho vận mạch và kháng sinh. Nội soi: giãn tĩnh mạch thực quản nhỏ, và một búi giãn lớn ở phình vị đang rỉ máu, liên tục với búi thực quản, tức GOV2.",
+    "Hướng xử trí nào đúng nhất?",
+    "Quý vị có thể tạm dừng video để suy nghĩ.",
+    "Đáp án là B. GOV2 không xử trí như giãn thực quản. Pha cầm máu dùng keo cyanoacrylate qua nội soi hoặc điều trị dưới siêu âm nội soi; chụp cắt lớp cản quang vẽ bản đồ bàng hệ; và pha dứt điểm là TIPS, có hoặc không nút búi giãn, càng sớm càng tốt. Chỉ GOV1 mới thắt vòng như thực quản."
+   ],
+   "id": "s09"
+  },
+  {
+   "layout": "summary",
+   "chapter": "Tổng kết",
+   "title": "Năm thông điệp mang về",
+   "dense": true,
+   "items": [
+    {
+     "t": "Nội soi ≤ 12 giờ",
+     "d": "Sau hồi sức · erythromycin 250 mg 30–90 phút trước",
+     "c": "teal",
+     "at": 0
+    },
+    {
+     "t": "Thắt vòng đầu tay",
+     "d": "Thực quản và GOV1 · tiêm xơ khi không thắt được",
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "t": "Phình vị là đường riêng",
+     "d": "Keo hoặc siêu âm nội soi → TIPS ± nút mạch",
+     "c": "coral",
+     "at": 2
+    },
+    {
+     "t": "Tìm nguồn khác",
+     "d": "Loét sau thắt · dạ dày tăng áp cửa · GAVE · loét",
+     "c": "violet",
+     "at": 3
+    },
+    {
+     "t": "Ngừng ức chế bơm proton",
+     "d": "Khi đã xác nhận nguồn tăng áp cửa",
+     "c": "blue",
+     "at": 4
+    }
+   ],
+   "lines": [
+    "Tóm lại, thứ nhất: nội soi trong 12 giờ sau hồi sức, có erythromycin 250 mi li gam trước 30 đến 90 phút.",
+    "Thứ hai: thắt vòng là điều trị đầu tay cho giãn thực quản và GOV1.",
+    "Thứ ba: giãn tĩnh mạch phình vị là một đường riêng: keo hoặc siêu âm nội soi để cầm máu, rồi TIPS để dứt điểm.",
+    "Thứ tư: luôn tìm các nguồn chảy máu khác ở người xơ gan.",
+    "Thứ năm: ngừng ức chế bơm proton khi đã rõ nguồn do tăng áp cửa. Phần bốn: TIPS sớm và chảy máu kháng trị. Cảm ơn quý đồng nghiệp đã theo dõi Thư Viện Y Khoa Online."
+   ],
+   "id": "s10"
+  }
+ ]
+}

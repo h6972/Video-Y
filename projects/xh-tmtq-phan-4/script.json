@@ -1,0 +1,789 @@
+{
+ "title": "Vỡ giãn tĩnh mạch thực quản – Phần 4: TIPS sớm và chảy máu kháng trị",
+ "tts": "vieneu",
+ "vieneu": {
+  "voice": "Adam"
+ },
+ "voice": "vi-VN-NamMinhNeural",
+ "rate": "-8%",
+ "series": "THƯ VIỆN Y KHOA ONLINE",
+ "subtitle": "Xuất huyết do vỡ giãn tĩnh mạch thực quản",
+ "part": "Vỡ giãn tĩnh mạch thực quản · Phần 4/5",
+ "source_short": "Nguồn: Baveno VIII 2026 · AASLD 2024 · APASL 2025 · ESGE 2022 · EASL-TIPS 2025 · BSG 2026 · AGA 2019 · thử nghiệm gốc · Garcia-Tsao NEJM 2010 · Oh's, Hall, TCC",
+ "sign": "Thư Viện Y Khoa Online",
+ "lexicon": {
+  "Nicoară-Farcău": "ni cô a ra phác cau",
+  "García-Pagán": "gác xi a pa gan",
+  "Chavez-Tapia": "cha vét ta pi a",
+  "Baveno VIII": "ba vê nô tám",
+  "Garcia-Tsao": "gác xi a sao",
+  "Baveno VII": "ba vê nô bảy",
+  "GAVAPROSEC": "ga va prô sét",
+  "Child-Pugh": "chai pút",
+  "Villanueva": "vi da nu ê va",
+  "REACT-AVB": "ri ắc a vê bê",
+  "Escorsell": "ét co xen",
+  "Fernández": "phéc nan đét",
+  "Cochrane": "cốc ren",
+  "HALT-IT": "hôn ít",
+  "Ioannou": "i ô a nu",
+  "Baveno": "ba vê nô",
+  "Sharma": "sạc ma",
+  "µg/giờ": "mi crô gam mỗi giờ",
+  "mL/giờ": "mi li lít mỗi giờ",
+  "AASLD": "a a ét eo đê",
+  "APASL": "a pát xồ",
+  "Sarin": "sa rin",
+  "ESGE": "e ét gờ e",
+  "EASL": "i dồ",
+  "SCCM": "ét xê xê em",
+  "TIPS": "típ",
+  "PTFE": "pê tê ép e",
+  "HVPG": "hát vê pê gờ",
+  "MELD": "meo",
+  "ACLF": "a xê eo ép",
+  "GAVE": "ga vơ",
+  "GOV1": "gờ ô vê một",
+  "GOV2": "gờ ô vê hai",
+  "IGV1": "i gờ vê một",
+  "IGV2": "i gờ vê hai",
+  "Oh's": "ô",
+  "mmHg": "mi li mét thuỷ ngân",
+  "g/dL": "gam mỗi đề xi lít",
+  "BSG": "bê ét gờ",
+  "AGA": "a gờ a",
+  "Seo": "xê ô",
+  "Bai": "bai",
+  "INR": "i en a",
+  "MRI": "em a ai",
+  "Lv": "lờ vê",
+  "CT": "xê tê",
+  "QT": "kiu ti",
+  "Hb": "hê mô glô bin",
+  "µg": "mi crô gam"
+ },
+ "brand": {
+  "next": "Phần 5: Sau đợt cấp, sáu tuần đầu và áp dụng tại giường"
+ },
+ "scenes": [
+  {
+   "layout": "title",
+   "chapter": "Mở đầu",
+   "kicker": "VỠ GIÃN TĨNH MẠCH THỰC QUẢN · PHẦN 4/5",
+   "art": "varices",
+   "title": "TIPS sớm và<br>chảy máu kháng trị",
+   "subtitle": "Ba tiêu chí · cửa sổ 72 giờ · stent thực quản · TIPS cứu vãn",
+   "badges": [
+    {
+     "t": "≤ 72 giờ, lý tưởng < 24",
+     "c": "teal",
+     "at": 1
+    },
+    {
+     "t": "HR tử vong 0,43",
+     "c": "amber",
+     "at": 2
+    },
+    {
+     "t": "Stent hơn bóng chèn",
+     "c": "coral",
+     "at": 3
+    }
+   ],
+   "note": "Baveno VIII 2026 · AASLD 2024 · EASL-TIPS 2025 · BSG 2026 · García-Pagán 2010 · IPD-MA 2024 · Escorsell 2016",
+   "note_at": 3,
+   "lines": [
+    "Thưa quý đồng nghiệp, phần bốn bàn về can thiệp giải áp: TIPS, tức shunt cửa chủ trong gan qua đường tĩnh mạch cảnh.",
+    "Trong nhiều năm, TIPS chỉ được dùng khi mọi biện pháp khác đã thất bại. Nay, với một nhóm người bệnh nguy cơ cao, TIPS được đặt sớm, trong 72 giờ, dù chảy máu đã cầm, và điều này giảm tử vong.",
+    "Chúng ta sẽ xem bằng chứng, ba tiêu chí chọn người bệnh, những thay đổi về chống chỉ định, và cách xử trí khi chảy máu không cầm được.",
+    "Đây cũng là phần có nhiều điểm thực tế nhất với Việt Nam, nơi không phải bệnh viện nào cũng đặt được TIPS trong 72 giờ."
+   ],
+   "id": "s01"
+  },
+  {
+   "layout": "flow",
+   "chapter": "TIPS là gì",
+   "title": "TIPS giải áp hệ cửa thế nào",
+   "ref": "Garcia-Tsao 2010, tr. 824 · Baveno VIII 5.31 · EASL-TIPS 2025, tr. 189, 194 · tổng hợp, không phải hình gốc",
+   "nodes": [
+    {
+     "id": "a",
+     "t": "Tĩnh mạch cảnh trong",
+     "d": "Đường vào qua da",
+     "x": 470,
+     "y": 170,
+     "w": 520,
+     "h": 100,
+     "c": "blue",
+     "at": 0
+    },
+    {
+     "id": "b",
+     "t": "Tĩnh mạch gan",
+     "d": "Chọc qua nhu mô gan",
+     "x": 470,
+     "y": 380,
+     "w": 520,
+     "h": 100,
+     "c": "teal",
+     "at": 1
+    },
+    {
+     "id": "c",
+     "t": "Tĩnh mạch cửa",
+     "d": "Stent phủ PTFE 8–10 mm",
+     "x": 1306,
+     "y": 380,
+     "w": 520,
+     "h": 100,
+     "c": "coral",
+     "at": 1
+    },
+    {
+     "id": "d",
+     "t": "Giải áp trực tiếp",
+     "d": "Máu cửa về tim, bỏ qua sức cản trong gan",
+     "x": 888,
+     "y": 600,
+     "w": 640,
+     "h": 110,
+     "c": "amber",
+     "at": 2
+    }
+   ],
+   "edges": [
+    {
+     "a": "a",
+     "b": "b",
+     "at": 1
+    },
+    {
+     "a": "b",
+     "b": "c",
+     "at": 1,
+     "label": "shunt"
+    },
+    {
+     "a": "c",
+     "b": "d",
+     "at": 2
+    }
+   ],
+   "note": {
+    "t": "Thắt vòng xử lý búi tại chỗ · TIPS xử lý áp lực cửa",
+    "at": 3,
+    "c": "violet",
+    "y": 60
+   },
+   "lines": [
+    "TIPS được đặt qua tĩnh mạch cảnh trong, luồn xuống tĩnh mạch gan.",
+    "Từ đó chọc qua nhu mô gan vào tĩnh mạch cửa, rồi đặt một stent nối hai hệ. Baveno VIII yêu cầu stent phủ PTFE; hội gan châu Âu khuyên stent giãn nở có kiểm soát 8 đến 10 mi li mét.",
+    "Máu cửa đi thẳng về tim, bỏ qua sức cản trong gan. Đây là giải áp trực tiếp, không phụ thuộc thuốc.",
+    "Đó là điểm khác căn bản với thắt vòng: thắt vòng chỉ xử lý búi tại chỗ, còn TIPS xử lý chính áp lực cửa, nguyên nhân gốc."
+   ],
+   "id": "s02"
+  },
+  {
+   "layout": "list",
+   "chapter": "Tiêu chí",
+   "title": "Ba tiêu chí TIPS sớm theo Baveno VIII",
+   "ref": "Baveno VIII 5.31, 5.32 (pdf 36) · lưu đồ pdf 73 · AASLD GS 32 · García-Pagán 2010, tr. 2371",
+   "items": [
+    {
+     "t": "Child-Pugh C 10–13 điểm",
+     "d": "Không đòi hỏi chảy máu hoạt động",
+     "c": "coral",
+     "at": 1,
+     "n": "1"
+    },
+    {
+     "t": "Child-Pugh B > 7 + chảy máu hoạt động",
+     "d": "Khi nội soi lần đầu · tức B 8–9",
+     "c": "amber",
+     "at": 2,
+     "n": "2"
+    },
+    {
+     "t": "HVPG ≥ 20 mmHg lúc chảy máu",
+     "d": "Nơi đo được",
+     "c": "violet",
+     "at": 3,
+     "n": "3"
+    },
+    {
+     "t": "Thời điểm",
+     "d": "Trong 72 giờ, lý tưởng < 24 giờ · lỡ cửa sổ: tới 2 tuần (C) hoặc 1 tuần (B) vẫn có thể có lợi",
+     "c": "teal",
+     "at": 4
+    },
+    {
+     "t": "Chọn bệnh theo bằng chứng (lưu đồ)",
+     "d": "Tuổi < 75 · creatinin < 3 mg/dL · không suy tim",
+     "c": "blue",
+     "at": 5
+    }
+   ],
+   "lines": [
+    "Baveno VIII khuyến cáo TIPS sớm với stent phủ cho chảy máu từ giãn thực quản và GOV1, khi người bệnh có một trong ba tiêu chí.",
+    "Một: Child-Pugh C từ 10 đến 13 điểm.",
+    "Hai: Child-Pugh B trên 7 điểm, tức 8 hoặc 9, kèm chảy máu hoạt động khi nội soi lần đầu.",
+    "Ba: HVPG từ 20 mi li mét thuỷ ngân trở lên lúc chảy máu, ở nơi đo được.",
+    "Thời điểm là trong 72 giờ, lý tưởng dưới 24 giờ. Điểm mới của Baveno VIII: nếu lỡ cửa sổ này, đặt trong 2 tuần với Child C, hoặc 1 tuần với Child B kèm chảy máu hoạt động, vẫn có thể có lợi.",
+    "Lưu đồ của Baveno còn ghi tuổi dưới 75, creatinin dưới 3, không suy tim. Đây là tiêu chuẩn chọn bệnh của thử nghiệm gốc, nên hiểu là phạm vi của bằng chứng, không phải chống chỉ định tuyệt đối."
+   ],
+   "id": "s03",
+   "dense": true
+  },
+  {
+   "layout": "bars",
+   "chapter": "Bằng chứng",
+   "title": "García-Pagán 2010: thử nghiệm mở đường",
+   "ref": "García-Pagán, NEJM 2010, tr. 2370–2376 · 63 người, 9 trung tâm châu Âu",
+   "groups": [
+    {
+     "t": "Sống 6 tuần (%)",
+     "d": "NNT 3,3",
+     "at": 1,
+     "c": "teal",
+     "bars": [
+      {
+       "k": "TIPS sớm",
+       "v": 97,
+       "lab": "97"
+      },
+      {
+       "k": "Thuốc + thắt",
+       "v": 67,
+       "lab": "67"
+      }
+     ]
+    },
+    {
+     "t": "Sống 1 năm (%)",
+     "d": "NNT 4,0",
+     "at": 2,
+     "c": "green",
+     "bars": [
+      {
+       "k": "TIPS sớm",
+       "v": 86,
+       "lab": "86"
+      },
+      {
+       "k": "Thuốc + thắt",
+       "v": 61,
+       "lab": "61"
+      }
+     ]
+    },
+    {
+     "t": "Bệnh não gan 1 năm (%)",
+     "d": "p = 0,13",
+     "at": 3,
+     "c": "amber",
+     "bars": [
+      {
+       "k": "TIPS sớm",
+       "v": 28,
+       "lab": "28"
+      },
+      {
+       "k": "Thuốc + thắt",
+       "v": 40,
+       "lab": "40"
+      }
+     ]
+    }
+   ],
+   "max": 100,
+   "notes": [
+    {
+     "tag": "QUẦN THỂ",
+     "t": "Child C 10–13 hoặc B 7–9 + chảy máu hoạt động",
+     "at": 0,
+     "c": "blue"
+    },
+    {
+     "tag": "CHẢY MÁU",
+     "t": "Thất bại hoặc chảy máu lại 1 năm: 1 so với 14 người",
+     "at": 2,
+     "c": "coral"
+    },
+    {
+     "tag": "GIỚI HẠN",
+     "t": "Cỡ mẫu nhỏ · không đủ lực phân nhóm",
+     "at": 4,
+     "c": "violet"
+    }
+   ],
+   "notes_w": 450,
+   "lines": [
+    "Thử nghiệm mở đường là của García-Pagán trên tạp chí NEJM năm 2010: 63 người Child C hoặc Child B kèm chảy máu hoạt động, phân ngẫu nhiên vào TIPS trong 72 giờ hoặc thuốc kèm thắt vòng.",
+    "Sống sáu tuần 97% so với 67%, cứ khoảng ba người được đặt TIPS sớm thì cứu thêm một người.",
+    "Sống một năm 86% so với 61%. Thất bại kiểm soát hoặc chảy máu lại trong một năm chỉ 1 so với 14 người.",
+    "Điều làm nhiều người bất ngờ: bệnh não gan không tăng, 28 so với 40%.",
+    "Giới hạn là cỡ mẫu nhỏ, không đủ lực để phân tích dưới nhóm. Các thử nghiệm và phân tích gộp sau đó đã kiểm chứng lại kết quả này."
+   ],
+   "id": "s04"
+  },
+  {
+   "layout": "bars",
+   "chapter": "Phân tích gộp",
+   "title": "Phân tích gộp dữ liệu từng người bệnh 2024",
+   "ref": "Nicoară-Farcău, Hepatology 2024;79:624, tr. 627–628 · 8 nghiên cứu, 1.389 người",
+   "groups": [
+    {
+     "t": "Toàn bộ",
+     "d": "Tử vong 1 năm 18,4% so với 34,5% · NNT 6",
+     "at": 1,
+     "c": "teal",
+     "bars": [
+      {
+       "k": "HR",
+       "v": 0.43,
+       "lab": "0,43"
+      },
+      {
+       "k": "Mốc 1,0",
+       "v": 1.0,
+       "lab": "1,0"
+      }
+     ]
+    },
+    {
+     "t": "Child C",
+     "d": "HR 0,39 (0,26–0,59) · NNT 4,7",
+     "at": 2,
+     "c": "coral",
+     "bars": [
+      {
+       "k": "HR",
+       "v": 0.39,
+       "lab": "0,39"
+      },
+      {
+       "k": "Mốc 1,0",
+       "v": 1.0,
+       "lab": "1,0"
+      }
+     ]
+    },
+    {
+     "t": "Child B 8–9",
+     "d": "HR 0,38 (0,21–0,68)",
+     "at": 3,
+     "c": "amber",
+     "bars": [
+      {
+       "k": "HR",
+       "v": 0.38,
+       "lab": "0,38"
+      },
+      {
+       "k": "Mốc 1,0",
+       "v": 1.0,
+       "lab": "1,0"
+      }
+     ]
+    },
+    {
+     "t": "Child B 7",
+     "d": "HR 0,96 (0,32–2,85)",
+     "at": 4,
+     "c": "violet",
+     "bars": [
+      {
+       "k": "HR",
+       "v": 0.96,
+       "lab": "0,96"
+      },
+      {
+       "k": "Mốc 1,0",
+       "v": 1.0,
+       "lab": "1,0"
+      }
+     ]
+    }
+   ],
+   "max": 1.45,
+   "notes": [
+    {
+     "tag": "CHẢY MÁU LẠI",
+     "t": "sHR 0,22",
+     "at": 1,
+     "c": "teal"
+    },
+    {
+     "tag": "BỆNH NÃO GAN",
+     "t": "sHR 1,19 (0,96–1,49) · không tăng có ý nghĩa",
+     "at": 2,
+     "c": "amber"
+    },
+    {
+     "tag": "BÀI HỌC",
+     "t": "Vì sao ngưỡng là B > 7, không phải B ≥ 7",
+     "at": 4,
+     "c": "coral"
+    }
+   ],
+   "notes_w": 440,
+   "lines": [
+    "Bức tranh chung đến từ phân tích gộp dữ liệu từng người bệnh, cập nhật năm 2024: 8 nghiên cứu, gồm 4 thử nghiệm ngẫu nhiên và 4 nghiên cứu quan sát, 1.389 người.",
+    "TIPS sớm giảm tử vong một năm từ 34,5% xuống 18,4%, tỉ số nguy cơ 0,43, số cần điều trị là 6. Chảy máu lại giảm gần năm lần, và bệnh não gan không tăng có ý nghĩa.",
+    "Ở Child C, lợi ích rõ nhất: tỉ số nguy cơ 0,39, cứu một người cho mỗi khoảng năm người được đặt.",
+    "Ở Child B 8 đến 9, tỉ số nguy cơ 0,38.",
+    "Nhưng ở Child B 7 điểm, tỉ số nguy cơ 0,96, không thấy lợi ích. Đây chính là lý do Baveno VIII viết Child B trên 7, không phải từ 7 trở lên. Một chi tiết điểm số làm thay đổi chỉ định."
+   ],
+   "id": "s05"
+  },
+  {
+   "layout": "compare",
+   "chapter": "Chống chỉ định",
+   "title": "Chống chỉ định: Baveno VII so với Baveno VIII",
+   "ref": "Baveno VII 6.28 · Baveno VIII 5.33 · EASL-TIPS 2025, tr. 180–182",
+   "head": [
+    "Yếu tố",
+    "Trước đây",
+    "Baveno VIII (2026)"
+   ],
+   "widths": "1.2fr 1.4fr 1.8fr",
+   "rows": [
+    {
+     "cells": [
+      "ACLF",
+      "Thường bị loại",
+      "<b>Không</b> phải chống chỉ định tuyệt đối"
+     ],
+     "at": 1,
+     "c": "violet"
+    },
+    {
+     "cells": [
+      "Bệnh não gan rõ",
+      "Thường bị loại",
+      "Không tuyệt đối · đánh giá nguy cơ"
+     ],
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "cells": [
+      "Bilirubin, MELD cao",
+      "Ngưỡng ngầm định",
+      "Không có ngưỡng tuyệt đối được chứng minh"
+     ],
+     "at": 2,
+     "c": "coral"
+    },
+    {
+     "cells": [
+      "Viêm gan rượu nặng",
+      "Thường bị loại",
+      "Không tuyệt đối"
+     ],
+     "at": 2,
+     "c": "teal"
+    },
+    {
+     "cells": [
+      "Bệnh thận",
+      "Ngại đặt",
+      "Không ngưỡng creatinin hay lọc máu là chống chỉ định tuyệt đối (EASL)"
+     ],
+     "at": 3,
+     "c": "blue"
+    }
+   ],
+   "lines": [
+    "Baveno VIII nới rộng đáng kể nhóm người bệnh có thể được đặt TIPS sớm.",
+    "Suy gan cấp trên nền mạn và bệnh não gan rõ không còn là chống chỉ định tuyệt đối.",
+    "Bilirubin cao, MELD cao và viêm gan rượu nặng cũng vậy; hội gan châu Âu nói rõ không có ngưỡng bilirubin hay MELD tuyệt đối nào được chứng minh để loại TIPS.",
+    "Về thận, hội gan châu Âu không coi ngưỡng creatinin, giai đoạn bệnh thận mạn hay lọc máu là chống chỉ định tuyệt đối. Điều này không có nghĩa là đặt cho mọi người, mà là quyết định từng ca, có đánh giá nguy cơ bệnh não gan: tiền sử bệnh não gan, mức suy gan, hạ natri, tuổi cao, teo cơ, suy thận."
+   ],
+   "id": "s06"
+  },
+  {
+   "layout": "box",
+   "chapter": "Bất đồng",
+   "title": "Không phải ai cũng đồng ý: Hội tiêu hoá Anh 2026",
+   "ref": "BSG 2026, tr. 6–7 · AASLD GS 32 · Baveno VIII 5.31",
+   "box": {
+    "tag": "BSG 2026",
+    "t": "TIPS sớm sau chảy máu giãn thực quản <b>không khuyến nghị ngoài nghiên cứu</b> · chờ thử nghiệm REACT-AVB",
+    "at": 0,
+    "c": "coral"
+   },
+   "notes": [
+    {
+     "tag": "LÝ DO",
+     "t": "Các nghiên cứu rất không đồng nhất · gộp riêng RCT cần thêm bằng chứng",
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "tag": "THỰC TẾ",
+     "t": "Một RCT ở Anh: khó đặt trong 72 giờ ngay cả ở trung tâm chuyên sâu",
+     "at": 2,
+     "c": "violet"
+    },
+    {
+     "tag": "AASLD",
+     "t": "Nơi không có TIPS: cân nhắc chuyển tới trung tâm có khả năng",
+     "at": 3,
+     "c": "teal"
+    }
+   ],
+   "lines": [
+    "Cần biết rằng không phải hội nào cũng đồng ý. Hội tiêu hoá Anh năm 2026 viết rõ: TIPS sớm sau chảy máu giãn thực quản hiện không khuyến nghị ngoài nghiên cứu, trong khi chờ thử nghiệm REACT-AVB.",
+    "Lý do: các nghiên cứu trong phân tích gộp rất không đồng nhất, và phân tích gộp chỉ gồm thử nghiệm ngẫu nhiên cho rằng cần thêm bằng chứng.",
+    "Một thử nghiệm tại Anh, thiếu lực, không thấy lợi ích, và cho thấy việc đặt TIPS trong 72 giờ khó ngay cả ở trung tâm chuyên sâu.",
+    "Baveno VIII và hội gan mật Hoa Kỳ vẫn khuyến cáo mạnh. Hội gan mật Hoa Kỳ còn nói thêm: nơi không đặt được TIPS, cân nhắc chuyển người bệnh tới trung tâm có khả năng, và việc này nên làm sớm, trước khi chảy máu lại."
+   ],
+   "id": "s07"
+  },
+  {
+   "layout": "flow",
+   "chapter": "Kháng trị",
+   "title": "Chảy máu không cầm: cầu nối rồi TIPS cứu vãn",
+   "ref": "Baveno VIII 5.16, 5.35–5.37 · AASLD GS 34 · EASL-TIPS 2025, tr. 182–183 · Oh's 2026 ch. 52 · tổng hợp, không phải hình gốc",
+   "nodes": [
+    {
+     "id": "a",
+     "t": "Thất bại điều trị",
+     "d": "Không cầm hoặc chảy máu lại < 5 ngày dù thuốc + nội soi",
+     "x": 888,
+     "y": 170,
+     "w": 700,
+     "h": 110,
+     "c": "coral",
+     "at": 0
+    },
+    {
+     "id": "b",
+     "t": "Stent thực quản kim loại có phủ",
+     "d": "Ưu tiên · giữ tới 7 ngày",
+     "x": 470,
+     "y": 400,
+     "w": 600,
+     "h": 110,
+     "c": "teal",
+     "at": 1
+    },
+    {
+     "id": "c",
+     "t": "Bóng chèn",
+     "d": "Nếu không có stent · tối đa 24 giờ · bắt buộc nội khí quản",
+     "x": 1306,
+     "y": 400,
+     "w": 620,
+     "h": 110,
+     "c": "amber",
+     "at": 2
+    },
+    {
+     "id": "d",
+     "t": "TIPS cứu vãn",
+     "d": "Bàn từng ca, bất kể tuổi, Child, MELD (Baveno VIII)",
+     "x": 888,
+     "y": 620,
+     "w": 680,
+     "h": 110,
+     "c": "violet",
+     "at": 3
+    }
+   ],
+   "edges": [
+    {
+     "a": "a",
+     "b": "b",
+     "at": 1
+    },
+    {
+     "a": "a",
+     "b": "c",
+     "at": 2,
+     "label": "không có stent"
+    },
+    {
+     "a": "b",
+     "b": "d",
+     "at": 3
+    },
+    {
+     "a": "c",
+     "b": "d",
+     "at": 3
+    }
+   ],
+   "lines": [
+    "Thất bại điều trị, theo Baveno VIII, là không cầm được hoặc chảy máu lại trong 5 ngày dù đã phối hợp thuốc và nội soi.",
+    "Khi đó cần một cầu nối. Baveno VIII khuyến cáo stent thực quản kim loại tự nở có phủ ưu tiên hơn bóng chèn. Stent có thể giữ tới khoảng 7 ngày.",
+    "Nếu không có stent, dùng bóng chèn Sengstaken hoặc Minnesota, giữ tối đa 24 giờ để tránh hoại tử thực quản, và bảo vệ đường thở bằng nội khí quản là bắt buộc. Biến chứng có thể tử vong gồm hít sặc, thủng hoặc hoại tử thực quản, di lệch bóng.",
+    "Đích đến là TIPS cứu vãn. Baveno VIII bỏ các ngưỡng vô ích, khuyên bàn TIPS cứu vãn cho mọi trường hợp kháng trị, bất kể tuổi, Child hay MELD. Hội gan châu Âu vẫn giữ ngưỡng không khuyến cáo khi MELD từ 30, lactate từ 12 hoặc ACLF độ 3b; đây là bất đồng giữa hai văn bản."
+   ],
+   "id": "s08"
+  },
+  {
+   "layout": "bars",
+   "chapter": "Stent hay bóng",
+   "title": "Escorsell 2016: stent so với bóng chèn",
+   "ref": "Escorsell, Hepatology 2016, tr. 1957–1964 · 28 người, đa trung tâm Tây Ban Nha",
+   "groups": [
+    {
+     "t": "Thành công điều trị 15 ngày (%)",
+     "d": "p = 0,025",
+     "at": 1,
+     "c": "teal",
+     "bars": [
+      {
+       "k": "Stent",
+       "v": 66,
+       "lab": "66"
+      },
+      {
+       "k": "Bóng",
+       "v": 20,
+       "lab": "20"
+      }
+     ]
+    },
+    {
+     "t": "Không chảy máu ngày 15 (%)",
+     "d": "p = 0,037",
+     "at": 2,
+     "c": "green",
+     "bars": [
+      {
+       "k": "Stent",
+       "v": 85,
+       "lab": "85"
+      },
+      {
+       "k": "Bóng",
+       "v": 47,
+       "lab": "47"
+      }
+     ]
+    },
+    {
+     "t": "Biến cố bất lợi (%)",
+     "d": "p = 0,024",
+     "at": 3,
+     "c": "coral",
+     "bars": [
+      {
+       "k": "Stent",
+       "v": 31,
+       "lab": "31"
+      },
+      {
+       "k": "Bóng",
+       "v": 73,
+       "lab": "73"
+      }
+     ]
+    }
+   ],
+   "max": 100,
+   "notes": [
+    {
+     "tag": "SỐNG 6 TUẦN",
+     "t": "54% so với 40% · p = 0,46 (cỡ mẫu nhỏ)",
+     "at": 4,
+     "c": "amber"
+    },
+    {
+     "tag": "HÍT SẶC",
+     "t": "5 người dùng bóng, đều phải thở máy · không gặp ở nhóm stent",
+     "at": 3,
+     "c": "violet"
+    }
+   ],
+   "notes_w": 440,
+   "lines": [
+    "Bằng chứng cho stent đến từ thử nghiệm nhỏ của Escorsell năm 2016: 28 người chảy máu kháng trị.",
+    "Thành công điều trị, định nghĩa là sống, không chảy máu và không biến cố nặng sau 15 ngày, đạt 66% với stent so với 20% với bóng.",
+    "Không chảy máu tới ngày 15: 85% so với 47%.",
+    "Biến cố bất lợi ít hơn hẳn: 31% so với 73%. Năm người dùng bóng bị viêm phổi hít, đều phải thở máy; không ai ở nhóm stent.",
+    "Sống sáu tuần 54% so với 40%, chưa khác có ý nghĩa vì cỡ mẫu quá nhỏ. Dù vậy, an toàn hơn rõ ràng là lý do Baveno VIII ưu tiên stent."
+   ],
+   "id": "s09"
+  },
+  {
+   "layout": "quiz",
+   "chapter": "Tình huống",
+   "title": "Tình huống: Child B 9, chảy máu hoạt động",
+   "ref": "Ca minh hoạ · Baveno VIII 5.31, 5.33 · Nicoară-Farcău 2024 · AASLD GS 32",
+   "case": "Nam 49 tuổi, xơ gan do rượu, Child-Pugh B 9 điểm. Nội soi giờ thứ 8: búi giãn thực quản đang phụt máu → thắt vòng thành công. Tỉnh, huyết động ổn sau soi. Bệnh viện có can thiệp mạch.",
+   "case_at": 0,
+   "q": "Bước tiếp theo phù hợp nhất?",
+   "q_at": 1,
+   "options": [
+    "Tiếp tục vận mạch 5 ngày, chờ xem có chảy máu lại",
+    "Hội chẩn đặt TIPS sớm trong 72 giờ (lý tưởng < 24 giờ)",
+    "Chỉ đặt TIPS khi chảy máu lại",
+    "Đặt bóng chèn dự phòng 24 giờ"
+   ],
+   "answer": 1,
+   "answer_at": 3,
+   "countdown": {
+    "after": 2,
+    "s": 8
+   },
+   "explain": "Child B > 7 (B 9) + chảy máu hoạt động khi soi = tiêu chí TIPS sớm · không chờ chảy máu lại · Child B 8–9: HR tử vong 0,38",
+   "lines": [
+    "Tình huống. Nam 49 tuổi, xơ gan do rượu, Child-Pugh B 9 điểm. Nội soi giờ thứ 8 thấy búi giãn thực quản đang phụt máu, thắt vòng thành công. Sau soi tỉnh, huyết động ổn. Bệnh viện có can thiệp mạch.",
+    "Bước tiếp theo phù hợp nhất là gì?",
+    "Quý vị có thể tạm dừng video để suy nghĩ.",
+    "Đáp án là B. Child B 9, tức trên 7, kèm chảy máu hoạt động khi soi lần đầu, là tiêu chí TIPS sớm của Baveno VIII. TIPS nên đặt trong 72 giờ, lý tưởng dưới 24 giờ, không chờ chảy máu lại. Ở nhóm Child B 8 đến 9, phân tích gộp cho tỉ số nguy cơ tử vong 0,38. Huyết động ổn sau thắt vòng không làm mất chỉ định."
+   ],
+   "id": "s10"
+  },
+  {
+   "layout": "summary",
+   "chapter": "Tổng kết",
+   "title": "Năm thông điệp mang về",
+   "dense": true,
+   "items": [
+    {
+     "t": "Ba tiêu chí TIPS sớm",
+     "d": "C 10–13 · B > 7 + chảy máu hoạt động · HVPG ≥ 20",
+     "c": "coral",
+     "at": 0
+    },
+    {
+     "t": "Trong 72 giờ",
+     "d": "Lý tưởng < 24 giờ · không chờ chảy máu lại",
+     "c": "teal",
+     "at": 1
+    },
+    {
+     "t": "Giảm tử vong",
+     "d": "HR 0,43 · Child B 7 không lợi",
+     "c": "amber",
+     "at": 2
+    },
+    {
+     "t": "Chống chỉ định thu hẹp",
+     "d": "ACLF, MELD, viêm gan rượu không tuyệt đối",
+     "c": "violet",
+     "at": 3
+    },
+    {
+     "t": "Kháng trị: stent → TIPS cứu vãn",
+     "d": "Bóng ≤ 24 giờ, có nội khí quản",
+     "c": "blue",
+     "at": 4
+    }
+   ],
+   "lines": [
+    "Tóm lại, thứ nhất: ba tiêu chí TIPS sớm là Child C 10 đến 13, Child B trên 7 kèm chảy máu hoạt động, và HVPG từ 20.",
+    "Thứ hai: đặt trong 72 giờ, lý tưởng dưới 24 giờ, không chờ chảy máu lại; nơi không làm được thì chuyển sớm.",
+    "Thứ ba: TIPS sớm giảm tử vong, tỉ số nguy cơ 0,43, nhưng không có lợi ở Child B 7.",
+    "Thứ tư: Baveno VIII thu hẹp chống chỉ định, quyết định từng ca.",
+    "Thứ năm: chảy máu kháng trị dùng stent thực quản làm cầu nối, hoặc bóng chèn tối đa 24 giờ có nội khí quản, rồi TIPS cứu vãn. Phần năm: sau đợt cấp, sáu tuần đầu và áp dụng tại giường. Cảm ơn quý đồng nghiệp đã theo dõi Thư Viện Y Khoa Online."
+   ],
+   "id": "s11"
+  }
+ ]
+}

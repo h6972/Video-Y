@@ -1,0 +1,111 @@
+{
+ "title": "Vỡ giãn tĩnh mạch thực quản – video ngắn 3",
+ "tts": "vieneu",
+ "vieneu": {
+  "voice": "Mỹ Duyên",
+  "tempo": 1.15
+ },
+ "voice": "vi-VN-NamMinhNeural",
+ "rate": "-8%",
+ "series": "THƯ VIỆN Y KHOA ONLINE",
+ "subtitle": "Xuất huyết do vỡ giãn tĩnh mạch thực quản",
+ "part": "Vỡ giãn tĩnh mạch thực quản · Video ngắn",
+ "source_short": "Nguồn: Baveno VIII 2026 · AASLD 2024 · APASL 2025 · ESGE 2022 · EASL-TIPS 2025 · BSG 2026 · AGA 2019 · thử nghiệm gốc · Garcia-Tsao NEJM 2010 · Oh's, Hall, TCC",
+ "sign": "Thư Viện Y Khoa Online",
+ "lexicon": {
+  "Nicoară-Farcău": "ni cô a ra phác cau",
+  "García-Pagán": "gác xi a pa gan",
+  "Chavez-Tapia": "cha vét ta pi a",
+  "Baveno VIII": "ba vê nô tám",
+  "Garcia-Tsao": "gác xi a sao",
+  "Baveno VII": "ba vê nô bảy",
+  "GAVAPROSEC": "ga va prô sét",
+  "Child-Pugh": "chai pút",
+  "Villanueva": "vi da nu ê va",
+  "REACT-AVB": "ri ắc a vê bê",
+  "Escorsell": "ét co xen",
+  "Fernández": "phéc nan đét",
+  "Cochrane": "cốc ren",
+  "HALT-IT": "hôn ít",
+  "Ioannou": "i ô a nu",
+  "Baveno": "ba vê nô",
+  "Sharma": "sạc ma",
+  "µg/giờ": "mi crô gam mỗi giờ",
+  "mL/giờ": "mi li lít mỗi giờ",
+  "AASLD": "a a ét eo đê",
+  "APASL": "a pát xồ",
+  "Sarin": "sa rin",
+  "ESGE": "e ét gờ e",
+  "EASL": "i dồ",
+  "SCCM": "ét xê xê em",
+  "TIPS": "típ",
+  "PTFE": "pê tê ép e",
+  "HVPG": "hát vê pê gờ",
+  "MELD": "meo",
+  "ACLF": "a xê eo ép",
+  "GAVE": "ga vơ",
+  "GOV1": "gờ ô vê một",
+  "GOV2": "gờ ô vê hai",
+  "IGV1": "i gờ vê một",
+  "IGV2": "i gờ vê hai",
+  "Oh's": "ô",
+  "mmHg": "mi li mét thuỷ ngân",
+  "g/dL": "gam mỗi đề xi lít",
+  "BSG": "bê ét gờ",
+  "AGA": "a gờ a",
+  "Seo": "xê ô",
+  "Bai": "bai",
+  "INR": "i en a",
+  "MRI": "em a ai",
+  "Lv": "lờ vê",
+  "CT": "xê tê",
+  "QT": "kiu ti",
+  "Hb": "hê mô glô bin",
+  "µg": "mi crô gam"
+ },
+ "brand": {
+  "intro": false,
+  "outro_s": 3.5,
+  "next": "Trọn bài giảng: link ở bio · bình luận ghim"
+ },
+ "format": "vertical",
+ "scenes": [
+  {
+   "layout": "hook",
+   "kicker": "VỠ GIÃN TĨNH MẠCH",
+   "hook": "Tranexamic acid?<br>Không!",
+   "sub": "Bài học từ HALT-IT",
+   "c": "coral",
+   "lines": [
+    "Xuất huyết tiêu hoá do vỡ giãn tĩnh mạch, có nên cho tranexamic acid không?"
+   ],
+   "id": "s01"
+  },
+  {
+   "layout": "stats",
+   "chapter": "HALT-IT 2020",
+   "title": "12.009 người, mù đôi",
+   "ref": "HALT-IT, Lancet 2020 · Baveno VIII 5.25",
+   "cols": 1,
+   "h": 330,
+   "tiles": [
+    {
+     "tag": "HUYẾT KHỐI TĨNH MẠCH",
+     "v": 1.85,
+     "dec": 2,
+     "pre": "RR ",
+     "l": "Tăng 85% với tranexamic acid",
+     "d": "Tử vong do chảy máu: 3,7% so với 3,8%",
+     "c": "coral",
+     "at": 0
+    }
+   ],
+   "lines": [
+    "Thử nghiệm HALT-IT trên 12.009 người: tử vong do chảy máu 3,7% so với 3,8%, không khác.",
+    "Nhưng huyết khối tĩnh mạch tăng 85%, co giật cũng tăng.",
+    "Baveno VIII không khuyến cáo tranexamic acid trong chảy máu do giãn tĩnh mạch. Trọn bài giảng ở link trong bio nhé!"
+   ],
+   "id": "s02"
+  }
+ ]
+}
