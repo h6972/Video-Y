@@ -1,7 +1,7 @@
 name: Audio Adam – Ôn Tâm thần 13 câu
 on:
   push:
-    paths: ["tools/tam-than-adam/**", ".github/workflows/tam-than-adam.yml"]
+    paths: ["tools/tam-than-adam/**", "engine/vieneu_batch.py", ".github/workflows/tam-than-adam.yml"]
   workflow_dispatch:
 permissions:
   contents: write
