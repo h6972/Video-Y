@@ -1,0 +1,615 @@
+1
+00:00:04,900 --> 00:00:08,890
+Thưa quý đồng nghiệp, chào mừng quý vị đến với phần cuối của loạt bài Sốc tim.
+
+2
+00:00:09,090 --> 00:00:09,835
+Về sinh lý,
+
+3
+00:00:09,685 --> 00:00:14,816
+thiết bị hỗ trợ là giải pháp hợp lý nhất cho một chiếc bơm hỏng. Thực tế phức tạp hơn nhiều:
+
+4
+00:00:14,666 --> 00:00:18,280
+thiết bị kéo theo chảy máu, thiếu máu chi, tán huyết và đột quỵ.
+
+5
+00:00:18,480 --> 00:00:23,030
+Bài học lớn nhất của mười năm qua là chọn đúng người bệnh quan trọng hơn chọn đúng thiết bị.
+
+6
+00:00:23,230 --> 00:00:25,499
+Phần này đi qua cơ chế từng thiết bị,
+
+7
+00:00:25,349 --> 00:00:29,107
+các thử nghiệm từ IABP-SHOCK II đến DanGer Shock và ECLS-SHOCK,
+
+8
+00:00:28,957 --> 00:00:33,860
+cách vận hành ếch mô an toàn, cách chọn thiết bị và cách cai, rồi ôn tập toàn loạt.
+
+9
+00:00:35,310 --> 00:00:39,974
+Mục tiêu của hỗ trợ tuần hoàn cơ học tạm thời là phục hồi tưới máu não và cơ quan,
+
+10
+00:00:39,824 --> 00:00:44,488
+rồi duy trì cho tới khi hướng đi rõ ràng. ESC gọi đó là các cầu nối: tới hồi phục,
+
+11
+00:00:44,338 --> 00:00:47,460
+tới quyết định, tới thiết bị lâu dài hay tới ghép tim.
+
+12
+00:00:47,660 --> 00:00:51,751
+Vì vậy, chiến lược rút hỗ trợ phải được định trước khi đặt thiết bị,
+
+13
+00:00:51,601 --> 00:00:55,170
+và ACC đề nghị hội chẩn chăm sóc giảm nhẹ sớm ngay lúc đặt.
+
+14
+00:00:55,370 --> 00:00:58,975
+ACC phản đối mạnh việc dùng thường quy cho mọi người bệnh sốc tim;
+
+15
+00:00:58,825 --> 00:01:03,000
+chưa có thử nghiệm ngẫu nhiên nào cho thấy thiết bị cải thiện kết cục ở quần thể không chọn lọc.
+
+16
+00:01:04,200 --> 00:01:08,197
+Một con số minh hoạ: chỉ 5% người bệnh nhập viện vì sốc tim,
+
+17
+00:01:08,047 --> 00:01:13,390
+và 32% người bệnh nhồi máu ST chênh lên có sốc, thoả tiêu chuẩn của DanGer Shock.
+
+18
+00:01:14,840 --> 00:01:19,403
+Mỗi thiết bị tác động lên tuần hoàn theo cách riêng. Bóng đối xung bơm phồng đầu thì
+
+19
+00:01:19,253 --> 00:01:21,137
+tâm trương để tăng tưới máu vành,
+
+20
+00:01:20,987 --> 00:01:25,550
+xẹp cuối tâm trương để giảm hậu tải; mức tăng cung lượng chỉ 0,5 đến 1 lít mỗi phút.
+
+21
+00:01:25,750 --> 00:01:31,141
+Bơm vi trục Impella hút máu từ thất trái đẩy vào động mạch chủ lên, giảm tải thất trái;
+
+22
+00:01:30,991 --> 00:01:35,900
+Impella CP cho 3 đến 4 lít mỗi phút, Impella 5.5 tới 6 lít, đặt qua phẫu thuật.
+
+23
+00:01:36,100 --> 00:01:40,258
+TandemHeart hút máu từ nhĩ trái qua chọc vách, trả về động mạch đùi,
+
+24
+00:01:40,108 --> 00:01:41,850
+cho 3,5 đến 5 lít mỗi phút.
+
+25
+00:01:42,050 --> 00:01:45,348
+Ếch mô tĩnh mạch động mạch hỗ trợ cả hai thất lẫn hô hấp,
+
+26
+00:01:45,198 --> 00:01:50,981
+thường 3 đến 6 lít mỗi phút. Nhưng dòng máu chảy ngược trong động mạch chủ làm tăng hậu tải thất trái,
+
+27
+00:01:50,831 --> 00:01:53,080
+có thể làm thất trái giãn và phù phổi.
+
+28
+00:01:53,280 --> 00:01:57,961
+Impella RP và Protek Duo đưa máu từ nhĩ phải vào động mạch phổi, bỏ qua thất phải,
+
+29
+00:01:57,811 --> 00:02:00,448
+nhưng không hợp khi tăng áp phổi nặng. Lưu ý:
+
+30
+00:02:00,298 --> 00:02:04,150
+lưu lượng thiết bị không cộng đơn giản vào cung lượng tim tự nhiên.
+
+31
+00:02:05,600 --> 00:02:10,550
+Bóng đối xung từng được dùng rộng rãi dựa trên lý luận sinh lý, cho tới IABP-SHOCK II.
+
+32
+00:02:10,750 --> 00:02:17,572
+Thử nghiệm phân ngẫu nhiên 600 người bệnh sốc tim do nhồi máu được tái thông sớm. Tử
+
+33
+00:02:17,422 --> 00:02:20,669
+vong sau 30 ngày là 39,7% so với 41,3%,
+
+34
+00:02:20,519 --> 00:02:21,940
+không khác biệt.
+
+35
+00:02:22,140 --> 00:02:28,690
+Theo dõi trung vị 6,2 năm cũng không cho thấy khác biệt: 66,3% so với 67,0%.
+
+36
+00:02:28,890 --> 00:02:34,593
+Còn sốc tim do suy tim, nơi lý luận giảm hậu tải có vẻ hợp lý hơn? Altshock-2 tại Ý,
+
+37
+00:02:34,443 --> 00:02:40,212
+101 người: kết cục chính là sống hoặc cầu nối thành công sau 60 ngày, 81% so với 75%,
+
+38
+00:02:40,062 --> 00:02:45,170
+không khác biệt có ý nghĩa; thử nghiệm nhỏ nhưng không có tín hiệu lợi ích.
+
+39
+00:02:45,370 --> 00:02:50,540
+Vì vậy ESC khuyến cáo không dùng bóng đối xung ở người bệnh không chọn lọc, mức ba;
+
+40
+00:02:50,390 --> 00:02:55,561
+ACC/AHA xếp dùng thường quy là không lợi ích. Vai trò còn lại là cầu nối trong biến
+
+41
+00:02:55,411 --> 00:02:57,920
+chứng cơ học và giảm tải khi có ếch mô.
+
+42
+00:02:59,370 --> 00:03:04,150
+DanGer Shock là thử nghiệm đầu tiên chứng minh một thiết bị giảm tử vong trong sốc tim.
+
+43
+00:03:04,000 --> 00:03:06,491
+360 người bệnh nhồi máu ST chênh lên có sốc,
+
+44
+00:03:06,341 --> 00:03:07,821
+tại Đan Mạch, Đức và Anh,
+
+45
+00:03:07,671 --> 00:03:11,280
+được phân vào Impella CP cộng điều trị chuẩn hoặc điều trị chuẩn.
+
+46
+00:03:11,480 --> 00:03:19,191
+Tử vong sau 180 ngày là 45,8% so với 58,5%, tỉ số nguy cơ 0,74, giảm tuyệt đối 12,7%,
+
+47
+00:03:19,041 --> 00:03:24,350
+số cần điều trị là 8; lợi ích kéo dài tới 10 năm theo dõi.
+
+48
+00:03:24,550 --> 00:03:31,378
+Cái giá phải trả cũng rõ: biến cố an toàn gộp, gồm chảy máu nặng, thiếu máu chi,
+
+49
+00:03:31,228 --> 00:03:38,140
+tán huyết, hỏng thiết bị, xảy ra ở 24,0% so với 6,2%; lọc máu 41,9% so với 26,7%.
+
+50
+00:03:38,340 --> 00:03:40,410
+Điều quan trọng nhất là ai được tuyển:
+
+51
+00:03:40,260 --> 00:03:43,391
+người bệnh hồi sinh sau ngừng tim ngoài viện mà còn hôn mê,
+
+52
+00:03:43,241 --> 00:03:46,675
+và người bệnh suy thất phải rõ, bị loại. Lý do: ở nhóm ngừng tim,
+
+53
+00:03:46,525 --> 00:03:49,050
+tổn thương não là nguyên nhân tử vong hàng đầu.
+
+54
+00:03:49,250 --> 00:03:52,903
+Bài học: lợi ích về tử vong là thật, nhưng chỉ ở một nhóm rất chọn lọc,
+
+55
+00:03:52,753 --> 00:03:55,320
+và không thể mở rộng sang mọi người bệnh sốc tim.
+
+56
+00:03:56,770 --> 00:04:03,442
+ESC 2026 khuyến cáo cân nhắc bơm vi trục ở người bệnh chọn lọc có sốc tim do nhồi máu ST chênh lên,
+
+57
+00:04:03,292 --> 00:04:08,911
+rối loạn chức năng tâm thu thất trái, và không có nguy cơ tổn thương não thiếu oxy,
+
+58
+00:04:08,761 --> 00:04:10,360
+mức 2a, bằng chứng B1.
+
+59
+00:04:10,560 --> 00:04:14,973
+Không có nguy cơ tổn thương não được định nghĩa là không ngừng tim ngoài viện còn điểm
+
+60
+00:04:14,823 --> 00:04:17,401
+Glasgow dưới 8 sau khi có lại tuần hoàn tự nhiên,
+
+61
+00:04:17,251 --> 00:04:19,830
+và không cần hồi sinh hoặc hồi sinh dưới 10 phút.
+
+62
+00:04:20,030 --> 00:04:26,476
+ACC/AHA 2025 cho rằng đặt bơm vi trục là hợp lý ở người bệnh nhồi máu ST chênh lên chọn
+
+63
+00:04:26,326 --> 00:04:28,720
+lọc có sốc nặng hoặc kháng trị,
+
+64
+00:04:28,570 --> 00:04:34,365
+mức 2a. Hội Hồi sức Pháp khuyến cáo cân nhắc Impella CP sau hội chẩn nhóm sốc,
+
+65
+00:04:34,215 --> 00:04:38,780
+và đề nghị Impella 5.0 hoặc 5.5 cho sốc ưu thế suy thất trái.
+
+66
+00:04:38,980 --> 00:04:42,490
+Chưa có thử nghiệm ngẫu nhiên nào ở sốc tim không do nhồi máu.
+
+67
+00:04:43,940 --> 00:04:49,769
+Ếch mô là thiết bị duy nhất hỗ trợ được cả hai thất lẫn trao đổi khí. Câu hỏi năm 2023 là:
+
+68
+00:04:49,619 --> 00:04:53,050
+đặt sớm, thường quy, có tốt hơn đặt khi cần cứu vãn?
+
+69
+00:04:53,250 --> 00:04:57,114
+ECLS-SHOCK, tại 44 trung tâm ở Đức và Slovenia,
+
+70
+00:04:56,964 --> 00:05:01,777
+trên 417 người bệnh sốc tim do nhồi máu với lactate trên 3:
+
+71
+00:05:01,627 --> 00:05:06,440
+tử vong sau 30 ngày là 47,8% so với 49,0%, không khác biệt.
+
+72
+00:05:06,640 --> 00:05:11,627
+Trong khi đó, chảy máu vừa hoặc nặng là 23,4% so với 9,6%,
+
+73
+00:05:11,477 --> 00:05:16,630
+và biến chứng mạch ngoại vi cần can thiệp 11,0% so với 3,8%.
+
+74
+00:05:16,830 --> 00:05:21,030
+ECMO-CS tại Cộng hoà Séc cũng không thấy khác biệt; đáng chú ý,
+
+75
+00:05:20,880 --> 00:05:26,944
+39% người bệnh nhóm bảo tồn cuối cùng vẫn được đặt ếch mô. EURO SHOCK dừng sớm với 35 người,
+
+76
+00:05:26,794 --> 00:05:27,780
+không đủ lực.
+
+77
+00:05:27,980 --> 00:05:32,657
+Phân tích gộp dữ liệu cá thể bốn thử nghiệm, 567 người: không giảm tử vong,
+
+78
+00:05:32,507 --> 00:05:37,787
+nhưng tăng chảy máu nặng và thiếu máu chi. Vì vậy ESC khuyến cáo không dùng hỗ trợ cơ
+
+79
+00:05:37,637 --> 00:05:40,020
+học ở sốc do nhồi máu không chọn lọc,
+
+80
+00:05:39,870 --> 00:05:41,650
+mức ba, vì nguy cơ gây hại.
+
+81
+00:05:43,100 --> 00:05:44,920
+Ở mức người làm hồi sức cần biết,
+
+82
+00:05:44,770 --> 00:05:49,222
+ELSO nhấn mạnh mấy nguyên tắc. Lưu lượng nên ở mức thấp nhất đủ cho tưới máu cơ quan,
+
+83
+00:05:49,072 --> 00:05:50,690
+để hạn chế hậu tải thất trái.
+
+84
+00:05:50,890 --> 00:05:55,354
+Cần đặt cannula tưới máu chi xa 6 đến 8 Fr ngay khi đặt cannula động mạch đùi,
+
+85
+00:05:55,204 --> 00:05:59,000
+lưu lượng ít nhất 100 mi li lít mỗi phút, và theo dõi bằng quang phổ cận hồng ngoại.
+
+86
+00:06:00,200 --> 00:06:04,277
+Dấu hiệu thất trái quá tải gồm phù phổi, hiệu áp dưới 5 đến 10,
+
+87
+00:06:04,127 --> 00:06:07,644
+hình khói trong thất trái, van động mạch chủ không mở;
+
+88
+00:06:07,494 --> 00:06:13,068
+khi đó cần giảm tải. Nhưng EARLY-UNLOAD trên 116 người cho thấy giảm tải sớm thường quy
+
+89
+00:06:12,918 --> 00:06:15,063
+qua vách nhĩ không giảm tử vong:
+
+90
+00:06:14,913 --> 00:06:18,990
+46,6% so với 44,8%. Giảm tải khi có dấu hiệu, không thường quy.
+
+91
+00:06:19,190 --> 00:06:22,416
+Cuối cùng là hội chứng Bắc – Nam: khi tim hồi phục trước phổi,
+
+92
+00:06:22,266 --> 00:06:25,394
+thất trái tống máu chưa được oxy hoá lên quai động mạch chủ,
+
+93
+00:06:25,244 --> 00:06:29,711
+nửa trên cơ thể nhận máu thiếu oxy. Vì vậy khí máu và SpO hai phải theo dõi ở tay phải,
+
+94
+00:06:29,561 --> 00:06:33,581
+kèm quang phổ cận hồng ngoại vùng não; xử trí bằng tối ưu phổi, giảm tống máu,
+
+95
+00:06:33,431 --> 00:06:36,310
+hoặc chuyển cấu hình tĩnh mạch – động mạch – tĩnh mạch.
+
+96
+00:06:37,760 --> 00:06:38,625
+Từ các nguồn,
+
+97
+00:06:38,475 --> 00:06:42,750
+cách chọn thiết bị có thể tóm tắt theo kiểu hình. Câu hỏi đầu tiên luôn là:
+
+98
+00:06:42,600 --> 00:06:45,830
+đã hội chẩn nhóm sốc chưa, và có chiến lược thoát không.
+
+99
+00:06:46,030 --> 00:06:50,066
+Nhồi máu ST chênh lên, ưu thế thất trái, không ngừng tim kèm hôn mê,
+
+100
+00:06:49,916 --> 00:06:52,580
+không đáp ứng điều trị: cân nhắc Impella CP.
+
+101
+00:06:52,780 --> 00:06:57,763
+Suy hai thất, kèm suy hô hấp, giai đoạn E hoặc ngừng tim kháng trị: ếch mô có chọn lọc,
+
+102
+00:06:57,613 --> 00:06:58,930
+kèm giảm tải khi cần.
+
+103
+00:06:59,130 --> 00:07:03,955
+Ưu thế thất phải: thiết bị hỗ trợ thất phải khi không có tăng áp phổi nặng; nếu có,
+
+104
+00:07:03,805 --> 00:07:04,800
+ưu tiên ếch mô.
+
+105
+00:07:05,000 --> 00:07:06,196
+Biến chứng cơ học:
+
+106
+00:07:06,046 --> 00:07:10,379
+bóng đối xung làm cầu nối tới phẫu thuật. Còn sốc tim do suy tim mất bù:
+
+107
+00:07:10,229 --> 00:07:12,471
+không dùng bóng đối xung thường quy;
+
+108
+00:07:12,321 --> 00:07:16,190
+cân nhắc Impella 5.5 làm cầu nối tới thiết bị lâu dài hoặc ghép.
+
+109
+00:07:16,390 --> 00:07:20,997
+Và cũng quan trọng không kém là biết khi nào không đặt: tổn thương não không hồi phục,
+
+110
+00:07:20,847 --> 00:07:24,780
+bệnh không có hướng hồi phục hay cầu nối, hoặc không có chiến lược thoát.
+
+111
+00:07:26,230 --> 00:07:28,674
+Cai hỗ trợ là giai đoạn ít bằng chứng nhất;
+
+112
+00:07:28,524 --> 00:07:33,316
+ACC nhấn mạnh không có chỉ số đơn lẻ nào đủ để quyết định cai. Nguyên tắc chung là giảm
+
+113
+00:07:33,166 --> 00:07:34,436
+thuốc vận mạch trước,
+
+114
+00:07:34,286 --> 00:07:39,131
+rồi giảm thiết bị từng bước. Với ếch mô, Fried và cộng sự mô tả một quy trình chuẩn hoá:
+
+115
+00:07:38,981 --> 00:07:42,599
+người bệnh cần kiểu hình phù hợp với hồi phục, cơ quan cải thiện,
+
+116
+00:07:42,449 --> 00:07:44,200
+oxy hoá đủ và thuốc liều thấp.
+
+117
+00:07:44,400 --> 00:07:48,811
+Mỗi ngày, lưu lượng được giảm từng bước 0,5 lít mỗi phút tới tối thiểu 2 lít,
+
+118
+00:07:48,661 --> 00:07:51,190
+chờ khoảng một phút ở mỗi bước để đánh giá.
+
+119
+00:07:51,390 --> 00:07:56,389
+Người bệnh chưa sẵn sàng nếu huyết áp trung bình giảm hơn 10 đến 15 hoặc xuống dưới 65,
+
+120
+00:07:56,239 --> 00:07:58,340
+hay áp lực đổ đầy bên phải tăng rõ.
+
+121
+00:07:58,540 --> 00:08:01,875
+Khi người bệnh dung nạp 2 lít mỗi phút trong ít nhất 8 giờ,
+
+122
+00:08:01,725 --> 00:08:05,330
+thử tại giường bằng cách giảm xuống 1 lít trong khoảng một phút.
+
+123
+00:08:05,530 --> 00:08:11,389
+Rồi rút cannula tại phòng mổ dưới hướng dẫn siêu âm; nếu có thêm thiết bị giảm tải,
+
+124
+00:08:11,239 --> 00:08:14,759
+cai ếch mô trước. Còn levosimendan để hỗ trợ cai:
+
+125
+00:08:14,609 --> 00:08:19,574
+WEANILEVO trên 80 người cho thấy tỉ lệ thất bại cai 25% ở cả hai nhóm,
+
+126
+00:08:19,424 --> 00:08:22,325
+trong khi tổn thương thận cấp nhiều hơn,
+
+127
+00:08:22,175 --> 00:08:26,590
+62,5% so với 38,5%. Không dùng levosimendan thường quy để cai.
+
+128
+00:08:28,040 --> 00:08:33,372
+Tình huống. Nam 58 tuổi, nhồi máu ST chênh lên thành trước, đã can thiệp,
+
+129
+00:08:33,222 --> 00:08:39,619
+không ngừng tim. Sau 3 giờ với norepinephrine 0,3 và dobutamine 5, lactate tăng lên 5,8,
+
+130
+00:08:39,469 --> 00:08:45,156
+nước tiểu 15 mi li lít mỗi giờ. Phân suất tống máu 25%, thất phải bình thường,
+
+131
+00:08:45,006 --> 00:08:46,860
+SpO hai 96% với oxy mũi.
+
+132
+00:08:47,060 --> 00:08:49,530
+Lựa chọn hỗ trợ phù hợp nhất là gì?
+
+133
+00:08:49,730 --> 00:08:52,440
+Quý vị có thể tạm dừng video để suy nghĩ.
+
+134
+00:09:01,040 --> 00:09:05,395
+Đáp án là C. Người bệnh đã chuyển sang giai đoạn D: nhồi máu ST chênh lên,
+
+135
+00:09:05,245 --> 00:09:09,542
+ưu thế thất trái, không ngừng tim, không suy thất phải, không suy hô hấp,
+
+136
+00:09:09,392 --> 00:09:13,917
+đúng nhóm được tuyển trong DanGer Shock. ESC khuyến cáo cân nhắc bơm vi trục,
+
+137
+00:09:13,767 --> 00:09:18,520
+mức 2a. Bóng đối xung thường quy và ếch mô sớm thường quy đều không giảm tử vong;
+
+138
+00:09:18,370 --> 00:09:22,099
+thêm epinephrine chỉ làm nặng thêm. Sau đặt, theo dõi mạch chi,
+
+139
+00:09:21,949 --> 00:09:23,690
+tán huyết và chức năng thận.
+
+140
+00:09:25,140 --> 00:09:28,382
+Để khép lại loạt bài, chúng ta ôn lại năm ý lớn. Một:
+
+141
+00:09:28,232 --> 00:09:32,466
+sốc tim được định nghĩa bằng giảm tưới máu, chẩn đoán theo ba trụ cột,
+
+142
+00:09:32,316 --> 00:09:35,850
+và SCAI dùng để đo mức nặng, đánh giá lại sau 2 đến 3 giờ.
+
+143
+00:09:36,050 --> 00:09:40,522
+Hai: nhóm sốc là một biện pháp điều trị; norepinephrine là thuốc vận mạch đầu tay,
+
+144
+00:09:40,372 --> 00:09:43,421
+dobutamine hoặc milrinone là thuốc tăng co bóp đầu tay,
+
+145
+00:09:43,271 --> 00:09:45,160
+và dịch chỉ khi không sung huyết.
+
+146
+00:09:45,360 --> 00:09:49,073
+Ba: tái thông tổn thương thủ phạm là biện pháp có bằng chứng vững nhất;
+
+147
+00:09:48,923 --> 00:09:52,084
+biến chứng cơ học là cấp cứu ngoại khoa; và ở sốc thất phải,
+
+148
+00:09:51,934 --> 00:09:53,590
+đừng truyền dịch theo phản xạ.
+
+149
+00:09:53,790 --> 00:09:56,340
+Bốn: thiết bị chỉ có lợi khi chọn đúng người:
+
+150
+00:09:56,190 --> 00:09:59,220
+bóng đối xung và ếch mô thường quy không giảm tử vong;
+
+151
+00:09:59,070 --> 00:10:03,700
+bơm vi trục giảm tử vong ở nhồi máu ST chênh lên chọn lọc, đổi lại nhiều biến chứng.
+
+152
+00:10:03,900 --> 00:10:06,673
+Năm: mọi thiết bị cần chiến lược thoát ngay từ đầu,
+
+153
+00:10:06,523 --> 00:10:11,147
+và cai là quá trình từng bước. Tiếp theo là hai ca lâm sàng để áp dụng những gì đã học.
+
+154
+00:10:10,997 --> 00:10:14,130
+Cảm ơn quý đồng nghiệp đã theo dõi Thư Viện Y Khoa Online.

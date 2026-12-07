@@ -1,0 +1,579 @@
+1
+00:00:04,900 --> 00:00:08,810
+Thưa quý đồng nghiệp, chào mừng quý vị đến với phần hai của loạt bài Sốc tim.
+
+2
+00:00:09,010 --> 00:00:13,731
+Phần một đã trả lời câu hỏi thế nào là sốc tim. Phần này trả lời câu hỏi tiếp theo:
+
+3
+00:00:13,581 --> 00:00:16,760
+theo dõi người bệnh bằng gì, và dùng thuốc như thế nào.
+
+4
+00:00:16,960 --> 00:00:21,429
+Chúng ta sẽ đi qua catheter động mạch phổi và các chỉ số CPO, PAPi;
+
+5
+00:00:21,279 --> 00:00:23,685
+nhóm sốc và mạng lưới chuyển tuyến;
+
+6
+00:00:23,535 --> 00:00:28,390
+thuốc vận mạch và thuốc tăng co bóp với bằng chứng từ OptimaCC và DOREMI;
+
+7
+00:00:28,590 --> 00:00:32,180
+và các điều trị nội khoa khác, từ thuốc suy tim mạn đến thông khí.
+
+8
+00:00:33,630 --> 00:00:38,420
+Theo dõi ban đầu gồm điện tâm đồ 12 chuyển đạo làm ngay, rồi theo dõi liên tục.
+
+9
+00:00:38,620 --> 00:00:42,564
+Siêu âm tim là công cụ quan trọng nhất: cần làm khẩn để tìm nguyên nhân,
+
+10
+00:00:42,414 --> 00:00:45,304
+nhanh chóng loại trừ chèn ép tim, biến chứng cơ học,
+
+11
+00:00:45,154 --> 00:00:49,730
+tắc nghẽn đường ra thất trái và tổn thương van nặng, đồng thời đánh giá cả hai thất.
+
+12
+00:00:49,930 --> 00:00:53,134
+Đường động mạch được khuyến cáo cho mọi người bệnh sốc tim,
+
+13
+00:00:52,984 --> 00:00:55,515
+kèm catheter tĩnh mạch trung tâm để đo áp lực,
+
+14
+00:00:55,365 --> 00:00:58,000
+bão hoà oxy tĩnh mạch trung tâm và truyền thuốc.
+
+15
+00:00:58,200 --> 00:01:03,491
+Lactate nên được đo dày: Thiele và Hassager đề nghị mỗi giờ cho tới khi ổn định;
+
+16
+00:01:03,341 --> 00:01:06,190
+ACC đề nghị mỗi 2 đến 4 giờ khi bệnh nặng.
+
+17
+00:01:06,390 --> 00:01:11,556
+Nhưng lactate không nên dùng đơn độc: nó tăng do epinephrine, propofol, linezolid,
+
+18
+00:01:11,406 --> 00:01:13,820
+suy gan, và bị ảnh hưởng bởi lọc máu.
+
+19
+00:01:15,270 --> 00:01:18,000
+Catheter động mạch phổi là chủ đề còn tranh cãi:
+
+20
+00:01:17,850 --> 00:01:20,419
+ACC nói chưa có dữ liệu ngẫu nhiên chắc chắn,
+
+21
+00:01:20,269 --> 00:01:25,149
+và các phân tích quan sát có độ dị biệt rất cao. Các hội chỉ khuyến cáo đặt có chọn lọc,
+
+22
+00:01:24,999 --> 00:01:29,502
+khi người bệnh không đáp ứng điều trị ban đầu hoặc chẩn đoán chưa rõ. Khi đã đặt,
+
+23
+00:01:29,352 --> 00:01:32,620
+áp lực mao mạch phổi bít trên 15 gợi sung huyết thất trái.
+
+24
+00:01:32,820 --> 00:01:36,523
+Tỉ số nhĩ phải trên mao mạch phổi bít bình thường khoảng 0,5;
+
+25
+00:01:36,373 --> 00:01:38,970
+trên 0,6 gợi rối loạn chức năng thất phải.
+
+26
+00:01:39,170 --> 00:01:42,687
+PAPi bằng hiệu áp động mạch phổi chia áp lực nhĩ phải,
+
+27
+00:01:42,537 --> 00:01:47,113
+hữu ích nhất khi nhĩ phải trên 10. Ngưỡng thấp khác nhau theo quần thể:
+
+28
+00:01:46,963 --> 00:01:52,600
+dưới 0,9 ở sốc do nhồi máu, dưới 1,85 ở người suy tim sắp đặt thiết bị hỗ trợ thất trái.
+
+29
+00:01:52,800 --> 00:01:56,951
+Công suất tim, CPO, bằng MAP nhân cung lượng tim chia 451,
+
+30
+00:01:56,801 --> 00:02:02,469
+gộp áp lực và dòng chảy thành một con số. SCAI dùng ngưỡng từ 0,6 oát trở xuống;
+
+31
+00:02:02,319 --> 00:02:07,090
+tài liệu của Phân hội Suy tim ghi dưới 0,53 oát dự báo kết cục xấu.
+
+32
+00:02:07,290 --> 00:02:09,496
+Thời gian dùng thuốc trên 36 giờ,
+
+33
+00:02:09,346 --> 00:02:14,480
+công suất tim dưới 0,6 và PAPi dưới 1,0 ở giờ thứ 24 đều dự báo tử vong cao hơn.
+
+34
+00:02:15,930 --> 00:02:21,250
+Sốc tim đòi hỏi những quyết định mà không một chuyên khoa nào nắm trọn. ESC 2026 khuyến
+
+35
+00:02:21,100 --> 00:02:25,292
+cáo nhóm sốc đa chuyên khoa cho người bệnh có thể cần hỗ trợ cơ học,
+
+36
+00:02:25,142 --> 00:02:30,343
+mức một. Hội Hồi sức Pháp đề nghị thêm mạng lưới vùng quanh trung tâm chuyên sâu. ACC
+
+37
+00:02:30,193 --> 00:02:35,870
+khuyến cáo mạnh việc liên hệ sớm với trung tâm sốc tim cấp 1 ngay sau khi xác nhận chẩn đoán.
+
+38
+00:02:36,070 --> 00:02:41,080
+Bằng chứng chủ yếu là quan sát. Tại một trung tâm ở Hoa Kỳ,
+
+39
+00:02:40,930 --> 00:02:44,210
+sau khi triển khai nhóm sốc chuẩn hoá,
+
+40
+00:02:44,060 --> 00:02:49,070
+tỉ lệ sống 30 ngày tăng từ 47% năm 2016 lên 57,9% năm 2017,
+
+41
+00:02:49,270 --> 00:02:52,700
+và 76,6% năm 2018.
+
+42
+00:02:52,900 --> 00:02:54,887
+Ở người bệnh cần hỗ trợ cơ học,
+
+43
+00:02:54,737 --> 00:02:59,330
+mỗi giờ chậm nâng hỗ trợ liên quan tăng 9,9% nguy cơ tử vong. Cần đọc đúng:
+
+44
+00:02:59,180 --> 00:03:01,878
+đây là so sánh trước sau tại một trung tâm,
+
+45
+00:03:01,728 --> 00:03:05,492
+liên quan không phải nhân quả. Nhưng cùng với logic lâm sàng,
+
+46
+00:03:05,342 --> 00:03:08,750
+nó đủ để mọi hướng dẫn đặt nhóm sốc ở vị trí trung tâm.
+
+47
+00:03:10,200 --> 00:03:15,074
+Dịch trong sốc tim là con dao hai lưỡi. Các hướng dẫn đề nghị một thử thách dịch nhỏ
+
+48
+00:03:14,924 --> 00:03:16,874
+chỉ khi không có dấu sung huyết:
+
+49
+00:03:16,724 --> 00:03:19,630
+250 mi li lít dịch tinh thể trong 15 đến 30 phút.
+
+50
+00:03:19,830 --> 00:03:24,102
+Ở người bệnh tiền tải thấp, lượng dịch nhỏ này có thể cải thiện cung lượng tim;
+
+51
+00:03:23,952 --> 00:03:28,380
+ở người bệnh đã sung huyết, dịch làm phù phổi nặng hơn và làm thất phải giãn thêm.
+
+52
+00:03:28,580 --> 00:03:31,296
+Thiele và Hassager nhấn mạnh tránh giảm thể tích,
+
+53
+00:03:31,146 --> 00:03:33,339
+nhưng quyết định phải dựa trên sinh lý,
+
+54
+00:03:33,189 --> 00:03:37,109
+và khác nhau giữa suy thất trái và suy thất phải ưu thế. Ở sốc tim trái,
+
+55
+00:03:36,959 --> 00:03:38,890
+dịch không phải là điều trị chính.
+
+56
+00:03:40,340 --> 00:03:45,525
+Thuốc vận mạch nâng áp lực tưới máu nhưng không sửa được suy bơm, và làm tăng hậu tải,
+
+57
+00:03:45,375 --> 00:03:48,570
+tăng tiêu thụ oxy cơ tim. Câu hỏi là dùng thuốc nào.
+
+58
+00:03:48,770 --> 00:03:51,013
+OptimaCC là thử nghiệm ngẫu nhiên,
+
+59
+00:03:50,863 --> 00:03:54,460
+mù đôi tại Pháp trên 57 người bệnh sốc tim sau nhồi máu,
+
+60
+00:03:54,310 --> 00:03:59,508
+so sánh epinephrine với norepinephrine. Hai thuốc cho đáp ứng huyết động tương tự,
+
+61
+00:03:59,358 --> 00:04:04,556
+nhưng sốc kháng trị xảy ra ở 37% nhánh epinephrine so với 7% nhánh norepinephrine,
+
+62
+00:04:04,406 --> 00:04:06,280
+và thử nghiệm phải dừng sớm.
+
+63
+00:04:06,480 --> 00:04:12,621
+Phân tích gộp dữ liệu cá thể của Léopold trên 2.583 người bệnh cho thấy epinephrine
+
+64
+00:04:12,471 --> 00:04:16,952
+được dùng ở 37% số ca và liên quan tử vong ngắn hạn cao hơn,
+
+65
+00:04:16,802 --> 00:04:19,190
+tỉ số chênh sau hiệu chỉnh 4,7.
+
+66
+00:04:19,390 --> 00:04:21,630
+Cần đọc đúng: đây là dữ liệu quan sát,
+
+67
+00:04:21,480 --> 00:04:25,810
+người bệnh nặng hơn dễ được dùng epinephrine hơn. Nhưng bằng chứng chống lại
+
+68
+00:04:25,660 --> 00:04:28,340
+epinephrine và dopamine cùng chỉ về một hướng.
+
+69
+00:04:29,790 --> 00:04:35,019
+Các hội đồng thuận rằng norepinephrine là thuốc vận mạch đầu tay. ESC viết rằng thuốc vận mạch,
+
+70
+00:04:34,869 --> 00:04:37,852
+ưu tiên norepinephrine, có thể được cân nhắc, mức 2b;
+
+71
+00:04:37,702 --> 00:04:41,220
+Hội Hồi sức Pháp khuyến cáo norepinephrine đầu tay, mức 1 cộng.
+
+72
+00:04:41,420 --> 00:04:45,570
+Dopamine không nên dùng, trừ khi đó là thuốc vận mạch duy nhất có sẵn;
+
+73
+00:04:45,420 --> 00:04:49,570
+epinephrine có lẽ không nên dùng, trừ khi không còn lựa chọn nào khác.
+
+74
+00:04:49,770 --> 00:04:55,479
+ACC không khuyến khích dùng thuốc co mạch thuần như phenylephrine làm thuốc đầu tay đơn độc,
+
+75
+00:04:55,329 --> 00:04:58,560
+vì nó gây nhịp chậm phản xạ và giảm cung lượng tim.
+
+76
+00:04:58,760 --> 00:05:00,851
+Với vasopressin và angiotensin II,
+
+77
+00:05:00,701 --> 00:05:06,960
+Hội Hồi sức Pháp không đưa khuyến cáo vì chưa có bằng chứng. Vasopressin có thể làm tăng hậu tải thất trái,
+
+78
+00:05:06,810 --> 00:05:12,270
+nên Jentzer dành nó cho sốc ưu thế thất phải hoặc sốc hỗn hợp giãn mạch có cung lượng còn đủ.
+
+79
+00:05:12,470 --> 00:05:15,993
+Mục tiêu huyết áp trung bình trong sốc tim chưa được xác định;
+
+80
+00:05:15,843 --> 00:05:20,018
+MAP từ 65 trở lên thường được xem là đủ. Nguyên tắc chung: liều thấp nhất,
+
+81
+00:05:19,868 --> 00:05:22,140
+thời gian ngắn nhất đủ để giữ tưới máu.
+
+82
+00:05:23,590 --> 00:05:25,075
+Với thuốc tăng co bóp,
+
+83
+00:05:24,925 --> 00:05:30,232
+DOREMI là thử nghiệm ngẫu nhiên mù đôi duy nhất so sánh trực tiếp. 192 người bệnh sốc
+
+84
+00:05:30,082 --> 00:05:34,540
+tim tại một trung tâm ở Ottawa được phân vào milrinone hoặc dobutamine.
+
+85
+00:05:34,740 --> 00:05:40,812
+Kết cục chính, gộp tử vong nội viện, ngừng tim, ghép tim hoặc hỗ trợ cơ học, nhồi máu,
+
+86
+00:05:40,662 --> 00:05:45,770
+đột quỵ và lọc máu, xảy ra ở 49% so với 54%, khác biệt không có ý nghĩa.
+
+87
+00:05:45,970 --> 00:05:51,080
+Riêng tử vong nội viện là 37% so với 43%, cũng không khác biệt.
+
+88
+00:05:51,280 --> 00:05:55,099
+Thử nghiệm nhỏ và tuyển cả người bệnh SCAI B chưa có giảm tưới máu,
+
+89
+00:05:54,949 --> 00:06:00,630
+nên có thể thiếu lực. Phân tích Cochrane cũng không tìm thấy thuốc tăng co bóp nào ưu thế về tử vong.
+
+90
+00:06:02,080 --> 00:06:06,070
+Từ các nguồn, cách chọn thuốc có thể tóm tắt theo huyết áp và cung lượng.
+
+91
+00:06:06,270 --> 00:06:09,569
+Khi tụt huyết áp, MAP từ 65 trở xuống: bắt đầu norepinephrine,
+
+92
+00:06:09,419 --> 00:06:13,988
+rồi thêm dobutamine hoặc milrinone nếu cung lượng vẫn thấp. Phối hợp norepinephrine với
+
+93
+00:06:13,838 --> 00:06:16,020
+dobutamine hữu ích cho nhiều người bệnh.
+
+94
+00:06:16,220 --> 00:06:20,386
+Khi huyết áp còn giữ mà cung lượng thấp: dobutamine hoặc milrinone,
+
+95
+00:06:20,236 --> 00:06:24,761
+cả hai đều được làm thuốc đầu tay; khi suy thận nặng, ưu tiên dobutamine,
+
+96
+00:06:24,611 --> 00:06:28,117
+vì milrinone thải qua thận. Ở người đang dùng chẹn beta,
+
+97
+00:06:27,967 --> 00:06:32,073
+ESC nghiêng về levosimendan hoặc thuốc ức chế phosphodiesterase 3,
+
+98
+00:06:31,923 --> 00:06:34,830
+còn Hội Hồi sức Pháp cho rằng chưa đủ dữ liệu.
+
+99
+00:06:35,030 --> 00:06:40,167
+Khi không đáp ứng, nên cân nhắc thiết bị thay vì cộng thêm nhiều thuốc tăng co bóp;
+
+100
+00:06:40,017 --> 00:06:44,974
+cần thuốc tăng co bóp quá 48 giờ thì đánh giá lại toàn diện. Vasopressin và xanh
+
+101
+00:06:44,824 --> 00:06:48,940
+methylen là lựa chọn cứu vãn khi có giãn mạch kháng catecholamine.
+
+102
+00:06:50,390 --> 00:06:55,751
+Về liều. Norepinephrine 0,05 đến 1 mi crô gam mỗi ký mỗi phút theo ACC;
+
+103
+00:06:55,601 --> 00:06:59,420
+trong các nghiên cứu sốc tim, thường 0,05 đến 0,5.
+
+104
+00:06:59,620 --> 00:07:03,995
+Dobutamine 2 đến 10 mi crô gam mỗi ký mỗi phút theo ACC,
+
+105
+00:07:03,845 --> 00:07:06,410
+có thể tới 20 theo sách hồi sức.
+
+106
+00:07:06,610 --> 00:07:11,625
+Milrinone 0,125 đến 0,5 theo ACC; nhãn thuốc ghi 0,375 đến 0,75,
+
+107
+00:07:11,475 --> 00:07:18,085
+tối đa 1,13 mi li gam mỗi ký mỗi ngày. Liều nạp thường được bỏ để tránh tụt huyết áp,
+
+108
+00:07:17,935 --> 00:07:22,190
+và cần giảm liều khi độ thanh thải creatinine dưới 50.
+
+109
+00:07:22,390 --> 00:07:27,625
+Levosimendan 0,05 đến 0,2; liều nạp 6 đến 12 mi crô gam mỗi ký là tuỳ chọn,
+
+110
+00:07:27,475 --> 00:07:30,540
+và không dùng khi huyết áp tâm thu dưới 90.
+
+111
+00:07:30,740 --> 00:07:37,723
+Vasopressin 0,01 đến 0,04 đơn vị mỗi phút. Liều trên bảng đã được đối chiếu với nguồn và nhãn thuốc,
+
+112
+00:07:37,573 --> 00:07:40,730
+nhưng cần kiểm lại theo chế phẩm của đơn vị.
+
+113
+00:07:42,180 --> 00:07:46,741
+Các điều trị khác. Hội Hồi sức Pháp đề nghị ngừng thuốc suy tim mạn khi chẩn đoán sốc,
+
+114
+00:07:46,591 --> 00:07:51,203
+và không khởi trị lợi tiểu khi cần vận mạch liều cao hoặc cung lượng không đủ. ESC diễn
+
+115
+00:07:51,053 --> 00:07:52,383
+đạt theo hướng bổ sung:
+
+116
+00:07:52,233 --> 00:07:55,050
+không ngừng thuốc nền nếu không có giảm tưới máu rõ.
+
+117
+00:07:55,250 --> 00:07:58,237
+Truyền hồng cầu có thể cân nhắc khi huyết sắc tố dưới 8,
+
+118
+00:07:58,087 --> 00:07:59,960
+nhưng không phải chỉ định tự động.
+
+119
+00:08:00,160 --> 00:08:03,031
+Hạ thân nhiệt điều trị có lẽ không nên dùng:
+
+120
+00:08:02,881 --> 00:08:07,113
+thử nghiệm SHOCK-COOL trên 40 người không cải thiện công suất tim,
+
+121
+00:08:06,963 --> 00:08:09,030
+tử vong 30 ngày 60% so với 50%.
+
+122
+00:08:09,230 --> 00:08:12,527
+Về thông khí: 60 đến 80% người bệnh cần thở máy xâm lấn;
+
+123
+00:08:12,377 --> 00:08:17,359
+Hội Hồi sức Pháp khuyến cáo thở máy xâm lấn khi suy hô hấp giảm oxy. Nếu thử thông khí
+
+124
+00:08:17,209 --> 00:08:22,079
+không xâm lấn phải đánh giá lại trong một giờ. Áp lực dương cuối thì thở ra có lợi ở
+
+125
+00:08:21,929 --> 00:08:26,574
+suy thất trái nhưng có hại khi suy thất phải ưu thế. Riêng oxy dòng cao qua mũi,
+
+126
+00:08:26,424 --> 00:08:30,170
+Hội Hồi sức Pháp không đề nghị, còn Jentzer xem là một lựa chọn.
+
+127
+00:08:31,620 --> 00:08:37,200
+Tình huống. Nam 70 tuổi, nhồi máu cơ tim, đã can thiệp. Huyết áp 78 trên 52, MAP 60,
+
+128
+00:08:37,050 --> 00:08:41,014
+chi lạnh, lactate 3,8. Siêu âm thất trái giảm động lan toả,
+
+129
+00:08:40,864 --> 00:08:44,570
+không có biến chứng cơ học. Creatinine đang tăng nhanh.
+
+130
+00:08:44,770 --> 00:08:46,680
+Thuốc nên bắt đầu trước là gì?
+
+131
+00:08:46,880 --> 00:08:49,670
+Quý vị có thể tạm dừng video để suy nghĩ.
+
+132
+00:08:58,270 --> 00:09:03,073
+Đáp án là C. Người bệnh tụt huyết áp, nên norepinephrine là thuốc vận mạch đầu tay;
+
+133
+00:09:02,923 --> 00:09:07,670
+sau đó thêm thuốc tăng co bóp nếu cung lượng vẫn thấp. Vì chức năng thận đang xấu,
+
+134
+00:09:07,520 --> 00:09:12,323
+dobutamine được ưu tiên hơn milrinone. Milrinone đơn độc còn làm tụt huyết áp thêm;
+
+135
+00:09:12,173 --> 00:09:15,070
+dopamine và epinephrine không phải thuốc đầu tay.
+
+136
+00:09:16,520 --> 00:09:20,541
+Tóm lại, thứ nhất: siêu âm khẩn và đường động mạch cho mọi người bệnh;
+
+137
+00:09:20,391 --> 00:09:24,910
+catheter động mạch phổi đặt có chọn lọc, và đọc ngưỡng PAPi theo đúng quần thể.
+
+138
+00:09:25,110 --> 00:09:29,820
+Thứ hai: nhóm sốc và liên hệ sớm với trung tâm cấp 1 là một biện pháp điều trị.
+
+139
+00:09:30,020 --> 00:09:34,018
+Thứ ba: norepinephrine là thuốc vận mạch đầu tay; tránh dopamine,
+
+140
+00:09:33,868 --> 00:09:36,090
+và chỉ dùng epinephrine để cứu vãn.
+
+141
+00:09:36,290 --> 00:09:40,564
+Thứ tư: dobutamine hoặc milrinone cho kết quả tương đương; khi suy thận,
+
+142
+00:09:40,414 --> 00:09:41,480
+chọn dobutamine.
+
+143
+00:09:41,680 --> 00:09:46,691
+Thứ năm: dịch chỉ khi không sung huyết, 250 mi li lít trong 15 đến 30 phút. Phần ba:
+
+144
+00:09:46,541 --> 00:09:47,270
+tái thông,
+
+145
+00:09:47,120 --> 00:09:52,710
+biến chứng cơ học và sốc thất phải. Cảm ơn quý đồng nghiệp đã theo dõi Thư Viện Y Khoa Online.

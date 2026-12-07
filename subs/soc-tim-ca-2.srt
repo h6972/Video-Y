@@ -1,0 +1,295 @@
+1
+00:00:04,900 --> 00:00:06,199
+Thưa quý đồng nghiệp,
+
+2
+00:00:06,049 --> 00:00:10,410
+đây là ca lâm sàng thứ hai trong loạt bài Sốc tim của Thư Viện Y Khoa Online.
+
+3
+00:00:10,610 --> 00:00:14,287
+Một người bệnh nữ 55 tuổi có bệnh cơ tim giãn, khó thở tăng dần,
+
+4
+00:00:14,137 --> 00:00:18,972
+nhưng huyết áp vẫn gần như bình thường. Ca này minh hoạ cái bẫy lớn nhất của sốc tim:
+
+5
+00:00:18,822 --> 00:00:20,680
+chờ tụt huyết áp mới chẩn đoán.
+
+6
+00:00:20,880 --> 00:00:24,630
+Đây là ca bệnh minh hoạ do người soạn dựng để học, không phải bệnh án thật.
+
+7
+00:00:26,080 --> 00:00:30,344
+Nữ 55 tuổi, bệnh cơ tim giãn với phân suất tống máu 20%,
+
+8
+00:00:30,194 --> 00:00:33,576
+đang dùng chẹn beta và sacubitril valsartan,
+
+9
+00:00:33,426 --> 00:00:37,910
+khó thở tăng dần 5 ngày. Huyết áp 98 trên 70, nhịp tim 112.
+
+10
+00:00:38,110 --> 00:00:43,460
+Chi lạnh, nổi bông độ 2, tĩnh mạch cổ nổi, SpO hai 94% với oxy mũi.
+
+11
+00:00:43,660 --> 00:00:47,330
+Nước tiểu 0,3 mi li lít mỗi ký mỗi giờ. Lactate 2,6,
+
+12
+00:00:47,180 --> 00:00:52,610
+transaminase tăng gấp 4 lần. Siêu âm: thất trái giãn, chỉ số tim ước tính 1,6.
+
+13
+00:00:54,060 --> 00:01:00,048
+Điểm quyết định thứ nhất. Phân suất tống máu 20%, tĩnh mạch cổ nổi, chỉ số tim 1,6,
+
+14
+00:00:59,898 --> 00:01:04,690
+nổi bông độ 2, lactate 2,6, thiểu niệu, nhưng huyết áp 98 trên 70.
+
+15
+00:01:04,890 --> 00:01:06,880
+Nhận định phù hợp nhất là gì?
+
+16
+00:01:07,080 --> 00:01:09,950
+Quý vị có thể tạm dừng video để suy nghĩ.
+
+17
+00:01:18,550 --> 00:01:23,094
+Đáp án là C. Người bệnh đủ ba trụ cột: rối loạn chức năng thất trái nặng;
+
+18
+00:01:22,944 --> 00:01:27,789
+hai trong ba tiêu chí huyết động là áp lực đổ đầy tăng và chỉ số tim dưới 2,2;
+
+19
+00:01:27,639 --> 00:01:32,906
+giảm tưới máu có nổi bông là dấu lâm sàng và lactate là chỉ số chuyển hoá. Thiểu niệu
+
+20
+00:01:32,756 --> 00:01:35,976
+và creatinine đều là dấu thận nên chỉ tính một lần,
+
+21
+00:01:35,826 --> 00:01:37,360
+và ở đây không cần tới.
+
+22
+00:01:37,560 --> 00:01:43,320
+SCAI 2026 xếp giảm tưới máu dù huyết áp bình thường vào giai đoạn C. Đây không phải tiền sốc,
+
+23
+00:01:43,170 --> 00:01:44,707
+vì đã có giảm tưới máu;
+
+24
+00:01:44,557 --> 00:01:48,990
+và lactate chỉ hơi tăng không có nghĩa tưới máu đủ ở người suy tim mạn.
+
+25
+00:01:50,440 --> 00:01:55,429
+Điểm quyết định thứ hai. Người bệnh giai đoạn C, huyết áp 98 trên 70,
+
+26
+00:01:55,279 --> 00:01:58,514
+đang dùng chẹn beta và sacubitril valsartan,
+
+27
+00:01:58,364 --> 00:02:01,950
+creatinine tăng từ 90 lên 160 mi crô mol mỗi lít.
+
+28
+00:02:02,150 --> 00:02:04,380
+Xử trí thuốc phù hợp nhất là gì?
+
+29
+00:02:04,580 --> 00:02:07,370
+Quý vị có thể tạm dừng video để suy nghĩ.
+
+30
+00:02:15,970 --> 00:02:20,558
+Đáp án là B. Hội Hồi sức Pháp đề nghị ngừng thuốc suy tim mạn khi đã có sốc,
+
+31
+00:02:20,408 --> 00:02:24,529
+kể cả chẹn beta và thuốc hạ áp. Huyết áp còn giữ mà cung lượng thấp,
+
+32
+00:02:24,379 --> 00:02:26,281
+nên bắt đầu thuốc tăng co bóp;
+
+33
+00:02:26,131 --> 00:02:29,960
+dobutamine và milrinone đều được làm thuốc đầu tay theo DOREMI.
+
+34
+00:02:30,160 --> 00:02:34,491
+Vì chức năng thận đang xấu, dobutamine được ưu tiên: milrinone thải qua thận,
+
+35
+00:02:34,341 --> 00:02:39,270
+và liều nạp milrinone dễ gây tụt huyết áp. Norepinephrine chưa cần khi huyết áp còn giữ.
+
+36
+00:02:40,720 --> 00:02:45,070
+Điểm quyết định thứ ba. Sau 6 giờ dobutamine 5, lactate giảm còn 2,1,
+
+37
+00:02:44,920 --> 00:02:49,270
+nước tiểu tăng. Một đồng nghiệp đề nghị đặt bóng đối xung để chắc ăn.
+
+38
+00:02:49,470 --> 00:02:51,780
+Có nên đặt bóng đối xung thường quy không?
+
+39
+00:02:51,980 --> 00:02:54,930
+Quý vị có thể tạm dừng video để suy nghĩ.
+
+40
+00:03:03,530 --> 00:03:07,874
+Đáp án là B. Altshock-2, thử nghiệm ngẫu nhiên ở sốc tim do suy tim,
+
+41
+00:03:07,724 --> 00:03:12,438
+không cho thấy lợi ích: tỉ lệ sống hoặc cầu nối thành công 81% so với 75%,
+
+42
+00:03:12,288 --> 00:03:18,790
+khác biệt không có ý nghĩa. ESC và Hội Hồi sức Pháp đều khuyến cáo không dùng bóng đối xung thường quy.
+
+43
+00:03:18,990 --> 00:03:22,861
+Người bệnh đang đáp ứng với thuốc, nên tiếp tục theo dõi và đánh giá lại;
+
+44
+00:03:22,711 --> 00:03:25,460
+thiết bị chỉ thêm biến chứng khi không có chỉ định.
+
+45
+00:03:26,910 --> 00:03:31,565
+Điểm quyết định cuối. Giả sử sau 48 giờ, người bệnh vẫn cần dobutamine,
+
+46
+00:03:31,415 --> 00:03:36,070
+lactate dao động 2 đến 3, creatinine tiếp tục tăng. Người bệnh 55 tuổi,
+
+47
+00:03:35,920 --> 00:03:38,100
+chưa có chống chỉ định ghép tim.
+
+48
+00:03:38,300 --> 00:03:40,450
+Bước tiếp theo phù hợp nhất là gì?
+
+49
+00:03:40,650 --> 00:03:43,520
+Quý vị có thể tạm dừng video để suy nghĩ.
+
+50
+00:03:52,120 --> 00:03:56,935
+Đáp án là B. Khi cần thuốc tăng co bóp quá 48 giờ, cần đánh giá lại toàn diện;
+
+51
+00:03:56,785 --> 00:03:58,191
+khi đáp ứng không đủ,
+
+52
+00:03:58,041 --> 00:04:03,275
+nên cân nhắc thiết bị thay vì cộng thêm nhiều thuốc tăng co bóp. Nhóm sốc và nhóm suy
+
+53
+00:04:03,125 --> 00:04:05,009
+tim nâng cao cần bàn cầu nối:
+
+54
+00:04:04,859 --> 00:04:10,093
+Impella 5.0 hoặc 5.5 cho sốc ưu thế suy thất trái, thiết bị hỗ trợ thất trái lâu dài,
+
+55
+00:04:09,943 --> 00:04:10,870
+hay ghép tim.
+
+56
+00:04:11,070 --> 00:04:13,339
+Chăm sóc giảm nhẹ cũng nên tham gia sớm,
+
+57
+00:04:13,189 --> 00:04:17,684
+vì không phải người bệnh nào cũng đủ điều kiện cho các lựa chọn này. Bằng chứng về
+
+58
+00:04:17,534 --> 00:04:19,856
+thiết bị ở sốc tim do suy tim còn rất ít,
+
+59
+00:04:19,706 --> 00:04:23,300
+nên quyết định phải dựa vào hội chẩn và chiến lược thoát rõ ràng.
+
+60
+00:04:24,750 --> 00:04:29,820
+Tóm tắt diễn tiến. Lúc vào, huyết áp 98 trên 70 nhưng có nổi bông và lactate tăng:
+
+61
+00:04:29,670 --> 00:04:32,340
+sốc tim huyết áp bình thường, giai đoạn C.
+
+62
+00:04:32,540 --> 00:04:35,389
+Một giờ sau: ngừng chẹn beta và thuốc hạ áp,
+
+63
+00:04:35,239 --> 00:04:38,210
+bắt đầu dobutamine vì chức năng thận đang xấu.
+
+64
+00:04:38,410 --> 00:04:42,640
+Sáu giờ sau: lactate giảm, nước tiểu tăng; không đặt bóng đối xung thường quy.
+
+65
+00:04:42,840 --> 00:04:48,030
+Nếu sau 48 giờ không cải thiện: hội chẩn cầu nối và mời chăm sóc giảm nhẹ tham gia sớm.
+
+66
+00:04:49,480 --> 00:04:53,062
+Bài học thứ nhất: không chờ tụt huyết áp mới chẩn đoán sốc tim;
+
+67
+00:04:52,912 --> 00:04:55,950
+giảm tưới máu dù huyết áp bình thường là giai đoạn C.
+
+68
+00:04:56,150 --> 00:04:59,260
+Thứ hai: áp dụng đúng quy tắc chỉ tính dấu thận một lần.
+
+69
+00:04:59,460 --> 00:05:03,926
+Thứ ba: ngừng thuốc suy tim mạn khi đã sốc; dobutamine hay milrinone đều được,
+
+70
+00:05:03,776 --> 00:05:05,530
+suy thận thì chọn dobutamine.
+
+71
+00:05:05,730 --> 00:05:09,800
+Thứ tư: không đặt bóng đối xung thường quy, kể cả ở sốc tim do suy tim.
+
+72
+00:05:10,000 --> 00:05:15,287
+Thứ năm: sốc tim do suy tim mạn khác sốc tim do nhồi máu; bằng chứng về thiết bị còn ít,
+
+73
+00:05:15,137 --> 00:05:20,249
+nên cần hội chẩn cầu nối và chăm sóc giảm nhẹ sớm. Cảm ơn quý đồng nghiệp đã theo dõi
+
+74
+00:05:20,099 --> 00:05:23,110
+trọn loạt bài Sốc tim của Thư Viện Y Khoa Online.

@@ -1,0 +1,85 @@
+[
+ {
+  "out": "thumbs/soc-tim-phan-1.png",
+  "hook": "HA 98<br>VẪN SỐC?",
+  "line2": "Ba trụ cột chẩn đoán 2026",
+  "chips": [
+   "Lactate > 2",
+   "SCAI A–E"
+  ],
+  "badge": "PHẦN 1/4",
+  "tag": "Sinh lý · chẩn đoán",
+  "img": null,
+  "art": "<svg viewBox=\"0 0 760 700\" width=\"640\" height=\"590\"><path d=\"M380 600 C200 470 90 360 90 230 C90 140 160 80 245 80 C305 80 350 115 380 165 C410 115 455 80 515 80 C600 80 670 140 670 230 C670 360 560 470 380 600 Z\" fill=\"rgba(251,113,133,.18)\" stroke=\"#fb7185\" stroke-width=\"9\"/>\n<path d=\"M60 360 H230 L262 300 L295 430 L335 200 L378 470 L410 360 H700\" fill=\"none\" stroke=\"#60a5fa\" stroke-width=\"9\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>\n</svg>",
+  "c": "teal"
+ },
+ {
+  "out": "thumbs/soc-tim-phan-2.png",
+  "hook": "EPINEPHRINE<br>HAY NOREPI?",
+  "line2": "Vận mạch · tăng co bóp",
+  "chips": [
+   "OptimaCC 37% vs 7%",
+   "DOREMI"
+  ],
+  "badge": "PHẦN 2/4",
+  "tag": "Điều trị nội khoa",
+  "img": null,
+  "art": "<svg viewBox=\"0 0 760 700\" width=\"640\" height=\"590\"><path d=\"M380 600 C200 470 90 360 90 230 C90 140 160 80 245 80 C305 80 350 115 380 165 C410 115 455 80 515 80 C600 80 670 140 670 230 C670 360 560 470 380 600 Z\" fill=\"rgba(251,113,133,.18)\" stroke=\"#fb7185\" stroke-width=\"9\"/>\n<path d=\"M60 360 H230 L262 300 L295 430 L335 200 L378 470 L410 360 H700\" fill=\"none\" stroke=\"#60a5fa\" stroke-width=\"9\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>\n</svg>",
+  "c": "coral"
+ },
+ {
+  "out": "thumbs/soc-tim-phan-3.png",
+  "hook": "CAN THIỆP<br>MẤY NHÁNH?",
+  "line2": "CULPRIT-SHOCK",
+  "chips": [
+   "Chỉ thủ phạm",
+   "Biến chứng cơ học",
+   "Thất phải"
+  ],
+  "badge": "PHẦN 3/4",
+  "tag": "Điều trị nguyên nhân",
+  "img": null,
+  "art": "<svg viewBox=\"0 0 760 700\" width=\"640\" height=\"590\"><path d=\"M380 600 C200 470 90 360 90 230 C90 140 160 80 245 80 C305 80 350 115 380 165 C410 115 455 80 515 80 C600 80 670 140 670 230 C670 360 560 470 380 600 Z\" fill=\"rgba(251,113,133,.18)\" stroke=\"#fb7185\" stroke-width=\"9\"/>\n<path d=\"M60 360 H230 L262 300 L295 430 L335 200 L378 470 L410 360 H700\" fill=\"none\" stroke=\"#60a5fa\" stroke-width=\"9\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>\n</svg>",
+  "c": "amber"
+ },
+ {
+  "out": "thumbs/soc-tim-phan-4.png",
+  "hook": "IMPELLA<br>HAY ECMO?",
+  "line2": "DanGer · ECLS-SHOCK",
+  "chips": [
+   "IABP: không thường quy",
+   "Cai từng bước"
+  ],
+  "badge": "PHẦN 4/4",
+  "tag": "Hỗ trợ cơ học",
+  "img": null,
+  "art": "<svg viewBox=\"0 0 760 700\" width=\"640\" height=\"590\"><path d=\"M380 600 C200 470 90 360 90 230 C90 140 160 80 245 80 C305 80 350 115 380 165 C410 115 455 80 515 80 C600 80 670 140 670 230 C670 360 560 470 380 600 Z\" fill=\"rgba(251,113,133,.18)\" stroke=\"#fb7185\" stroke-width=\"9\"/>\n<path d=\"M60 360 H230 L262 300 L295 430 L335 200 L378 470 L410 360 H700\" fill=\"none\" stroke=\"#60a5fa\" stroke-width=\"9\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>\n</svg>",
+  "c": "violet"
+ },
+ {
+  "out": "thumbs/soc-tim-ca-1.png",
+  "hook": "3 GIỜ SAU<br>CAN THIỆP…",
+  "line2": "STEMI · SCAI C → D",
+  "chips": [
+   "4 điểm quyết định"
+  ],
+  "badge": "CA 1/2",
+  "tag": "Ca lâm sàng",
+  "img": null,
+  "art": "<svg viewBox=\"0 0 760 700\" width=\"640\" height=\"590\"><path d=\"M380 600 C200 470 90 360 90 230 C90 140 160 80 245 80 C305 80 350 115 380 165 C410 115 455 80 515 80 C600 80 670 140 670 230 C670 360 560 470 380 600 Z\" fill=\"rgba(251,113,133,.18)\" stroke=\"#fb7185\" stroke-width=\"9\"/>\n<path d=\"M60 360 H230 L262 300 L295 430 L335 200 L378 470 L410 360 H700\" fill=\"none\" stroke=\"#60a5fa\" stroke-width=\"9\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>\n</svg>",
+  "c": "blue"
+ },
+ {
+  "out": "thumbs/soc-tim-ca-2.png",
+  "hook": "HA 98/70<br>CÓ PHẢI SỐC?",
+  "line2": "Suy tim mạn mất bù",
+  "chips": [
+   "4 điểm quyết định"
+  ],
+  "badge": "CA 2/2",
+  "tag": "Ca lâm sàng",
+  "img": null,
+  "art": "<svg viewBox=\"0 0 760 700\" width=\"640\" height=\"590\"><path d=\"M380 600 C200 470 90 360 90 230 C90 140 160 80 245 80 C305 80 350 115 380 165 C410 115 455 80 515 80 C600 80 670 140 670 230 C670 360 560 470 380 600 Z\" fill=\"rgba(251,113,133,.18)\" stroke=\"#fb7185\" stroke-width=\"9\"/>\n<path d=\"M60 360 H230 L262 300 L295 430 L335 200 L378 470 L410 360 H700\" fill=\"none\" stroke=\"#60a5fa\" stroke-width=\"9\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>\n</svg>",
+  "c": "coral"
+ }
+]

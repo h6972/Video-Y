@@ -1,0 +1,97 @@
+{
+ "phan-1": {
+  "phut": 10,
+  "ch": [
+   "00:00 Mở đầu",
+   "00:33 Gánh nặng của sốc tim",
+   "01:17 Từ con số huyết áp đến giảm tưới máu",
+   "02:11 Tiền sốc khác sốc tim huyết áp bình thường",
+   "02:43 Vòng xoắn đi xuống của sốc tim",
+   "03:41 Huyết động của suy bơm",
+   "04:13 Tiêu chuẩn chẩn đoán sốc tim 2026: đủ cả ba trụ cột",
+   "05:20 Quy tắc dấu thận: chỉ tính một lần",
+   "05:51 Phân giai đoạn SCAI 2026",
+   "06:38 Bốn điểm mới của SCAI 2026",
+   "07:24 Ngoài mức nặng: kiểu hình",
+   "08:09 Tình huống: huyết áp 98/70",
+   "09:03 Năm thông điệp mang về"
+  ]
+ },
+ "phan-2": {
+  "phut": 10,
+  "ch": [
+   "00:00 Mở đầu",
+   "00:32 Theo dõi ban đầu",
+   "01:14 Catheter động mạch phổi: các chỉ số",
+   "02:15 Nhóm sốc: tổ chức cũng là điều trị",
+   "03:09 Dịch: con dao hai lưỡi",
+   "03:39 Epinephrine hay norepinephrine?",
+   "04:29 Khuyến cáo thuốc vận mạch",
+   "05:22 DOREMI: milrinone so với dobutamine",
+   "06:01 Chọn thuốc theo huyết áp và cung lượng",
+   "06:49 Liều thuốc trong sốc tim",
+   "07:41 Các điều trị nội khoa khác",
+   "08:30 Tình huống: chọn thuốc vận mạch",
+   "09:15 Năm thông điệp mang về"
+  ]
+ },
+ "phan-3": {
+  "phut": 8,
+  "ch": [
+   "00:00 Mở đầu",
+   "00:28 SHOCK 1999: tái thông cấp cứu",
+   "01:02 CULPRIT-SHOCK: chỉ can thiệp tổn thương thủ phạm",
+   "01:39 Khuyến cáo tái thông",
+   "02:25 Bốn biến chứng cơ học sau nhồi máu",
+   "03:19 Xử trí biến chứng cơ học: cầu nối tới sửa chữa",
+   "04:09 Bệnh van gây sốc",
+   "04:46 Sốc thất phải: phụ thuộc liên thất",
+   "05:23 Xử trí sốc thất phải theo từng bước",
+   "06:35 Tình huống: sốc ngày thứ 4 sau nhồi máu",
+   "07:24 Năm thông điệp mang về"
+  ]
+ },
+ "phan-4": {
+  "phut": 11,
+  "ch": [
+   "00:00 Mở đầu",
+   "00:34 Nguyên tắc chung",
+   "01:14 Bốn thiết bị và tác động huyết động",
+   "02:04 Bóng đối xung: hai thử nghiệm âm tính",
+   "02:58 DanGer Shock: thiết bị đầu tiên giảm tử vong",
+   "03:56 Ai nên được đặt bơm vi trục?",
+   "04:43 VA-ECMO sớm: không giảm tử vong",
+   "05:42 Vận hành VA-ECMO an toàn",
+   "06:37 Chọn thiết bị theo kiểu hình",
+   "07:25 Cai VA-ECMO từng bước",
+   "08:27 Tình huống: Impella hay ECMO?",
+   "09:24 Ôn tập toàn loạt Sốc tim"
+  ]
+ },
+ "ca-1": {
+  "phut": 6,
+  "ch": [
+   "00:00 Mở đầu",
+   "00:24 Lúc tiếp nhận",
+   "00:52 Có phải sốc tim? Làm gì ngay?",
+   "01:44 Tổn thương nhiều nhánh",
+   "02:34 Sau 3 giờ: xấu đi",
+   "03:26 Ngày thứ 3 với Impella",
+   "04:20 Tóm tắt diễn tiến",
+   "04:46 Bài học từ ca 1"
+  ]
+ },
+ "ca-2": {
+  "phut": 6,
+  "ch": [
+   "00:00 Mở đầu",
+   "00:25 Lúc tiếp nhận",
+   "00:53 Huyết áp bình thường: có phải sốc?",
+   "01:49 Thuốc nào trước?",
+   "02:40 Có nên đặt bóng đối xung?",
+   "03:26 Nếu không cải thiện sau 48 giờ",
+   "04:24 Tóm tắt diễn tiến",
+   "04:48 Bài học từ ca 2"
+  ]
+ }
+}

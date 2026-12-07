@@ -1,0 +1,495 @@
+1
+00:00:04,900 --> 00:00:08,810
+Thưa quý đồng nghiệp, chào mừng quý vị đến với phần ba của loạt bài Sốc tim.
+
+2
+00:00:09,010 --> 00:00:10,378
+Thuốc chỉ mua thời gian;
+
+3
+00:00:10,228 --> 00:00:13,929
+điều trị nguyên nhân mới giải quyết vấn đề. Trong sốc tim do nhồi máu,
+
+4
+00:00:13,779 --> 00:00:17,480
+cơ tim còn sống ở vùng thiếu máu là phần duy nhất có thể lấy lại được.
+
+5
+00:00:17,680 --> 00:00:20,958
+Phần này đi qua tái thông mạch vành từ SHOCK đến CULPRIT-SHOCK,
+
+6
+00:00:20,808 --> 00:00:23,590
+bốn biến chứng cơ học sau nhồi máu, bệnh van gây sốc,
+
+7
+00:00:23,790 --> 00:00:28,180
+và sốc thất phải, nơi nhiều phản xạ quen thuộc trong hồi sức lại có thể gây hại.
+
+8
+00:00:29,630 --> 00:00:33,087
+Năm 1999, thử nghiệm SHOCK so sánh tái thông cấp cứu,
+
+9
+00:00:32,937 --> 00:00:35,271
+bằng can thiệp qua da hoặc bắc cầu,
+
+10
+00:00:35,121 --> 00:00:39,140
+với ổn định nội khoa ban đầu ở người bệnh sốc tim do nhồi máu.
+
+11
+00:00:39,340 --> 00:00:44,009
+Ở kết cục chính sau 30 ngày, tử vong là 46,7% so với 56,0%,
+
+12
+00:00:43,859 --> 00:00:46,690
+khác biệt chưa có ý nghĩa thống kê.
+
+13
+00:00:46,890 --> 00:00:52,900
+Nhưng sau 6 tháng, tử vong là 50,3% so với 63,1%, có ý nghĩa. Kết cục chính âm tính,
+
+14
+00:00:52,750 --> 00:00:55,760
+lợi ích chỉ hiện rõ khi theo dõi lâu hơn.
+
+15
+00:00:55,960 --> 00:00:56,461
+Dù vậy,
+
+16
+00:00:56,311 --> 00:01:01,870
+lợi ích sống còn dài hạn đủ thuyết phục để các hướng dẫn của hội chuyên ngành khuyến cáo mạnh tái thông sớm.
+
+17
+00:01:03,320 --> 00:01:07,707
+Nhiều người bệnh sốc tim do nhồi máu có bệnh nhiều nhánh. Nên can thiệp tất cả các
+
+18
+00:01:07,557 --> 00:01:09,463
+nhánh hẹp ngay trong lần chụp đầu,
+
+19
+00:01:09,313 --> 00:01:10,910
+hay chỉ tổn thương thủ phạm?
+
+20
+00:01:11,110 --> 00:01:16,778
+CULPRIT-SHOCK phân ngẫu nhiên hai chiến lược, phân tích 685 người. Kết cục chính,
+
+21
+00:01:16,628 --> 00:01:20,252
+tử vong hoặc suy thận nặng cần lọc máu sau 30 ngày,
+
+22
+00:01:20,102 --> 00:01:26,110
+là 45,9% ở nhóm chỉ can thiệp thủ phạm so với 55,4% ở nhóm can thiệp nhiều nhánh ngay.
+
+23
+00:01:26,310 --> 00:01:31,660
+Riêng tử vong cũng thấp hơn, nguy cơ tương đối 0,84; lọc máu chỉ có xu hướng giảm.
+
+24
+00:01:31,860 --> 00:01:33,575
+Bài học: trong tình huống sốc,
+
+25
+00:01:33,425 --> 00:01:39,210
+làm ít hơn có thể tốt hơn. Các nhánh không thủ phạm được tái thông theo giai đoạn khi người bệnh đã ổn định.
+
+26
+00:01:40,660 --> 00:01:45,998
+Hướng dẫn hội chứng vành cấp ACC/AHA 2025 chỉ định tái thông cấp cứu động mạch thủ phạm
+
+27
+00:01:45,848 --> 00:01:47,430
+ở người bệnh có sốc tim,
+
+28
+00:01:47,280 --> 00:01:47,907
+mức một,
+
+29
+00:01:47,757 --> 00:01:52,916
+bất kể thời gian từ khi khởi phát triệu chứng. Hội Hồi sức Pháp khuyến cáo tương tự,
+
+30
+00:01:52,766 --> 00:01:57,270
+mức 1 cộng; những trường hợp đến muộn trên 12 giờ cần nhóm sốc thảo luận.
+
+31
+00:01:57,470 --> 00:02:02,006
+Can thiệp thường quy động mạch không thủ phạm trong lần đầu được xếp là có hại. Nếu
+
+32
+00:02:01,856 --> 00:02:04,173
+người bệnh vẫn còn sốc sau thủ thuật đầu,
+
+33
+00:02:04,023 --> 00:02:06,340
+có thể cân nhắc tái thông theo giai đoạn.
+
+34
+00:02:06,540 --> 00:02:11,117
+Tiêu sợi huyết chỉ dùng cho nhồi máu ST chênh lên khi không tiếp cận được tái thông
+
+35
+00:02:10,967 --> 00:02:14,850
+trong 120 phút và đau ngực dưới 6 giờ. Khi không thể can thiệp qua da,
+
+36
+00:02:14,700 --> 00:02:15,970
+bắc cầu chủ vành sớm.
+
+37
+00:02:16,170 --> 00:02:20,476
+Còn nên đặt hỗ trợ cơ học trước hay sau can thiệp: chưa đủ bằng chứng để khuyến cáo;
+
+38
+00:02:20,326 --> 00:02:24,880
+nhưng không nên trì hoãn hỗ trợ cơ học một cách không cần thiết ở người bệnh đang xấu đi.
+
+39
+00:02:26,330 --> 00:02:29,929
+Biến chứng cơ học hiếm hơn nhiều trong kỷ nguyên tái tưới máu,
+
+40
+00:02:29,779 --> 00:02:31,376
+nhưng tử vong vẫn rất cao,
+
+41
+00:02:31,226 --> 00:02:36,884
+và phần lớn là cấp cứu ngoại khoa. Đứt cơ nhú gây hở hai lá cấp xảy ra ở 0,05 đến 0,26% người bệnh,
+
+42
+00:02:36,734 --> 00:02:41,502
+điển hình 3 đến 5 ngày sau nhồi máu thành dưới hoặc thành bên. Âm thổi có thể vắng,
+
+43
+00:02:41,352 --> 00:02:44,061
+phân suất tống máu bình thường không loại trừ,
+
+44
+00:02:43,911 --> 00:02:48,790
+và siêu âm qua thực quản nhạy hơn qua thành ngực. Tử vong trong bệnh viện 10 đến 40%.
+
+45
+00:02:48,990 --> 00:02:51,205
+Thủng vách liên thất khoảng 0,3%,
+
+46
+00:02:51,055 --> 00:02:57,527
+với âm thổi toàn tâm thu mới và bước nhảy bão hoà oxy giữa nhĩ phải và động mạch phổi. Nếu không sửa,
+
+47
+00:02:57,377 --> 00:03:01,220
+tử vong gần 80% sau 30 ngày; sau phẫu thuật vẫn khoảng 40%.
+
+48
+00:03:01,420 --> 00:03:05,613
+Vỡ thành tự do biểu hiện bằng chèn ép tim và phân ly điện cơ;
+
+49
+00:03:05,463 --> 00:03:10,850
+tần suất thật không rõ vì thường là đột tử ngoài viện; tử vong sau mổ trên 35%.
+
+50
+00:03:11,050 --> 00:03:14,585
+Giả phình thất trái là vỡ tim được màng ngoài tim dính khu trú lại,
+
+51
+00:03:14,435 --> 00:03:18,880
+có thể phát hiện sau vài tuần đến nhiều năm, và cần mổ khẩn vì nguy cơ vỡ tiến triển.
+
+52
+00:03:20,330 --> 00:03:24,062
+Nguyên tắc đầu tiên: phần lớn biến chứng cơ học là cấp cứu ngoại khoa;
+
+53
+00:03:23,912 --> 00:03:27,440
+thời gian tối ưu nội khoa không được làm chậm hội chẩn phẫu thuật.
+
+54
+00:03:27,640 --> 00:03:32,910
+ACC/AHA khuyến cáo điều trị người bệnh tại cơ sở có phẫu thuật tim, mức một.
+
+55
+00:03:33,110 --> 00:03:38,289
+Trong lúc chờ, hỗ trợ cơ học ngắn hạn là hợp lý để làm cầu nối. Một chi tiết quan trọng:
+
+56
+00:03:38,139 --> 00:03:41,603
+IABP-SHOCK II đã loại trừ người bệnh có biến chứng cơ học,
+
+57
+00:03:41,453 --> 00:03:46,403
+nên kết quả âm tính của thử nghiệm không phủ định vai trò cầu nối của bóng đối xung.
+
+58
+00:03:46,253 --> 00:03:47,946
+Bóng đối xung giảm hậu tải,
+
+59
+00:03:47,796 --> 00:03:50,460
+giảm phân suất hở và có thể tăng chỉ số tim.
+
+60
+00:03:50,660 --> 00:03:55,201
+ESC lưu ý: ở thông liên thất lớn, ếch mô có thể làm tăng luồng thông trái – phải,
+
+61
+00:03:55,051 --> 00:03:58,724
+còn bơm vi trục có thể đảo chiều luồng thông; với vỡ thành tự do,
+
+62
+00:03:58,574 --> 00:04:02,410
+nên tránh hỗ trợ cơ học, trừ ếch mô để đưa người bệnh đi mổ cấp cứu.
+
+63
+00:04:02,610 --> 00:04:07,312
+Đích cuối là sửa chữa: phẫu thuật, đóng qua da khi nguy cơ mổ quá cao, hoặc ghép tim,
+
+64
+00:04:07,162 --> 00:04:09,240
+chăm sóc giảm nhẹ khi không thể sửa.
+
+65
+00:04:10,690 --> 00:04:14,924
+Với bệnh van gây sốc, sửa chữa cơ học là điều trị duy nhất giải quyết tận gốc,
+
+66
+00:04:14,774 --> 00:04:17,856
+nhưng thời điểm rất khó chọn. Với hẹp van động mạch chủ,
+
+67
+00:04:17,706 --> 00:04:22,098
+Hội Hồi sức Pháp đề nghị can thiệp khẩn sau khi đã đảo ngược các yếu tố thúc đẩy;
+
+68
+00:04:21,948 --> 00:04:25,920
+thay van qua ống thông có lẽ nên được ưu tiên hơn phẫu thuật khi phù hợp.
+
+69
+00:04:26,120 --> 00:04:27,514
+Với hở van động mạch chủ,
+
+70
+00:04:27,364 --> 00:04:32,590
+nhóm sốc quyết định thời điểm và phương pháp. Hở chủ đáng kể cũng là chống chỉ định của bóng đối xung.
+
+71
+00:04:32,790 --> 00:04:35,400
+Với hở van hai lá nặng, cần bàn can thiệp khẩn,
+
+72
+00:04:35,250 --> 00:04:38,540
+và cân nhắc kẹp mép van qua ống thông sau hội chẩn nhóm tim.
+
+73
+00:04:38,740 --> 00:04:42,956
+Riêng viêm nội tâm mạc gây hở cấp nặng, tắc nghẽn hay rò dẫn tới sốc kháng trị:
+
+74
+00:04:42,806 --> 00:04:45,530
+phẫu thuật cấp cứu, bất kể tình trạng nhiễm khuẩn.
+
+75
+00:04:46,980 --> 00:04:49,881
+Thất phải thường bị coi là buồng tim phụ,
+
+76
+00:04:49,731 --> 00:04:55,249
+cho tới khi nó suy. Suy thất phải chiếm 3 đến 9% số ca nhập viện vì suy tim cấp,
+
+77
+00:04:55,099 --> 00:04:57,530
+tử vong trong bệnh viện 5 đến 17%,
+
+78
+00:04:57,380 --> 00:05:01,220
+và thất phải tham gia ở 44% người bệnh sốc do nhồi máu.
+
+79
+00:05:01,420 --> 00:05:05,357
+Cơ chế then chốt là phụ thuộc liên thất. Khi áp lực đổ đầy thất phải tăng,
+
+80
+00:05:05,207 --> 00:05:08,530
+do màng ngoài tim không giãn, vách liên thất bị đẩy sang trái.
+
+81
+00:05:08,730 --> 00:05:13,520
+Thất trái bị ép thành hình chữ D, đổ đầy kém, và cung lượng tim của cả hệ thống giảm.
+
+82
+00:05:13,720 --> 00:05:17,706
+Huyết áp tụt làm giảm tưới máu thất phải, co bóp giảm thêm. Hệ quả lâm sàng:
+
+83
+00:05:17,556 --> 00:05:21,189
+truyền thêm dịch vào một thất phải đã căng không làm tăng cung lượng,
+
+84
+00:05:21,039 --> 00:05:22,350
+mà còn có thể làm giảm.
+
+85
+00:05:23,800 --> 00:05:27,339
+Phân hội Suy tim ESC tóm tắt xử trí thành các bước. Bước một:
+
+86
+00:05:27,189 --> 00:05:31,950
+đánh giá mức nặng và điều trị nguyên nhân; nhồi máu thất phải cần tái tưới máu sớm.
+
+87
+00:05:32,150 --> 00:05:34,824
+Bước hai: tối ưu dịch. Không bù dịch theo phản xạ;
+
+88
+00:05:34,674 --> 00:05:37,095
+khi áp lực tĩnh mạch trung tâm vượt 8 đến 12,
+
+89
+00:05:36,945 --> 00:05:39,417
+người bệnh thường được lợi từ giải sung huyết;
+
+90
+00:05:39,267 --> 00:05:44,060
+thử dịch trên 200 mi li lít chỉ khi áp lực tĩnh mạch trung tâm bình thường và huyết áp thấp.
+
+91
+00:05:44,260 --> 00:05:49,011
+Bước ba: giữ huyết áp bằng noradrenaline 0,2 đến 1,0 mi crô gam mỗi ký mỗi phút,
+
+92
+00:05:48,861 --> 00:05:55,050
+mục tiêu huyết áp trung bình cao hơn áp lực động mạch phổi trung bình để bảo đảm tưới máu vành thất phải.
+
+93
+00:05:55,250 --> 00:06:00,947
+Bước bốn: tăng co bóp bằng dobutamine 2 đến 20, hoặc levosimendan 0,1 đến 0,2,
+
+94
+00:06:00,797 --> 00:06:03,720
+không nạp khi huyết áp tâm thu dưới 90.
+
+95
+00:06:03,920 --> 00:06:08,540
+Bước năm: giảm hậu tải thất phải: nitric oxide hít, và tránh thiếu oxy, tăng CO hai,
+
+96
+00:06:08,390 --> 00:06:13,010
+toan máu, áp lực đường thở cao. Nên tránh đặt nội khí quản nếu có thể; nếu bắt buộc,
+
+97
+00:06:12,860 --> 00:06:15,990
+chuẩn bị vận mạch trước và sẵn sàng hỗ trợ ngoài cơ thể.
+
+98
+00:06:16,190 --> 00:06:16,822
+Bước sáu:
+
+99
+00:06:16,672 --> 00:06:21,913
+thiết bị. Hỗ trợ thất phải qua da dành cho sốc thất phải kháng trị không kèm tăng áp phổi nặng,
+
+100
+00:06:21,763 --> 00:06:24,806
+vì thiết bị không vượt qua được sức cản mạch phổi cao;
+
+101
+00:06:24,656 --> 00:06:27,700
+khi có tăng áp phổi hoặc suy hai thất, ưu tiên ếch mô.
+
+102
+00:06:27,900 --> 00:06:28,914
+Ngoại lệ cần nhớ:
+
+103
+00:06:28,764 --> 00:06:33,130
+nhồi máu thất phải thường cần áp lực cuối tâm trương thất phải cao hơn bình thường,
+
+104
+00:06:32,980 --> 00:06:35,010
+khoảng 10 đến 14 mi li mét thuỷ ngân.
+
+105
+00:06:36,460 --> 00:06:41,269
+Tình huống. Nam 66 tuổi, nhồi máu thành trước đến muộn. Ngày thứ tư đột ngột khó thở,
+
+106
+00:06:41,119 --> 00:06:45,819
+huyết áp 80 trên 50. Nghe được âm thổi toàn tâm thu mới ở bờ trái xương ức. Siêu âm
+
+107
+00:06:45,669 --> 00:06:48,450
+thấy luồng thông trái – phải qua vách liên thất.
+
+108
+00:06:48,650 --> 00:06:50,640
+Xử trí phù hợp nhất là gì?
+
+109
+00:06:50,840 --> 00:06:53,790
+Quý vị có thể tạm dừng video để suy nghĩ.
+
+110
+00:07:02,390 --> 00:07:05,619
+Đáp án là C. Đây là thủng vách liên thất; nếu không sửa,
+
+111
+00:07:05,469 --> 00:07:10,401
+tử vong gần 80% sau 30 ngày. Điều trị ban đầu là giảm hậu tải ngay để giảm luồng thông,
+
+112
+00:07:10,251 --> 00:07:11,831
+bóng đối xung làm cầu nối,
+
+113
+00:07:11,681 --> 00:07:16,503
+chuyển tới cơ sở có phẫu thuật tim và hội chẩn phẫu thuật ngay. Mổ cấp cứu khi sốc và
+
+114
+00:07:16,353 --> 00:07:18,427
+phù phổi kháng trị dù đã có hỗ trợ;
+
+115
+00:07:18,277 --> 00:07:23,320
+trì hoãn chỉ khi người bệnh thật sự ổn định. Truyền dịch nhiều chỉ làm phù phổi nặng hơn.
+
+116
+00:07:24,770 --> 00:07:29,191
+Tóm lại, thứ nhất: tái thông động mạch thủ phạm là biện pháp có bằng chứng vững nhất,
+
+117
+00:07:29,041 --> 00:07:30,000
+chỉ định bất kể thời gian khởi phát.
+
+118
+00:07:31,200 --> 00:07:33,910
+Thứ hai: không can thiệp nhiều nhánh ngay trong lần đầu.
+
+119
+00:07:34,110 --> 00:07:39,140
+Thứ ba: biến chứng cơ học là cấp cứu ngoại khoa; bóng đối xung vẫn có vai trò cầu nối.
+
+120
+00:07:39,340 --> 00:07:41,931
+Thứ tư: bệnh van gây sốc cần sửa chữa khẩn;
+
+121
+00:07:41,781 --> 00:07:44,770
+viêm nội tâm mạc gây sốc kháng trị thì mổ cấp cứu.
+
+122
+00:07:44,970 --> 00:07:48,897
+Thứ năm: ở sốc thất phải, đừng truyền dịch theo phản xạ. Phần cuối:
+
+123
+00:07:48,747 --> 00:07:51,603
+hỗ trợ tuần hoàn cơ học, bóng đối xung, Impella,
+
+124
+00:07:51,453 --> 00:07:56,000
+ếch mô và cách cai. Cảm ơn quý đồng nghiệp đã theo dõi Thư Viện Y Khoa Online.
