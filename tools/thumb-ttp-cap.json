@@ -1,0 +1,59 @@
+[
+ {
+  "out": "thumbs/ttp-cap-phan-1.png",
+  "hook": "CÓ CẦN<br>CHỤP CT?",
+  "line2": "D-dimer tăng · chẩn đoán 2026",
+  "chips": [
+   "Wells · YEARS",
+   "Ngưỡng theo tuổi"
+  ],
+  "badge": "PHẦN 1/4",
+  "tag": "Chẩn đoán",
+  "img": null,
+  "c": "teal",
+  "art": "<svg width=\"620\" height=\"560\" viewBox=\"0 0 620 560\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M310 40 V200 M310 200 L240 250 M310 200 L380 250\" stroke=\"#7dd3fc\" stroke-width=\"18\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M230 190 C150 190 90 300 95 420 C100 500 170 520 230 490 C265 470 275 420 275 360 L275 240 C275 210 255 190 230 190Z\" fill=\"rgba(45,212,191,.16)\" stroke=\"#2dd4bf\" stroke-width=\"6\"/><path d=\"M390 190 C470 190 530 300 525 420 C520 500 450 520 390 490 C355 470 345 420 345 360 L345 240 C345 210 365 190 390 190Z\" fill=\"rgba(45,212,191,.16)\" stroke=\"#2dd4bf\" stroke-width=\"6\"/><path d=\"M310 300 C290 330 230 340 200 380 M310 300 C330 330 390 340 420 380 M200 380 C180 410 170 440 160 470 M420 380 C440 410 450 440 460 470\" stroke=\"#fb7185\" stroke-width=\"10\" fill=\"none\" stroke-linecap=\"round\"/><ellipse cx=\"400\" cy=\"358\" rx=\"26\" ry=\"16\" fill=\"#f43f5e\" stroke=\"#fff\" stroke-width=\"3\"/><ellipse cx=\"215\" cy=\"372\" rx=\"20\" ry=\"13\" fill=\"#f43f5e\" stroke=\"#fff\" stroke-width=\"3\"/></svg>"
+ },
+ {
+  "out": "thumbs/ttp-cap-phan-2.png",
+  "hook": "VỀ NHÀ<br>HAY VÀO ICU?",
+  "line2": "Phân tầng nguy cơ A–E",
+  "chips": [
+   "Hestia · sPESI",
+   "Nhóm D2"
+  ],
+  "badge": "PHẦN 2/4",
+  "tag": "Phân tầng",
+  "img": null,
+  "c": "coral",
+  "art": "<svg width=\"620\" height=\"560\" viewBox=\"0 0 620 560\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M310 40 V200 M310 200 L240 250 M310 200 L380 250\" stroke=\"#7dd3fc\" stroke-width=\"18\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M230 190 C150 190 90 300 95 420 C100 500 170 520 230 490 C265 470 275 420 275 360 L275 240 C275 210 255 190 230 190Z\" fill=\"rgba(45,212,191,.16)\" stroke=\"#2dd4bf\" stroke-width=\"6\"/><path d=\"M390 190 C470 190 530 300 525 420 C520 500 450 520 390 490 C355 470 345 420 345 360 L345 240 C345 210 365 190 390 190Z\" fill=\"rgba(45,212,191,.16)\" stroke=\"#2dd4bf\" stroke-width=\"6\"/><path d=\"M310 300 C290 330 230 340 200 380 M310 300 C330 330 390 340 420 380 M200 380 C180 410 170 440 160 470 M420 380 C440 410 450 440 460 470\" stroke=\"#fb7185\" stroke-width=\"10\" fill=\"none\" stroke-linecap=\"round\"/><ellipse cx=\"400\" cy=\"358\" rx=\"26\" ry=\"16\" fill=\"#f43f5e\" stroke=\"#fff\" stroke-width=\"3\"/><ellipse cx=\"215\" cy=\"372\" rx=\"20\" ry=\"13\" fill=\"#f43f5e\" stroke=\"#fff\" stroke-width=\"3\"/></svg>"
+ },
+ {
+  "out": "thumbs/ttp-cap-phan-3.png",
+  "hook": "DOAC<br>CHO TẤT CẢ?",
+  "line2": "Nhóm đặc biệt",
+  "chips": [
+   "Ung thư",
+   "APS",
+   "Lưới lọc"
+  ],
+  "badge": "PHẦN 3/4",
+  "tag": "Chống đông",
+  "img": null,
+  "c": "amber",
+  "art": "<svg width=\"620\" height=\"560\" viewBox=\"0 0 620 560\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M310 40 V200 M310 200 L240 250 M310 200 L380 250\" stroke=\"#7dd3fc\" stroke-width=\"18\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M230 190 C150 190 90 300 95 420 C100 500 170 520 230 490 C265 470 275 420 275 360 L275 240 C275 210 255 190 230 190Z\" fill=\"rgba(45,212,191,.16)\" stroke=\"#2dd4bf\" stroke-width=\"6\"/><path d=\"M390 190 C470 190 530 300 525 420 C520 500 450 520 390 490 C355 470 345 420 345 360 L345 240 C345 210 365 190 390 190Z\" fill=\"rgba(45,212,191,.16)\" stroke=\"#2dd4bf\" stroke-width=\"6\"/><path d=\"M310 300 C290 330 230 340 200 380 M310 300 C330 330 390 340 420 380 M200 380 C180 410 170 440 160 470 M420 380 C440 410 450 440 460 470\" stroke=\"#fb7185\" stroke-width=\"10\" fill=\"none\" stroke-linecap=\"round\"/><ellipse cx=\"400\" cy=\"358\" rx=\"26\" ry=\"16\" fill=\"#f43f5e\" stroke=\"#fff\" stroke-width=\"3\"/><ellipse cx=\"215\" cy=\"372\" rx=\"20\" ry=\"13\" fill=\"#f43f5e\" stroke=\"#fff\" stroke-width=\"3\"/></svg>"
+ },
+ {
+  "out": "thumbs/ttp-cap-phan-4.png",
+  "hook": "3 THÁNG<br>RỒI NGỪNG?",
+  "line2": "Chống đông bao lâu?",
+  "chips": [
+   "RENOVE",
+   "Liều giảm"
+  ],
+  "badge": "PHẦN 4/4",
+  "tag": "Sau thuyên tắc phổi",
+  "img": null,
+  "c": "violet",
+  "art": "<svg width=\"620\" height=\"560\" viewBox=\"0 0 620 560\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M310 40 V200 M310 200 L240 250 M310 200 L380 250\" stroke=\"#7dd3fc\" stroke-width=\"18\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M230 190 C150 190 90 300 95 420 C100 500 170 520 230 490 C265 470 275 420 275 360 L275 240 C275 210 255 190 230 190Z\" fill=\"rgba(45,212,191,.16)\" stroke=\"#2dd4bf\" stroke-width=\"6\"/><path d=\"M390 190 C470 190 530 300 525 420 C520 500 450 520 390 490 C355 470 345 420 345 360 L345 240 C345 210 365 190 390 190Z\" fill=\"rgba(45,212,191,.16)\" stroke=\"#2dd4bf\" stroke-width=\"6\"/><path d=\"M310 300 C290 330 230 340 200 380 M310 300 C330 330 390 340 420 380 M200 380 C180 410 170 440 160 470 M420 380 C440 410 450 440 460 470\" stroke=\"#fb7185\" stroke-width=\"10\" fill=\"none\" stroke-linecap=\"round\"/><ellipse cx=\"400\" cy=\"358\" rx=\"26\" ry=\"16\" fill=\"#f43f5e\" stroke=\"#fff\" stroke-width=\"3\"/><ellipse cx=\"215\" cy=\"372\" rx=\"20\" ry=\"13\" fill=\"#f43f5e\" stroke=\"#fff\" stroke-width=\"3\"/></svg>"
+ }
+]
