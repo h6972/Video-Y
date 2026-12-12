@@ -1,0 +1,725 @@
+{
+ "title": "Thuyên tắc phổi cấp – Phần 4: Thời gian chống đông và giai đoạn sau thuyên tắc phổi",
+ "tts": "vieneu",
+ "vieneu": {
+  "voice": "Adam"
+ },
+ "voice": "vi-VN-NamMinhNeural",
+ "rate": "-8%",
+ "series": "THƯ VIỆN Y KHOA ONLINE",
+ "subtitle": "Thuyên tắc phổi cấp · cập nhật 2026",
+ "part": "Thuyên tắc phổi cấp · Phần 4/4",
+ "source_short": "Nguồn: AHA/ACC 2026 · ESC 2019 · ASH 2021 · ITAC 2022 · ESC/ERS 2022 · Wells, Geneva, PERC, PROPER, YEARS, PEGeD, ADJUST-PE, MODS, PIOPED II, Artemis · OTPE, HOME-PE · EINSTEIN, AMPLIFY, Hokusai, Caravaggio, TRAPS, PREPIC2 · PADIS-PE, RENOVE, API-CAT, FOCUS",
+ "sign": "Thư Viện Y Khoa Online",
+ "lexicon": {
+  "EINSTEIN-CHOICE": "ai xtai choi",
+  "EINSTEIN-PE": "ai xtai pê e",
+  "AMPLIFY-EXT": "am pli phai mở rộng",
+  "VTE-PREDICT": "vê tê e prê đích",
+  "Caravaggio": "ca ra va giô",
+  "Child-Pugh": "chai pớc",
+  "µg/kg/phút": "mi crô gam mỗi ký mỗi phút",
+  "ADJUST-PE": "a giát pê e",
+  "PIOPED II": "pi ô pét hai",
+  "McConnell": "mắc cô nồ",
+  "HI-PEITHO": "hai pây thô",
+  "RE-COVER": "ri cò vơ",
+  "SELECT-D": "xi léc đê",
+  "PADIS-PE": "pa đít pê e",
+  "PE-TRACT": "pê e trác",
+  "AHA/ACC": "a hát a, a xê xê",
+  "ESC/ERS": "e ét xê",
+  "Artemis": "ác tê mít",
+  "D-dimer": "đê đi me",
+  "HOME-PE": "hôm pê e",
+  "AMPLIFY": "am pli phai",
+  "Hokusai": "hô cư sai",
+  "API-CAT": "a pi cát",
+  "PREPIC2": "prê pích hai",
+  "anti-Xa": "anti mười a",
+  "mL/phút": "mi li lít mỗi phút",
+  "Hestia": "hét ti a",
+  "Geneva": "giơ ne va",
+  "PROPER": "prô pơ",
+  "Le Gal": "lơ gan",
+  "PREPIC": "prê pích",
+  "RENOVE": "rơ nô vê",
+  "PEITHO": "pây thô",
+  "MOPETT": "mô pét",
+  "mmol/L": "mi li mol mỗi lít",
+  "sPESI": "ét pê si",
+  "Wells": "uen",
+  "YEARS": "di ơ",
+  "PEGeD": "pê ghét",
+  "TRAPS": "tráp",
+  "FOCUS": "phô cớt",
+  "CTEPH": "xê tép",
+  "CTEPD": "xê tép đê",
+  "NEWS2": "niu hai",
+  "ng/mL": "na nô gam mỗi mi li lít",
+  "mg/kg": "mi li gam mỗi ký",
+  "IU/kg": "đơn vị mỗi ký",
+  "ITAC": "i tắc",
+  "ISTH": "i ét tê hát",
+  "PESI": "pê si",
+  "Bova": "bô va",
+  "PERC": "pớc",
+  "MODS": "mốt",
+  "OTPE": "ô tê pê e",
+  "Maan": "man",
+  "Zuin": "duyn",
+  "SCAI": "ét cai",
+  "P-gp": "pê gờ lai cô prô tê in",
+  "SpO₂": "SpO hai",
+  "SaO₂": "SaO hai",
+  "µg/L": "mi crô gam mỗi lít",
+  "mmHg": "mi li mét thuỷ ngân",
+  "ESC": "e ét xê",
+  "ASH": "a ét hát",
+  "INR": "i en rờ",
+  "mSv": "mi li xi vớt",
+  "mGy": "mi li grây"
+ },
+ "brand": {
+  "next": "Trọn bộ chuyên đề: thuvienykhoa.online"
+ },
+ "scenes": [
+  {
+   "layout": "title",
+   "chapter": "Mở đầu",
+   "kicker": "THUYÊN TẮC PHỔI CẤP · PHẦN 4/4",
+   "art": "lungs",
+   "title": "Thời gian chống đông<br>và giai đoạn sau thuyên tắc phổi",
+   "subtitle": "Yếu tố nguy cơ · liều giảm kéo dài · tái phát · theo dõi · CTEPH",
+   "badges": [
+    {
+     "t": "Yếu tố lớn thuận nghịch: ngừng sau 3–6 tháng",
+     "c": "teal",
+     "at": 1
+    },
+    {
+     "t": "RENOVE: liều giảm ít chảy máu",
+     "c": "amber",
+     "at": 2
+    },
+    {
+     "t": "CTEPH ~3%",
+     "c": "coral",
+     "at": 3
+    }
+   ],
+   "note": "Tổng hợp: AHA/ACC 2026 · ESC 2019 · ESC/ERS 2022 · PADIS-PE · AMPLIFY-EXT · EINSTEIN-CHOICE · RENOVE · API-CAT · FOCUS · PEITHO dài hạn",
+   "note_at": 3,
+   "lines": [
+    "Thưa quý đồng nghiệp, chào mừng quý vị đến với phần cuối của loạt bài Thuyên tắc phổi cấp.",
+    "Mọi người bệnh cần chống đông liều điều trị ít nhất ba tháng. Câu hỏi thật sự ở thời điểm ba tháng là: nguy cơ tái phát nếu ngừng có lớn hơn nguy cơ chảy máu nếu tiếp tục không?",
+    "Câu trả lời phụ thuộc trước hết vào hoàn cảnh xảy ra thuyên tắc phổi, và thứ hai là liều giảm có giữ được hiệu quả mà bớt chảy máu không.",
+    "Phần này cũng bàn cách xử trí khi tái phát, lịch theo dõi sau xuất viện, và tiếp cận người còn khó thở sau ba tháng."
+   ],
+   "id": "s01"
+  },
+  {
+   "layout": "compare",
+   "chapter": "Yếu tố nguy cơ",
+   "title": "Ba nhóm yếu tố nguy cơ quyết định thời gian",
+   "ref": "AHA/ACC 2026, Bảng 9, tr. e1023 · mục 5.2, tr. e1022–e1024",
+   "head": [
+    "Nhóm",
+    "Ví dụ",
+    "Tái phát nếu ngừng"
+   ],
+   "widths": "1.2fr 2.8fr 1.5fr",
+   "rows": [
+    {
+     "cells": [
+      "Lớn thuận nghịch",
+      "Mổ gây mê toàn thân ≥ 30 phút · nằm viện nội khoa ≥ 72 giờ tại giường · mổ lấy thai · gãy xương chi dưới",
+      "< 1%/năm"
+     ],
+     "at": 0,
+     "c": "teal"
+    },
+    {
+     "cells": [
+      "Nhỏ thuận nghịch",
+      "Mổ < 30 phút · nằm viện < 72 giờ · bệnh cấp ngoài viện nằm giường ≥ 72 giờ · estrogen · quanh sinh · chấn thương giảm vận động",
+      "4,2–7,1%/năm (không phẫu thuật)"
+     ],
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "cells": [
+      "Dai dẳng",
+      "Ung thư hoạt động · bệnh tự miễn · bệnh viêm ruột · bất động mạn",
+      "Tự miễn: tăng ~1,7 lần"
+     ],
+     "at": 2,
+     "c": "coral"
+    },
+    {
+     "cells": [
+      "Không có yếu tố",
+      "—",
+      "30–40% sau 10 năm · 1,41/100 người-năm"
+     ],
+     "at": 3,
+     "c": "violet"
+    }
+   ],
+   "lines": [
+    "AHA/ACC 2026 xếp yếu tố nguy cơ thành ba nhóm. Yếu tố lớn thuận nghịch gồm phẫu thuật gây mê toàn thân từ 30 phút, nằm viện vì bệnh nội khoa cấp phải nằm giường từ 72 giờ, mổ lấy thai và gãy xương chi dưới. Sau thuyên tắc phổi lần đầu do yếu tố này, tái phát khi ngừng thuốc dưới 1% mỗi năm.",
+    "Yếu tố nhỏ thuận nghịch gồm phẫu thuật dưới 30 phút, nằm viện dưới 72 giờ, bệnh cấp ngoài viện nằm giường từ 72 giờ, estrogen, giai đoạn quanh sinh và chấn thương giảm vận động. Ở nhóm không phẫu thuật, tái phát khoảng 4,2 đến 7,1% mỗi năm, tức gần nhóm không có yếu tố hơn là nhóm yếu tố lớn.",
+    "Yếu tố dai dẳng gồm ung thư hoạt động, bệnh tự miễn, bệnh viêm ruột và bất động mạn; riêng bệnh tự miễn làm nguy cơ tái phát tăng khoảng 1,7 lần.",
+    "Khi không có yếu tố lớn thuận nghịch, tái phát cộng dồn khoảng 30 đến 40% sau 10 năm, tỷ suất gộp 1,41 trên 100 người năm."
+   ],
+   "id": "s02"
+  },
+  {
+   "layout": "box",
+   "chapter": "PADIS-PE",
+   "title": "PADIS-PE: lợi ích chỉ tồn tại khi còn dùng thuốc",
+   "ref": "Couturaud 2015 (PADIS-PE), JAMA, tr. 1, 5–7",
+   "box": {
+    "tag": "371 NGƯỜI KHÔNG YẾU TỐ KHỞI PHÁT · ĐÃ 6 THÁNG VKA",
+    "t": "Thêm 18 tháng warfarin: tái phát hoặc chảy máu lớn <b>3,3%</b> so với <b>13,5%</b> giả dược (HR 0,22)",
+    "at": 0,
+    "c": "teal",
+    "size": 32
+   },
+   "notes": [
+    {
+     "tag": "CÁI GIÁ",
+     "t": "Chảy máu lớn 2,2% so với 0,5%",
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "tag": "SAU KHI NGỪNG",
+     "t": "Tái phát nhóm warfarin ≈ gấp đôi giả dược · toàn 42 tháng: 20,8% so với 24,0% (HR 0,75; 0,47–1,18)",
+     "at": 2,
+     "c": "coral"
+    },
+    {
+     "tag": "THÔNG ĐIỆP",
+     "t": "Kéo dài không \"chữa khỏi\" · đã kéo dài thì là vô thời hạn, đánh giá lại định kỳ (người soạn)",
+     "at": 3,
+     "c": "blue"
+    }
+   ],
+   "lines": [
+    "Thử nghiệm PADIS-PE năm 2015 chọn 371 người thuyên tắc phổi lần đầu không có yếu tố khởi phát, đã dùng kháng vitamin K sáu tháng, ngẫu nhiên thêm 18 tháng warfarin hoặc giả dược. Trong thời gian điều trị, kết cục gộp tái phát hoặc chảy máu lớn là 3,3% so với 13,5%.",
+    "Cái giá là chảy máu lớn 2,2% so với 0,5%.",
+    "Thông điệp quan trọng nhất đến sau khi ngừng thuốc: tỷ lệ tái phát ở nhóm warfarin xấp xỉ gấp đôi nhóm giả dược, và tính trên toàn bộ 42 tháng, kết cục gộp 20,8% so với 24,0%, không còn khác biệt.",
+    "Nói cách khác, chống đông kéo dài không chữa khỏi xu hướng tái phát mà chỉ trì hoãn nó. Theo người soạn, nếu đã quyết định kéo dài vì nguy cơ tái phát cao, thì kéo dài có nghĩa là vô thời hạn, kèm đánh giá lại định kỳ."
+   ],
+   "id": "s03"
+  },
+  {
+   "layout": "bars",
+   "chapter": "Liều giảm",
+   "title": "Liều giảm kéo dài: hiệu quả và chảy máu",
+   "ref": "Agnelli 2013 (AMPLIFY-EXT) · Weitz 2017 (EINSTEIN-CHOICE) · Couturaud 2025 (RENOVE), Lancet",
+   "groups": [
+    {
+     "t": "AMPLIFY-EXT · tái phát hoặc tử vong",
+     "at": 0,
+     "bars": [
+      {
+       "k": "Apixaban 2,5",
+       "v": 3.8,
+       "lab": "3,8%"
+      },
+      {
+       "k": "Giả dược",
+       "v": 11.6,
+       "lab": "11,6%"
+      }
+     ]
+    },
+    {
+     "t": "EINSTEIN-CHOICE · tái phát",
+     "at": 1,
+     "bars": [
+      {
+       "k": "Rivaroxaban 10",
+       "v": 1.2,
+       "lab": "1,2%"
+      },
+      {
+       "k": "Aspirin",
+       "v": 4.4,
+       "lab": "4,4%"
+      }
+     ]
+    },
+    {
+     "t": "RENOVE · tái phát",
+     "at": 2,
+     "bars": [
+      {
+       "k": "Liều giảm",
+       "v": 2.2,
+       "lab": "2,2%"
+      },
+      {
+       "k": "Liều đủ",
+       "v": 1.8,
+       "lab": "1,8%"
+      }
+     ]
+    },
+    {
+     "t": "RENOVE · chảy máu lớn hoặc có ý nghĩa",
+     "at": 3,
+     "hl": true,
+     "bars": [
+      {
+       "k": "Liều giảm",
+       "v": 9.9,
+       "lab": "9,9%"
+      },
+      {
+       "k": "Liều đủ",
+       "v": 15.2,
+       "lab": "15,2%"
+      }
+     ]
+    }
+   ],
+   "max": 17,
+   "notes": [
+    {
+     "tag": "RENOVE · 2768 NGƯỜI",
+     "t": "Tái phát HR 1,32 (0,67–2,60): chưa chứng minh không kém hơn · chảy máu lớn 2,1% so với 4,0%",
+     "at": 3,
+     "c": "amber"
+    },
+    {
+     "tag": "API-CAT · UNG THƯ",
+     "t": "Apixaban 2,5 không kém 5 mg: tái phát 2,1% so với 2,8% · chảy máu 12,1% so với 15,6%",
+     "at": 4,
+     "c": "teal"
+    }
+   ],
+   "lines": [
+    "Nếu phải dùng thuốc lâu dài, có thể giảm liều không? Thử nghiệm AMPLIFY-EXT: ở người đã điều trị 6 đến 12 tháng, apixaban 2,5 mi li gam hai lần mỗi ngày cho tái phát hoặc tử vong 3,8% so với 11,6% ở giả dược.",
+    "EINSTEIN-CHOICE trên 3396 người: rivaroxaban 10 mi li gam cho tái phát 1,2%, tương đương liều 20 mi li gam với 1,5%, và tốt hơn rõ aspirin với 4,4%, mà chảy máu lớn đều thấp. Aspirin kém hiệu quả mà không an toàn hơn.",
+    "RENOVE năm 2025, thử nghiệm lớn nhất so sánh trực tiếp liều giảm với liều đủ trên 2768 người, theo dõi trung vị 36 tháng: tái phát 2,2% so với 1,8%. Vì biến cố thấp hơn dự kiến, thử nghiệm không chứng minh được tính không kém hơn.",
+    "Ngược lại, chảy máu lớn hoặc không lớn có ý nghĩa giảm rõ, 9,9% so với 15,2%, và chảy máu lớn giảm hơn một nửa, 2,1% so với 4,0%. Cách đọc hợp lý: liều giảm chắc chắn ít chảy máu hơn, còn hiệu quả có lẽ tương đương nhưng chưa được chứng minh chính thức.",
+    "Ở người ung thư, API-CAT cho kết quả tin cậy hơn: sau ít nhất sáu tháng, apixaban 2,5 mi li gam không kém 5 mi li gam về tái phát và giảm chảy máu có ý nghĩa lâm sàng."
+   ],
+   "id": "s04"
+  },
+  {
+   "layout": "flow",
+   "chapter": "Khuyến cáo",
+   "title": "Quyết định ở tháng thứ ba",
+   "ref": "AHA/ACC 2026, mục 5.2, tr. e1022–e1024 · ESC 2019, tr. 35 · tổng hợp từ khuyến cáo, không phải hình gốc",
+   "nodes": [
+    {
+     "id": "q",
+     "t": "Tháng thứ 3–6",
+     "d": "Hoàn cảnh xảy ra thuyên tắc phổi?",
+     "x": 888,
+     "y": 220,
+     "w": 440,
+     "h": 100,
+     "c": "blue",
+     "at": 0
+    },
+    {
+     "id": "l",
+     "t": "Yếu tố lớn thuận nghịch",
+     "d": "Ngừng chống đông (1, B-NR)",
+     "x": 300,
+     "y": 450,
+     "w": 420,
+     "h": 110,
+     "c": "teal",
+     "at": 0
+    },
+    {
+     "id": "s",
+     "t": "Yếu tố nhỏ thuận nghịch",
+     "d": "Quyết định chung với người bệnh (2a)",
+     "x": 740,
+     "y": 450,
+     "w": 400,
+     "h": 110,
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "id": "n",
+     "t": "Không yếu tố / dai dẳng",
+     "d": "Kéo dài (1, A / 1, C-LD)",
+     "x": 1200,
+     "y": 450,
+     "w": 420,
+     "h": 110,
+     "c": "coral",
+     "at": 2
+    },
+    {
+     "id": "d",
+     "t": "Kéo dài bằng gì?",
+     "d": "DOAC hơn VKA (1, A) · apixaban 2,5 × 2 hoặc rivaroxaban 10 (1, A)<br>Chống chỉ định DOAC → VKA · aspirin chỉ khi từ chối mọi chống đông (2a)",
+     "x": 1000,
+     "y": 660,
+     "w": 1100,
+     "h": 130,
+     "c": "violet",
+     "at": 3
+    }
+   ],
+   "edges": [
+    {
+     "a": "q",
+     "b": "l",
+     "at": 0
+    },
+    {
+     "a": "q",
+     "b": "s",
+     "at": 1
+    },
+    {
+     "a": "q",
+     "b": "n",
+     "at": 2
+    },
+    {
+     "a": "s",
+     "b": "d",
+     "at": 3
+    },
+    {
+     "a": "n",
+     "b": "d",
+     "at": 3
+    }
+   ],
+   "note": {
+    "t": "ESC: APS dùng VKA vô thời hạn · đánh giá lại định kỳ dung nạp, chức năng gan thận, chảy máu (I, C)",
+    "at": 4,
+    "c": "amber",
+    "y": 60
+   },
+   "lines": [
+    "Gộp lại thành quyết định ở tháng thứ ba. Thuyên tắc phổi lần đầu do yếu tố lớn thuận nghịch: ngừng chống đông sau 3 đến 6 tháng, mức một.",
+    "Yếu tố nhỏ thuận nghịch: quyết định chung với người bệnh, mức 2a; các mô hình dự báo như VTE-PREDICT chưa được kiểm định tiến cứu.",
+    "Không có yếu tố lớn thuận nghịch: tiếp tục giai đoạn kéo dài, mức một, bằng chứng A; có yếu tố dai dẳng thì kéo dài cũng hợp lý.",
+    "Khi kéo dài, thuốc uống trực tiếp được ưu tiên hơn kháng vitamin K, và apixaban 2,5 mi li gam hai lần mỗi ngày hoặc rivaroxaban 10 mi li gam mỗi ngày là lựa chọn, mức một. Người có chống chỉ định với thuốc uống trực tiếp dùng kháng vitamin K; aspirin liều thấp chỉ khi người bệnh từ chối hoặc chống chỉ định mọi thuốc chống đông.",
+    "ESC cho phép giảm liều sau sáu tháng ở người không ung thư, mức 2a, và yêu cầu đánh giá lại định kỳ khả năng dung nạp, tuân thủ, chức năng gan thận và nguy cơ chảy máu."
+   ],
+   "id": "s05"
+  },
+  {
+   "layout": "list",
+   "chapter": "Tái phát",
+   "title": "Khi thuyên tắc phổi tái phát dù đang dùng thuốc",
+   "ref": "AHA/ACC 2026, mục 5.2.1, tr. e1024–e1025",
+   "items": [
+    {
+     "t": "Xác định chắc chắn bằng CTPA hoặc V/Q (1, C-EO)",
+     "d": "Tổn thương mới ở mạch trước đó bình thường · tái phát khi đang chống đông ~2%",
+     "c": "teal",
+     "at": 0
+    },
+    {
+     "t": "Tìm nguyên nhân (1, C-LD)",
+     "d": "Ung thư · APS · tương tác thuốc · rivaroxaban không uống cùng bữa · giảm tiểu cầu do heparin · thiếu antithrombin · nồng độ dưới điều trị",
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "t": "Tuân thủ đủ liều vẫn tái phát → đổi nhóm (2a)",
+     "d": "Thường sang LMWH hoặc fondaparinux · đang liều giảm → về liều đủ",
+     "c": "blue",
+     "at": 2
+    },
+    {
+     "t": "Ung thư tái phát khi đang LMWH",
+     "d": "Tăng liều 20–25% (2a, B-NR)",
+     "c": "coral",
+     "at": 3
+    }
+   ],
+   "lines": [
+    "Tái phát khi đang chống đông không hiếm, khoảng 2%. Bước đầu là xác định chắc chắn bằng chụp cắt lớp hoặc xạ hình, dựa trên tổn thương mới ở mạch trước đó bình thường; D-dimer âm giúp loại trừ, nhưng D-dimer tăng đơn độc không đủ.",
+    "Bước tiếp theo là tìm nguyên nhân: ung thư, hội chứng kháng phospholipid, tương tác thuốc, uống rivaroxaban không cùng bữa ăn, giảm tiểu cầu do heparin, thiếu antithrombin, hoặc nồng độ thuốc dưới mức điều trị.",
+    "Nếu tuân thủ đủ liều mà vẫn tái phát, đổi nhóm thuốc, thường sang heparin trọng lượng phân tử thấp hoặc fondaparinux; nếu đang dùng liều giảm, trở lại liều đủ.",
+    "Người ung thư tái phát khi đang dùng heparin trọng lượng phân tử thấp có thể tăng liều 20 đến 25%."
+   ],
+   "id": "s06"
+  },
+  {
+   "layout": "cards",
+   "chapter": "Theo dõi",
+   "title": "Theo dõi sau xuất viện",
+   "ref": "AHA/ACC 2026, mục 5.1.1, tr. e1017–e1021 · ESC 2019, tr. 45",
+   "cards": [
+    {
+     "tag": "LỊCH KHÁM",
+     "t": "Tuần đầu (1, C-LD) · tháng thứ 3 (1, C-EO)",
+     "d": "Mỗi lần khám trong ≥ 1 năm: hỏi triệu chứng, giới hạn chức năng · ~13% có cảnh báo nghiêm trọng về liều, tương tác",
+     "c": "teal",
+     "at": 0
+    },
+    {
+     "tag": "TÌM UNG THƯ",
+     "t": "Hỏi, khám, tầm soát theo tuổi (1, A)",
+     "d": "Ung thư 4–10% năm đầu · CT, PET-CT thường quy: không có lợi (3)",
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "tag": "THROMBOPHILIA",
+     "t": "< 55 tuổi hoặc tiền sử gia đình (2b)",
+     "d": "Chỉ khi đổi xử trí · không làm giai đoạn cấp",
+     "c": "blue",
+     "at": 2
+    },
+    {
+     "tag": "SINH HOẠT",
+     "t": "Đi lại sớm (2a, A)",
+     "d": "Vớ áp lực khi đi xa ≥ 5 giờ (2a) · nhóm C2–E hạn chế đi xa 4 tuần (2b)",
+     "c": "violet",
+     "at": 3
+    }
+   ],
+   "lines": [
+    "AHA/ACC khuyến cáo tái khám trong tuần đầu sau xuất viện, phần lớn chương trình hẹn trong 48 giờ đến 7 ngày, và khám lại vào hoặc trước tháng thứ ba để quyết định thời gian chống đông. Mỗi lần khám trong ít nhất một năm đầu cần hỏi triệu chứng và giới hạn chức năng; khoảng 13% người chống đông kéo dài có cảnh báo nghiêm trọng về liều hoặc tương tác.",
+    "Ở người không có yếu tố nguy cơ, chỉ cần hỏi bệnh, khám và tầm soát ung thư theo tuổi, mức một, dù ung thư được chẩn đoán ở 4 đến 10% trong năm đầu; chụp cắt lớp hay PET thường quy không có lợi.",
+    "Xét nghiệm thrombophilia có thể cân nhắc ở người dưới 55 tuổi hoặc có tiền sử gia đình, nếu kết quả làm thay đổi xử trí, và không làm trong giai đoạn cấp.",
+    "Người bệnh nên đi lại sớm, mang vớ áp lực khi đi xa từ 5 giờ, và người nhóm C2 đến E có thể hạn chế đi xa trong 4 tuần đầu."
+   ],
+   "id": "s07"
+  },
+  {
+   "layout": "stats",
+   "chapter": "CTEPH",
+   "title": "Sau ba tháng: triệu chứng kéo dài và CTEPH",
+   "ref": "AHA/ACC 2026, mục 6.1, tr. e1025–e1029 · Valerio 2022 (FOCUS) · Konstantinides 2017 (PEITHO dài hạn)",
+   "tiles": [
+    {
+     "tag": "CÒN KHÓ THỞ",
+     "v": 50,
+     "pre": "≤ ",
+     "suf": "%",
+     "l": "Sau 3 tháng chống đông",
+     "d": "Khoảng một nửa còn khuyết tưới máu",
+     "c": "amber",
+     "at": 0
+    },
+    {
+     "tag": "CTEPH · FOCUS",
+     "v": 2.3,
+     "dec": 1,
+     "suf": "%",
+     "l": "Cộng dồn 2 năm (1017 người)",
+     "d": "Trung vị 129 ngày · 15/16 có suy giảm sau thuyên tắc phổi",
+     "c": "coral",
+     "at": 1
+    },
+    {
+     "tag": "PEITHO DÀI HẠN",
+     "v": 2.1,
+     "dec": 1,
+     "suf": "%",
+     "l": "CTEPH nhóm tenecteplase",
+     "d": "So với 3,2% giả dược · không khác biệt",
+     "c": "blue",
+     "at": 2
+    }
+   ],
+   "cols": 3,
+   "note": {
+    "t": "Tiêu sợi huyết giai đoạn cấp không phải để phòng CTEPH",
+    "at": 3,
+    "c": "teal"
+   },
+   "lines": [
+    "Tới một nửa người bệnh còn khó thở hoặc giảm chức năng sau ba tháng chống đông, và khoảng một nửa còn khuyết tưới máu trên xạ hình, nhiều người không triệu chứng. Đa số là mất điều hoà thể lực, bệnh đồng mắc, hoặc bệnh phổi huyết khối tắc mạch mạn không có tăng áp phổi.",
+    "Tăng áp phổi do huyết khối tắc mạch mạn tính, CTEPH, gặp khoảng 3% sau thuyên tắc phổi. Đoàn hệ FOCUS theo dõi có hệ thống 1017 người: tỷ lệ cộng dồn hai năm 2,3%, chẩn đoán sau trung vị 129 ngày, và 15 trên 16 ca đã có suy giảm sau thuyên tắc phổi từ trước. Nghĩa là phần lớn CTEPH tìm được bằng cách theo dõi triệu chứng.",
+    "Tiêu sợi huyết giai đoạn cấp có phòng được CTEPH không? Theo dõi dài hạn PEITHO trả lời là không: CTEPH 2,1% ở nhóm tenecteplase so với 3,2% ở nhóm giả dược, không khác biệt; tử vong chung 20,3% so với 18,0%.",
+    "Vì vậy, phòng CTEPH không phải là lý do để tiêu sợi huyết."
+   ],
+   "id": "s08"
+  },
+  {
+   "layout": "flow",
+   "chapter": "Đánh giá",
+   "title": "Còn khó thở sau ba tháng: đánh giá thế nào",
+   "ref": "AHA/ACC 2026, Hình 8, tr. e1028 và khuyến cáo mục 6.1 · ESC/ERS 2022 · vẽ lại, giản lược",
+   "nodes": [
+    {
+     "id": "a",
+     "t": "Khó thở / giảm chức năng ≥ 3 tháng",
+     "d": "Đánh giá bệnh phổi huyết khối tắc mạch mạn (1)",
+     "x": 888,
+     "y": 210,
+     "w": 620,
+     "h": 100,
+     "c": "blue",
+     "at": 0
+    },
+    {
+     "id": "b",
+     "t": "Siêu âm tim + xạ hình tưới máu",
+     "d": "Hơn siêu âm đơn độc (2a) · V/Q bình thường: tiên đoán âm ~100%",
+     "x": 888,
+     "y": 395,
+     "w": 720,
+     "h": 100,
+     "c": "teal",
+     "at": 1
+    },
+    {
+     "id": "c",
+     "t": "Không bệnh huyết khối mạn",
+     "d": "Phục hồi chức năng hô hấp (1, B-R)",
+     "x": 420,
+     "y": 610,
+     "w": 500,
+     "h": 110,
+     "c": "green",
+     "at": 2
+    },
+    {
+     "id": "d",
+     "t": "Có tăng áp phổi (mPAP > 20)",
+     "d": "Chuyển trung tâm chuyên sâu (1, C-LD)",
+     "x": 1360,
+     "y": 610,
+     "w": 520,
+     "h": 110,
+     "c": "coral",
+     "at": 3
+    }
+   ],
+   "edges": [
+    {
+     "a": "a",
+     "b": "b",
+     "at": 1
+    },
+    {
+     "a": "b",
+     "b": "c",
+     "at": 2
+    },
+    {
+     "a": "b",
+     "b": "d",
+     "at": 3
+    }
+   ],
+   "note": {
+    "t": "Tiếp tục chống đông đến khi đánh giá xong (1) · hết triệu chứng: không chụp lại (3)",
+    "at": 4,
+    "c": "amber",
+    "y": 60
+   },
+   "lines": [
+    "Với người còn khó thở hoặc giảm chức năng sau ít nhất ba tháng chống đông, AHA/ACC khuyến cáo đánh giá bệnh phổi huyết khối tắc mạch mạn, mức một.",
+    "Dùng siêu âm tim kèm xạ hình tưới máu, tốt hơn siêu âm tim đơn độc, mức 2a; xạ hình thông khí tưới máu bình thường có giá trị tiên đoán âm gần 100% để loại trừ. Có thể làm thêm nghiệm pháp gắng sức tim phổi.",
+    "Đã loại trừ bệnh huyết khối mạn: phục hồi chức năng hô hấp, mức một.",
+    "Có tăng áp phổi, theo ngưỡng mới của ESC và ERS 2022 là áp lực động mạch phổi trung bình trên 20 mi li mét thuỷ ngân: chuyển trung tâm chuyên sâu về tăng áp phổi, mức một.",
+    "Trong lúc đánh giá, tiếp tục chống đông. Và người đã hết triệu chứng không cần chụp lại, mức ba."
+   ],
+   "id": "s09"
+  },
+  {
+   "layout": "quiz",
+   "chapter": "Tình huống",
+   "title": "Tình huống: tháng thứ ba",
+   "ref": "Ca minh hoạ · AHA/ACC 2026 · RENOVE · AMPLIFY-EXT",
+   "case": "Nam 52 tuổi, thuyên tắc phổi nhóm B2 không tìm được yếu tố khởi phát, đang apixaban 5 mg × 2 được 3 tháng, không chảy máu, hết triệu chứng, chức năng thận bình thường, không ung thư.",
+   "case_at": 0,
+   "q": "Khuyến cáo phù hợp nhất?",
+   "q_at": 1,
+   "options": [
+    "Ngừng chống đông vì đã đủ 3 tháng",
+    "Chuyển aspirin 100 mg/ngày",
+    "Kéo dài; sau 6 tháng có thể giảm apixaban 2,5 mg × 2",
+    "Chụp CTPA kiểm tra trước khi quyết định"
+   ],
+   "answer": 2,
+   "answer_at": 3,
+   "countdown": {
+    "after": 2,
+    "s": 8
+   },
+   "explain": "Không yếu tố khởi phát → kéo dài (1, A) · DOAC hơn VKA · liều giảm apixaban 2,5 × 2 sau ≥ 6 tháng (ESC IIa, A; AHA/ACC 1, A) · aspirin chỉ khi từ chối mọi chống đông · hết triệu chứng: không chụp lại",
+   "lines": [
+    "Tình huống. Nam 52 tuổi, thuyên tắc phổi nhóm B2 không tìm được yếu tố khởi phát, đang dùng apixaban 5 mi li gam hai lần mỗi ngày được ba tháng, không chảy máu, hết triệu chứng, chức năng thận bình thường, không ung thư.",
+    "Khuyến cáo phù hợp nhất là gì?",
+    "Quý vị có thể tạm dừng video để suy nghĩ.",
+    "Đáp án là C. Không có yếu tố lớn thuận nghịch, nên kéo dài chống đông, mức một, bằng chứng A; PADIS-PE cho thấy lợi ích mất đi khi ngừng. Sau ít nhất sáu tháng điều trị đủ liều, có thể giảm apixaban còn 2,5 mi li gam hai lần mỗi ngày để bớt chảy máu, như AMPLIFY-EXT và RENOVE gợi ý. Aspirin kém hiệu quả hơn rõ, chỉ dùng khi từ chối mọi thuốc chống đông. Người hết triệu chứng không cần chụp lại."
+   ],
+   "id": "s10"
+  },
+  {
+   "layout": "summary",
+   "chapter": "Ôn tập",
+   "title": "Ôn tập toàn loạt: bảy điều cần nhớ",
+   "dense": true,
+   "items": [
+    {
+     "t": "Bệnh của thất phải",
+     "d": "Tử vong theo mức suy thất phải, không theo kích thước huyết khối",
+     "c": "coral",
+     "at": 0
+    },
+    {
+     "t": "Xác suất lâm sàng trước, D-dimer sau",
+     "d": "Ngưỡng theo tuổi, YEARS · CTPA đọc cùng lâm sàng",
+     "c": "teal",
+     "at": 1
+    },
+    {
+     "t": "Phân tầng chọn nơi điều trị",
+     "d": "Hestia, sPESI · nhóm D2 sốc huyết áp bình thường",
+     "c": "amber",
+     "at": 2
+    },
+    {
+     "t": "DOAC đầu tay, nhớ ngoại lệ",
+     "d": "APS, thai kỳ, Child-Pugh C · ung thư: apixaban hoặc LMWH",
+     "c": "blue",
+     "at": 3
+    },
+    {
+     "t": "Tái tưới máu cho suy tim–phổi",
+     "d": "Không cho hình ảnh huyết khối lớn · lưới lọc khi không chống đông được",
+     "c": "violet",
+     "at": 4
+    },
+    {
+     "t": "Thời gian theo hoàn cảnh",
+     "d": "Yếu tố lớn: 3–6 tháng · không yếu tố: kéo dài, liều giảm",
+     "c": "green",
+     "at": 5
+    },
+    {
+     "t": "Còn khó thở sau 3 tháng",
+     "d": "Đánh giá CTEPD, CTEPH",
+     "c": "coral",
+     "at": 6
+    }
+   ],
+   "lines": [
+    "Để kết thúc loạt bài, xin ôn lại bảy điều. Thứ nhất: thuyên tắc phổi cấp là bệnh của thất phải; tử vong sớm phụ thuộc mức suy thất phải hơn là kích thước huyết khối.",
+    "Thứ hai: ước tính xác suất lâm sàng trước, D-dimer sau, dùng ngưỡng theo tuổi hoặc YEARS, và đọc chụp cắt lớp cùng lâm sàng.",
+    "Thứ ba: phân tầng quyết định nơi điều trị; Hestia và sPESI chọn người về nhà, còn sốc huyết áp bình thường là nhóm D2 cần chú ý.",
+    "Thứ tư: thuốc uống trực tiếp là đầu tay, nhưng nhớ ngoại lệ: hội chứng kháng phospholipid ba dương tính, thai kỳ, xơ gan Child-Pugh C; ở người ung thư, apixaban hoặc heparin trọng lượng phân tử thấp.",
+    "Thứ năm: tái tưới máu dành cho người suy tim phổi, không dành cho hình ảnh huyết khối lớn; lưới lọc chỉ khi không chống đông được.",
+    "Thứ sáu: thời gian chống đông theo hoàn cảnh; yếu tố lớn thuận nghịch ngừng sau 3 đến 6 tháng, không yếu tố thì kéo dài, có thể với liều giảm.",
+    "Thứ bảy: người còn khó thở sau ba tháng cần được đánh giá bệnh huyết khối tắc mạch mạn. Trọn bộ chuyên đề có tại thuvienykhoa.online. Cảm ơn quý đồng nghiệp đã theo dõi loạt bài Thuyên tắc phổi cấp của Thư Viện Y Khoa Online."
+   ],
+   "id": "s11"
+  }
+ ]
+}

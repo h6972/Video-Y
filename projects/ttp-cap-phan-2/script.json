@@ -1,0 +1,796 @@
+{
+ "title": "Thuyên tắc phổi cấp – Phần 2: Phân tầng nguy cơ và nơi điều trị",
+ "tts": "vieneu",
+ "vieneu": {
+  "voice": "Adam"
+ },
+ "voice": "vi-VN-NamMinhNeural",
+ "rate": "-8%",
+ "series": "THƯ VIỆN Y KHOA ONLINE",
+ "subtitle": "Thuyên tắc phổi cấp · cập nhật 2026",
+ "part": "Thuyên tắc phổi cấp · Phần 2/4",
+ "source_short": "Nguồn: AHA/ACC 2026 · ESC 2019 · ASH 2021 · ITAC 2022 · ESC/ERS 2022 · Wells, Geneva, PERC, PROPER, YEARS, PEGeD, ADJUST-PE, MODS, PIOPED II, Artemis · OTPE, HOME-PE · EINSTEIN, AMPLIFY, Hokusai, Caravaggio, TRAPS, PREPIC2 · PADIS-PE, RENOVE, API-CAT, FOCUS",
+ "sign": "Thư Viện Y Khoa Online",
+ "lexicon": {
+  "EINSTEIN-CHOICE": "ai xtai choi",
+  "EINSTEIN-PE": "ai xtai pê e",
+  "AMPLIFY-EXT": "am pli phai mở rộng",
+  "VTE-PREDICT": "vê tê e prê đích",
+  "Caravaggio": "ca ra va giô",
+  "Child-Pugh": "chai pớc",
+  "µg/kg/phút": "mi crô gam mỗi ký mỗi phút",
+  "ADJUST-PE": "a giát pê e",
+  "PIOPED II": "pi ô pét hai",
+  "McConnell": "mắc cô nồ",
+  "HI-PEITHO": "hai pây thô",
+  "RE-COVER": "ri cò vơ",
+  "SELECT-D": "xi léc đê",
+  "PADIS-PE": "pa đít pê e",
+  "PE-TRACT": "pê e trác",
+  "AHA/ACC": "a hát a, a xê xê",
+  "ESC/ERS": "e ét xê",
+  "Artemis": "ác tê mít",
+  "D-dimer": "đê đi me",
+  "HOME-PE": "hôm pê e",
+  "AMPLIFY": "am pli phai",
+  "Hokusai": "hô cư sai",
+  "API-CAT": "a pi cát",
+  "PREPIC2": "prê pích hai",
+  "anti-Xa": "anti mười a",
+  "mL/phút": "mi li lít mỗi phút",
+  "Hestia": "hét ti a",
+  "Geneva": "giơ ne va",
+  "PROPER": "prô pơ",
+  "Le Gal": "lơ gan",
+  "PREPIC": "prê pích",
+  "RENOVE": "rơ nô vê",
+  "PEITHO": "pây thô",
+  "MOPETT": "mô pét",
+  "mmol/L": "mi li mol mỗi lít",
+  "sPESI": "ét pê si",
+  "Wells": "uen",
+  "YEARS": "di ơ",
+  "PEGeD": "pê ghét",
+  "TRAPS": "tráp",
+  "FOCUS": "phô cớt",
+  "CTEPH": "xê tép",
+  "CTEPD": "xê tép đê",
+  "NEWS2": "niu hai",
+  "ng/mL": "na nô gam mỗi mi li lít",
+  "mg/kg": "mi li gam mỗi ký",
+  "IU/kg": "đơn vị mỗi ký",
+  "ITAC": "i tắc",
+  "ISTH": "i ét tê hát",
+  "PESI": "pê si",
+  "Bova": "bô va",
+  "PERC": "pớc",
+  "MODS": "mốt",
+  "OTPE": "ô tê pê e",
+  "Maan": "man",
+  "Zuin": "duyn",
+  "SCAI": "ét cai",
+  "P-gp": "pê gờ lai cô prô tê in",
+  "SpO₂": "SpO hai",
+  "SaO₂": "SaO hai",
+  "µg/L": "mi crô gam mỗi lít",
+  "mmHg": "mi li mét thuỷ ngân",
+  "ESC": "e ét xê",
+  "ASH": "a ét hát",
+  "INR": "i en rờ",
+  "mSv": "mi li xi vớt",
+  "mGy": "mi li grây"
+ },
+ "brand": {
+  "next": "Phần 3: Chống đông giai đoạn cấp và các nhóm đặc biệt"
+ },
+ "scenes": [
+  {
+   "layout": "title",
+   "chapter": "Mở đầu",
+   "kicker": "THUYÊN TẮC PHỔI CẤP · PHẦN 2/4",
+   "art": "lungs",
+   "title": "Phân tầng nguy cơ<br>và nơi điều trị",
+   "subtitle": "PESI · sPESI · Hestia · nhóm A–E · ngoại trú · ICU tuyến tỉnh",
+   "badges": [
+    {
+     "t": "HOME-PE: Hestia ≈ sPESI",
+     "c": "teal",
+     "at": 1
+    },
+    {
+     "t": "Sốc huyết áp bình thường",
+     "c": "coral",
+     "at": 2
+    },
+    {
+     "t": "MAP < 80 ở C3",
+     "c": "amber",
+     "at": 3
+    }
+   ],
+   "note": "Tổng hợp: AHA/ACC 2026 · ESC 2019 · Aujesky 2005, 2011 · Jiménez 2010 · Bova 2014 · HOME-PE 2021 · Maan 2026",
+   "note_at": 3,
+   "lines": [
+    "Thưa quý đồng nghiệp, chào mừng quý vị trở lại với phần hai của loạt bài Thuyên tắc phổi cấp.",
+    "Sau khi chẩn đoán, mọi quyết định tiếp theo đều dựa vào ước tính nguy cơ tử vong sớm: điều trị tại nhà hay nhập viện, khoa thường hay hồi sức, chỉ chống đông hay thêm tái tưới máu.",
+    "Phân tầng có hai mục tiêu ngược chiều: nhận ra người đủ an toàn để về nhà, và nhận ra sớm người đang trên đà xấu đi, kể cả khi huyết áp còn bình thường.",
+    "Phần này đi qua các thang điểm, dấu ấn và hình ảnh thất phải, hai hệ phân tầng ESC và AHA/ACC, bằng chứng điều trị ngoại trú, và cách tiếp cận ở hồi sức không có phòng can thiệp."
+   ],
+   "id": "s01"
+  },
+  {
+   "layout": "gauge",
+   "chapter": "Thang điểm",
+   "title": "sPESI: sáu biến, mỗi biến một điểm",
+   "ref": "Jiménez 2010, Arch Intern Med · ESC 2019, Bảng 7, tr. 20",
+   "max": 6,
+   "zones": [
+    {
+     "to": 0.5,
+     "t": "0: thấp",
+     "c": "green"
+    },
+    {
+     "to": 6,
+     "t": "≥ 1: nguy cơ tăng",
+     "c": "coral"
+    }
+   ],
+   "parts": [
+    {
+     "t": "Tuổi > 80",
+     "v": 0,
+     "at": 1,
+     "c": "teal"
+    },
+    {
+     "t": "Ung thư",
+     "v": 0,
+     "at": 1,
+     "c": "blue"
+    },
+    {
+     "t": "Bệnh tim phổi mạn",
+     "v": 0,
+     "at": 1,
+     "c": "violet"
+    },
+    {
+     "t": "Mạch ≥ 110",
+     "v": 1,
+     "at": 2,
+     "c": "amber"
+    },
+    {
+     "t": "HA tâm thu < 100",
+     "v": 0,
+     "at": 2,
+     "c": "blue"
+    },
+    {
+     "t": "SaO₂ < 90%",
+     "v": 1,
+     "at": 2,
+     "c": "coral"
+    }
+   ],
+   "chip_cols": 3,
+   "verdict": "2 điểm → tử vong 30 ngày 10,9% (0 điểm: 1,0%)",
+   "verdict_at": 3,
+   "lines": [
+    "Chỉ số mức độ nặng PESI của Aujesky năm 2005 gồm 11 biến, chia năm hạng; tử vong 30 ngày từ 0 đến 1,6% ở hạng một, tới 10 đến 24,5% ở hạng năm. Bản rút gọn sPESI chỉ giữ sáu biến, mỗi biến một điểm. Ví dụ: người bệnh 68 tuổi, không ung thư, không bệnh tim phổi mạn: 0 điểm.",
+    "Mạch 112, cộng 1 điểm; huyết áp tâm thu 112, 0 điểm; SaO₂ 88%, cộng 1 điểm.",
+    "Tổng 2 điểm.",
+    "sPESI bằng 0 tương ứng tử vong 30 ngày 1,0%, còn từ 1 điểm là 10,9%. Thang điểm này rất tốt để nhận ra người nguy cơ thấp, nhưng điểm cao chỉ cho biết nguy cơ tăng, chưa cho biết ai sẽ mất bù."
+   ],
+   "id": "s02"
+  },
+  {
+   "layout": "cards",
+   "chapter": "Thang điểm",
+   "title": "Hestia và Bova",
+   "ref": "AHA/ACC 2026, Bảng 6, tr. e992 · Bova 2014 · khuyến cáo tr. e991–e993",
+   "cards": [
+    {
+     "tag": "HESTIA · 11 CÂU CÓ/KHÔNG",
+     "t": "Tất cả \"không\" → cân nhắc ngoại trú",
+     "d": "Huyết động không ổn · cần tiêu sợi huyết · chảy máu · oxy > 24 giờ · tái phát khi đang chống đông · đau cần thuốc tĩnh mạch · lý do y khoa hoặc xã hội · ClCr < 30 · suy gan nặng · mang thai · tiền sử giảm tiểu cầu do heparin",
+     "c": "teal",
+     "at": 0
+    },
+    {
+     "tag": "BOVA · NGƯỜI HUYẾT ÁP BÌNH THƯỜNG",
+     "t": "HA tâm thu 90–100 (2) · troponin (2) · thất phải (2) · mạch ≥ 110 (1)",
+     "d": "Biến cố 30 ngày: giai đoạn I 4,2% · II 10,8% · III 29,2% (2874 người)",
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "tag": "AHA/ACC",
+     "t": "Hestia, PESI, sPESI cho nhóm A–B: 1, B-R",
+     "d": "Nhóm C–D: thang chuyên biệt 2a · NEWS2 thay thế 2b",
+     "c": "blue",
+     "at": 2
+    }
+   ],
+   "lines": [
+    "Tiêu chuẩn Hestia tiếp cận thực dụng hơn: 11 câu hỏi có hoặc không, từ huyết động không ổn định, cần tiêu sợi huyết, chảy máu, cần oxy trên 24 giờ, tái phát khi đang chống đông, đau cần thuốc tĩnh mạch, lý do y khoa hoặc xã hội phải nằm viện, độ thanh thải creatinin dưới 30, suy gan nặng, mang thai, đến tiền sử giảm tiểu cầu do heparin. Tất cả không thì có thể cân nhắc ngoại trú. Hestia có cả lý do xã hội, điều mà PESI không có.",
+    "Ở người huyết áp bình thường nhưng không thuộc nhóm thấp, thang Bova cộng huyết áp tâm thu 90 đến 100, troponin tăng, rối loạn thất phải, mỗi mục 2 điểm, và mạch từ 110, 1 điểm. Trong 2874 người, biến cố liên quan thuyên tắc phổi 30 ngày tăng từ 4,2% ở giai đoạn một lên 10,8% và 29,2% ở giai đoạn ba.",
+    "AHA/ACC khuyến cáo Hestia, PESI hoặc sPESI để nhận diện người nguy cơ thấp ở nhóm A và B, mức một; ở nhóm C và D, dùng một thang chuyên biệt đã kiểm định, mức 2a."
+   ],
+   "id": "s03"
+  },
+  {
+   "layout": "bars",
+   "chapter": "Dấu ấn, thất phải",
+   "title": "Dấu ấn tim và thất phải: tỷ số chênh tử vong",
+   "ref": "AHA/ACC 2026, mục 3.2, tr. e991–e994 (các phân tích gộp được dẫn)",
+   "groups": [
+    {
+     "t": "Troponin tăng",
+     "at": 0,
+     "bars": [
+      {
+       "k": "OR",
+       "v": 4.33,
+       "lab": "4,33"
+      }
+     ]
+    },
+    {
+     "t": "BNP tăng",
+     "at": 0,
+     "bars": [
+      {
+       "k": "OR",
+       "v": 6.57,
+       "lab": "6,57",
+       "c": "coral"
+      }
+     ]
+    },
+    {
+     "t": "Lactate tăng",
+     "at": 1,
+     "bars": [
+      {
+       "k": "OR",
+       "v": 5.13,
+       "lab": "5,13",
+       "c": "amber"
+      }
+     ]
+    },
+    {
+     "t": "Thất phải bất thường",
+     "at": 1,
+     "bars": [
+      {
+       "k": "OR",
+       "v": 4.19,
+       "lab": "4,19",
+       "c": "blue"
+      }
+     ]
+    }
+   ],
+   "max": 7.5,
+   "notes": [
+    {
+     "tag": "NHÓM C",
+     "t": "Ít nhất một dấu ấn tim (1, B-NR) · lactate nhóm C–E (1, B-NR)",
+     "at": 2,
+     "c": "teal"
+    },
+    {
+     "tag": "HÌNH ẢNH",
+     "t": "Đánh giá thất phải nhóm C–D (1, A) · siêu âm hơn CT (2a)",
+     "at": 2,
+     "c": "blue"
+    },
+    {
+     "tag": "KHÔNG",
+     "t": "Gánh nặng huyết khối trên CT không giúp phân tầng (3)",
+     "at": 3,
+     "c": "coral"
+    }
+   ],
+   "lines": [
+    "Thang điểm lâm sàng chủ yếu phản ánh bệnh nền và sinh hiệu; muốn thấy thất phải, cần dấu ấn tim và hình ảnh. Trong các phân tích gộp mà AHA/ACC dẫn, troponin tăng có tỷ số chênh tử vong 4,33, peptid lợi niệu natri typ B tăng có tỷ số chênh 6,57.",
+    "Lactate tăng có tỷ số chênh 5,13; và rối loạn thất phải trên hình ảnh vẫn có ý nghĩa ngay cả khi thang điểm thấp, tỷ số chênh 4,19.",
+    "Vì vậy AHA/ACC khuyến cáo đo ít nhất một dấu ấn tim ở nhóm C, đo lactate ở nhóm C đến E, và đánh giá thất phải ở nhóm C và D, ưu tiên siêu âm tim hơn chụp cắt lớp. Siêu âm tại giường có thể thay siêu âm tim chính thức khi không có sẵn.",
+    "Ngược lại, định lượng gánh nặng huyết khối trên chụp cắt lớp không giúp phân tầng, mức ba. Một huyết khối yên ngựa ở người huyết động ổn định, thất phải bình thường không đồng nghĩa với nguy cơ cao."
+   ],
+   "id": "s04"
+  },
+  {
+   "layout": "box",
+   "chapter": "Sốc huyết áp bình thường",
+   "title": "Sốc huyết áp bình thường: tìm khi huyết áp còn",
+   "ref": "AHA/ACC 2026, mục 3.2.2, tr. e991–e994 · sổ bộ FLASH",
+   "box": {
+    "tag": "GIẢM TƯỚI MÁU KHÔNG TỤT ÁP",
+    "t": "Lactate > 2 mmol/L · nước tiểu < 720 mL/24 giờ · creatinin tăng ≥ 0,3 trong 24 giờ · chỉ số tim ≤ 2,2",
+    "at": 0,
+    "c": "coral",
+    "size": 32
+   },
+   "notes": [
+    {
+     "tag": "FLASH",
+     "t": "34% người \"huyết áp bình thường\" có giảm tưới máu đơn độc",
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "tag": "NHÓM C3",
+     "t": "MAP < 80 mmHg → cân nhắc leo thang (2a) · điểm cắt 81,5: nhạy 77,5%, đặc hiệu 95,0%",
+     "at": 2,
+     "c": "blue"
+    },
+    {
+     "tag": "NHÓM D2",
+     "t": "Chủ động tìm sốc huyết áp bình thường (2a, B-NR)",
+     "at": 3,
+     "c": "teal"
+    }
+   ],
+   "lines": [
+    "Đóng góp quan trọng của AHA/ACC 2026 là định nghĩa giai đoạn tiền sốc. Sốc huyết áp bình thường là giảm tưới máu không kèm tụt huyết áp: lactate trên 2 mi li mol mỗi lít, nước tiểu dưới 720 mi li lít mỗi 24 giờ, creatinin tăng từ 0,3 trong 24 giờ, hoặc chỉ số tim từ 2,2 trở xuống.",
+    "Trong sổ bộ FLASH, giảm tưới máu đơn độc gặp ở 34% người bệnh, tức một phần ba người huyết áp bình thường thật ra đã ở giai đoạn sốc.",
+    "Ở nhóm C3, AHA/ACC dùng ngưỡng huyết áp trung bình dưới 80 mi li mét thuỷ ngân để nhận diện người cần leo thang, mức 2a. Ngưỡng này đến từ một sổ bộ Ý, trong đó 81,5 là điểm cắt tối ưu dự báo xấu đi trong 48 giờ, độ nhạy 77,5%, độ đặc hiệu 95,0%.",
+    "Với người làm hồi sức, một người C3 có huyết áp trung bình 78, dù tâm thu còn trên 100, đã cần được xem như đang tiến về phía sốc."
+   ],
+   "id": "s05"
+  },
+  {
+   "layout": "flow",
+   "chapter": "Nhóm A–E",
+   "title": "Năm nhóm lâm sàng AHA/ACC 2026",
+   "ref": "Vẽ lại theo AHA/ACC 2026, Hình 2, tr. e990",
+   "nodes": [
+    {
+     "id": "a",
+     "t": "A",
+     "d": "Tình cờ, không triệu chứng",
+     "x": 210,
+     "y": 260,
+     "w": 300,
+     "h": 150,
+     "c": "green",
+     "at": 0
+    },
+    {
+     "id": "b",
+     "t": "B · điểm thấp",
+     "d": "B1 dưới phân thuỳ<br>B2 từ phân thuỳ",
+     "x": 549,
+     "y": 260,
+     "w": 320,
+     "h": 150,
+     "c": "teal",
+     "at": 0
+    },
+    {
+     "id": "c",
+     "t": "C · điểm tăng",
+     "d": "C1 bình thường<br>C2 một · C3 cả hai bất thường",
+     "x": 900,
+     "y": 260,
+     "w": 340,
+     "h": 150,
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "id": "d",
+     "t": "D · sắp suy tim–phổi",
+     "d": "D1 tụt áp < 15 phút<br>D2 sốc HA bình thường",
+     "x": 1260,
+     "y": 260,
+     "w": 340,
+     "h": 150,
+     "c": "coral",
+     "at": 2
+    },
+    {
+     "id": "e",
+     "t": "E · suy tim–phổi",
+     "d": "E1 sốc tim (SCAI C)<br>E2 kháng trị / ngừng tim",
+     "x": 1600,
+     "y": 260,
+     "w": 300,
+     "h": 150,
+     "c": "violet",
+     "at": 3
+    },
+    {
+     "id": "r",
+     "t": "Hậu tố R · hô hấp",
+     "d": "C: SpO₂ < 90%, nhịp thở ≥ 30 · D: oxy > 6 L/phút · E: thông khí áp lực dương",
+     "x": 900,
+     "y": 540,
+     "w": 1100,
+     "h": 110,
+     "c": "blue",
+     "at": 4
+    }
+   ],
+   "edges": [
+    {
+     "a": "a",
+     "b": "b",
+     "at": 0
+    },
+    {
+     "a": "b",
+     "b": "c",
+     "at": 1
+    },
+    {
+     "a": "c",
+     "b": "d",
+     "at": 2
+    },
+    {
+     "a": "d",
+     "b": "e",
+     "at": 3
+    }
+   ],
+   "note": {
+    "t": "Xếp theo chỉ dấu nặng nhất · có thể chuyển nhóm khi đánh giá lại",
+    "at": 0,
+    "c": "amber",
+    "y": 90
+   },
+   "lines": [
+    "AHA/ACC 2026 xây dựng năm nhóm để mô tả liên tục từ nhẹ tới nặng. Nhóm A là thuyên tắc phổi tình cờ, không triệu chứng. Nhóm B có triệu chứng nhưng thang điểm thấp, như PESI từ 85 trở xuống hoặc sPESI bằng 0; B1 là dưới phân thuỳ, B2 từ phân thuỳ trở lên.",
+    "Nhóm C có thang điểm tăng: C1 thất phải và dấu ấn bình thường, C2 có một bất thường, C3 có cả hai.",
+    "Nhóm D là sắp suy tim phổi: D1 tụt huyết áp thoáng qua dưới 15 phút hoặc đáp ứng với dịch, D2 là sốc huyết áp bình thường.",
+    "Nhóm E là suy tim phổi: E1 tụt huyết áp kéo dài kèm sốc tim, tương ứng SCAI C; E2 là sốc kháng trị hoặc ngừng tim không có tuần hoàn tự nhiên trở lại sau 30 phút hồi sinh.",
+    "Hậu tố R thêm vào khi có biến đổi hô hấp, mức tăng dần theo nhóm. Người bệnh được xếp theo chỉ dấu nặng nhất, và có thể chuyển nhóm khi đánh giá lại."
+   ],
+   "id": "s06"
+  },
+  {
+   "layout": "compare",
+   "chapter": "ESC và AHA/ACC",
+   "title": "Đối chiếu ESC 2019 và AHA/ACC 2026",
+   "ref": "ESC 2019, Bảng 8, tr. 21 · AHA/ACC 2026, Hình 2 · Zuin 2026 · tương ứng do người soạn đối chiếu",
+   "head": [
+    "ESC 2019",
+    "AHA/ACC 2026",
+    "Đặc điểm chính"
+   ],
+   "widths": "1.3fr 1fr 2.4fr",
+   "rows": [
+    {
+     "cells": [
+      "Thấp",
+      "A, B1, B2",
+      "Không triệu chứng hoặc thang điểm thấp"
+     ],
+     "at": 0,
+     "c": "teal"
+    },
+    {
+     "cells": [
+      "Trung bình–thấp",
+      "C1, C2",
+      "Điểm tăng; không có hoặc một trong hai: thất phải, dấu ấn"
+     ],
+     "at": 1,
+     "c": "blue"
+    },
+    {
+     "cells": [
+      "Trung bình–cao",
+      "C3",
+      "Điểm tăng, thất phải bất thường và dấu ấn tăng"
+     ],
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "cells": [
+      "(chưa có mức riêng)",
+      "D1, D2",
+      "Tụt áp thoáng qua · sốc huyết áp bình thường"
+     ],
+     "at": 2,
+     "c": "coral"
+    },
+    {
+     "cells": [
+      "Cao",
+      "E1, E2",
+      "Sốc, tụt áp kéo dài · kháng trị, ngừng tim"
+     ],
+     "at": 3,
+     "c": "violet"
+    }
+   ],
+   "lines": [
+    "Đặt hai hệ cạnh nhau. Nguy cơ thấp của ESC tương ứng nhóm A và B của AHA/ACC.",
+    "Trung bình thấp tương ứng C1 và C2; trung bình cao tương ứng C3, khi có cả rối loạn thất phải lẫn troponin tăng.",
+    "Điểm khác cốt lõi là nhóm D: ESC chưa có mức riêng cho tụt huyết áp thoáng qua và sốc huyết áp bình thường.",
+    "Nguy cơ cao của ESC tương ứng nhóm E. Zuin và cộng sự nhận xét AHA/ACC nhấn mạnh quỹ đạo nguy cơ động và đưa vào các dấu hiệu sớm của xấu đi như lactate và hô hấp, còn ESC dựa nhiều hơn vào ngưỡng huyết động tĩnh. Hai hệ không trùng khít hoàn toàn."
+   ],
+   "id": "s07"
+  },
+  {
+   "layout": "bars",
+   "chapter": "Ngoại trú",
+   "title": "HOME-PE: Hestia và sPESI chọn người về nhà",
+   "ref": "Roy 2021 (HOME-PE), Eur Heart J · Aujesky 2011 (OTPE) · Zondag 2011 (Hestia)",
+   "groups": [
+    {
+     "t": "Kết cục gộp 30 ngày",
+     "at": 0,
+     "bars": [
+      {
+       "k": "Hestia",
+       "v": 3.93,
+       "lab": "3,93%"
+      },
+      {
+       "k": "sPESI",
+       "v": 3.37,
+       "lab": "3,37%"
+      }
+     ]
+    },
+    {
+     "t": "Được điều trị tại nhà",
+     "at": 1,
+     "bars": [
+      {
+       "k": "Hestia",
+       "v": 38.4,
+       "lab": "38,4%"
+      },
+      {
+       "k": "sPESI",
+       "v": 36.6,
+       "lab": "36,6%"
+      }
+     ]
+    },
+    {
+     "t": "Bác sĩ huỷ kết quả",
+     "at": 2,
+     "hl": true,
+     "bars": [
+      {
+       "k": "Hestia âm",
+       "v": 3.4,
+       "lab": "3,4%"
+      },
+      {
+       "k": "sPESI = 0",
+       "v": 28.5,
+       "lab": "28,5%"
+      }
+     ]
+    }
+   ],
+   "max": 45,
+   "notes": [
+    {
+     "tag": "OTPE 2011 · 339 NGƯỜI",
+     "t": "Tái phát 0,6% so với 0% · chảy máu lớn 1,8% so với 0% (không đạt không kém hơn)",
+     "at": 3,
+     "c": "amber"
+    },
+    {
+     "tag": "AHA/ACC",
+     "t": "Hestia, PESI, sPESI chọn ngoại trú (2a, B-R) · cần thuốc ngay + theo dõi tin cậy",
+     "at": 3,
+     "c": "teal"
+    }
+   ],
+   "lines": [
+    "Thử nghiệm HOME-PE năm 2021 so sánh trực tiếp hai công cụ chọn người về nhà ở 1970 người bệnh. Kết cục gộp 30 ngày là 3,93% ở nhóm Hestia và 3,37% ở nhóm sPESI, đạt không kém hơn.",
+    "Tỷ lệ được điều trị tại nhà tương đương, 38,4% và 36,6%.",
+    "Điểm thú vị: bác sĩ huỷ kết quả sPESI bằng 0 ở 28,5% trường hợp, nhưng chỉ huỷ kết quả Hestia âm ở 3,4%. Nghĩa là trên thực tế, bác sĩ tự thêm các lý do xã hội và lâm sàng vào sPESI, tức là đưa sPESI về gần Hestia.",
+    "Thử nghiệm OTPE năm 2011 cho tái phát 0,6% so với 0%, nhưng chảy máu lớn 1,8% so với 0%, không đạt không kém hơn: người ngoại trú cần được dặn kỹ dấu hiệu chảy máu. AHA/ACC khuyến cáo dùng Hestia, PESI hoặc sPESI để chọn người ngoại trú, mức 2a, khi có thuốc chống đông ngay và kế hoạch theo dõi nhanh, tin cậy."
+   ],
+   "id": "s08"
+  },
+  {
+   "layout": "compare",
+   "chapter": "Tái tưới máu",
+   "title": "Tái tưới máu theo nhóm: tóm lược",
+   "ref": "AHA/ACC 2026, Bảng 7, tr. e1012 · ESC 2019, tr. 26–27 · PEITHO 2014 · chi tiết: loạt Sốc tắc nghẽn",
+   "head": [
+    "Nhóm",
+    "Tiêu sợi huyết toàn thân",
+    "Catheter / phẫu thuật"
+   ],
+   "widths": "0.9fr 2fr 2fr",
+   "rows": [
+    {
+     "cells": [
+      "A – C2",
+      "3: có hại",
+      "3: không có lợi (A–C1)"
+     ],
+     "at": 0,
+     "c": "teal"
+    },
+    {
+     "cells": [
+      "C3",
+      "2b: lợi ích không chắc",
+      "2b"
+     ],
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "cells": [
+      "D1 – D2",
+      "2b: có thể cân nhắc",
+      "2b"
+     ],
+     "at": 2,
+     "c": "coral"
+    },
+    {
+     "cells": [
+      "E1 – E2",
+      "2a: hợp lý · ESC: I, B ở nguy cơ cao",
+      "2a ở E1 · VA-ECMO ở E2 (2a)"
+     ],
+     "at": 3,
+     "c": "violet"
+    }
+   ],
+   "lines": [
+    "Phần tái tưới máu đã được trình bày chi tiết trong loạt Sốc tắc nghẽn; ở đây chỉ nhắc khung khuyến cáo. Ở nhóm A tới C2, tiêu sợi huyết toàn thân là có hại.",
+    "Ở nhóm C3, lợi ích không chắc chắn. PEITHO trên 1006 người cho thấy tenecteplase giảm kết cục gộp tử vong hoặc mất bù huyết động từ 5,6% xuống 2,6%, nhưng chảy máu nặng ngoài sọ 6,3% so với 1,2% và đột quỵ xuất huyết 2,0% so với 0,2%, không giảm tử vong.",
+    "Ở nhóm D có thể cân nhắc tiêu sợi huyết hoặc can thiệp qua catheter, mức 2b.",
+    "Ở nhóm E, tiêu sợi huyết là hợp lý, và ESC xếp tiêu sợi huyết ở nguy cơ cao mức một. Liều chuẩn alteplase 100 mi li gam truyền trong 2 giờ; AHA/ACC cho phép cân nhắc liều giảm 25 đến 50 mi li gam, mức 2b."
+   ],
+   "id": "s09"
+  },
+  {
+   "layout": "compare",
+   "chapter": "Tuyến tỉnh",
+   "title": "Hồi sức không có phòng can thiệp: bảng của Maan",
+   "ref": "Maan 2026, Bảng 1, tr. 3 · thích nghi tại chỗ, chưa kiểm định",
+   "head": [
+    "Nhóm",
+    "Không nguy cơ chảy máu",
+    "Nguy cơ tương đối",
+    "Chống chỉ định tuyệt đối"
+   ],
+   "widths": "0.7fr 1.6fr 1.6fr 1.6fr",
+   "rows": [
+    {
+     "cells": [
+      "C3",
+      "Chống đông, theo dõi 24–72 giờ; tiêu sợi huyết cứu vãn",
+      "Nửa liều cứu vãn nếu xấu đi",
+      "Chống đông, gọi sớm tuyến trên"
+     ],
+     "at": 0,
+     "c": "amber"
+    },
+    {
+     "cells": [
+      "D1/D2",
+      "Liều đủ",
+      "Nửa liều",
+      "Chuyển gấp; cứu vãn nếu tụt áp trên đường"
+     ],
+     "at": 1,
+     "c": "coral"
+    },
+    {
+     "cells": [
+      "E1",
+      "Liều đủ",
+      "Nửa liều, lặp lại 1 lần nếu cần",
+      "Nửa liều, lặp lại nếu cần"
+     ],
+     "at": 2,
+     "c": "violet"
+    },
+    {
+     "cells": [
+      "E2",
+      "Liều đủ ngay",
+      "Liều đủ",
+      "Liều đủ"
+     ],
+     "at": 2,
+     "c": "blue"
+    }
+   ],
+   "lines": [
+    "Maan, một bác sĩ hồi sức tuyến vùng ở Úc, đọc lại hướng dẫn từ góc nhìn nơi không có phòng can thiệp và thời gian chuyển tuyến thường từ 4 đến 6 giờ, rất gần nhiều bệnh viện tỉnh ở Việt Nam. Bảng của tác giả kết hợp nhóm AHA/ACC với nguy cơ chảy máu. Ở nhóm C3: chống đông, theo dõi 24 đến 72 giờ, và tiêu sợi huyết cứu vãn khi xấu đi.",
+    "Ở nhóm D: tiêu sợi huyết liều đủ nếu không có nguy cơ chảy máu, nửa liều nếu nguy cơ tương đối, chuyển gấp nếu có chống chỉ định tuyệt đối. Theo người soạn, nửa liều có thể hiểu là alteplase 50 mi li gam theo phác đồ MOPETT.",
+    "Ở nhóm E, càng nặng càng nghiêng về tiêu sợi huyết, kể cả khi có chống chỉ định, vì nguy cơ tử vong đã lấn át nguy cơ chảy máu. Bảng này là thích nghi tại chỗ, chưa được kiểm định tiến cứu. Thông điệp của tác giả: tiêu sợi huyết không nên bị trì hoãn để chờ chuyển tuyến."
+   ],
+   "id": "s10"
+  },
+  {
+   "layout": "quiz",
+   "chapter": "Tình huống",
+   "title": "Tình huống: tuyến tỉnh, giờ thứ 18",
+   "ref": "Ca minh hoạ · AHA/ACC 2026 · Maan 2026 · MOPETT",
+   "case": "Nam 68 tuổi, ngày 10 sau thay khớp gối. Nhập viện: HA 112/70, mạch 112, SpO₂ 88%, troponin tăng, thất phải/thất trái 1,3 → C3, đang heparin không phân đoạn. Giờ 18: HA 100/68 (MAP ~79), lactate 3,8, nước tiểu < 0,5 mL/kg/giờ. Không có phòng can thiệp, chuyển tuyến > 4 giờ.",
+   "case_at": 0,
+   "q": "Hướng xử trí hợp lý?",
+   "q_at": 1,
+   "options": [
+    "Tiếp tục chống đông, chờ huyết áp tụt mới xử trí",
+    "D2 + nguy cơ chảy máu tương đối: hội chẩn, cân nhắc alteplase nửa liều",
+    "Đặt lưới lọc tĩnh mạch chủ dưới",
+    "Truyền 2 lít dịch rồi đánh giá lại"
+   ],
+   "answer": 1,
+   "answer_at": 3,
+   "countdown": {
+    "after": 2,
+    "s": 8
+   },
+   "explain": "Lactate 3,8 + thiểu niệu = D2 · mổ lớn 10 ngày = chống chỉ định tương đối · Maan: nửa liều (ví dụ alteplase 50 mg theo MOPETT, nằm trong 25–50 mg của AHA/ACC 2b) · hạn chế dịch, norepinephrine sớm",
+   "lines": [
+    "Tình huống. Nam 68 tuổi, ngày thứ 10 sau thay khớp gối. Lúc nhập viện huyết áp 112 trên 68, mạch 112, SpO₂ 88%, troponin tăng, tỷ số thất phải trên thất trái 1,3: nhóm C3, đang dùng heparin không phân đoạn. Giờ thứ 18, huyết áp 100 trên 68, huyết áp trung bình khoảng 79, lactate 3,8, nước tiểu dưới 0,5 mi li lít mỗi ký mỗi giờ. Bệnh viện không có phòng can thiệp, chuyển tuyến trên 4 giờ.",
+    "Hướng xử trí hợp lý là gì?",
+    "Quý vị có thể tạm dừng video để suy nghĩ.",
+    "Đáp án là B. Huyết áp tâm thu còn 100, nhưng lactate 3,8 và thiểu niệu: đây là sốc huyết áp bình thường, nhóm D2. Phẫu thuật lớn 10 ngày trước là chống chỉ định tương đối, không tuyệt đối. Theo cách tiếp cận của Maan, người D2 có nguy cơ chảy máu tương đối có thể được tiêu sợi huyết nửa liều sau hội chẩn; ví dụ alteplase 50 mi li gam theo MOPETT, 10 mi li gam tiêm nhanh rồi 40 mi li gam trong 2 giờ, nằm trong khoảng 25 đến 50 mà AHA/ACC cho phép cân nhắc. Đồng thời hạn chế dịch và dùng norepinephrine sớm. Lưới lọc không có chỗ khi người bệnh vẫn chống đông được."
+   ],
+   "id": "s11"
+  },
+  {
+   "layout": "summary",
+   "chapter": "Tổng kết",
+   "title": "Năm thông điệp mang về",
+   "dense": true,
+   "items": [
+    {
+     "t": "sPESI, Hestia: giỏi chọn người nguy cơ thấp",
+     "d": "sPESI 0: tử vong 30 ngày 1,0%",
+     "c": "teal",
+     "at": 0
+    },
+    {
+     "t": "Thất phải + dấu ấn + lactate ở nhóm C",
+     "d": "Gánh nặng huyết khối trên CT không phân tầng",
+     "c": "blue",
+     "at": 1
+    },
+    {
+     "t": "Sốc huyết áp bình thường = nhóm D2",
+     "d": "FLASH 34% · MAP < 80 ở C3 là tín hiệu",
+     "c": "coral",
+     "at": 2
+    },
+    {
+     "t": "Ngoại trú an toàn khi chọn đúng",
+     "d": "HOME-PE · cần thuốc ngay và tái khám tuần đầu",
+     "c": "amber",
+     "at": 3
+    },
+    {
+     "t": "Tuyến tỉnh: đừng trì hoãn tiêu sợi huyết",
+     "d": "Chuyển tuyến cho nhóm chảy máu cao còn đủ ổn định",
+     "c": "violet",
+     "at": 4
+    }
+   ],
+   "lines": [
+    "Tóm lại, thứ nhất: sPESI và Hestia rất giỏi chọn người nguy cơ thấp; sPESI bằng 0 có tử vong 30 ngày khoảng 1%.",
+    "Thứ hai: ở nhóm C cần đánh giá thất phải, dấu ấn tim và lactate; gánh nặng huyết khối trên chụp cắt lớp không dùng để phân tầng.",
+    "Thứ ba: sốc huyết áp bình thường là nhóm D2; một phần ba người huyết áp bình thường trong FLASH có giảm tưới máu, và huyết áp trung bình dưới 80 ở người C3 là tín hiệu cảnh báo.",
+    "Thứ tư: điều trị ngoại trú an toàn khi chọn đúng người, có thuốc ngay và được tái khám trong tuần đầu.",
+    "Thứ năm: ở hồi sức tuyến tỉnh, tiêu sợi huyết không nên bị trì hoãn chờ chuyển tuyến; chuyển tuyến có lợi nhất cho người chảy máu cao đang xấu đi mà vẫn đủ ổn định. Phần ba: chống đông giai đoạn cấp và các nhóm đặc biệt. Cảm ơn quý đồng nghiệp đã theo dõi Thư Viện Y Khoa Online."
+   ],
+   "id": "s12"
+  }
+ ]
+}
