@@ -1,0 +1,135 @@
+{
+ "title": "Thuyên tắc phổi cấp – video ngắn 3",
+ "tts": "vieneu",
+ "vieneu": {
+  "voice": "Mỹ Duyên",
+  "tempo": 1.15
+ },
+ "voice": "vi-VN-NamMinhNeural",
+ "rate": "-8%",
+ "series": "THƯ VIỆN Y KHOA ONLINE",
+ "subtitle": "Thuyên tắc phổi cấp · cập nhật 2026",
+ "part": "Thuyên tắc phổi cấp · Video ngắn",
+ "source_short": "Nguồn: AHA/ACC 2026 · ESC 2019 · ASH 2021 · ITAC 2022 · ESC/ERS 2022 · Wells, Geneva, PERC, PROPER, YEARS, PEGeD, ADJUST-PE, MODS, PIOPED II, Artemis · OTPE, HOME-PE · EINSTEIN, AMPLIFY, Hokusai, Caravaggio, TRAPS, PREPIC2 · PADIS-PE, RENOVE, API-CAT, FOCUS",
+ "sign": "Thư Viện Y Khoa Online",
+ "lexicon": {
+  "EINSTEIN-CHOICE": "ai xtai choi",
+  "EINSTEIN-PE": "ai xtai pê e",
+  "AMPLIFY-EXT": "am pli phai mở rộng",
+  "VTE-PREDICT": "vê tê e prê đích",
+  "Caravaggio": "ca ra va giô",
+  "Child-Pugh": "chai pớc",
+  "µg/kg/phút": "mi crô gam mỗi ký mỗi phút",
+  "ADJUST-PE": "a giát pê e",
+  "PIOPED II": "pi ô pét hai",
+  "McConnell": "mắc cô nồ",
+  "HI-PEITHO": "hai pây thô",
+  "RE-COVER": "ri cò vơ",
+  "SELECT-D": "xi léc đê",
+  "PADIS-PE": "pa đít pê e",
+  "PE-TRACT": "pê e trác",
+  "AHA/ACC": "a hát a, a xê xê",
+  "ESC/ERS": "e ét xê",
+  "Artemis": "ác tê mít",
+  "D-dimer": "đê đi me",
+  "HOME-PE": "hôm pê e",
+  "AMPLIFY": "am pli phai",
+  "Hokusai": "hô cư sai",
+  "API-CAT": "a pi cát",
+  "PREPIC2": "prê pích hai",
+  "anti-Xa": "anti mười a",
+  "mL/phút": "mi li lít mỗi phút",
+  "Hestia": "hét ti a",
+  "Geneva": "giơ ne va",
+  "PROPER": "prô pơ",
+  "Le Gal": "lơ gan",
+  "PREPIC": "prê pích",
+  "RENOVE": "rơ nô vê",
+  "PEITHO": "pây thô",
+  "MOPETT": "mô pét",
+  "mmol/L": "mi li mol mỗi lít",
+  "sPESI": "ét pê si",
+  "Wells": "uen",
+  "YEARS": "di ơ",
+  "PEGeD": "pê ghét",
+  "TRAPS": "tráp",
+  "FOCUS": "phô cớt",
+  "CTEPH": "xê tép",
+  "CTEPD": "xê tép đê",
+  "NEWS2": "niu hai",
+  "ng/mL": "na nô gam mỗi mi li lít",
+  "mg/kg": "mi li gam mỗi ký",
+  "IU/kg": "đơn vị mỗi ký",
+  "ITAC": "i tắc",
+  "ISTH": "i ét tê hát",
+  "PESI": "pê si",
+  "Bova": "bô va",
+  "PERC": "pớc",
+  "MODS": "mốt",
+  "OTPE": "ô tê pê e",
+  "Maan": "man",
+  "Zuin": "duyn",
+  "SCAI": "ét cai",
+  "P-gp": "pê gờ lai cô prô tê in",
+  "SpO₂": "SpO hai",
+  "SaO₂": "SaO hai",
+  "µg/L": "mi crô gam mỗi lít",
+  "mmHg": "mi li mét thuỷ ngân",
+  "ESC": "e ét xê",
+  "ASH": "a ét hát",
+  "INR": "i en rờ",
+  "mSv": "mi li xi vớt",
+  "mGy": "mi li grây"
+ },
+ "brand": {
+  "intro": false,
+  "outro_s": 3.5,
+  "next": "Trọn bài giảng: link ở bio · bình luận ghim"
+ },
+ "format": "vertical",
+ "scenes": [
+  {
+   "layout": "hook",
+   "kicker": "THUYÊN TẮC PHỔI",
+   "hook": "Kháng phospholipid:<br>đừng dùng<br>rivaroxaban",
+   "sub": "Thử nghiệm TRAPS",
+   "c": "violet",
+   "lines": [
+    "Thuyên tắc phổi ở người hội chứng kháng phospholipid ba dương tính. Có dùng thuốc chống đông uống trực tiếp được không?"
+   ],
+   "id": "s01"
+  },
+  {
+   "layout": "bars",
+   "chapter": "TRAPS",
+   "title": "Rivaroxaban so với warfarin",
+   "ref": "Pengo 2018 (TRAPS) · AHA/ACC 2026 (1, A)",
+   "groups": [
+    {
+     "t": "Huyết khối, chảy máu lớn, tử vong mạch máu",
+     "d": "HR 6,7 · dừng sớm",
+     "at": 0,
+     "c": "coral",
+     "bars": [
+      {
+       "k": "Rivaroxaban",
+       "v": 19,
+       "lab": "19%"
+      },
+      {
+       "k": "Warfarin",
+       "v": 3,
+       "lab": "3%"
+      }
+     ]
+    }
+   ],
+   "max": 24,
+   "lines": [
+    "Thử nghiệm TRAPS trên 120 người ba dương tính phải dừng sớm: biến cố 19% với rivaroxaban, so với 3% với warfarin, và 7 ca huyết khối động mạch so với 0.",
+    "AHA/ACC khuyến cáo kháng vitamin K, mức một. Xem trọn bài giảng ở link trong bio nhé!"
+   ],
+   "id": "s02"
+  }
+ ]
+}

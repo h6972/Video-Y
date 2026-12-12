@@ -2,7 +2,7 @@
 """Sinh kịch bản loạt video "Thuyên tắc phổi cấp" (4 phần).
 Nội dung lấy từ chuyên đề đã kiểm liều và trích dẫn: YKhoa-Workspace/08_ChuyenDe/thuyen-tac-phoi-cap-2026 (ban-goc.md, chuyen-de/md/).
 Phần hồi sức nguy cơ cao, tiêu sợi huyết, can thiệp chỉ tóm lược (đã có ở loạt Sốc tắc nghẽn).
-Chạy: python tools/gen-ttp-cap.py [p1 p2 ...] → projects/ttp-cap-phan-N/script.json
+Chạy: python tools/gen-ttp-cap.py [p1 p2 ... n1 n2 ...] → projects/ttp-cap-phan-N/script.json
 Nội dung từng phần ở tools/ttp/pN.py.
 """
 import importlib.util, json, os, sys
@@ -61,7 +61,18 @@ def write(d, slug):
     print(slug, len(d["scenes"]), "cảnh", words, "từ, ~", round(words / 140, 1), "phút")
 
 
+def head_ngan(k):
+    h = head(1)
+    h.update({"title": f"{TEN} – video ngắn {k}", "vieneu": {"voice": "Mỹ Duyên", "tempo": 1.15}, "part": f"{TEN} · Video ngắn",
+              "brand": {"intro": False, "outro_s": 3.5, "next": "Trọn bài giảng: link ở bio · bình luận ghim"}, "format": "vertical"})
+    return h
+
+
 def main(only=None):
+    if os.path.exists(os.path.join(HERE, "ngan.py")):
+        for k, sc in enumerate(load("ngan").videos(PAUSE), 1):
+            if not only or f"n{k}" in only:
+                d = head_ngan(k); d["scenes"] = sc; write(d, f"ttp-cap-ngan-{k}")
     for n in range(1, 5):
         if (not only or f"p{n}" in only) and os.path.exists(os.path.join(HERE, f"p{n}.py")):
             d = head(n); d["scenes"] = load(f"p{n}").scenes(PAUSE); write(d, f"ttp-cap-phan-{n}")
