@@ -1,0 +1,551 @@
+1
+00:00:04,900 --> 00:00:09,530
+Thưa quý đồng nghiệp, chào mừng quý vị đến với phần ba của loạt bài Thuyên tắc phổi cấp.
+
+2
+00:00:09,730 --> 00:00:13,973
+Chống đông là nền tảng cho mọi người bệnh. Thuốc không làm tan huyết khối đã có,
+
+3
+00:00:13,823 --> 00:00:16,020
+mà ngăn huyết khối lan rộng và tái phát,
+
+4
+00:00:15,870 --> 00:00:18,680
+để hệ tiêu sợi huyết nội sinh làm phần việc còn lại.
+
+5
+00:00:18,880 --> 00:00:22,284
+Phần này trả lời ba câu hỏi: chọn thuốc nào và dùng thế nào,
+
+6
+00:00:22,134 --> 00:00:25,430
+những nhóm nào không dùng thuốc chống đông uống trực tiếp,
+
+7
+00:00:25,630 --> 00:00:28,820
+và khi nào lưới lọc tĩnh mạch chủ dưới còn có chỗ đứng.
+
+8
+00:00:30,270 --> 00:00:35,082
+Bằng chứng gốc cho chống đông rất cũ và rất nhỏ: trong thử nghiệm 35 người,
+
+9
+00:00:34,932 --> 00:00:37,444
+nhóm không chống đông có 5 ca tử vong,
+
+10
+00:00:37,294 --> 00:00:42,852
+nhóm chống đông không có ca nào. AHA/ACC khuyến cáo chống đông cho mọi người bệnh không
+
+11
+00:00:42,702 --> 00:00:44,593
+có chống chỉ định tuyệt đối,
+
+12
+00:00:44,443 --> 00:00:45,090
+mức một.
+
+13
+00:00:45,290 --> 00:00:47,856
+Khi cần thuốc tiêm ban đầu ở nhóm C1 đến E1,
+
+14
+00:00:47,706 --> 00:00:51,920
+heparin trọng lượng phân tử thấp được ưu tiên hơn heparin không phân đoạn,
+
+15
+00:00:51,770 --> 00:00:55,600
+vì ít tái phát, không tăng chảy máu và ít giảm tiểu cầu do heparin.
+
+16
+00:00:55,800 --> 00:00:57,279
+Khi người bệnh uống được,
+
+17
+00:00:57,129 --> 00:01:01,052
+thuốc chống đông uống trực tiếp được ưu tiên hơn thuốc kháng vitamin K,
+
+18
+00:01:00,902 --> 00:01:03,550
+vì ít chảy máu nặng, nhất là xuất huyết nội sọ.
+
+19
+00:01:03,750 --> 00:01:08,351
+Heparin không phân đoạn vẫn giữ chỗ ở người bất ổn huyết động sắp tái tưới máu,
+
+20
+00:01:08,201 --> 00:01:11,111
+vì bán thải ngắn và trung hoà được bằng protamin;
+
+21
+00:01:10,961 --> 00:01:15,900
+ESC cũng dành nó cho người độ thanh thải creatinin từ 30 trở xuống hoặc béo phì nặng.
+
+22
+00:01:17,350 --> 00:01:22,212
+Thử nghiệm EINSTEIN-PE năm 2012 trên 4832 người:
+
+23
+00:01:22,062 --> 00:01:28,199
+rivaroxaban cho tái phát 2,1% so với 1,8%, đạt không kém hơn,
+
+24
+00:01:28,049 --> 00:01:33,500
+trong khi chảy máu lớn giảm một nửa, 1,1% so với 2,2%.
+
+25
+00:01:33,700 --> 00:01:42,095
+Thử nghiệm AMPLIFY năm 2013 trên 5395 người: apixaban cho tái phát 2,3% so với 2,7%,
+
+26
+00:01:41,945 --> 00:01:47,690
+và chảy máu lớn còn khoảng một phần ba, 0,6% so với 1,8%.
+
+27
+00:01:47,890 --> 00:01:53,456
+Phân tích gộp của van Es trên 26 872 người tổng kết: hiệu quả tương đương,
+
+28
+00:01:53,306 --> 00:01:58,287
+nguy cơ tương đối tái phát 0,90, nhưng giảm chảy máu lớn còn 0,61,
+
+29
+00:01:58,137 --> 00:02:01,800
+xuất huyết nội sọ 0,37 và chảy máu tử vong 0,36.
+
+30
+00:02:02,000 --> 00:02:04,407
+Một chi tiết quyết định cách dùng thuốc:
+
+31
+00:02:04,257 --> 00:02:08,866
+rivaroxaban và apixaban được thử theo kiểu một thuốc từ đầu, với liều tấn công;
+
+32
+00:02:08,716 --> 00:02:12,477
+dabigatran và edoxaban được thử sau ít nhất năm ngày thuốc tiêm,
+
+33
+00:02:12,327 --> 00:02:16,710
+nên khi dùng hai thuốc này phải gối heparin trọng lượng phân tử thấp trước.
+
+34
+00:02:18,160 --> 00:02:23,079
+Liều cụ thể. Apixaban 10 mi li gam uống hai lần mỗi ngày trong 7 ngày,
+
+35
+00:02:22,929 --> 00:02:27,576
+sau đó 5 mi li gam hai lần mỗi ngày, không cần thuốc tiêm dẫn đầu;
+
+36
+00:02:27,426 --> 00:02:32,550
+thận trọng khi độ thanh thải creatinin 15 đến 29, không dùng khi dưới 15.
+
+37
+00:02:32,750 --> 00:02:37,805
+Rivaroxaban 15 mi li gam hai lần mỗi ngày trong 21 ngày, sau đó 20 mi li gam mỗi ngày,
+
+38
+00:02:37,655 --> 00:02:40,086
+và phải uống cùng bữa ăn mới hấp thu đủ;
+
+39
+00:02:39,936 --> 00:02:44,420
+đây là nguyên nhân hay bị bỏ qua khi người bệnh tái phát dù đang dùng thuốc.
+
+40
+00:02:44,620 --> 00:02:48,588
+Edoxaban 60 mi li gam mỗi ngày sau ít nhất 5 ngày thuốc tiêm,
+
+41
+00:02:48,438 --> 00:02:52,343
+giảm còn 30 mi li gam khi độ thanh thải creatinin 30 đến 50,
+
+42
+00:02:52,193 --> 00:02:56,850
+cân nặng từ 60 ký trở xuống, hoặc dùng thuốc ức chế P-glycoprotein mạnh.
+
+43
+00:02:57,050 --> 00:03:02,947
+Dabigatran 150 mi li gam hai lần mỗi ngày sau ít nhất 5 ngày thuốc tiêm;
+
+44
+00:03:02,797 --> 00:03:04,863
+thuốc thải qua thận 80%,
+
+45
+00:03:04,713 --> 00:03:11,328
+nên không khuyến cáo khi độ thanh thải dưới 30. Thứ tự thải thận: dabigatran 80%,
+
+46
+00:03:11,178 --> 00:03:14,840
+edoxaban 50%, rivaroxaban 33%, apixaban 27%.
+
+47
+00:03:16,290 --> 00:03:17,367
+Với thuốc tiêm:
+
+48
+00:03:17,217 --> 00:03:22,619
+enoxaparin 1,0 mi li gam mỗi ký tiêm dưới da mỗi 12 giờ hoặc 1,5 mi li gam mỗi ký mỗi
+
+49
+00:03:22,469 --> 00:03:24,040
+ngày. Khi cần theo dõi,
+
+50
+00:03:23,890 --> 00:03:27,561
+đo anti mười a đỉnh 3 đến 5 giờ sau liều, từ liều thứ ba;
+
+51
+00:03:27,411 --> 00:03:30,280
+đa số người bệnh không cần theo dõi, mức ba.
+
+52
+00:03:30,480 --> 00:03:35,588
+Dalteparin 100 đơn vị mỗi ký mỗi 12 giờ hoặc 200 đơn vị mỗi ký mỗi ngày;
+
+53
+00:03:35,438 --> 00:03:41,373
+ở người ung thư, 200 đơn vị mỗi ký mỗi ngày trong một tháng, tối đa 18 nghìn đơn vị,
+
+54
+00:03:41,223 --> 00:03:43,990
+rồi 150 đơn vị mỗi ký trong năm tháng.
+
+55
+00:03:44,190 --> 00:03:50,139
+Fondaparinux theo cân nặng: 5 mi li gam dưới 50 ký, 7,5 mi li gam từ 50 đến 100 ký,
+
+56
+00:03:49,989 --> 00:03:54,820
+10 mi li gam trên 100 ký; chống chỉ định khi độ thanh thải dưới 30.
+
+57
+00:03:55,020 --> 00:03:58,495
+Warfarin chỉnh theo i en rờ mục tiêu 2,5, khoảng 2 đến 3,
+
+58
+00:03:58,345 --> 00:04:02,988
+gối thuốc tiêm ít nhất 5 ngày và đến khi i en rờ đạt đích hai ngày liên tiếp;
+
+59
+00:04:02,838 --> 00:04:06,080
+khởi đầu 10 mi li gam ở người dưới 60 tuổi khoẻ mạnh,
+
+60
+00:04:05,930 --> 00:04:08,530
+từ 5 mi li gam trở xuống ở người lớn tuổi.
+
+61
+00:04:09,980 --> 00:04:13,102
+Ở người béo phì có chỉ số khối cơ thể trên 30,
+
+62
+00:04:12,952 --> 00:04:16,204
+thuốc uống trực tiếp hợp lý hơn kháng vitamin K,
+
+63
+00:04:16,054 --> 00:04:21,567
+mức 2a. Với chỉ số trên 40 dùng heparin trọng lượng phân tử thấp, có thể giảm liều,
+
+64
+00:04:21,417 --> 00:04:27,059
+mức 2b. AHA/ACC lưu ý tránh thuốc uống trực tiếp ít nhất bốn tuần sau phẫu thuật giảm
+
+65
+00:04:26,909 --> 00:04:28,610
+cân vì hấp thu thay đổi.
+
+66
+00:04:28,810 --> 00:04:30,826
+Ở bệnh thận mạn giai đoạn 2 đến 3,
+
+67
+00:04:30,676 --> 00:04:35,053
+thuốc uống trực tiếp được ưu tiên hơn kháng vitamin K, mức một, bằng chứng A;
+
+68
+00:04:34,903 --> 00:04:39,280
+ở giai đoạn 4 đến 5 hoặc lọc máu, chưa chắc apixaban tốt hơn kháng vitamin K.
+
+69
+00:04:39,480 --> 00:04:44,392
+Với bệnh gan mạn: Child-Pugh A dùng thuốc uống trực tiếp hợp lý, B có thể dùng,
+
+70
+00:04:44,242 --> 00:04:48,190
+nhưng Child-Pugh C thì không, đây là khuyến cáo mức ba, có hại.
+
+71
+00:04:49,640 --> 00:04:55,387
+Hội chứng kháng phospholipid là ngoại lệ quan trọng nhất của thời thuốc chống đông uống
+
+72
+00:04:55,237 --> 00:04:59,054
+trực tiếp. Thử nghiệm TRAPS chọn 120 người ba dương tính,
+
+73
+00:04:58,904 --> 00:05:04,522
+so sánh rivaroxaban với warfarin. Thử nghiệm phải dừng sớm vì kết cục gộp huyết khối,
+
+74
+00:05:04,372 --> 00:05:10,119
+chảy máu lớn và tử vong mạch máu xảy ra ở 19% nhóm rivaroxaban so với 3% nhóm warfarin,
+
+75
+00:05:09,969 --> 00:05:15,330
+với 7 ca huyết khối động mạch ở nhóm rivaroxaban và không ca nào ở nhóm warfarin.
+
+76
+00:05:15,530 --> 00:05:22,162
+AHA/ACC khuyến cáo kháng vitamin K hơn thuốc uống trực tiếp ở hội chứng kháng phospholipid có huyết khối,
+
+77
+00:05:22,012 --> 00:05:23,520
+mức một, bằng chứng A.
+
+78
+00:05:23,720 --> 00:05:28,861
+Chỉ khi có một kháng thể anticardiolipin hoặc kháng beta 2 glycoprotein một đơn lẻ,
+
+79
+00:05:28,711 --> 00:05:33,070
+thuốc uống trực tiếp mới được chấp nhận như lựa chọn thay thế, mức 2b.
+
+80
+00:05:33,270 --> 00:05:39,500
+ESC 2019 khuyến cáo kháng vitamin K vô thời hạn cho người hội chứng kháng phospholipid.
+
+81
+00:05:40,950 --> 00:05:49,657
+Người ung thư vừa dễ tái phát vừa dễ chảy máu. Hokusai VTE Cancer năm 2018 trên 1050 người:
+
+82
+00:05:49,507 --> 00:05:57,650
+edoxaban giảm tái phát, 7,9% so với 11,3%, nhưng chảy máu lớn tăng, 6,9% so với 4,0%.
+
+83
+00:05:57,850 --> 00:06:05,850
+Caravaggio năm 2020 trên 1155 người cho kết quả thuận lợi hơn: apixaban giảm tái phát,
+
+84
+00:06:05,700 --> 00:06:11,600
+5,6% so với 7,9%, mà chảy máu lớn không tăng, 3,8% so với 4,0%.
+
+85
+00:06:11,800 --> 00:06:17,080
+Ở Hokusai, chảy máu tăng chủ yếu ở người ung thư đường tiêu hoá; ở Caravaggio,
+
+86
+00:06:16,930 --> 00:06:20,829
+chảy máu lớn đường tiêu hoá không tăng, 1,9% so với 1,7%,
+
+87
+00:06:20,679 --> 00:06:25,630
+nhưng chảy máu không lớn có ý nghĩa lâm sàng nhiều hơn, 9,0% so với 6,0%,
+
+88
+00:06:25,480 --> 00:06:28,590
+chủ yếu ở đường niệu sinh dục và hô hấp trên.
+
+89
+00:06:28,790 --> 00:06:34,648
+SELECT-D với rivaroxaban cho tín hiệu giống Hokusai: tái phát 8 so với 18 ca,
+
+90
+00:06:34,498 --> 00:06:37,020
+nhưng chảy máu lớn 6% so với 4%.
+
+91
+00:06:38,470 --> 00:06:44,055
+Các hướng dẫn phản ánh bằng chứng này với mức thận trọng khác nhau. AHA/ACC 2026 khuyến
+
+92
+00:06:43,905 --> 00:06:49,240
+cáo thuốc uống trực tiếp hoặc heparin trọng lượng phân tử thấp hơn kháng vitamin K,
+
+93
+00:06:49,090 --> 00:06:49,740
+mức một.
+
+94
+00:06:49,940 --> 00:06:55,620
+ASH 2021 gợi ý thuốc uống trực tiếp hơn heparin trọng lượng phân tử thấp cho 3 đến 6 tháng đầu;
+
+95
+00:06:55,470 --> 00:07:00,684
+thuyên tắc phổi tình cờ trên phim theo dõi ung thư và thuyên tắc dưới phân thuỳ ở người
+
+96
+00:07:00,534 --> 00:07:02,722
+ung thư cũng được gợi ý chống đông,
+
+97
+00:07:02,572 --> 00:07:04,410
+khác với người không ung thư.
+
+98
+00:07:04,610 --> 00:07:11,080
+ITAC 2022 cho phép thuốc uống trực tiếp ở người không có nguy cơ cao chảy máu tiêu hoá hoặc niệu sinh dục.
+
+99
+00:07:11,280 --> 00:07:14,408
+Theo người soạn: ở người ung thư không phải đường tiêu hoá,
+
+100
+00:07:14,258 --> 00:07:17,537
+apixaban là lựa chọn thuận tiện với dữ liệu chảy máu tốt nhất;
+
+101
+00:07:17,387 --> 00:07:20,515
+ở người ung thư tiêu hoá hoặc niệu sinh dục còn tổn thương,
+
+102
+00:07:20,365 --> 00:07:22,988
+heparin trọng lượng phân tử thấp vẫn an toàn hơn;
+
+103
+00:07:22,838 --> 00:07:26,470
+và luôn kiểm tra tương tác với hoá trị, giảm tiểu cầu trước khi chọn.
+
+104
+00:07:27,920 --> 00:07:34,420
+Lưới lọc tĩnh mạch chủ dưới chặn huyết khối từ chân lên phổi nhưng không điều trị bản thân huyết khối,
+
+105
+00:07:34,270 --> 00:07:39,712
+và chính nó lại là nơi tạo huyết khối mới. Thử nghiệm PREPIC2 năm 2015 trên 399 người
+
+106
+00:07:39,562 --> 00:07:43,572
+thuyên tắc phổi kèm huyết khối tĩnh mạch sâu và tiêu chí nặng:
+
+107
+00:07:43,422 --> 00:07:48,304
+tái phát ba tháng là 3,0% ở nhóm lưới lọc so với 1,5% ở nhóm chỉ chống đông,
+
+108
+00:07:48,154 --> 00:07:49,300
+không có lợi gì.
+
+109
+00:07:49,500 --> 00:07:54,991
+Vì vậy AHA/ACC xếp đặt lưới lọc thường quy ở người đang chống đông liều điều trị vào mức ba,
+
+110
+00:07:54,841 --> 00:07:56,210
+có hại, bằng chứng A.
+
+111
+00:07:56,410 --> 00:08:01,052
+Chỉ định còn lại là người không thể chống đông vì chống chỉ định tuyệt đối, mức 2a,
+
+112
+00:08:00,902 --> 00:08:03,920
+và có thể cân nhắc khi tái phát dù chống đông tối ưu.
+
+113
+00:08:04,120 --> 00:08:08,890
+Khi đặt, dùng loại thu hồi được và rút ngay khi người bệnh dùng lại được chống đông;
+
+114
+00:08:08,740 --> 00:08:12,850
+dữ liệu của FDA gợi ý thu hồi trong khoảng 29 đến 54 ngày. Trên thực tế,
+
+115
+00:08:12,700 --> 00:08:17,250
+nhiều lưới lọc tạm thời bị bỏ quên, biến lợi ích ngắn hạn thành tác hại dài hạn.
+
+116
+00:08:18,700 --> 00:08:21,795
+Tình huống. Nữ 38 tuổi, thuyên tắc phổi nhóm B2,
+
+117
+00:08:21,645 --> 00:08:25,845
+ổn định. Tiền sử hai lần sẩy thai. Xét nghiệm lupus anticoagulant,
+
+118
+00:08:25,695 --> 00:08:29,771
+anticardiolipin và kháng beta 2 glycoprotein một đều dương tính,
+
+119
+00:08:29,621 --> 00:08:33,330
+lặp lại sau 12 tuần vẫn dương. Chức năng thận bình thường.
+
+120
+00:08:33,530 --> 00:08:36,000
+Thuốc uống dài hạn phù hợp nhất là gì?
+
+121
+00:08:36,200 --> 00:08:39,070
+Quý vị có thể tạm dừng video để suy nghĩ.
+
+122
+00:08:47,670 --> 00:08:53,994
+Đáp án là C. Đây là hội chứng kháng phospholipid ba dương tính, đúng quần thể của TRAPS,
+
+123
+00:08:53,844 --> 00:09:00,168
+nơi rivaroxaban có biến cố 19% so với 3% ở warfarin. AHA/ACC khuyến cáo kháng vitamin K,
+
+124
+00:09:00,018 --> 00:09:00,729
+mức một,
+
+125
+00:09:00,579 --> 00:09:06,693
+và ESC khuyến cáo dùng vô thời hạn. Warfarin cần gối heparin ít nhất năm ngày cho tới
+
+126
+00:09:06,543 --> 00:09:09,710
+khi i en rờ đạt 2 đến 3 hai ngày liên tiếp.
+
+127
+00:09:11,160 --> 00:09:15,129
+Tóm lại, thứ nhất: thuốc chống đông uống trực tiếp là lựa chọn đầu tay;
+
+128
+00:09:14,979 --> 00:09:19,485
+khi cần thuốc tiêm, heparin trọng lượng phân tử thấp hơn heparin không phân đoạn,
+
+129
+00:09:19,335 --> 00:09:20,830
+trừ khi sắp tái tưới máu.
+
+130
+00:09:21,030 --> 00:09:26,745
+Thứ hai: nhớ thiết kế thử nghiệm; apixaban và rivaroxaban dùng từ đầu với liều tấn công,
+
+131
+00:09:26,595 --> 00:09:30,540
+edoxaban và dabigatran dùng sau ít nhất năm ngày thuốc tiêm.
+
+132
+00:09:30,740 --> 00:09:35,638
+Thứ ba: không dùng thuốc uống trực tiếp ở hội chứng kháng phospholipid ba dương tính,
+
+133
+00:09:35,488 --> 00:09:37,370
+thai kỳ và xơ gan Child-Pugh C.
+
+134
+00:09:37,570 --> 00:09:41,663
+Thứ tư: ở người ung thư, apixaban hoặc heparin trọng lượng phân tử thấp,
+
+135
+00:09:41,513 --> 00:09:44,840
+cân nhắc theo vị trí ung thư và nguy cơ chảy máu niêm mạc.
+
+136
+00:09:45,040 --> 00:09:47,773
+Thứ năm: lưới lọc chỉ khi không thể chống đông,
+
+137
+00:09:47,623 --> 00:09:51,894
+dùng loại thu hồi được và rút sớm. Phần bốn: chống đông bao lâu, liều giảm,
+
+138
+00:09:51,744 --> 00:09:56,950
+và giai đoạn sau thuyên tắc phổi. Cảm ơn quý đồng nghiệp đã theo dõi Thư Viện Y Khoa Online.

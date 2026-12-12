@@ -1,0 +1,23 @@
+1
+00:00:00,700 --> 00:00:07,534
+Cụ 78 tuổi, nghi thuyên tắc phổi, D-dimer 650. Bạn có chụp cắt lớp không?
+
+2
+00:00:08,984 --> 00:00:13,101
+Nếu xác suất lâm sàng không cao, ngưỡng D-dimer là tuổi nhân 10.
+
+3
+00:00:13,301 --> 00:00:14,442
+Bạn tính thử.
+
+4
+00:00:20,042 --> 00:00:23,420
+78 nhân 10 là 780. 650 dưới ngưỡng,
+
+5
+00:00:23,270 --> 00:00:30,891
+nên loại trừ mà không cần chụp. Thử nghiệm ADJUST-PE cho thấy ở người từ 75 tuổi,
+
+6
+00:00:30,741 --> 00:00:39,468
+cách này tăng tỷ lệ được loại trừ từ 6,4% lên 29,7%. Xem trọn bài giảng ở link trong bio nhé!

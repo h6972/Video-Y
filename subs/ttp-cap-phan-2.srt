@@ -1,0 +1,595 @@
+1
+00:00:04,900 --> 00:00:06,073
+Thưa quý đồng nghiệp,
+
+2
+00:00:05,923 --> 00:00:09,530
+chào mừng quý vị trở lại với phần hai của loạt bài Thuyên tắc phổi cấp.
+
+3
+00:00:09,730 --> 00:00:13,929
+Sau khi chẩn đoán, mọi quyết định tiếp theo đều dựa vào ước tính nguy cơ tử vong sớm:
+
+4
+00:00:13,779 --> 00:00:16,597
+điều trị tại nhà hay nhập viện, khoa thường hay hồi sức,
+
+5
+00:00:16,447 --> 00:00:18,360
+chỉ chống đông hay thêm tái tưới máu.
+
+6
+00:00:18,560 --> 00:00:22,631
+Phân tầng có hai mục tiêu ngược chiều: nhận ra người đủ an toàn để về nhà,
+
+7
+00:00:22,481 --> 00:00:26,710
+và nhận ra sớm người đang trên đà xấu đi, kể cả khi huyết áp còn bình thường.
+
+8
+00:00:26,910 --> 00:00:30,554
+Phần này đi qua các thang điểm, dấu ấn và hình ảnh thất phải,
+
+9
+00:00:30,404 --> 00:00:34,162
+hai hệ phân tầng ESC và AHA/ACC, bằng chứng điều trị ngoại trú,
+
+10
+00:00:34,012 --> 00:00:37,140
+và cách tiếp cận ở hồi sức không có phòng can thiệp.
+
+11
+00:00:38,590 --> 00:00:43,911
+Chỉ số mức độ nặng PESI của Aujesky năm 2005 gồm 11 biến, chia năm hạng;
+
+12
+00:00:43,761 --> 00:00:46,856
+tử vong 30 ngày từ 0 đến 1,6% ở hạng một,
+
+13
+00:00:46,706 --> 00:00:51,452
+tới 10 đến 24,5% ở hạng năm. Bản rút gọn sPESI chỉ giữ sáu biến,
+
+14
+00:00:51,302 --> 00:00:57,557
+mỗi biến một điểm. Ví dụ: người bệnh 68 tuổi, không ung thư, không bệnh tim phổi mạn:
+
+15
+00:00:57,407 --> 00:00:58,060
+0 điểm.
+
+16
+00:00:58,260 --> 00:01:05,050
+Mạch 112, cộng 1 điểm; huyết áp tâm thu 112, 0 điểm; SaO₂ 88%, cộng 1 điểm.
+
+17
+00:01:05,250 --> 00:01:06,440
+Tổng 2 điểm.
+
+18
+00:01:06,640 --> 00:01:09,513
+sPESI bằng 0 tương ứng tử vong 30 ngày 1,0%,
+
+19
+00:01:09,363 --> 00:01:14,279
+còn từ 1 điểm là 10,9%. Thang điểm này rất tốt để nhận ra người nguy cơ thấp,
+
+20
+00:01:14,129 --> 00:01:18,550
+nhưng điểm cao chỉ cho biết nguy cơ tăng, chưa cho biết ai sẽ mất bù.
+
+21
+00:01:20,000 --> 00:01:24,038
+Tiêu chuẩn Hestia tiếp cận thực dụng hơn: 11 câu hỏi có hoặc không,
+
+22
+00:01:23,888 --> 00:01:28,622
+từ huyết động không ổn định, cần tiêu sợi huyết, chảy máu, cần oxy trên 24 giờ,
+
+23
+00:01:28,472 --> 00:01:31,756
+tái phát khi đang chống đông, đau cần thuốc tĩnh mạch,
+
+24
+00:01:31,606 --> 00:01:36,746
+lý do y khoa hoặc xã hội phải nằm viện, độ thanh thải creatinin dưới 30, suy gan nặng,
+
+25
+00:01:36,596 --> 00:01:37,326
+mang thai,
+
+26
+00:01:37,176 --> 00:01:43,593
+đến tiền sử giảm tiểu cầu do heparin. Tất cả không thì có thể cân nhắc ngoại trú. Hestia có cả lý do xã hội,
+
+27
+00:01:43,443 --> 00:01:44,870
+điều mà PESI không có.
+
+28
+00:01:45,070 --> 00:01:49,189
+Ở người huyết áp bình thường nhưng không thuộc nhóm thấp,
+
+29
+00:01:49,039 --> 00:01:54,690
+thang Bova cộng huyết áp tâm thu 90 đến 100, troponin tăng, rối loạn thất phải,
+
+30
+00:01:54,540 --> 00:01:58,659
+mỗi mục 2 điểm, và mạch từ 110, 1 điểm. Trong 2874 người,
+
+31
+00:01:58,509 --> 00:02:05,970
+biến cố liên quan thuyên tắc phổi 30 ngày tăng từ 4,2% ở giai đoạn một lên 10,8% và 29,2% ở giai đoạn ba.
+
+32
+00:02:06,170 --> 00:02:08,049
+AHA/ACC khuyến cáo Hestia,
+
+33
+00:02:07,899 --> 00:02:13,768
+PESI hoặc sPESI để nhận diện người nguy cơ thấp ở nhóm A và B, mức một; ở nhóm C và D,
+
+34
+00:02:13,618 --> 00:02:16,960
+dùng một thang chuyên biệt đã kiểm định, mức 2a.
+
+35
+00:02:18,410 --> 00:02:23,796
+Thang điểm lâm sàng chủ yếu phản ánh bệnh nền và sinh hiệu; muốn thấy thất phải,
+
+36
+00:02:23,646 --> 00:02:28,182
+cần dấu ấn tim và hình ảnh. Trong các phân tích gộp mà AHA/ACC dẫn,
+
+37
+00:02:28,032 --> 00:02:30,931
+troponin tăng có tỷ số chênh tử vong 4,33,
+
+38
+00:02:30,781 --> 00:02:34,400
+peptid lợi niệu natri typ B tăng có tỷ số chênh 6,57.
+
+39
+00:02:34,600 --> 00:02:36,981
+Lactate tăng có tỷ số chênh 5,13;
+
+40
+00:02:36,831 --> 00:02:42,321
+và rối loạn thất phải trên hình ảnh vẫn có ý nghĩa ngay cả khi thang điểm thấp,
+
+41
+00:02:42,171 --> 00:02:43,470
+tỷ số chênh 4,19.
+
+42
+00:02:43,670 --> 00:02:49,312
+Vì vậy AHA/ACC khuyến cáo đo ít nhất một dấu ấn tim ở nhóm C, đo lactate ở nhóm C đến E,
+
+43
+00:02:49,162 --> 00:02:51,559
+và đánh giá thất phải ở nhóm C và D,
+
+44
+00:02:51,409 --> 00:02:56,927
+ưu tiên siêu âm tim hơn chụp cắt lớp. Siêu âm tại giường có thể thay siêu âm tim chính
+
+45
+00:02:56,777 --> 00:02:58,300
+thức khi không có sẵn.
+
+46
+00:02:58,500 --> 00:03:02,499
+Ngược lại, định lượng gánh nặng huyết khối trên chụp cắt lớp không giúp phân tầng,
+
+47
+00:03:02,349 --> 00:03:05,268
+mức ba. Một huyết khối yên ngựa ở người huyết động ổn định,
+
+48
+00:03:05,118 --> 00:03:07,850
+thất phải bình thường không đồng nghĩa với nguy cơ cao.
+
+49
+00:03:09,300 --> 00:03:15,209
+Đóng góp quan trọng của AHA/ACC 2026 là định nghĩa giai đoạn tiền sốc. Sốc huyết áp
+
+50
+00:03:15,059 --> 00:03:18,817
+bình thường là giảm tưới máu không kèm tụt huyết áp:
+
+51
+00:03:18,667 --> 00:03:23,952
+lactate trên 2 mi li mol mỗi lít, nước tiểu dưới 720 mi li lít mỗi 24 giờ,
+
+52
+00:03:23,802 --> 00:03:28,740
+creatinin tăng từ 0,3 trong 24 giờ, hoặc chỉ số tim từ 2,2 trở xuống.
+
+53
+00:03:28,940 --> 00:03:33,336
+Trong sổ bộ FLASH, giảm tưới máu đơn độc gặp ở 34% người bệnh,
+
+54
+00:03:33,186 --> 00:03:38,130
+tức một phần ba người huyết áp bình thường thật ra đã ở giai đoạn sốc.
+
+55
+00:03:38,330 --> 00:03:39,231
+Ở nhóm C3,
+
+56
+00:03:39,081 --> 00:03:46,814
+AHA/ACC dùng ngưỡng huyết áp trung bình dưới 80 mi li mét thuỷ ngân để nhận diện người cần leo thang,
+
+57
+00:03:46,664 --> 00:03:49,667
+mức 2a. Ngưỡng này đến từ một sổ bộ Ý,
+
+58
+00:03:49,517 --> 00:03:55,299
+trong đó 81,5 là điểm cắt tối ưu dự báo xấu đi trong 48 giờ, độ nhạy 77,5%,
+
+59
+00:03:55,149 --> 00:03:56,650
+độ đặc hiệu 95,0%.
+
+60
+00:03:56,850 --> 00:04:02,126
+Với người làm hồi sức, một người C3 có huyết áp trung bình 78, dù tâm thu còn trên 100,
+
+61
+00:04:01,976 --> 00:04:04,600
+đã cần được xem như đang tiến về phía sốc.
+
+62
+00:04:06,050 --> 00:04:13,053
+AHA/ACC 2026 xây dựng năm nhóm để mô tả liên tục từ nhẹ tới nặng. Nhóm A là thuyên tắc phổi tình cờ,
+
+63
+00:04:12,903 --> 00:04:17,371
+không triệu chứng. Nhóm B có triệu chứng nhưng thang điểm thấp,
+
+64
+00:04:17,221 --> 00:04:21,825
+như PESI từ 85 trở xuống hoặc sPESI bằng 0; B1 là dưới phân thuỳ,
+
+65
+00:04:21,675 --> 00:04:23,470
+B2 từ phân thuỳ trở lên.
+
+66
+00:04:23,670 --> 00:04:28,947
+Nhóm C có thang điểm tăng: C1 thất phải và dấu ấn bình thường, C2 có một bất thường,
+
+67
+00:04:28,797 --> 00:04:29,740
+C3 có cả hai.
+
+68
+00:04:29,940 --> 00:04:31,656
+Nhóm D là sắp suy tim phổi:
+
+69
+00:04:31,506 --> 00:04:35,252
+D1 tụt huyết áp thoáng qua dưới 15 phút hoặc đáp ứng với dịch,
+
+70
+00:04:35,102 --> 00:04:37,050
+D2 là sốc huyết áp bình thường.
+
+71
+00:04:37,250 --> 00:04:41,952
+Nhóm E là suy tim phổi: E1 tụt huyết áp kéo dài kèm sốc tim, tương ứng SCAI C;
+
+72
+00:04:41,802 --> 00:04:47,320
+E2 là sốc kháng trị hoặc ngừng tim không có tuần hoàn tự nhiên trở lại sau 30 phút hồi sinh.
+
+73
+00:04:47,520 --> 00:04:49,857
+Hậu tố R thêm vào khi có biến đổi hô hấp,
+
+74
+00:04:49,707 --> 00:04:53,430
+mức tăng dần theo nhóm. Người bệnh được xếp theo chỉ dấu nặng nhất,
+
+75
+00:04:53,280 --> 00:04:55,510
+và có thể chuyển nhóm khi đánh giá lại.
+
+76
+00:04:56,960 --> 00:05:02,550
+Đặt hai hệ cạnh nhau. Nguy cơ thấp của ESC tương ứng nhóm A và B của AHA/ACC.
+
+77
+00:05:02,750 --> 00:05:06,728
+Trung bình thấp tương ứng C1 và C2; trung bình cao tương ứng C3,
+
+78
+00:05:06,578 --> 00:05:09,540
+khi có cả rối loạn thất phải lẫn troponin tăng.
+
+79
+00:05:09,740 --> 00:05:11,559
+Điểm khác cốt lõi là nhóm D:
+
+80
+00:05:11,409 --> 00:05:16,210
+ESC chưa có mức riêng cho tụt huyết áp thoáng qua và sốc huyết áp bình thường.
+
+81
+00:05:16,410 --> 00:05:21,969
+Nguy cơ cao của ESC tương ứng nhóm E. Zuin và cộng sự nhận xét AHA/ACC nhấn mạnh quỹ
+
+82
+00:05:21,819 --> 00:05:26,991
+đạo nguy cơ động và đưa vào các dấu hiệu sớm của xấu đi như lactate và hô hấp,
+
+83
+00:05:26,841 --> 00:05:32,400
+còn ESC dựa nhiều hơn vào ngưỡng huyết động tĩnh. Hai hệ không trùng khít hoàn toàn.
+
+84
+00:05:33,850 --> 00:05:40,704
+Thử nghiệm HOME-PE năm 2021 so sánh trực tiếp hai công cụ chọn người về nhà ở 1970
+
+85
+00:05:40,554 --> 00:05:46,998
+người bệnh. Kết cục gộp 30 ngày là 3,93% ở nhóm Hestia và 3,37% ở nhóm sPESI,
+
+86
+00:05:46,848 --> 00:05:48,470
+đạt không kém hơn.
+
+87
+00:05:48,670 --> 00:05:54,420
+Tỷ lệ được điều trị tại nhà tương đương, 38,4% và 36,6%.
+
+88
+00:05:54,620 --> 00:05:59,492
+Điểm thú vị: bác sĩ huỷ kết quả sPESI bằng 0 ở 28,5% trường hợp,
+
+89
+00:05:59,342 --> 00:06:04,065
+nhưng chỉ huỷ kết quả Hestia âm ở 3,4%. Nghĩa là trên thực tế,
+
+90
+00:06:03,915 --> 00:06:10,410
+bác sĩ tự thêm các lý do xã hội và lâm sàng vào sPESI, tức là đưa sPESI về gần Hestia.
+
+91
+00:06:10,610 --> 00:06:17,571
+Thử nghiệm OTPE năm 2011 cho tái phát 0,6% so với 0%, nhưng chảy máu lớn 1,8% so với 0%,
+
+92
+00:06:17,421 --> 00:06:19,428
+không đạt không kém hơn:
+
+93
+00:06:19,278 --> 00:06:25,774
+người ngoại trú cần được dặn kỹ dấu hiệu chảy máu. AHA/ACC khuyến cáo dùng Hestia,
+
+94
+00:06:25,624 --> 00:06:29,489
+PESI hoặc sPESI để chọn người ngoại trú, mức 2a,
+
+95
+00:06:29,339 --> 00:06:34,520
+khi có thuốc chống đông ngay và kế hoạch theo dõi nhanh, tin cậy.
+
+96
+00:06:35,970 --> 00:06:39,769
+Phần tái tưới máu đã được trình bày chi tiết trong loạt Sốc tắc nghẽn;
+
+97
+00:06:39,619 --> 00:06:44,200
+ở đây chỉ nhắc khung khuyến cáo. Ở nhóm A tới C2, tiêu sợi huyết toàn thân là có hại.
+
+98
+00:06:44,400 --> 00:06:45,358
+Ở nhóm C3,
+
+99
+00:06:45,208 --> 00:06:52,311
+lợi ích không chắc chắn. PEITHO trên 1006 người cho thấy tenecteplase giảm kết cục gộp
+
+100
+00:06:52,161 --> 00:06:56,353
+tử vong hoặc mất bù huyết động từ 5,6% xuống 2,6%,
+
+101
+00:06:56,203 --> 00:07:03,224
+nhưng chảy máu nặng ngoài sọ 6,3% so với 1,2% và đột quỵ xuất huyết 2,0% so với 0,2%,
+
+102
+00:07:03,074 --> 00:07:04,760
+không giảm tử vong.
+
+103
+00:07:04,960 --> 00:07:09,910
+Ở nhóm D có thể cân nhắc tiêu sợi huyết hoặc can thiệp qua catheter, mức 2b.
+
+104
+00:07:10,110 --> 00:07:12,672
+Ở nhóm E, tiêu sợi huyết là hợp lý,
+
+105
+00:07:12,522 --> 00:07:19,770
+và ESC xếp tiêu sợi huyết ở nguy cơ cao mức một. Liều chuẩn alteplase 100 mi li gam truyền trong 2 giờ;
+
+106
+00:07:19,620 --> 00:07:24,180
+AHA/ACC cho phép cân nhắc liều giảm 25 đến 50 mi li gam, mức 2b.
+
+107
+00:07:25,630 --> 00:07:28,209
+Maan, một bác sĩ hồi sức tuyến vùng ở Úc,
+
+108
+00:07:28,059 --> 00:07:34,548
+đọc lại hướng dẫn từ góc nhìn nơi không có phòng can thiệp và thời gian chuyển tuyến thường từ 4 đến 6 giờ,
+
+109
+00:07:34,398 --> 00:07:39,703
+rất gần nhiều bệnh viện tỉnh ở Việt Nam. Bảng của tác giả kết hợp nhóm AHA/ACC với nguy
+
+110
+00:07:39,553 --> 00:07:41,065
+cơ chảy máu. Ở nhóm C3:
+
+111
+00:07:40,915 --> 00:07:45,390
+chống đông, theo dõi 24 đến 72 giờ, và tiêu sợi huyết cứu vãn khi xấu đi.
+
+112
+00:07:45,590 --> 00:07:49,070
+Ở nhóm D: tiêu sợi huyết liều đủ nếu không có nguy cơ chảy máu,
+
+113
+00:07:48,920 --> 00:07:50,708
+nửa liều nếu nguy cơ tương đối,
+
+114
+00:07:50,558 --> 00:07:53,879
+chuyển gấp nếu có chống chỉ định tuyệt đối. Theo người soạn,
+
+115
+00:07:53,729 --> 00:07:57,420
+nửa liều có thể hiểu là alteplase 50 mi li gam theo phác đồ MOPETT.
+
+116
+00:07:57,620 --> 00:08:02,045
+Ở nhóm E, càng nặng càng nghiêng về tiêu sợi huyết, kể cả khi có chống chỉ định,
+
+117
+00:08:01,895 --> 00:08:06,212
+vì nguy cơ tử vong đã lấn át nguy cơ chảy máu. Bảng này là thích nghi tại chỗ,
+
+118
+00:08:06,062 --> 00:08:09,044
+chưa được kiểm định tiến cứu. Thông điệp của tác giả:
+
+119
+00:08:08,894 --> 00:08:12,090
+tiêu sợi huyết không nên bị trì hoãn để chờ chuyển tuyến.
+
+120
+00:08:13,540 --> 00:08:15,372
+Tình huống. Nam 68 tuổi,
+
+121
+00:08:15,222 --> 00:08:21,399
+ngày thứ 10 sau thay khớp gối. Lúc nhập viện huyết áp 112 trên 68, mạch 112, SpO₂ 88%,
+
+122
+00:08:21,249 --> 00:08:25,533
+troponin tăng, tỷ số thất phải trên thất trái 1,3: nhóm C3,
+
+123
+00:08:25,383 --> 00:08:30,299
+đang dùng heparin không phân đoạn. Giờ thứ 18, huyết áp 100 trên 68,
+
+124
+00:08:30,149 --> 00:08:33,312
+huyết áp trung bình khoảng 79, lactate 3,8,
+
+125
+00:08:33,162 --> 00:08:38,918
+nước tiểu dưới 0,5 mi li lít mỗi ký mỗi giờ. Bệnh viện không có phòng can thiệp,
+
+126
+00:08:38,768 --> 00:08:40,600
+chuyển tuyến trên 4 giờ.
+
+127
+00:08:40,800 --> 00:08:42,870
+Hướng xử trí hợp lý là gì?
+
+128
+00:08:43,070 --> 00:08:45,780
+Quý vị có thể tạm dừng video để suy nghĩ.
+
+129
+00:08:54,380 --> 00:08:58,758
+Đáp án là B. Huyết áp tâm thu còn 100, nhưng lactate 3,8 và thiểu niệu:
+
+130
+00:08:58,608 --> 00:09:00,664
+đây là sốc huyết áp bình thường,
+
+131
+00:09:00,514 --> 00:09:04,595
+nhóm D2. Phẫu thuật lớn 10 ngày trước là chống chỉ định tương đối,
+
+132
+00:09:04,445 --> 00:09:07,274
+không tuyệt đối. Theo cách tiếp cận của Maan,
+
+133
+00:09:07,124 --> 00:09:12,515
+người D2 có nguy cơ chảy máu tương đối có thể được tiêu sợi huyết nửa liều sau hội chẩn;
+
+134
+00:09:12,365 --> 00:09:14,957
+ví dụ alteplase 50 mi li gam theo MOPETT,
+
+135
+00:09:14,807 --> 00:09:18,113
+10 mi li gam tiêm nhanh rồi 40 mi li gam trong 2 giờ,
+
+136
+00:09:17,963 --> 00:09:23,294
+nằm trong khoảng 25 đến 50 mà AHA/ACC cho phép cân nhắc. Đồng thời hạn chế dịch và dùng
+
+137
+00:09:23,144 --> 00:09:27,880
+norepinephrine sớm. Lưới lọc không có chỗ khi người bệnh vẫn chống đông được.
+
+138
+00:09:29,330 --> 00:09:34,178
+Tóm lại, thứ nhất: sPESI và Hestia rất giỏi chọn người nguy cơ thấp;
+
+139
+00:09:34,028 --> 00:09:37,080
+sPESI bằng 0 có tử vong 30 ngày khoảng 1%.
+
+140
+00:09:37,280 --> 00:09:40,897
+Thứ hai: ở nhóm C cần đánh giá thất phải, dấu ấn tim và lactate;
+
+141
+00:09:40,747 --> 00:09:44,310
+gánh nặng huyết khối trên chụp cắt lớp không dùng để phân tầng.
+
+142
+00:09:44,510 --> 00:09:47,235
+Thứ ba: sốc huyết áp bình thường là nhóm D2;
+
+143
+00:09:47,085 --> 00:09:51,214
+một phần ba người huyết áp bình thường trong FLASH có giảm tưới máu,
+
+144
+00:09:51,064 --> 00:09:54,900
+và huyết áp trung bình dưới 80 ở người C3 là tín hiệu cảnh báo.
+
+145
+00:09:55,100 --> 00:09:58,125
+Thứ tư: điều trị ngoại trú an toàn khi chọn đúng người,
+
+146
+00:09:57,975 --> 00:10:00,530
+có thuốc ngay và được tái khám trong tuần đầu.
+
+147
+00:10:00,730 --> 00:10:05,514
+Thứ năm: ở hồi sức tuyến tỉnh, tiêu sợi huyết không nên bị trì hoãn chờ chuyển tuyến;
+
+148
+00:10:05,364 --> 00:10:10,256
+chuyển tuyến có lợi nhất cho người chảy máu cao đang xấu đi mà vẫn đủ ổn định. Phần ba:
+
+149
+00:10:10,106 --> 00:10:15,980
+chống đông giai đoạn cấp và các nhóm đặc biệt. Cảm ơn quý đồng nghiệp đã theo dõi Thư Viện Y Khoa Online.

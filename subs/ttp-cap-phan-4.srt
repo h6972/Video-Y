@@ -1,0 +1,559 @@
+1
+00:00:04,900 --> 00:00:06,069
+Thưa quý đồng nghiệp,
+
+2
+00:00:05,919 --> 00:00:09,370
+chào mừng quý vị đến với phần cuối của loạt bài Thuyên tắc phổi cấp.
+
+3
+00:00:09,570 --> 00:00:15,052
+Mọi người bệnh cần chống đông liều điều trị ít nhất ba tháng. Câu hỏi thật sự ở thời điểm ba tháng là:
+
+4
+00:00:14,902 --> 00:00:18,920
+nguy cơ tái phát nếu ngừng có lớn hơn nguy cơ chảy máu nếu tiếp tục không?
+
+5
+00:00:19,120 --> 00:00:22,720
+Câu trả lời phụ thuộc trước hết vào hoàn cảnh xảy ra thuyên tắc phổi,
+
+6
+00:00:22,570 --> 00:00:26,070
+và thứ hai là liều giảm có giữ được hiệu quả mà bớt chảy máu không.
+
+7
+00:00:26,270 --> 00:00:30,177
+Phần này cũng bàn cách xử trí khi tái phát, lịch theo dõi sau xuất viện,
+
+8
+00:00:30,027 --> 00:00:32,420
+và tiếp cận người còn khó thở sau ba tháng.
+
+9
+00:00:33,870 --> 00:00:39,496
+AHA/ACC 2026 xếp yếu tố nguy cơ thành ba nhóm. Yếu tố lớn thuận nghịch gồm phẫu thuật
+
+10
+00:00:39,346 --> 00:00:41,300
+gây mê toàn thân từ 30 phút,
+
+11
+00:00:41,150 --> 00:00:44,908
+nằm viện vì bệnh nội khoa cấp phải nằm giường từ 72 giờ,
+
+12
+00:00:44,758 --> 00:00:49,869
+mổ lấy thai và gãy xương chi dưới. Sau thuyên tắc phổi lần đầu do yếu tố này,
+
+13
+00:00:49,719 --> 00:00:52,510
+tái phát khi ngừng thuốc dưới 1% mỗi năm.
+
+14
+00:00:52,710 --> 00:00:57,344
+Yếu tố nhỏ thuận nghịch gồm phẫu thuật dưới 30 phút, nằm viện dưới 72 giờ,
+
+15
+00:00:57,194 --> 00:01:00,434
+bệnh cấp ngoài viện nằm giường từ 72 giờ, estrogen,
+
+16
+00:01:00,284 --> 00:01:04,978
+giai đoạn quanh sinh và chấn thương giảm vận động. Ở nhóm không phẫu thuật,
+
+17
+00:01:04,828 --> 00:01:07,219
+tái phát khoảng 4,2 đến 7,1% mỗi năm,
+
+18
+00:01:07,069 --> 00:01:10,370
+tức gần nhóm không có yếu tố hơn là nhóm yếu tố lớn.
+
+19
+00:01:10,570 --> 00:01:15,200
+Yếu tố dai dẳng gồm ung thư hoạt động, bệnh tự miễn, bệnh viêm ruột và bất động mạn;
+
+20
+00:01:15,050 --> 00:01:18,400
+riêng bệnh tự miễn làm nguy cơ tái phát tăng khoảng 1,7 lần.
+
+21
+00:01:18,600 --> 00:01:23,976
+Khi không có yếu tố lớn thuận nghịch, tái phát cộng dồn khoảng 30 đến 40% sau 10 năm,
+
+22
+00:01:23,826 --> 00:01:26,190
+tỷ suất gộp 1,41 trên 100 người năm.
+
+23
+00:01:27,640 --> 00:01:34,122
+Thử nghiệm PADIS-PE năm 2015 chọn 371 người thuyên tắc phổi lần đầu không có yếu tố khởi phát,
+
+24
+00:01:33,972 --> 00:01:36,413
+đã dùng kháng vitamin K sáu tháng,
+
+25
+00:01:36,263 --> 00:01:41,398
+ngẫu nhiên thêm 18 tháng warfarin hoặc giả dược. Trong thời gian điều trị,
+
+26
+00:01:41,248 --> 00:01:45,440
+kết cục gộp tái phát hoặc chảy máu lớn là 3,3% so với 13,5%.
+
+27
+00:01:45,640 --> 00:01:50,030
+Cái giá là chảy máu lớn 2,2% so với 0,5%.
+
+28
+00:01:50,230 --> 00:01:53,640
+Thông điệp quan trọng nhất đến sau khi ngừng thuốc:
+
+29
+00:01:53,490 --> 00:01:57,475
+tỷ lệ tái phát ở nhóm warfarin xấp xỉ gấp đôi nhóm giả dược,
+
+30
+00:01:57,325 --> 00:02:02,780
+và tính trên toàn bộ 42 tháng, kết cục gộp 20,8% so với 24,0%, không còn khác biệt.
+
+31
+00:02:02,980 --> 00:02:03,875
+Nói cách khác,
+
+32
+00:02:03,725 --> 00:02:08,611
+chống đông kéo dài không chữa khỏi xu hướng tái phát mà chỉ trì hoãn nó. Theo người soạn,
+
+33
+00:02:08,461 --> 00:02:13,240
+nếu đã quyết định kéo dài vì nguy cơ tái phát cao, thì kéo dài có nghĩa là vô thời hạn,
+
+34
+00:02:13,090 --> 00:02:14,570
+kèm đánh giá lại định kỳ.
+
+35
+00:02:16,020 --> 00:02:21,405
+Nếu phải dùng thuốc lâu dài, có thể giảm liều không? Thử nghiệm AMPLIFY-EXT:
+
+36
+00:02:21,255 --> 00:02:23,816
+ở người đã điều trị 6 đến 12 tháng,
+
+37
+00:02:23,666 --> 00:02:30,360
+apixaban 2,5 mi li gam hai lần mỗi ngày cho tái phát hoặc tử vong 3,8% so với 11,6% ở giả dược.
+
+38
+00:02:30,560 --> 00:02:36,422
+EINSTEIN-CHOICE trên 3396 người: rivaroxaban 10 mi li gam cho tái phát 1,2%,
+
+39
+00:02:36,272 --> 00:02:41,759
+tương đương liều 20 mi li gam với 1,5%, và tốt hơn rõ aspirin với 4,4%,
+
+40
+00:02:41,609 --> 00:02:46,870
+mà chảy máu lớn đều thấp. Aspirin kém hiệu quả mà không an toàn hơn.
+
+41
+00:02:47,070 --> 00:02:48,324
+RENOVE năm 2025,
+
+42
+00:02:48,174 --> 00:02:53,571
+thử nghiệm lớn nhất so sánh trực tiếp liều giảm với liều đủ trên 2768 người,
+
+43
+00:02:53,421 --> 00:02:59,300
+theo dõi trung vị 36 tháng: tái phát 2,2% so với 1,8%. Vì biến cố thấp hơn dự kiến,
+
+44
+00:02:59,150 --> 00:03:02,890
+thử nghiệm không chứng minh được tính không kém hơn.
+
+45
+00:03:03,090 --> 00:03:08,103
+Ngược lại, chảy máu lớn hoặc không lớn có ý nghĩa giảm rõ, 9,9% so với 15,2%,
+
+46
+00:03:07,953 --> 00:03:12,398
+và chảy máu lớn giảm hơn một nửa, 2,1% so với 4,0%. Cách đọc hợp lý:
+
+47
+00:03:12,248 --> 00:03:14,672
+liều giảm chắc chắn ít chảy máu hơn,
+
+48
+00:03:14,522 --> 00:03:19,030
+còn hiệu quả có lẽ tương đương nhưng chưa được chứng minh chính thức.
+
+49
+00:03:19,230 --> 00:03:23,370
+Ở người ung thư, API-CAT cho kết quả tin cậy hơn: sau ít nhất sáu tháng,
+
+50
+00:03:23,220 --> 00:03:28,580
+apixaban 2,5 mi li gam không kém 5 mi li gam về tái phát và giảm chảy máu có ý nghĩa lâm sàng.
+
+51
+00:03:30,030 --> 00:03:34,996
+Gộp lại thành quyết định ở tháng thứ ba. Thuyên tắc phổi lần đầu do yếu tố lớn thuận nghịch:
+
+52
+00:03:34,846 --> 00:03:37,300
+ngừng chống đông sau 3 đến 6 tháng, mức một.
+
+53
+00:03:37,500 --> 00:03:41,359
+Yếu tố nhỏ thuận nghịch: quyết định chung với người bệnh, mức 2a;
+
+54
+00:03:41,209 --> 00:03:45,010
+các mô hình dự báo như VTE-PREDICT chưa được kiểm định tiến cứu.
+
+55
+00:03:45,210 --> 00:03:49,699
+Không có yếu tố lớn thuận nghịch: tiếp tục giai đoạn kéo dài, mức một, bằng chứng A;
+
+56
+00:03:49,549 --> 00:03:51,920
+có yếu tố dai dẳng thì kéo dài cũng hợp lý.
+
+57
+00:03:52,120 --> 00:03:56,136
+Khi kéo dài, thuốc uống trực tiếp được ưu tiên hơn kháng vitamin K,
+
+58
+00:03:55,986 --> 00:04:01,560
+và apixaban 2,5 mi li gam hai lần mỗi ngày hoặc rivaroxaban 10 mi li gam mỗi ngày là lựa chọn,
+
+59
+00:04:01,410 --> 00:04:06,118
+mức một. Người có chống chỉ định với thuốc uống trực tiếp dùng kháng vitamin K;
+
+60
+00:04:05,968 --> 00:04:11,080
+aspirin liều thấp chỉ khi người bệnh từ chối hoặc chống chỉ định mọi thuốc chống đông.
+
+61
+00:04:11,280 --> 00:04:15,176
+ESC cho phép giảm liều sau sáu tháng ở người không ung thư, mức 2a,
+
+62
+00:04:15,026 --> 00:04:18,530
+và yêu cầu đánh giá lại định kỳ khả năng dung nạp, tuân thủ,
+
+63
+00:04:18,380 --> 00:04:20,710
+chức năng gan thận và nguy cơ chảy máu.
+
+64
+00:04:22,160 --> 00:04:24,425
+Tái phát khi đang chống đông không hiếm,
+
+65
+00:04:24,275 --> 00:04:28,284
+khoảng 2%. Bước đầu là xác định chắc chắn bằng chụp cắt lớp hoặc xạ hình,
+
+66
+00:04:28,134 --> 00:04:32,407
+dựa trên tổn thương mới ở mạch trước đó bình thường; D-dimer âm giúp loại trừ,
+
+67
+00:04:32,257 --> 00:04:34,310
+nhưng D-dimer tăng đơn độc không đủ.
+
+68
+00:04:34,510 --> 00:04:38,591
+Bước tiếp theo là tìm nguyên nhân: ung thư, hội chứng kháng phospholipid,
+
+69
+00:04:38,441 --> 00:04:42,791
+tương tác thuốc, uống rivaroxaban không cùng bữa ăn, giảm tiểu cầu do heparin,
+
+70
+00:04:42,641 --> 00:04:45,860
+thiếu antithrombin, hoặc nồng độ thuốc dưới mức điều trị.
+
+71
+00:04:46,060 --> 00:04:49,019
+Nếu tuân thủ đủ liều mà vẫn tái phát, đổi nhóm thuốc,
+
+72
+00:04:48,869 --> 00:04:53,682
+thường sang heparin trọng lượng phân tử thấp hoặc fondaparinux; nếu đang dùng liều giảm,
+
+73
+00:04:53,532 --> 00:04:54,530
+trở lại liều đủ.
+
+74
+00:04:54,730 --> 00:05:00,880
+Người ung thư tái phát khi đang dùng heparin trọng lượng phân tử thấp có thể tăng liều 20 đến 25%.
+
+75
+00:05:02,330 --> 00:05:05,617
+AHA/ACC khuyến cáo tái khám trong tuần đầu sau xuất viện,
+
+76
+00:05:05,467 --> 00:05:08,370
+phần lớn chương trình hẹn trong 48 giờ đến 7 ngày,
+
+77
+00:05:08,220 --> 00:05:12,938
+và khám lại vào hoặc trước tháng thứ ba để quyết định thời gian chống đông. Mỗi lần
+
+78
+00:05:12,788 --> 00:05:16,956
+khám trong ít nhất một năm đầu cần hỏi triệu chứng và giới hạn chức năng;
+
+79
+00:05:16,806 --> 00:05:21,580
+khoảng 13% người chống đông kéo dài có cảnh báo nghiêm trọng về liều hoặc tương tác.
+
+80
+00:05:21,780 --> 00:05:26,624
+Ở người không có yếu tố nguy cơ, chỉ cần hỏi bệnh, khám và tầm soát ung thư theo tuổi,
+
+81
+00:05:26,474 --> 00:05:29,954
+mức một, dù ung thư được chẩn đoán ở 4 đến 10% trong năm đầu;
+
+82
+00:05:29,804 --> 00:05:32,410
+chụp cắt lớp hay PET thường quy không có lợi.
+
+83
+00:05:32,610 --> 00:05:37,627
+Xét nghiệm thrombophilia có thể cân nhắc ở người dưới 55 tuổi hoặc có tiền sử gia đình,
+
+84
+00:05:37,477 --> 00:05:41,320
+nếu kết quả làm thay đổi xử trí, và không làm trong giai đoạn cấp.
+
+85
+00:05:41,520 --> 00:05:45,350
+Người bệnh nên đi lại sớm, mang vớ áp lực khi đi xa từ 5 giờ,
+
+86
+00:05:45,200 --> 00:05:49,030
+và người nhóm C2 đến E có thể hạn chế đi xa trong 4 tuần đầu.
+
+87
+00:05:50,480 --> 00:05:54,781
+Tới một nửa người bệnh còn khó thở hoặc giảm chức năng sau ba tháng chống đông,
+
+88
+00:05:54,631 --> 00:05:57,461
+và khoảng một nửa còn khuyết tưới máu trên xạ hình,
+
+89
+00:05:57,311 --> 00:06:01,455
+nhiều người không triệu chứng. Đa số là mất điều hoà thể lực, bệnh đồng mắc,
+
+90
+00:06:01,305 --> 00:06:04,660
+hoặc bệnh phổi huyết khối tắc mạch mạn không có tăng áp phổi.
+
+91
+00:06:04,860 --> 00:06:08,484
+Tăng áp phổi do huyết khối tắc mạch mạn tính, CTEPH,
+
+92
+00:06:08,334 --> 00:06:13,895
+gặp khoảng 3% sau thuyên tắc phổi. Đoàn hệ FOCUS theo dõi có hệ thống 1017 người:
+
+93
+00:06:13,745 --> 00:06:17,970
+tỷ lệ cộng dồn hai năm 2,3%, chẩn đoán sau trung vị 129 ngày,
+
+94
+00:06:17,820 --> 00:06:23,648
+và 15 trên 16 ca đã có suy giảm sau thuyên tắc phổi từ trước. Nghĩa là phần lớn CTEPH
+
+95
+00:06:23,498 --> 00:06:26,320
+tìm được bằng cách theo dõi triệu chứng.
+
+96
+00:06:26,520 --> 00:06:33,342
+Tiêu sợi huyết giai đoạn cấp có phòng được CTEPH không? Theo dõi dài hạn PEITHO trả lời là không:
+
+97
+00:06:33,192 --> 00:06:38,570
+CTEPH 2,1% ở nhóm tenecteplase so với 3,2% ở nhóm giả dược, không khác biệt;
+
+98
+00:06:38,420 --> 00:06:40,840
+tử vong chung 20,3% so với 18,0%.
+
+99
+00:06:41,040 --> 00:06:44,470
+Vì vậy, phòng CTEPH không phải là lý do để tiêu sợi huyết.
+
+100
+00:06:45,920 --> 00:06:50,684
+Với người còn khó thở hoặc giảm chức năng sau ít nhất ba tháng chống đông,
+
+101
+00:06:50,534 --> 00:06:55,110
+AHA/ACC khuyến cáo đánh giá bệnh phổi huyết khối tắc mạch mạn, mức một.
+
+102
+00:06:55,310 --> 00:06:59,645
+Dùng siêu âm tim kèm xạ hình tưới máu, tốt hơn siêu âm tim đơn độc, mức 2a;
+
+103
+00:06:59,495 --> 00:07:04,500
+xạ hình thông khí tưới máu bình thường có giá trị tiên đoán âm gần 100% để loại trừ. Có
+
+104
+00:07:04,350 --> 00:07:06,900
+thể làm thêm nghiệm pháp gắng sức tim phổi.
+
+105
+00:07:07,100 --> 00:07:10,930
+Đã loại trừ bệnh huyết khối mạn: phục hồi chức năng hô hấp, mức một.
+
+106
+00:07:11,130 --> 00:07:12,295
+Có tăng áp phổi,
+
+107
+00:07:12,145 --> 00:07:18,638
+theo ngưỡng mới của ESC và ERS 2022 là áp lực động mạch phổi trung bình trên 20 mi li mét thuỷ ngân:
+
+108
+00:07:18,488 --> 00:07:22,000
+chuyển trung tâm chuyên sâu về tăng áp phổi, mức một.
+
+109
+00:07:22,200 --> 00:07:26,352
+Trong lúc đánh giá, tiếp tục chống đông. Và người đã hết triệu chứng không cần chụp lại,
+
+110
+00:07:26,202 --> 00:07:26,670
+mức ba.
+
+111
+00:07:28,120 --> 00:07:32,253
+Tình huống. Nam 52 tuổi, thuyên tắc phổi nhóm B2 không tìm được yếu tố khởi phát,
+
+112
+00:07:32,103 --> 00:07:36,089
+đang dùng apixaban 5 mi li gam hai lần mỗi ngày được ba tháng, không chảy máu,
+
+113
+00:07:35,939 --> 00:07:38,990
+hết triệu chứng, chức năng thận bình thường, không ung thư.
+
+114
+00:07:39,190 --> 00:07:41,260
+Khuyến cáo phù hợp nhất là gì?
+
+115
+00:07:41,460 --> 00:07:44,250
+Quý vị có thể tạm dừng video để suy nghĩ.
+
+116
+00:07:52,850 --> 00:07:57,809
+Đáp án là C. Không có yếu tố lớn thuận nghịch, nên kéo dài chống đông, mức một,
+
+117
+00:07:57,659 --> 00:07:58,600
+bằng chứng A;
+
+118
+00:07:58,450 --> 00:08:03,652
+PADIS-PE cho thấy lợi ích mất đi khi ngừng. Sau ít nhất sáu tháng điều trị đủ liều,
+
+119
+00:08:03,502 --> 00:08:08,034
+có thể giảm apixaban còn 2,5 mi li gam hai lần mỗi ngày để bớt chảy máu,
+
+120
+00:08:07,884 --> 00:08:11,747
+như AMPLIFY-EXT và RENOVE gợi ý. Aspirin kém hiệu quả hơn rõ,
+
+121
+00:08:11,597 --> 00:08:16,860
+chỉ dùng khi từ chối mọi thuốc chống đông. Người hết triệu chứng không cần chụp lại.
+
+122
+00:08:18,310 --> 00:08:20,936
+Để kết thúc loạt bài, xin ôn lại bảy điều. Thứ nhất:
+
+123
+00:08:20,786 --> 00:08:22,935
+thuyên tắc phổi cấp là bệnh của thất phải;
+
+124
+00:08:22,785 --> 00:08:26,220
+tử vong sớm phụ thuộc mức suy thất phải hơn là kích thước huyết khối.
+
+125
+00:08:26,420 --> 00:08:29,790
+Thứ hai: ước tính xác suất lâm sàng trước, D-dimer sau,
+
+126
+00:08:29,640 --> 00:08:33,770
+dùng ngưỡng theo tuổi hoặc YEARS, và đọc chụp cắt lớp cùng lâm sàng.
+
+127
+00:08:33,970 --> 00:08:38,582
+Thứ ba: phân tầng quyết định nơi điều trị; Hestia và sPESI chọn người về nhà,
+
+128
+00:08:38,432 --> 00:08:41,480
+còn sốc huyết áp bình thường là nhóm D2 cần chú ý.
+
+129
+00:08:41,680 --> 00:08:45,314
+Thứ tư: thuốc uống trực tiếp là đầu tay, nhưng nhớ ngoại lệ:
+
+130
+00:08:45,164 --> 00:08:49,553
+hội chứng kháng phospholipid ba dương tính, thai kỳ, xơ gan Child-Pugh C;
+
+131
+00:08:49,403 --> 00:08:53,270
+ở người ung thư, apixaban hoặc heparin trọng lượng phân tử thấp.
+
+132
+00:08:53,470 --> 00:08:56,380
+Thứ năm: tái tưới máu dành cho người suy tim phổi,
+
+133
+00:08:56,230 --> 00:09:00,740
+không dành cho hình ảnh huyết khối lớn; lưới lọc chỉ khi không chống đông được.
+
+134
+00:09:00,940 --> 00:09:03,353
+Thứ sáu: thời gian chống đông theo hoàn cảnh;
+
+135
+00:09:03,203 --> 00:09:07,074
+yếu tố lớn thuận nghịch ngừng sau 3 đến 6 tháng, không yếu tố thì kéo dài,
+
+136
+00:09:06,924 --> 00:09:08,130
+có thể với liều giảm.
+
+137
+00:09:08,330 --> 00:09:08,910
+Thứ bảy:
+
+138
+00:09:08,760 --> 00:09:13,527
+người còn khó thở sau ba tháng cần được đánh giá bệnh huyết khối tắc mạch mạn. Trọn bộ
+
+139
+00:09:13,377 --> 00:09:17,876
+chuyên đề có tại thuvienykhoa.online. Cảm ơn quý đồng nghiệp đã theo dõi loạt bài
+
+140
+00:09:17,726 --> 00:09:20,400
+Thuyên tắc phổi cấp của Thư Viện Y Khoa Online.

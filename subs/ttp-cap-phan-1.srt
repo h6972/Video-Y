@@ -1,0 +1,647 @@
+1
+00:00:04,900 --> 00:00:10,531
+Thưa quý đồng nghiệp, chào mừng quý vị đến với loạt bài Thuyên tắc phổi cấp,
+
+2
+00:00:10,381 --> 00:00:15,290
+cập nhật theo hướng dẫn đầu tiên của AHA/ACC năm 2026 và ESC 2019.
+
+3
+00:00:15,490 --> 00:00:20,154
+Phần một bàn về chẩn đoán. Nghịch lý của thuyên tắc phổi là bệnh có thể gây tử vong,
+
+4
+00:00:20,004 --> 00:00:24,668
+nhưng ở Bắc Mỹ chỉ khoảng 1 trong 20 người được làm xét nghiệm tìm thuyên tắc phổi ở
+
+5
+00:00:24,518 --> 00:00:26,280
+khoa cấp cứu thật sự mắc bệnh.
+
+6
+00:00:26,480 --> 00:00:28,737
+Vì vậy mục tiêu không chỉ là không bỏ sót,
+
+7
+00:00:28,587 --> 00:00:32,550
+mà còn là loại trừ an toàn phần lớn người không mắc mà không cần chụp chiếu.
+
+8
+00:00:32,750 --> 00:00:37,546
+Chúng ta sẽ đi qua thang xác suất lâm sàng, tiêu chuẩn PERC, các chiến lược D-dimer mới,
+
+9
+00:00:37,396 --> 00:00:40,820
+chụp cắt lớp động mạch phổi, siêu âm, và chẩn đoán ở thai phụ.
+
+10
+00:00:42,270 --> 00:00:47,454
+Về gánh nặng, tỷ lệ mới mắc thuyên tắc phổi ở Mỹ khoảng 115 trên 100 nghìn dân mỗi năm,
+
+11
+00:00:47,304 --> 00:00:50,637
+thấp nhất ở Hồng Kông với 39. Tuổi là yếu tố mạnh nhất:
+
+12
+00:00:50,487 --> 00:00:54,340
+người từ 80 tuổi có nguy cơ gần gấp tám lần người tuổi năm mươi.
+
+13
+00:00:54,540 --> 00:01:00,055
+Thuyên tắc phổi nặng hơn huyết khối tĩnh mạch sâu rõ rệt:
+
+14
+00:00:59,905 --> 00:01:04,290
+tử vong 30 ngày ở Na Uy là 6,8%, so với 1,8%.
+
+15
+00:01:04,490 --> 00:01:08,411
+Và bệnh không dừng ở giai đoạn cấp: khoảng 22% tái phát sau 5 năm,
+
+16
+00:01:08,261 --> 00:01:12,240
+và khoảng một nửa người sống sót còn hạn chế chức năng sau một năm.
+
+17
+00:01:12,440 --> 00:01:16,668
+Khoảng 50 đến 60% gánh nặng liên quan một lần nằm viện gần đây,
+
+18
+00:01:16,518 --> 00:01:21,070
+trong khi khoảng 40% người bệnh không tìm được yếu tố thuận lợi nào.
+
+19
+00:01:22,520 --> 00:01:27,018
+Thuyên tắc phổi không có triệu chứng đặc hiệu. ESC 2019 nêu bốn biểu hiện gợi ý:
+
+20
+00:01:26,868 --> 00:01:29,138
+khó thở, đau ngực, tiền ngất hoặc ngất,
+
+21
+00:01:28,988 --> 00:01:32,997
+và ho ra máu. Đau ngực thường kiểu màng phổi do nhồi máu phổi ngoại vi;
+
+22
+00:01:32,847 --> 00:01:37,346
+nhưng thuyên tắc trung tâm có thể gây đau kiểu thắt ngực do thiếu máu thất phải,
+
+23
+00:01:37,196 --> 00:01:40,770
+cần phân biệt với hội chứng vành cấp và bóc tách động mạch chủ.
+
+24
+00:01:40,970 --> 00:01:47,241
+Ngất là biểu hiện đáng chú ý vì liên quan bất ổn huyết động. ESC dẫn tỷ lệ 17% ở người nhập viện vì ngất,
+
+25
+00:01:47,091 --> 00:01:52,895
+nhưng hai đoàn hệ khoảng 20 nghìn người ngất ở khoa cấp cứu chỉ ghi nhận 0,6 và 2,2%. Thông điệp:
+
+26
+00:01:52,745 --> 00:01:54,469
+không chụp cho mọi ca ngất,
+
+27
+00:01:54,319 --> 00:01:59,890
+nhưng ngất không giải thích được ở người có yếu tố nguy cơ thì phải nghĩ tới thuyên tắc phổi.
+
+28
+00:02:00,090 --> 00:02:05,424
+Điện tâm đồ có thể có T âm từ V1 đến V4, dạng QR ở V1, S1Q3T3, block nhánh phải;
+
+29
+00:02:05,274 --> 00:02:09,830
+nhưng ở thể nhẹ, bất thường duy nhất có thể chỉ là nhịp nhanh xoang,
+
+30
+00:02:09,680 --> 00:02:15,792
+gặp ở khoảng 40%. Điện tâm đồ còn có thể giả dạng nhồi máu cơ tim thành dưới và thành trước,
+
+31
+00:02:15,642 --> 00:02:18,060
+đây là kiến thức từ sách Braunwald.
+
+32
+00:02:18,260 --> 00:02:20,766
+Khí máu thường giảm oxy và giảm CO₂ máu,
+
+33
+00:02:20,616 --> 00:02:23,770
+nhưng kết quả bình thường không loại trừ chẩn đoán.
+
+34
+00:02:25,220 --> 00:02:29,244
+Mọi chiến lược chẩn đoán hiện đại đều dựa trên định lý Bayes:
+
+35
+00:02:29,094 --> 00:02:34,706
+kết quả xét nghiệm chỉ có ý nghĩa khi đặt cạnh xác suất trước xét nghiệm. AHA/ACC 2026
+
+36
+00:02:34,556 --> 00:02:39,533
+khuyến cáo hỏi bệnh có trọng tâm và khám toàn diện để ước tính xác suất này,
+
+37
+00:02:39,383 --> 00:02:40,930
+mức một, bằng chứng A.
+
+38
+00:02:41,130 --> 00:02:46,713
+Một chiến lược được coi là an toàn khi tỷ lệ huyết khối trong ba tháng ở người được
+
+39
+00:02:46,563 --> 00:02:50,509
+loại trừ và không điều trị không vượt quá 2% theo AHA/ACC;
+
+40
+00:02:50,359 --> 00:02:53,847
+Hội Huyết khối và Cầm máu Quốc tế đòi hỏi chặt hơn,
+
+41
+00:02:53,697 --> 00:02:56,400
+cận trên khoảng tin cậy 95% dưới 1,85%.
+
+42
+00:02:56,600 --> 00:03:01,048
+AHA/ACC nêu ba điều kiện để kết luận thuyên tắc phổi không có khả năng:
+
+43
+00:03:00,898 --> 00:03:05,708
+D-dimer dưới ngưỡng, xác suất tiền nghiệm thấp hoặc trung bình, tức dưới 50%,
+
+44
+00:03:05,558 --> 00:03:08,190
+và người bệnh không đang dùng chống đông.
+
+45
+00:03:08,390 --> 00:03:12,700
+Đây là cách tư duy cho cả phần còn lại: không bỏ sót, nhưng cũng không chụp thừa.
+
+46
+00:03:14,150 --> 00:03:18,241
+Thang Wells năm 2001 có bảy mục; hai mục nặng ký nhất, mỗi mục 3 điểm,
+
+47
+00:03:18,091 --> 00:03:21,056
+là dấu hiệu lâm sàng của huyết khối tĩnh mạch sâu,
+
+48
+00:03:20,906 --> 00:03:25,336
+và đánh giá thuyên tắc phổi có khả năng bằng hoặc hơn chẩn đoán khác. Ví dụ:
+
+49
+00:03:25,186 --> 00:03:27,306
+người bệnh không sưng chân, 0 điểm;
+
+50
+00:03:27,156 --> 00:03:31,360
+nhưng bác sĩ thấy thuyên tắc phổi là chẩn đoán có khả năng nhất, 3 điểm.
+
+51
+00:03:31,560 --> 00:03:37,025
+Mạch 112, trên 100, cộng 1,5; phẫu thuật cách đây ba tuần, trong vòng bốn tuần,
+
+52
+00:03:36,875 --> 00:03:37,630
+cộng 1,5.
+
+53
+00:03:37,830 --> 00:03:41,500
+Không ho ra máu, không ung thư, không tiền sử huyết khối, 0 điểm.
+
+54
+00:03:41,700 --> 00:03:47,619
+Tổng 6 điểm, trên 4, tức nhóm có khả năng. Trong nghiên cứu gốc 930 người,
+
+55
+00:03:47,469 --> 00:03:50,971
+tỷ lệ thuyên tắc phổi ở nhóm thấp chỉ 1,3%;
+
+56
+00:03:50,821 --> 00:03:59,000
+kết hợp Wells thấp với D-dimer âm cho giá trị tiên đoán âm 99,5% và giúp 47% người bệnh không cần chụp.
+
+57
+00:03:59,200 --> 00:04:02,075
+Người có khả năng như ví dụ này nên được chụp,
+
+58
+00:04:01,925 --> 00:04:07,229
+không dựa vào D-dimer. Thang Geneva cải tiến năm 2006 là lựa chọn hoàn toàn khách quan,
+
+59
+00:04:07,079 --> 00:04:10,310
+không có mục chủ quan về chẩn đoán có khả năng nhất.
+
+60
+00:04:11,760 --> 00:04:15,510
+Tiêu chuẩn loại trừ PERC của Kline năm 2004 có mục đích hẹp:
+
+61
+00:04:15,360 --> 00:04:17,910
+ở người có xác suất tiền nghiệm đã thấp,
+
+62
+00:04:17,760 --> 00:04:21,030
+nếu đủ cả tám tiêu chí thì không cần làm cả D-dimer.
+
+63
+00:04:21,230 --> 00:04:25,943
+Tám tiêu chí là: tuổi dưới 50, mạch dưới 100, SaO₂ trên 94% khi thở khí trời,
+
+64
+00:04:25,793 --> 00:04:30,861
+không sưng chân một bên, không ho ra máu, không phẫu thuật hay chấn thương gần đây,
+
+65
+00:04:30,711 --> 00:04:35,780
+không tiền sử thuyên tắc phổi hoặc huyết khối tĩnh mạch sâu, và không dùng hormone.
+
+66
+00:04:35,980 --> 00:04:42,807
+Thử nghiệm ngẫu nhiên PROPER năm 2018 trên 1916 người có đánh giá ngầm dưới 15% cho tỷ
+
+67
+00:04:42,657 --> 00:04:46,378
+lệ biến cố huyết khối ba tháng 0,1% so với 0%,
+
+68
+00:04:46,228 --> 00:04:47,776
+đạt không kém hơn,
+
+69
+00:04:47,626 --> 00:04:54,530
+đồng thời giảm chụp cắt lớp từ 23% xuống 13% và rút ngắn thời gian lưu cấp cứu 36 phút.
+
+70
+00:04:54,730 --> 00:04:58,506
+ESC lưu ý các quần thể nghiên cứu có tỷ lệ mắc thấp. Ở hồi sức,
+
+71
+00:04:58,356 --> 00:05:02,880
+PERC hầu như không áp dụng được vì người bệnh hiếm khi thoả cả tám tiêu chí.
+
+72
+00:05:04,330 --> 00:05:09,461
+D-dimer có giá trị tiên đoán âm cao nhưng độ đặc hiệu giảm theo tuổi,
+
+73
+00:05:09,311 --> 00:05:15,524
+chỉ còn khoảng 10% ở người trên 80 tuổi. Bốn chiến lược đã được kiểm chứng tiến cứu.
+
+74
+00:05:15,374 --> 00:05:20,866
+ADJUST-PE năm 2014 dùng ngưỡng tuổi nhân 10 mi crô gam mỗi lít từ 50 tuổi;
+
+75
+00:05:20,716 --> 00:05:24,186
+thất bại ba tháng 0,3%, và ở người từ 75 tuổi,
+
+76
+00:05:24,036 --> 00:05:27,290
+tỷ lệ được loại trừ tăng từ 6,4% lên 29,7%.
+
+77
+00:05:27,490 --> 00:05:32,589
+YEARS năm 2017 chỉ hỏi ba câu: dấu hiệu huyết khối tĩnh mạch sâu, ho ra máu,
+
+78
+00:05:32,439 --> 00:05:38,059
+thuyên tắc phổi có phải chẩn đoán có khả năng nhất. Không có tiêu chí nào thì ngưỡng
+
+79
+00:05:37,909 --> 00:05:39,947
+1000 na nô gam mỗi mi li lít,
+
+80
+00:05:39,797 --> 00:05:44,050
+có một tiêu chí thì 500. Thất bại 0,61%, và 48% không cần chụp.
+
+81
+00:05:44,250 --> 00:05:50,272
+PEGeD năm 2019 chia ngưỡng theo điểm Wells: từ 4 trở xuống ngưỡng 1000,
+
+82
+00:05:50,122 --> 00:05:53,746
+từ 4,5 đến 6 ngưỡng 500, từ 6,5 chụp ngay;
+
+83
+00:05:53,596 --> 00:05:58,212
+không ca nào bị bỏ sót trong 1285 người xác suất thấp,
+
+84
+00:05:58,062 --> 00:06:01,520
+và tỷ lệ chụp giảm từ 51,9% xuống 34,3%.
+
+85
+00:06:01,720 --> 00:06:03,940
+MODS năm 2025 rút còn một câu hỏi:
+
+86
+00:06:03,790 --> 00:06:08,444
+nếu thuyên tắc phổi không phải chẩn đoán có khả năng nhất thì ngưỡng 1000,
+
+87
+00:06:08,294 --> 00:06:10,574
+nếu phải thì dùng ngưỡng theo tuổi;
+
+88
+00:06:10,424 --> 00:06:15,991
+0 trên 1093 thất bại. AHA/ACC xếp ngưỡng theo tuổi và YEARS cùng mức 2a. Theo người soạn,
+
+89
+00:06:15,841 --> 00:06:21,104
+quan trọng hơn chọn thuật toán nào là cả khoa dùng thống nhất một thuật toán và biết
+
+90
+00:06:20,954 --> 00:06:23,600
+đơn vị D-dimer của phòng xét nghiệm mình.
+
+91
+00:06:25,050 --> 00:06:30,334
+Chụp cắt lớp động mạch phổi là phương pháp chọn lựa. PIOPED II năm 2006,
+
+92
+00:06:30,184 --> 00:06:32,046
+chủ yếu với máy bốn dãy,
+
+93
+00:06:31,896 --> 00:06:37,750
+cho độ nhạy 83% và độ đặc hiệu 96%. Nhưng hai chi tiết quan trọng hơn. Thứ nhất,
+
+94
+00:06:37,600 --> 00:06:42,100
+giá trị tiên đoán dương là 97% khi huyết khối ở thân và thuỳ,
+
+95
+00:06:42,300 --> 00:06:47,410
+giảm còn 68% ở phân thuỳ, và chỉ 25% ở dưới phân thuỳ.
+
+96
+00:06:47,610 --> 00:06:51,634
+Thứ hai, khi lâm sàng và hình ảnh không tương hợp thì sai số rất lớn:
+
+97
+00:06:51,484 --> 00:06:54,946
+xác suất lâm sàng thấp mà chụp dương có 42% dương tính giả;
+
+98
+00:06:54,796 --> 00:06:57,360
+xác suất cao mà chụp âm có 40% âm tính giả.
+
+99
+00:06:57,560 --> 00:07:01,907
+AHA/ACC ưu tiên chụp cắt lớp hơn xạ hình thông khí tưới máu, mức một,
+
+100
+00:07:01,757 --> 00:07:06,348
+và yêu cầu báo cáo tỷ số đường kính thất phải trên thất trái bằng con số;
+
+101
+00:07:06,198 --> 00:07:11,944
+ngưỡng từ 1,0 có độ nhạy 85% cho kết cục xấu. Xạ hình thông khí tưới máu dành cho người trẻ,
+
+102
+00:07:11,794 --> 00:07:16,993
+thai phụ, dị ứng thuốc cản quang, suy thận nặng; liều bức xạ khoảng 2 mi li xi vớt,
+
+103
+00:07:16,843 --> 00:07:19,000
+so với 3 đến 10 của chụp cắt lớp.
+
+104
+00:07:20,450 --> 00:07:24,360
+ESC 2019 tách hai thuật toán theo huyết động.
+
+105
+00:07:24,560 --> 00:07:26,108
+Ở người bất ổn huyết động,
+
+106
+00:07:25,958 --> 00:07:30,624
+bước đầu là siêu âm tim tại giường. Không có dấu quá tải hay rối loạn chức năng thất
+
+107
+00:07:30,474 --> 00:07:33,904
+phải gần như loại trừ thuyên tắc phổi là nguyên nhân gây sốc;
+
+108
+00:07:33,754 --> 00:07:38,850
+siêu âm tim bình thường cộng siêu âm nén tĩnh mạch bình thường cho giá trị tiên đoán âm 96%.
+
+109
+00:07:39,050 --> 00:07:41,986
+Nếu thất phải quá tải: chụp cắt lớp được ngay thì chụp;
+
+110
+00:07:41,836 --> 00:07:45,329
+không chụp được ngay thì điều trị như thuyên tắc phổi nguy cơ cao,
+
+111
+00:07:45,179 --> 00:07:49,280
+kể cả tái tưới máu khẩn cấp ở người xác suất cao và không có nguyên nhân khác.
+
+112
+00:07:49,480 --> 00:07:54,406
+Ở người ổn định, trình tự là xác suất lâm sàng, D-dimer khi xác suất không cao,
+
+113
+00:07:54,256 --> 00:07:57,973
+rồi chụp cắt lớp khi xác suất cao hoặc D-dimer tăng. Lưu ý:
+
+114
+00:07:57,823 --> 00:08:01,117
+siêu âm tim không dùng để chẩn đoán ở người ổn định,
+
+115
+00:08:00,967 --> 00:08:05,530
+vì giá trị tiên đoán âm chỉ 40 đến 50%; AHA/ACC xếp mức ba, không có lợi.
+
+116
+00:08:05,730 --> 00:08:09,764
+AHA/ACC thêm một khuyến cáo thực dụng: nghi từ nhóm C2 trở lên,
+
+117
+00:08:09,614 --> 00:08:12,600
+nguy cơ chảy máu thấp mà hình ảnh bị trì hoãn,
+
+118
+00:08:12,450 --> 00:08:16,360
+có thể chống đông liều điều trị trước khi có kết quả, mức 2a.
+
+119
+00:08:17,810 --> 00:08:23,566
+Thuyên tắc phổi chiếm tới 11% tử vong liên quan thai kỳ ở Mỹ. Chẩn đoán khó vì D-dimer
+
+120
+00:08:23,416 --> 00:08:26,760
+tăng sinh lý theo tuổi thai và vì lo ngại bức xạ.
+
+121
+00:08:26,960 --> 00:08:30,508
+Thử nghiệm Artemis năm 2019 áp dụng YEARS hiệu chỉnh:
+
+122
+00:08:30,358 --> 00:08:34,933
+thai phụ có dấu hiệu huyết khối tĩnh mạch sâu được siêu âm nén trước,
+
+123
+00:08:34,783 --> 00:08:36,792
+dương tính thì điều trị luôn;
+
+124
+00:08:36,642 --> 00:08:42,627
+sau đó áp dụng ba tiêu chí và ngưỡng D-dimer như người không mang thai. Trong 498 thai phụ,
+
+125
+00:08:42,477 --> 00:08:46,026
+thất bại ba tháng 0,21%, 39% tránh được chụp cắt lớp,
+
+126
+00:08:45,876 --> 00:08:50,450
+cao nhất ở ba tháng đầu với 65% và thấp nhất ở ba tháng cuối với 32%.
+
+127
+00:08:50,650 --> 00:08:55,766
+Liều bức xạ của cả chụp cắt lớp lẫn xạ hình đều thấp hơn nhiều so với ngưỡng 100 mi li
+
+128
+00:08:55,616 --> 00:08:57,440
+grây có thể gây hại cho thai.
+
+129
+00:08:57,640 --> 00:09:02,830
+AHA/ACC cho rằng thai phụ đã qua tiêu chí YEARS và X-quang ngực bình thường thì chụp
+
+130
+00:09:02,680 --> 00:09:06,190
+cắt lớp liều thấp hợp lý hơn xạ hình tưới máu liều thấp,
+
+131
+00:09:06,040 --> 00:09:09,550
+mức 2a; và có thể dùng YEARS hiệu chỉnh thai kỳ, mức 2b.
+
+132
+00:09:11,000 --> 00:09:15,779
+Chụp cắt lớp hiện đại phát hiện nhiều thuyên tắc phổi nhỏ dưới phân thuỳ,
+
+133
+00:09:15,629 --> 00:09:21,106
+và ESC nói thẳng rằng thời nay có xu hướng chẩn đoán thừa. Nghiên cứu của Le Gal năm
+
+134
+00:09:20,956 --> 00:09:26,369
+2022 theo dõi không chống đông 266 người có thuyên tắc phổi dưới phân thuỳ đơn độc,
+
+135
+00:09:26,219 --> 00:09:31,569
+sau khi siêu âm tĩnh mạch hai lần không thấy huyết khối. Tái phát 90 ngày là 3,1%,
+
+136
+00:09:31,419 --> 00:09:35,310
+cao hơn ở người nhiều ổ, 5,7%, và người trên 65 tuổi, 5,5%.
+
+137
+00:09:35,510 --> 00:09:37,015
+Ngay ở bước sàng lọc,
+
+138
+00:09:36,865 --> 00:09:41,340
+9,6% đã có huyết khối tĩnh mạch sâu và không đủ điều kiện theo dõi.
+
+139
+00:09:41,540 --> 00:09:46,010
+Nghiên cứu dừng sớm, và chính tác giả kết luận tỷ lệ tái phát cao hơn kỳ vọng.
+
+140
+00:09:46,210 --> 00:09:50,588
+Theo người soạn, theo dõi không điều trị chỉ nên cân nhắc ở người trẻ, một ổ,
+
+141
+00:09:50,438 --> 00:09:52,840
+siêu âm lặp lại âm tính và tái khám được.
+
+142
+00:09:54,290 --> 00:10:00,129
+Tình huống. Nữ 78 tuổi, khó thở nhẹ hai ngày, mạch 92, SpO₂ 95%, không sưng chân,
+
+143
+00:09:59,979 --> 00:10:01,252
+không ho ra máu;
+
+144
+00:10:01,102 --> 00:10:07,503
+bác sĩ thấy viêm phổi có khả năng hơn. Điểm Wells bằng 0. D-dimer 650 mi crô gam mỗi lít,
+
+145
+00:10:07,353 --> 00:10:09,610
+đơn vị tương đương fibrinogen.
+
+146
+00:10:09,810 --> 00:10:11,880
+Xử trí hợp lý nhất là gì?
+
+147
+00:10:12,080 --> 00:10:14,870
+Quý vị có thể tạm dừng video để suy nghĩ.
+
+148
+00:10:23,470 --> 00:10:29,416
+Đáp án là B. Xác suất lâm sàng không cao; ngưỡng D-dimer theo tuổi là 78 nhân 10,
+
+149
+00:10:29,266 --> 00:10:33,424
+tức 780 mi crô gam mỗi lít. Giá trị 650 dưới ngưỡng này,
+
+150
+00:10:33,274 --> 00:10:37,145
+nên thuyên tắc phổi được loại trừ mà không cần chụp,
+
+151
+00:10:36,995 --> 00:10:41,796
+mức 2a theo AHA/ACC. ADJUST-PE cho thấy chính ở người từ 75 tuổi,
+
+152
+00:10:41,646 --> 00:10:49,310
+cách này tăng tỷ lệ được loại trừ từ 6,4% lên 29,7%. Siêu âm tim không dùng để chẩn đoán ở người ổn định.
+
+153
+00:10:50,760 --> 00:10:54,774
+Tóm lại, thứ nhất: ước tính xác suất lâm sàng trước khi làm xét nghiệm,
+
+154
+00:10:54,624 --> 00:10:58,910
+và một chiến lược an toàn phải giữ tỷ lệ bỏ sót trong ba tháng không quá 2%.
+
+155
+00:10:59,110 --> 00:11:05,820
+Thứ hai: PERC chỉ dùng cho người có xác suất đã thấp; PROPER giảm chụp từ 23% xuống 13%.
+
+156
+00:11:06,020 --> 00:11:09,394
+Thứ ba: dùng ngưỡng D-dimer theo tuổi hoặc theo xác suất,
+
+157
+00:11:09,244 --> 00:11:11,770
+và không dựa vào D-dimer khi xác suất cao.
+
+158
+00:11:11,970 --> 00:11:16,824
+Thứ tư: chụp cắt lớp động mạch phổi là xét nghiệm chính nhưng phải đọc cùng lâm sàng;
+
+159
+00:11:16,674 --> 00:11:20,200
+huyết khối dưới phân thuỳ có giá trị tiên đoán dương chỉ 25%.
+
+160
+00:11:20,400 --> 00:11:23,345
+Thứ năm: người sốc cần siêu âm tim tại giường trước tiên;
+
+161
+00:11:23,195 --> 00:11:26,729
+thai phụ có thể siêu âm nén trước và dùng YEARS hiệu chỉnh. Phần hai:
+
+162
+00:11:26,579 --> 00:11:31,830
+phân tầng nguy cơ và quyết định nơi điều trị. Cảm ơn quý đồng nghiệp đã theo dõi Thư Viện Y Khoa Online.
