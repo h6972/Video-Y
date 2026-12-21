@@ -1,0 +1,815 @@
+{
+ "title": "Rối loạn natri máu – Phần 2: Hạ natri có triệu chứng: NaCl 3% và tốc độ điều chỉnh",
+ "theme": "benh-hoc",
+ "tts": "vieneu",
+ "vieneu": {
+  "voice": "Adam"
+ },
+ "voice": "vi-VN-NamMinhNeural",
+ "rate": "-8%",
+ "series": "THƯ VIỆN Y KHOA ONLINE",
+ "subtitle": "Bệnh học Hồi sức cấp cứu",
+ "part": "Rối loạn natri máu · Phần 2/4",
+ "source_short": "Nguồn: ECPG 2014 · Verbalis 2013 · SfE 2016 · RCT và phân tích gộp đến 2026",
+ "sign": "Thư Viện Y Khoa Online",
+ "lexicon": {
+  "Seethapathy": "xi ta pa thi",
+  "Pakchotanon": "pắc chô ta nôn",
+  "Hardenberg": "hác đần bớc",
+  "mmol/L/giờ": "mi li mol mỗi lít mỗi giờ",
+  "MacMillan": "mắc mi lan",
+  "mL/kg/giờ": "mi li lít mỗi ký mỗi giờ",
+  "g/kg/ngày": "gam mỗi ký mỗi ngày",
+  "Verbalis": "véc ba lít",
+  "Adrogué": "a đờ rô ghê",
+  "Tomkins": "tôm kin",
+  "Chauhan": "chau han",
+  "Kitisin": "ki ti xin",
+  "Garrahy": "ga ra hi",
+  "Refardt": "rê phát",
+  "Mohmand": "mô măn",
+  "mOsm/kg": "mi li ô xmôn mỗi ký",
+  "Madias": "ma đi át",
+  "Sterns": "xtơn",
+  "NaHCO3": "na bi các bô nát",
+  "mmol/L": "mi li mol mỗi lít",
+  "mL/giờ": "mi li lít mỗi giờ",
+  "pmol/L": "pi cô mol mỗi lít",
+  "ESICM": "e ét i xê em",
+  "SALSA": "san sa",
+  "Kamel": "ca men",
+  "AVP-D": "a vê pê đê",
+  "AVP-R": "a vê pê e rờ",
+  "SIADH": "ét i a đê hát",
+  "NSIAD": "en ét i a đê",
+  "SGLT2": "ét gờ en tê hai",
+  "mL/kg": "mi li lít mỗi ký",
+  "mg/dL": "mi li gam mỗi đề xi lít",
+  "ECPG": "e xê pê gờ",
+  "ERBP": "e rờ bê pê",
+  "Ayus": "a dút",
+  "Sood": "xút",
+  "SIAD": "ét i a đê",
+  "FEUA": "phân suất thải a xít uric",
+  "ACTH": "a xê tê hát",
+  "MDMA": "em đê em a",
+  "SSRI": "ét ét rờ i",
+  "NaCl": "na cờ lo",
+  "SfE": "ét ép e",
+  "HIT": "hít",
+  "AVP": "a vê pê",
+  "ODS": "ô đê ét",
+  "CPM": "xê pê em",
+  "TBW": "tổng lượng nước cơ thể",
+  "MRI": "em rờ i",
+  "TSH": "tê ét hát",
+  "KCl": "ca cờ lo",
+  "KTC": "khoảng tin cậy",
+  "µg": "mi crô gam",
+  "OR": "tỷ số chênh",
+  "RR": "nguy cơ tương đối"
+ },
+ "brand": {
+  "next": "Phần 3: Điều chỉnh quá đà và hạ natri mạn"
+ },
+ "rail": [
+  {
+   "k": "sl",
+   "t": "Sinh lý, phân loại"
+  },
+  {
+   "k": "cd",
+   "t": "Chẩn đoán"
+  },
+  {
+   "k": "cc",
+   "t": "Cấp cứu"
+  },
+  {
+   "k": "td",
+   "t": "Tốc độ, quá đà"
+  },
+  {
+   "k": "md",
+   "t": "Hạ natri mạn"
+  },
+  {
+   "k": "tn",
+   "t": "Tăng natri"
+  }
+ ],
+ "scenes": [
+  {
+   "layout": "title",
+   "chapter": "Mở đầu",
+   "kicker": "RỐI LOẠN NATRI MÁU · PHẦN 2/4",
+   "title": "Hạ natri có triệu chứng:<br>NaCl 3% và tốc độ điều chỉnh",
+   "subtitle": "Bolus 150 mL · SALSA · giới hạn 10/8 · ODS · dữ liệu 2023–2026",
+   "badges": [
+    {
+     "t": "150 mL NaCl 3% / 20 phút",
+     "c": "coral",
+     "at": 1
+    },
+    {
+     "t": "Mục tiêu +5 mmol/L giờ đầu",
+     "c": "teal",
+     "at": 2
+    },
+    {
+     "t": "Giới hạn 10 / 8",
+     "c": "amber",
+     "at": 3
+    }
+   ],
+   "note": "Tổng hợp: ECPG 2014 · SfE 2016 · Verbalis 2013 · SALSA 2021 · Garrahy 2019 · Seethapathy 2023 · MacMillan 2023 · Mark 2026 · Ayus 2025 · See 2024",
+   "note_at": 3,
+   "lines": [
+    "Thưa quý đồng nghiệp, ở phần hai chúng ta trả lời câu hỏi khó nhất của hạ natri: nâng natri nhanh đến đâu.",
+    "Có hai mối nguy ngược chiều. Nâng quá chậm khi người bệnh đang co giật thì não tiếp tục phù. Nâng quá nhanh ở người hạ natri mạn thì có thể gây mất myelin do thẩm thấu.",
+    "Chúng ta sẽ đi qua cách xử trí giờ đầu bằng muối 3%, thử nghiệm ngẫu nhiên SALSA, các giới hạn tốc độ của châu Âu và Mỹ,",
+    "và cuộc tranh luận mới từ năm 2023 đến 2026: liệu điều chỉnh quá chậm có làm người bệnh tử vong nhiều hơn."
+   ],
+   "id": "s01"
+  },
+  {
+   "layout": "compare",
+   "rail": "cc",
+   "chapter": "Triệu chứng",
+   "title": "Triệu chứng quyết định, không phải con số",
+   "ref": "ECPG 2014, Bảng 5, tr. 10; mục 7, tr. 26 · SfE 2016, tr. G4",
+   "head": [
+    "Mức độ",
+    "Triệu chứng",
+    "Xử trí"
+   ],
+   "widths": "0.9fr 2fr 1.4fr",
+   "rows": [
+    {
+     "cells": [
+      "<b>Nặng</b>",
+      "Nôn · ngừng tim–hô hấp · ngủ gà sâu · co giật · hôn mê (Glasgow ≤ 8)",
+      "NaCl 3% ngay, bất kể cấp hay mạn"
+     ],
+     "at": 0,
+     "c": "coral"
+    },
+    {
+     "cells": [
+      "<b>Trung bình nặng</b>",
+      "Buồn nôn không nôn · lú lẫn · đau đầu",
+      "Một liều NaCl 3% + chẩn đoán"
+     ],
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "cells": [
+      "Nhẹ / không rõ",
+      "Rối loạn kín đáo: dáng đi, tập trung",
+      "Theo nguyên nhân"
+     ],
+     "at": 2,
+     "c": "teal"
+    },
+    {
+     "cells": [
+      "Na > 130",
+      "Triệu chứng nặng ít khả năng do hạ natri",
+      "Tìm nguyên nhân khác"
+     ],
+     "at": 3,
+     "c": "violet"
+    }
+   ],
+   "lines": [
+    "Nguyên tắc số một của cả châu Âu và Anh: quyết định xử trí dựa vào triệu chứng, không dựa vào con số natri. Triệu chứng nặng gồm nôn, ngừng tim hô hấp, ngủ gà sâu bất thường, co giật, hôn mê với Glasgow từ 8 trở xuống. Khi có triệu chứng nặng, nguy cơ phù não lấn át nguy cơ mất myelin, nên điều trị muối ưu trương ngay, bất kể hạ natri cấp hay mạn.",
+    "Triệu chứng trung bình nặng là buồn nôn không nôn, lú lẫn, đau đầu.",
+    "Nhóm còn lại xử trí theo nguyên nhân.",
+    "Và một cảnh báo: khi natri trên 130, triệu chứng nặng hiếm khi do hạ natri; hãy tìm nguyên nhân thần kinh khác."
+   ],
+   "id": "s02"
+  },
+  {
+   "layout": "flow",
+   "rail": "cc",
+   "chapter": "Giờ đầu",
+   "title": "Giờ đầu: 150 mL NaCl 3% trong 20 phút",
+   "ref": "ECPG 2014, mục 7.1.1–7.1.3, tr. 28 · SfE 2016, Hình 1–2, tr. G5 · vẽ lại, không phải hình gốc",
+   "nodes": [
+    {
+     "id": "a",
+     "t": "150 mL NaCl 3%",
+     "d": "tĩnh mạch trong 20 phút (1D)",
+     "x": 200,
+     "y": 230,
+     "w": 320,
+     "h": 140,
+     "c": "coral",
+     "at": 0
+    },
+    {
+     "id": "b",
+     "t": "Đo Na sau 20 phút",
+     "d": "truyền tiếp 150 mL trong lúc chờ (2D)",
+     "x": 590,
+     "y": 230,
+     "w": 340,
+     "h": 140,
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "id": "c",
+     "t": "Lặp lại 2 lần",
+     "d": "hoặc tới khi Na +5 mmol/L (2D)",
+     "x": 1010,
+     "y": 230,
+     "w": 320,
+     "h": 140,
+     "c": "violet",
+     "at": 1
+    },
+    {
+     "id": "ok",
+     "t": "Triệu chứng cải thiện",
+     "d": "ngừng NaCl 3% · NaCl 0,9% giữ ven · điều trị nguyên nhân",
+     "x": 780,
+     "y": 530,
+     "w": 400,
+     "h": 150,
+     "c": "green",
+     "at": 2
+    },
+    {
+     "id": "no",
+     "t": "Không cải thiện",
+     "d": "NaCl 3% nhắm +1 mmol/L/giờ · đo Na mỗi 4 giờ",
+     "x": 1250,
+     "y": 530,
+     "w": 380,
+     "h": 150,
+     "c": "blue",
+     "at": 3
+    }
+   ],
+   "edges": [
+    {
+     "a": "a",
+     "b": "b",
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "a": "b",
+     "b": "c",
+     "c": "violet",
+     "at": 1
+    },
+    {
+     "a": "c",
+     "b": "ok",
+     "c": "green",
+     "at": 2
+    },
+    {
+     "a": "c",
+     "b": "no",
+     "c": "blue",
+     "at": 3
+    }
+   ],
+   "note": {
+    "t": "Dừng truyền khi: hết triệu chứng · Na tăng tổng 10 mmol/L · hoặc Na đạt 130 – điều kiện nào tới trước (1D)",
+    "at": 3,
+    "c": "coral",
+    "y": 40
+   },
+   "lines": [
+    "Đây là lưu đồ giờ đầu của ECPG, trùng khớp với hướng dẫn cấp cứu của Hội Nội tiết Anh năm 2016. Truyền tĩnh mạch ngay 150 mi li lít muối 3% trong 20 phút, mức khuyến cáo 1D, tại nơi có thể theo dõi sát.",
+    "Sau 20 phút đo lại natri, đồng thời truyền tiếp 150 mi li lít nữa trong lúc chờ kết quả. Lặp lại hai lần, tức tối đa ba liều, hoặc tới khi natri tăng 5 mi li mol mỗi lít.",
+    "Nếu triệu chứng cải thiện sau khi natri tăng 5: ngừng muối ưu trương, giữ ven bằng lượng muối 0,9% nhỏ nhất có thể, và bắt đầu điều trị theo nguyên nhân. Đo natri sau 6 giờ, 12 giờ, rồi mỗi ngày.",
+    "Nếu không cải thiện: tiếp tục muối 3% nhắm tăng thêm 1 mi li mol mỗi lít mỗi giờ, đo natri mỗi 4 giờ, dừng khi hết triệu chứng, khi natri đã tăng tổng cộng 10, hoặc đạt 130, tùy điều kiện nào tới trước; đồng thời tìm nguyên nhân khác của triệu chứng."
+   ],
+   "id": "s03"
+  },
+  {
+   "layout": "cards",
+   "rail": "cc",
+   "chapter": "Lời khuyên thực hành",
+   "title": "Những chi tiết làm nên khác biệt",
+   "ref": "ECPG 2014, lời khuyên thực hành mục 7.1, tr. 28 · Verbalis 2013, tr. S19–S20 · SALSA, tr. E5",
+   "cards": [
+    {
+     "tag": "TRỮ SẴN",
+     "t": "Túi 150 mL NaCl 3% pha sẵn",
+     "d": "Không mất thời gian pha khi người bệnh đang co giật",
+     "c": "teal",
+     "at": 0
+    },
+    {
+     "tag": "THEO CÂN NẶNG",
+     "t": "2 mL/kg thay cho 150 mL",
+     "d": "Khi thể trạng lệch chuẩn rõ (ví dụ 45 kg → 90 mL)",
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "tag": "VERBALIS 2013",
+     "t": "100 mL trong 10 phút, đến 3 lần",
+     "d": "Mục tiêu +4–6 mmol/L · \"6 trong 6 giờ rồi dừng\"",
+     "c": "blue",
+     "at": 2
+    },
+    {
+     "tag": "ĐƯỜNG TRUYỀN",
+     "t": "Tĩnh mạch ngoại vi được",
+     "d": "98,3% bệnh nhân SALSA · kali bù cũng làm tăng Na",
+     "c": "coral",
+     "at": 3
+    }
+   ],
+   "lines": [
+    "Một vài chi tiết thực hành. ECPG khuyên khoa dược trữ sẵn túi 150 mi li lít muối 3%, để không mất thời gian pha khi người bệnh đang co giật.",
+    "Với người có thể trạng lệch chuẩn rõ, có thể dùng liều theo cân nặng 2 mi li lít mỗi ký. Một cụ bà 45 ký sẽ nhận 90 mi li lít thay vì 150.",
+    "Đồng thuận Mỹ dùng 100 mi li lít trong 10 phút, lặp đến 3 lần, mục tiêu tăng 4 đến 6. Họ có câu dễ nhớ: sáu trong sáu giờ rồi dừng, nghĩa là với triệu chứng nặng, tăng 6 trong 6 giờ đầu rồi không tăng thêm trong ngày hôm đó.",
+    "Muối 3% truyền qua tĩnh mạch ngoại vi được: trong SALSA 98,3% người bệnh dùng đường ngoại vi. Và nhớ rằng bù kali cũng làm natri tăng, phải tính vào tốc độ. Người đặt nội khí quản, an thần không đánh giá được triệu chứng thì xử trí như nhóm đã cải thiện."
+   ],
+   "id": "s04"
+  },
+  {
+   "layout": "bars",
+   "rail": "cc",
+   "chapter": "SALSA",
+   "title": "SALSA 2021: bolus nhanh hay truyền chậm?",
+   "ref": "Baek 2021, JAMA Intern Med, tr. E1, E5, E8 (n = 178, Na ≤ 125 có triệu chứng)",
+   "groups": [
+    {
+     "t": "Quá đà",
+     "d": "> 12/24 giờ hoặc > 18/48 giờ",
+     "at": 0,
+     "c": "teal",
+     "note": "P = 0,26",
+     "bars": [
+      {
+       "k": "Bolus",
+       "v": 17.2,
+       "lab": "17,2%"
+      },
+      {
+       "k": "Truyền chậm",
+       "v": 24.2,
+       "lab": "24,2%"
+      }
+     ]
+    },
+    {
+     "t": "Phải hạ lại",
+     "d": "glucose 5% / desmopressin",
+     "at": 1,
+     "c": "coral",
+     "hl": true,
+     "note": "P = 0,04 · NNT 6,3",
+     "bars": [
+      {
+       "k": "Bolus",
+       "v": 41.4,
+       "lab": "41,4%"
+      },
+      {
+       "k": "Truyền chậm",
+       "v": 57.1,
+       "lab": "57,1%"
+      }
+     ]
+    },
+    {
+     "t": "+5–9 mmol/L trong 1 giờ",
+     "d": "phân tích hậu kiểm",
+     "at": 2,
+     "c": "amber",
+     "note": "P = 0,02",
+     "bars": [
+      {
+       "k": "Bolus",
+       "v": 32.2,
+       "lab": "32,2%"
+      },
+      {
+       "k": "Truyền chậm",
+       "v": 17.6,
+       "lab": "17,6%"
+      }
+     ]
+    }
+   ],
+   "max": 70,
+   "notes": [
+    {
+     "t": "Không có ca ODS ở cả hai nhóm",
+     "c": "teal",
+     "at": 0
+    },
+    {
+     "t": "Đo Na mỗi 6 giờ",
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "t": "Liều theo cân nặng (người Hàn Quốc)",
+     "c": "violet",
+     "at": 2
+    }
+   ],
+   "lines": [
+    "SALSA năm 2021 là thử nghiệm ngẫu nhiên đầu tiên so sánh hai cách dùng muối 3%: bolus nhanh ngắt quãng so với truyền liên tục chậm, ở 178 người có natri từ 125 trở xuống kèm triệu chứng trung bình nặng hoặc nặng, natri trung bình 118. Kết cục chính là quá đà, tăng trên 12 trong 24 giờ hoặc trên 18 trong 48 giờ: 17,2% so với 24,2%, không khác biệt có ý nghĩa. Nghĩa là bolus không làm quá đà nhiều hơn.",
+    "Ngược lại, nhóm bolus ít phải điều trị hạ natri lại hơn: 41,4% so với 57,1%, số cần điều trị 6,3.",
+    "Và trong phân tích hậu kiểm, bolus giúp đạt mức tăng 5 đến 9 trong giờ đầu nhiều hơn, 32,2% so với 17,6%. Không có ca ODS nào ở cả hai nhóm, có lẽ nhờ đo natri mỗi 6 giờ và hạ lại kịp thời. Thông điệp: bolus là cách hợp lý để kéo người bệnh ra khỏi vùng nguy hiểm nhanh mà không tăng quá đà. Một nghiên cứu nhỏ ở Ireland năm 2019 cũng cho thấy bolus cải thiện điểm Glasgow nhanh hơn trong 6 giờ đầu."
+   ],
+   "id": "s05"
+  },
+  {
+   "layout": "compare",
+   "rail": "td",
+   "chapter": "Giới hạn",
+   "title": "Giới hạn và mục tiêu: châu Âu và Mỹ",
+   "ref": "ECPG 2014, mục 7.1.2.4, 7.4.1.4, tr. 28, 33 · Verbalis 2013, tr. S20–S21 · Kamel 2026 · SfE 2016, tr. G5–G6",
+   "head": [
+    "",
+    "ECPG 2014 · SfE 2016",
+    "Verbalis 2013"
+   ],
+   "widths": "1fr 1.6fr 1.8fr",
+   "rows": [
+    {
+     "cells": [
+      "Giới hạn 24 giờ đầu",
+      "<b>10 mmol/L</b> (1D)",
+      "10–12 mmol/L (nguy cơ thường)"
+     ],
+     "at": 0,
+     "c": "coral"
+    },
+    {
+     "cells": [
+      "Sau đó / 48 giờ",
+      "8 mmol/L mỗi 24 giờ (tổng < 18/48 giờ)",
+      "18 mmol/L trong 48 giờ"
+     ],
+     "at": 0,
+     "c": "amber"
+    },
+    {
+     "cells": [
+      "Nguy cơ ODS cao",
+      "—",
+      "<b>8 mmol/L</b> trong bất kỳ 24 giờ nào"
+     ],
+     "at": 1,
+     "c": "violet"
+    },
+    {
+     "cells": [
+      "Đích tăng mỗi ngày",
+      "+5 mmol/L/24 giờ (trung bình nặng)",
+      "<b>4–8 mmol/L/ngày</b> (4–6 nếu nguy cơ cao)"
+     ],
+     "at": 2,
+     "c": "teal"
+    },
+    {
+     "cells": [
+      "Theo dõi",
+      "Na mỗi 6 giờ tới ổn định",
+      "Na mỗi 4–6 giờ tới ≥ 125"
+     ],
+     "at": 3,
+     "c": "blue"
+    }
+   ],
+   "lines": [
+    "Về giới hạn tốc độ. ECPG và Hội Nội tiết Anh thống nhất: không tăng quá 10 mi li mol mỗi lít trong 24 giờ đầu, và không quá 8 cho mỗi 24 giờ tiếp theo, tức dưới 18 trong 48 giờ, cho đến khi natri đạt 130.",
+    "Đồng thuận Mỹ chia hai mức nguy cơ: nguy cơ thường cho phép 10 đến 12 trong 24 giờ và 18 trong 48 giờ; nhưng nguy cơ mất myelin cao thì chỉ 8 trong bất kỳ 24 giờ nào.",
+    "Điểm đáng giá của đồng thuận Mỹ là đặt cả đích tăng: 4 đến 8 mỗi ngày, hoặc 4 đến 6 nếu nguy cơ cao. Bài tổng quan của Kamel năm 2026 diễn giải đây là mức tối thiểu cần đạt. Giới hạn là trần không được vượt, còn đích tăng nhắc ta đừng để natri đứng yên.",
+    "Theo dõi natri mỗi 4 đến 6 giờ khi đang điều chỉnh tích cực. Lưu ý: hạ natri cấp thật sự, dưới 48 giờ, như ngộ độc nước khi chạy marathon, thì não chưa thích nghi, không cần áp dụng các giới hạn này; nhưng nếu không chắc cấp hay mạn, hãy theo giới hạn của mạn."
+   ],
+   "id": "s06"
+  },
+  {
+   "layout": "list",
+   "rail": "td",
+   "chapter": "Nguy cơ ODS",
+   "title": "Năm yếu tố nguy cơ mất myelin cao",
+   "dense": true,
+   "ref": "Verbalis 2013, Bảng 3, tr. S20 · ECPG 2014, tr. 30 · Seethapathy 2023, pdf 7–9 · See 2024, tr. 210",
+   "items": [
+    {
+     "t": "Natri ≤ 105 mmol/L",
+     "d": "54 ca ODS từ 1997: 96% có Na < 120, 85% < 115",
+     "at": 0,
+     "c": "coral",
+     "n": "1"
+    },
+    {
+     "t": "Hạ kali máu",
+     "d": "5/7 ca CPM trong đoàn hệ Seethapathy",
+     "at": 1,
+     "c": "amber",
+     "n": "2"
+    },
+    {
+     "t": "Nghiện rượu",
+     "d": "4/7 ca",
+     "at": 1,
+     "c": "violet",
+     "n": "3"
+    },
+    {
+     "t": "Suy dinh dưỡng",
+     "d": "4/7 ca",
+     "at": 1,
+     "c": "blue",
+     "n": "4"
+    },
+    {
+     "t": "Bệnh gan tiến triển",
+     "d": "89% ca ODS có ≥ 1 yếu tố (See 2024)",
+     "at": 2,
+     "c": "teal",
+     "n": "5"
+    }
+   ],
+   "lines": [
+    "Ai cần giới hạn chặt nhất? Đồng thuận Mỹ nêu năm yếu tố nguy cơ cao. Thứ nhất, natri từ 105 trở xuống. Trong tổng quan 54 ca ODS của ECPG, 96% có natri ban đầu dưới 120 và 85% dưới 115.",
+    "Thứ hai đến thứ tư: hạ kali máu, nghiện rượu và suy dinh dưỡng. Trong 7 ca hủy myelin cầu não của đoàn hệ Seethapathy, 5 ca hạ kali, 4 ca nghiện rượu, 4 ca suy dinh dưỡng.",
+    "Và thứ năm là bệnh gan tiến triển. Phân tích gộp của See năm 2024 cho thấy 89% ca ODS có ít nhất một yếu tố nguy cơ, và những ca không có yếu tố nguy cơ thì cũng không được điều chỉnh nhanh. Thông điệp thực hành: với người có một trong năm yếu tố này, giới hạn là 8 mi li mol mỗi lít trong bất kỳ 24 giờ nào."
+   ],
+   "id": "s07"
+  },
+  {
+   "layout": "stats",
+   "rail": "td",
+   "chapter": "ODS hiếm",
+   "title": "ODS hiếm hơn chúng ta tưởng",
+   "ref": "MacMillan 2023, NEJM Evid, tr. 1, 4, 6 · Seethapathy 2023, pdf 7 · See 2024, tr. 209",
+   "tiles": [
+    {
+     "tag": "TORONTO · 22.858 LƯỢT",
+     "v": 0.05,
+     "dec": 2,
+     "suf": "%",
+     "l": "ODS ở người nhập viện vì hạ natri",
+     "d": "12 ca",
+     "c": "teal",
+     "at": 0
+    },
+    {
+     "tag": "Na < 120",
+     "v": 0.3,
+     "dec": 1,
+     "pre": "≈ ",
+     "suf": "%",
+     "l": "ODS khi natri ban đầu dưới 120",
+     "d": "khoảng 3 trên 1000",
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "tag": "BOSTON · 3.274 NGƯỜI",
+     "v": 0.2,
+     "dec": 1,
+     "suf": "%",
+     "l": "Hủy myelin cầu não",
+     "d": "7 ca, 5 ca có tốc độ ≤ 8 mmol/L/24 giờ",
+     "c": "violet",
+     "at": 2
+    },
+    {
+     "tag": "ĐIỀU CHỈNH NHANH",
+     "v": 45.9,
+     "dec": 1,
+     "suf": "%",
+     "l": "Na 110–119 bị tăng > 8 mmol/L/24 giờ",
+     "d": "69,4% khi Na < 110",
+     "c": "coral",
+     "at": 3
+    }
+   ],
+   "cols": 4,
+   "lines": [
+    "Một phát hiện quan trọng những năm gần đây: ODS hiếm hơn chúng ta tưởng. Đoàn hệ hơn 22 nghìn lượt nhập viện ở Toronto chỉ ghi nhận 12 ca ODS, tức 0,05%.",
+    "Ngay cả khi natri ban đầu dưới 120, tỷ lệ cũng chỉ khoảng 0,3%, tức 3 trên 1000.",
+    "Ở Boston, trong 3.274 người có natri dưới 120, có 7 ca hủy myelin cầu não, 0,2%; và 5 trong 7 ca có tốc độ điều chỉnh 24 giờ từ 8 trở xuống, tức nằm trong giới hạn cho phép.",
+    "Trong khi đó, điều chỉnh nhanh lại rất phổ biến: gần một nửa người có natri 110 đến 119 bị tăng trên 8 trong 24 giờ, và gần 70% khi natri dưới 110. Nghĩa là phần lớn người bị điều chỉnh nhanh không bị ODS, và ODS vẫn có thể xảy ra ở người được điều chỉnh đúng giới hạn."
+   ],
+   "id": "s08"
+  },
+  {
+   "layout": "bars",
+   "rail": "td",
+   "chapter": "Mark 2026",
+   "title": "Mark 2026: điều chỉnh chậm có an toàn hơn?",
+   "ref": "Mark 2026, Ann Intern Med, tr. 1, 5–6, Bảng 2 (13.988 bệnh nhân Na ≤ 120) · nghiên cứu quan sát",
+   "groups": [
+    {
+     "t": "Tử vong hoặc biến cố thần kinh muộn 90 ngày",
+     "d": "nguy cơ chuẩn hóa",
+     "at": 0,
+     "c": "coral",
+     "hl": true,
+     "bars": [
+      {
+       "k": "< 8",
+       "v": 24.7,
+       "lab": "24,7%",
+       "c": "coral"
+      },
+      {
+       "k": "8–12",
+       "v": 19.1,
+       "lab": "19,1%",
+       "c": "amber"
+      },
+      {
+       "k": "> 12",
+       "v": 15.7,
+       "lab": "15,7%",
+       "c": "teal"
+      }
+     ]
+    },
+    {
+     "t": "Tử vong 90 ngày",
+     "d": "nguy cơ chuẩn hóa",
+     "at": 1,
+     "c": "violet",
+     "bars": [
+      {
+       "k": "< 8",
+       "v": 21.3,
+       "lab": "21,3%",
+       "c": "coral"
+      },
+      {
+       "k": "8–12",
+       "v": 16.1,
+       "lab": "16,1%",
+       "c": "amber"
+      },
+      {
+       "k": "> 12",
+       "v": 13.2,
+       "lab": "13,2%",
+       "c": "teal"
+      }
+     ]
+    }
+   ],
+   "max": 30,
+   "notes": [
+    {
+     "t": "Nhanh so với chậm: −9,0 điểm % (−11,1 đến −6,9)",
+     "c": "teal",
+     "at": 0
+    },
+    {
+     "t": "Bệnh hủy myelin: 19 ca (< 1%)",
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "t": "Nhiễu do bệnh nền chưa loại trừ được",
+     "c": "violet",
+     "at": 1
+    }
+   ],
+   "lines": [
+    "Năm 2026, Mark và cộng sự công bố trên Annals of Internal Medicine đoàn hệ gần 14 nghìn người có natri từ 120 trở xuống ở 21 bệnh viện Kaiser. So theo tốc độ điều chỉnh trong 24 giờ, nguy cơ tử vong hoặc biến cố thần kinh muộn trong 90 ngày là 24,7% ở nhóm chậm dưới 8, 19,1% ở nhóm 8 đến 12, và 15,7% ở nhóm trên 12. Nhanh so với chậm giảm 9 điểm phần trăm.",
+    "Tử vong 90 ngày đi theo cùng chiều: 21,3%, 16,1% và 13,2%. Bệnh hủy myelin chỉ có 19 ca, dưới 1%. Kết quả này cùng chiều với Seethapathy năm 2023: nhóm tăng dưới 6 mỗi ngày có tỷ số chênh tử vong 30 ngày 2,13 so với nhóm 6 đến 10; và phân tích gộp của Ayus năm 2025: điều chỉnh nhanh đi kèm tử vong nội viện thấp hơn, tỷ số chênh 0,67, độ chắc chắn trung bình."
+   ],
+   "id": "s09"
+  },
+  {
+   "layout": "cards",
+   "rail": "td",
+   "chapter": "Diễn giải",
+   "title": "Đọc dữ liệu mới thế nào cho đúng",
+   "ref": "Seethapathy 2023, pdf 4, 7 · Ayus 2025, tr. 7, 9 · See 2024, tr. 209–210 · Kamel 2026 · Verbalis 2013, tr. S21",
+   "cards": [
+    {
+     "tag": "QUAN SÁT",
+     "t": "Không phải thử nghiệm ngẫu nhiên",
+     "d": "Người bệnh nặng, ung thư, nhiễm khuẩn thường tăng natri chậm hơn",
+     "c": "amber",
+     "at": 0
+    },
+    {
+     "tag": "TÍN HIỆU NGƯỢC",
+     "t": "ODS vẫn tăng khi điều chỉnh nhanh",
+     "d": "See 2024: RR 3,91 · Ayus 2025: Peto OR 2,34",
+     "c": "coral",
+     "at": 1
+    },
+    {
+     "tag": "ĐIỂM XU HƯỚNG",
+     "t": "> 10 so với 6–10: không còn khác biệt",
+     "d": "Seethapathy: OR 0,76 (0,53–1,11)",
+     "c": "violet",
+     "at": 2
+    },
+    {
+     "tag": "THỰC HÀNH",
+     "t": "Giữ trần, đừng bỏ quên đích",
+     "d": "Giới hạn 10/8 (8 nếu nguy cơ cao) · đích tăng 4–8 mmol/L/ngày",
+     "c": "teal",
+     "at": 3
+    }
+   ],
+   "lines": [
+    "Đọc những dữ liệu này thế nào cho đúng? Thứ nhất, tất cả đều là nghiên cứu quan sát. Người bệnh nặng, ung thư, nhiễm khuẩn, xơ gan thường tăng natri chậm hơn, và cũng tử vong nhiều hơn vì bệnh nền; trong đoàn hệ Boston, ung thư và nhiễm khuẩn là hai nguyên nhân tử vong hàng đầu.",
+    "Thứ hai, tín hiệu về ODS vẫn đi theo chiều ngược lại: phân tích gộp của See cho thấy điều chỉnh nhanh làm nguy cơ ODS tăng gần 4 lần, và phân tích độ nhạy của Ayus cũng thấy tăng.",
+    "Thứ ba, khi Seethapathy dùng điểm xu hướng, nhóm trên 10 so với nhóm 6 đến 10 không còn khác biệt về tử vong.",
+    "Kết luận thực hành của loạt bài: vẫn giữ trần theo hướng dẫn, 10 rồi 8, và 8 với người có yếu tố nguy cơ; nhưng đừng bỏ quên đích tăng, cố gắng đạt khoảng 4 đến 8 mi li mol mỗi lít mỗi ngày. ODS hiếm nhưng tàn phế, còn điều chỉnh quá chậm có thể là dấu hiệu, hoặc nguyên nhân, của kết cục xấu."
+   ],
+   "id": "s10"
+  },
+  {
+   "layout": "quiz",
+   "rail": "cc",
+   "chapter": "Tình huống",
+   "title": "Tình huống: cụ bà co giật",
+   "ref": "Ca giả định · áp dụng ECPG 2014, mục 7.1 · Verbalis 2013, Bảng 3, tr. S20–S21, S25",
+   "case": "Nữ 78 tuổi, 45 kg, dùng thiazide 3 tháng, ăn kém, nôn 2 ngày, co giật toàn thể. Na 112, K 2,9, glucose bình thường.",
+   "case_at": 0,
+   "q": "Xử trí và giới hạn phù hợp nhất?",
+   "q_at": 1,
+   "options": [
+    "NaCl 0,9% 1 lít, chờ kết quả cortisol",
+    "NaCl 3% 90 mL/20 phút, lặp tới +5; giới hạn 8",
+    "NaCl 3% 20 mL/giờ; giới hạn 12",
+    "Tolvaptan 15 mg uống"
+   ],
+   "answer": 1,
+   "answer_at": 3,
+   "explain": "Co giật → bolus NaCl 3% 2 mL/kg · hạ kali, suy dinh dưỡng → giới hạn 8 · bù kali tính vào tốc độ",
+   "countdown": {
+    "after": 2,
+    "s": 8
+   },
+   "lines": [
+    "Tình huống. Cụ bà 78 tuổi, nặng 45 ký, dùng thiazide ba tháng, ăn kém, nôn hai ngày, vào viện vì co giật toàn thể. Natri 112, kali 2,9, đường huyết bình thường.",
+    "Câu hỏi: xử trí và giới hạn nào phù hợp nhất?",
+    "Quý vị có thể tạm dừng video để suy nghĩ.",
+    "Đáp án là muối 3% theo cân nặng, 2 mi li lít mỗi ký, khoảng 90 mi li lít trong 20 phút, đo lại và lặp tới khi natri tăng 5; giới hạn 8 mi li mol mỗi lít trong 24 giờ. Co giật là triệu chứng nặng, phải dùng muối ưu trương ngay, không chờ chẩn đoán. Hạ kali và suy dinh dưỡng xếp bà vào nhóm nguy cơ mất myelin cao. Hai bẫy cần nhớ: kali bù vào cũng làm natri tăng, và khi ngừng thiazide, bà có thể bắt đầu tiểu nhiều nước tự do, natri tăng vọt. Đó chính là chủ đề phần ba."
+   ],
+   "id": "s11"
+  },
+  {
+   "layout": "summary",
+   "rail": "td",
+   "chapter": "Tổng kết",
+   "title": "Ghi nhớ phần 2",
+   "dense": true,
+   "items": [
+    {
+     "t": "Triệu chứng nặng → NaCl 3% ngay, bất kể cấp hay mạn",
+     "d": "nôn, co giật, ngủ gà sâu, hôn mê",
+     "at": 0,
+     "c": "coral"
+    },
+    {
+     "t": "150 mL / 20 phút × tối đa 3, tới +5 mmol/L",
+     "d": "2 mL/kg nếu thể trạng lệch chuẩn · Verbalis: 100 mL / 10 phút",
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "t": "SALSA: bolus không tăng quá đà, ít phải hạ lại",
+     "d": "41,4% so với 57,1%",
+     "at": 2,
+     "c": "teal"
+    },
+    {
+     "t": "Trần 10 / 8 (8 nếu nguy cơ cao) · đích 4–8 mmol/L/ngày",
+     "d": "Na ≤ 105, hạ kali, rượu, suy dinh dưỡng, bệnh gan",
+     "at": 3,
+     "c": "violet"
+    },
+    {
+     "t": "ODS hiếm (0,05–0,3%), dữ liệu quan sát cảnh báo điều chỉnh quá chậm",
+     "d": "Seethapathy 2023 · Mark 2026 · Ayus 2025",
+     "at": 4,
+     "c": "blue"
+    }
+   ],
+   "lines": [
+    "Tóm lại phần hai. Triệu chứng nặng là chỉ định dùng muối 3% ngay, bất kể hạ natri cấp hay mạn.",
+    "Liều chuẩn 150 mi li lít trong 20 phút, tối đa 3 liều, đến khi natri tăng 5; theo cân nặng 2 mi li lít mỗi ký khi thể trạng lệch chuẩn.",
+    "SALSA cho thấy bolus không làm quá đà nhiều hơn và ít phải hạ lại hơn.",
+    "Trần là 10 rồi 8, hoặc 8 với người có yếu tố nguy cơ; đích tăng là 4 đến 8 mỗi ngày.",
+    "ODS hiếm, và dữ liệu quan sát mới cảnh báo cả việc điều chỉnh quá chậm. Ở phần ba, chúng ta bàn về điều chỉnh quá đà: dự báo, hạ lại bằng glucose 5% và desmopressin, rồi điều trị hạ natri mạn với hạn chế dịch, urea, vaptan và thuốc ức chế SGLT2. Cảm ơn quý đồng nghiệp đã theo dõi Thư Viện Y Khoa Online."
+   ],
+   "id": "s12"
+  }
+ ]
+}

@@ -1,0 +1,121 @@
+{
+ "title": "Rối loạn natri máu – video ngắn 2",
+ "theme": "benh-hoc",
+ "tts": "vieneu",
+ "vieneu": {
+  "voice": "Mỹ Duyên",
+  "tempo": 1.15
+ },
+ "voice": "vi-VN-NamMinhNeural",
+ "rate": "-8%",
+ "series": "THƯ VIỆN Y KHOA ONLINE",
+ "subtitle": "Bệnh học Hồi sức cấp cứu",
+ "part": "Rối loạn natri máu · Video ngắn",
+ "source_short": "Nguồn: ECPG 2014 · Verbalis 2013 · SfE 2016 · RCT và phân tích gộp đến 2026",
+ "sign": "Thư Viện Y Khoa Online",
+ "lexicon": {
+  "Seethapathy": "xi ta pa thi",
+  "Pakchotanon": "pắc chô ta nôn",
+  "Hardenberg": "hác đần bớc",
+  "mmol/L/giờ": "mi li mol mỗi lít mỗi giờ",
+  "MacMillan": "mắc mi lan",
+  "mL/kg/giờ": "mi li lít mỗi ký mỗi giờ",
+  "g/kg/ngày": "gam mỗi ký mỗi ngày",
+  "Verbalis": "véc ba lít",
+  "Adrogué": "a đờ rô ghê",
+  "Tomkins": "tôm kin",
+  "Chauhan": "chau han",
+  "Kitisin": "ki ti xin",
+  "Garrahy": "ga ra hi",
+  "Refardt": "rê phát",
+  "Mohmand": "mô măn",
+  "mOsm/kg": "mi li ô xmôn mỗi ký",
+  "Madias": "ma đi át",
+  "Sterns": "xtơn",
+  "NaHCO3": "na bi các bô nát",
+  "mmol/L": "mi li mol mỗi lít",
+  "mL/giờ": "mi li lít mỗi giờ",
+  "pmol/L": "pi cô mol mỗi lít",
+  "ESICM": "e ét i xê em",
+  "SALSA": "san sa",
+  "Kamel": "ca men",
+  "AVP-D": "a vê pê đê",
+  "AVP-R": "a vê pê e rờ",
+  "SIADH": "ét i a đê hát",
+  "NSIAD": "en ét i a đê",
+  "SGLT2": "ét gờ en tê hai",
+  "mL/kg": "mi li lít mỗi ký",
+  "mg/dL": "mi li gam mỗi đề xi lít",
+  "ECPG": "e xê pê gờ",
+  "ERBP": "e rờ bê pê",
+  "Ayus": "a dút",
+  "Sood": "xút",
+  "SIAD": "ét i a đê",
+  "FEUA": "phân suất thải a xít uric",
+  "ACTH": "a xê tê hát",
+  "MDMA": "em đê em a",
+  "SSRI": "ét ét rờ i",
+  "NaCl": "na cờ lo",
+  "SfE": "ét ép e",
+  "HIT": "hít",
+  "AVP": "a vê pê",
+  "ODS": "ô đê ét",
+  "CPM": "xê pê em",
+  "TBW": "tổng lượng nước cơ thể",
+  "MRI": "em rờ i",
+  "TSH": "tê ét hát",
+  "KCl": "ca cờ lo",
+  "KTC": "khoảng tin cậy",
+  "µg": "mi crô gam",
+  "OR": "tỷ số chênh",
+  "RR": "nguy cơ tương đối"
+ },
+ "brand": {
+  "intro": false,
+  "outro_s": 3.5,
+  "next": "Trọn bài giảng: link ở bio · bình luận ghim"
+ },
+ "format": "vertical",
+ "scenes": [
+  {
+   "layout": "hook",
+   "kicker": "HẠ NATRI MÁU",
+   "hook": "Nâng natri<br>bao nhiêu<br>là quá nhanh?",
+   "sub": "Giới hạn 10/8 và nhóm nguy cơ cao",
+   "c": "amber",
+   "lines": [
+    "Hạ natri mạn, bạn được phép nâng natri bao nhiêu mỗi ngày?"
+   ],
+   "id": "s01"
+  },
+  {
+   "layout": "quiz",
+   "chapter": "Giới hạn tốc độ",
+   "title": "Ai cần giới hạn 8?",
+   "ref": "ECPG 2014 · Verbalis 2013, Bảng 3",
+   "case": "Nam nghiện rượu, suy dinh dưỡng, K 2,8, natri 110 mạn.",
+   "case_at": 0,
+   "q": "Giới hạn tăng natri trong 24 giờ?",
+   "q_at": 0,
+   "options": [
+    "6 mmol/L",
+    "8 mmol/L",
+    "12 mmol/L",
+    "18 mmol/L"
+   ],
+   "answer": 1,
+   "answer_at": 2,
+   "countdown": {
+    "after": 1,
+    "s": 5
+   },
+   "explain": "Nguy cơ mất myelin cao (rượu, suy dinh dưỡng, hạ kali, bệnh gan, Na ≤ 105) → tối đa 8 mmol/L trong bất kỳ 24 giờ nào",
+   "lines": [
+    "Hướng dẫn châu Âu: tối đa 10 trong 24 giờ đầu, rồi 8 mỗi ngày. Nhưng người này nghiện rượu, suy dinh dưỡng, hạ kali.",
+    "Bạn chọn đi.",
+    "Đáp án là 8. Nghiện rượu, suy dinh dưỡng, hạ kali, bệnh gan và natri từ 105 trở xuống là năm yếu tố nguy cơ mất myelin cao. Nhưng cũng đừng để natri đứng yên: đích là tăng 4 đến 8 mỗi ngày. Xem trọn bài giảng ở link trong bio nhé!"
+   ],
+   "id": "s02"
+  }
+ ]
+}

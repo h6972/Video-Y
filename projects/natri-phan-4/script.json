@@ -1,0 +1,669 @@
+{
+ "title": "Rối loạn natri máu – Phần 4: Tăng natri máu ở người bệnh nặng",
+ "theme": "benh-hoc",
+ "tts": "vieneu",
+ "vieneu": {
+  "voice": "Adam"
+ },
+ "voice": "vi-VN-NamMinhNeural",
+ "rate": "-8%",
+ "series": "THƯ VIỆN Y KHOA ONLINE",
+ "subtitle": "Bệnh học Hồi sức cấp cứu",
+ "part": "Rối loạn natri máu · Phần 4/4",
+ "source_short": "Nguồn: ECPG 2014 · Verbalis 2013 · SfE 2016 · RCT và phân tích gộp đến 2026",
+ "sign": "Thư Viện Y Khoa Online",
+ "lexicon": {
+  "Seethapathy": "xi ta pa thi",
+  "Pakchotanon": "pắc chô ta nôn",
+  "Hardenberg": "hác đần bớc",
+  "mmol/L/giờ": "mi li mol mỗi lít mỗi giờ",
+  "MacMillan": "mắc mi lan",
+  "mL/kg/giờ": "mi li lít mỗi ký mỗi giờ",
+  "g/kg/ngày": "gam mỗi ký mỗi ngày",
+  "Verbalis": "véc ba lít",
+  "Adrogué": "a đờ rô ghê",
+  "Tomkins": "tôm kin",
+  "Chauhan": "chau han",
+  "Kitisin": "ki ti xin",
+  "Garrahy": "ga ra hi",
+  "Refardt": "rê phát",
+  "Mohmand": "mô măn",
+  "mOsm/kg": "mi li ô xmôn mỗi ký",
+  "Madias": "ma đi át",
+  "Sterns": "xtơn",
+  "NaHCO3": "na bi các bô nát",
+  "mmol/L": "mi li mol mỗi lít",
+  "mL/giờ": "mi li lít mỗi giờ",
+  "pmol/L": "pi cô mol mỗi lít",
+  "ESICM": "e ét i xê em",
+  "SALSA": "san sa",
+  "Kamel": "ca men",
+  "AVP-D": "a vê pê đê",
+  "AVP-R": "a vê pê e rờ",
+  "SIADH": "ét i a đê hát",
+  "NSIAD": "en ét i a đê",
+  "SGLT2": "ét gờ en tê hai",
+  "mL/kg": "mi li lít mỗi ký",
+  "mg/dL": "mi li gam mỗi đề xi lít",
+  "ECPG": "e xê pê gờ",
+  "ERBP": "e rờ bê pê",
+  "Ayus": "a dút",
+  "Sood": "xút",
+  "SIAD": "ét i a đê",
+  "FEUA": "phân suất thải a xít uric",
+  "ACTH": "a xê tê hát",
+  "MDMA": "em đê em a",
+  "SSRI": "ét ét rờ i",
+  "NaCl": "na cờ lo",
+  "SfE": "ét ép e",
+  "HIT": "hít",
+  "AVP": "a vê pê",
+  "ODS": "ô đê ét",
+  "CPM": "xê pê em",
+  "TBW": "tổng lượng nước cơ thể",
+  "MRI": "em rờ i",
+  "TSH": "tê ét hát",
+  "KCl": "ca cờ lo",
+  "KTC": "khoảng tin cậy",
+  "µg": "mi crô gam",
+  "OR": "tỷ số chênh",
+  "RR": "nguy cơ tương đối"
+ },
+ "brand": {
+  "next": "Trọn bộ chuyên đề: thuvienykhoa.online"
+ },
+ "rail": [
+  {
+   "k": "sl",
+   "t": "Sinh lý, phân loại"
+  },
+  {
+   "k": "cd",
+   "t": "Chẩn đoán"
+  },
+  {
+   "k": "cc",
+   "t": "Cấp cứu"
+  },
+  {
+   "k": "td",
+   "t": "Tốc độ, quá đà"
+  },
+  {
+   "k": "md",
+   "t": "Hạ natri mạn"
+  },
+  {
+   "k": "tn",
+   "t": "Tăng natri"
+  }
+ ],
+ "scenes": [
+  {
+   "layout": "title",
+   "chapter": "Mở đầu",
+   "kicker": "RỐI LOẠN NATRI MÁU · PHẦN 4/4",
+   "title": "Tăng natri máu<br>ở người bệnh nặng",
+   "subtitle": "Thiếu nước tự do · chọn dịch · tốc độ hạ natri · tăng natri mắc phải trong hồi sức",
+   "badges": [
+    {
+     "t": "Phần lớn mắc phải trong ICU",
+     "c": "coral",
+     "at": 1
+    },
+    {
+     "t": "≤ 0,5 mmol/L/giờ? Bằng chứng mới",
+     "c": "amber",
+     "at": 2
+    },
+    {
+     "t": "Dung môi glucose 5%",
+     "c": "teal",
+     "at": 3
+    }
+   ],
+   "note": "Tổng hợp: Adrogué–Madias 2000 · Tomkins 2026 · Sterns 2019 · Chauhan 2019 · Kitisin 2025 · Lindner 2007 · Funk 2010 · Darmon 2014 · Hardenberg 2024 · Van Regenmortel 2018",
+   "note_at": 3,
+   "lines": [
+    "Thưa quý đồng nghiệp, phần cuối của loạt bài dành cho tăng natri máu, một rối loạn mà khoa hồi sức thường tự tạo ra.",
+    "Khác với hạ natri, tăng natri kéo dài chỉ xảy ra khi người bệnh không uống được nước theo cơn khát: đặt nội khí quản, an thần, rối loạn ý thức. Nghĩa là người bệnh của chúng ta chính là nhóm nguy cơ cao nhất.",
+    "Chúng ta sẽ bàn về cách tính thiếu nước, chọn dịch, và một câu hỏi đang được xem lại: có thật phải hạ natri chậm dưới 0,5 mi li mol mỗi lít mỗi giờ.",
+    "Cuối phần là cách phòng tăng natri mắc phải trong hồi sức, và phần ôn tập toàn loạt."
+   ],
+   "id": "s01"
+  },
+  {
+   "layout": "stats",
+   "rail": "tn",
+   "chapter": "Dịch tễ",
+   "title": "Tăng natri: phần lớn sinh ra trong hồi sức",
+   "ref": "Lindner 2007, tr. 953–954 · Funk 2010, tr. 304–307 · Darmon 2014, tr. 394–397 · Tomkins 2026, tr. 3",
+   "tiles": [
+    {
+     "tag": "ÁO · LINDNER",
+     "v": 77,
+     "suf": "%",
+     "l": "Ca tăng natri mắc phải trong ICU",
+     "d": "9% bệnh nhân có Na > 149",
+     "c": "coral",
+     "at": 0
+    },
+    {
+     "tag": "PHÁP · DARMON",
+     "v": 5.7,
+     "dec": 1,
+     "suf": "%",
+     "l": "Tăng natri mới vào ngày 3",
+     "d": "ở người có natri bình thường ngày 1",
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "tag": "TỬ VONG · FUNK",
+     "v": 57.8,
+     "dec": 1,
+     "suf": "%",
+     "l": "Tử vong bệnh viện khi tăng natri nặng",
+     "d": "28,5% giới hạn · 45,3% nhẹ",
+     "c": "violet",
+     "at": 2
+    }
+   ],
+   "cols": 3,
+   "lines": [
+    "Trong nghiên cứu của Lindner ở Áo, 9% bệnh nhân hồi sức có natri trên 149, và 77% trong số đó là tăng natri mắc phải ngay trong khoa.",
+    "Ở Pháp, 5,7% người có natri bình thường ngày đầu xuất hiện tăng natri vào ngày thứ ba.",
+    "Và tăng natri đi kèm tử vong cao: trong đoàn hệ hơn 150 nghìn bệnh nhân của Funk, tử vong bệnh viện là 28,5% ở mức giới hạn, 45,3% ở mức nhẹ và 57,8% ở mức nặng. Ở chấn thương sọ não nặng, tăng natri nặng làm nguy cơ tử vong tăng 8 lần. Phần lớn là liên quan chứ chưa chắc nhân quả, nhưng đây là một rối loạn phòng được."
+   ],
+   "id": "s02"
+  },
+  {
+   "layout": "cards",
+   "rail": "tn",
+   "chapter": "Nguyên nhân",
+   "title": "Ba cơ chế tăng natri",
+   "ref": "Adrogué–Madias 2000, tr. 1493, 1495 · Tomkins 2026, tr. 3–5",
+   "cards": [
+    {
+     "tag": "MẤT NƯỚC THUẦN",
+     "t": "Mất không nhận biết · đái tháo nhạt",
+     "d": "AVP-D (trung ương) · AVP-R (do thận: lithium, amphotericin B, tăng calci, hạ kali)",
+     "c": "blue",
+     "at": 0
+    },
+    {
+     "tag": "MẤT DỊCH NHƯỢC TRƯƠNG",
+     "t": "Lợi niệu thẩm thấu · lợi tiểu quai",
+     "d": "glucose, urea, mannitol · tiêu chảy, nôn, dẫn lưu, bỏng",
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "tag": "QUÁ TẢI NATRI",
+     "t": "NaCl 3% · bicarbonate · thuốc chứa natri",
+     "d": "nuôi ăn qua ống · dịch lọc ưu trương",
+     "c": "coral",
+     "at": 2
+    }
+   ],
+   "lines": [
+    "Tăng natri có ba cơ chế. Thứ nhất, mất nước thuần: mất không nhận biết qua da, hô hấp, sốt; đái tháo nhạt trung ương, nay gọi là thiếu vasopressin, AVP-D; hoặc đái tháo nhạt do thận, nay gọi là kháng vasopressin, AVP-R, thường mắc phải do lithium, amphotericin B, tăng calci hay hạ kali máu.",
+    "Thứ hai, mất dịch nhược trương: lợi niệu thẩm thấu do glucose, urea, mannitol; lợi tiểu quai; mất qua tiêu hóa, dẫn lưu, bỏng.",
+    "Thứ ba, quá tải natri: muối ưu trương, natri bicarbonate, thuốc pha trong muối đẳng trương, nuôi ăn qua ống. Ở người bệnh hồi sức, ba cơ chế này thường cộng lại."
+   ],
+   "id": "s03"
+  },
+  {
+   "layout": "flow",
+   "rail": "tn",
+   "chapter": "Chẩn đoán",
+   "title": "Đọc nước tiểu trong tăng natri",
+   "ref": "Tomkins 2026, tr. 3–6 · vẽ lại, tổng hợp từ tổng quan, không phải hình gốc",
+   "nodes": [
+    {
+     "id": "h",
+     "t": "Tăng natri",
+     "d": "đánh giá thể tích, lượng nước tiểu",
+     "x": 230,
+     "y": 250,
+     "w": 320,
+     "h": 140,
+     "c": "blue",
+     "at": 0
+    },
+    {
+     "id": "u",
+     "t": "ALTT niệu",
+     "d": "mẫu tại chỗ",
+     "x": 680,
+     "y": 250,
+     "w": 280,
+     "h": 140,
+     "c": "violet",
+     "at": 0
+    },
+    {
+     "id": "a",
+     "t": "> 700 mOsm/kg",
+     "d": "AVP hoạt động đầy đủ → mất nước ngoài thận, thiếu cung cấp",
+     "x": 1180,
+     "y": 180,
+     "w": 440,
+     "h": 140,
+     "c": "teal",
+     "at": 1
+    },
+    {
+     "id": "b",
+     "t": "< 300 mOsm/kg",
+     "d": "rối loạn AVP: AVP-D hoặc AVP-R",
+     "x": 1180,
+     "y": 390,
+     "w": 440,
+     "h": 130,
+     "c": "coral",
+     "at": 2
+    },
+    {
+     "id": "c",
+     "t": "Copeptin > 21,4 pmol/L",
+     "d": "kháng AVP (do thận)",
+     "x": 1180,
+     "y": 570,
+     "w": 440,
+     "h": 110,
+     "c": "amber",
+     "at": 3
+    }
+   ],
+   "edges": [
+    {
+     "a": "h",
+     "b": "u",
+     "c": "violet",
+     "at": 0
+    },
+    {
+     "a": "u",
+     "b": "a",
+     "c": "teal",
+     "at": 1
+    },
+    {
+     "a": "u",
+     "b": "b",
+     "c": "coral",
+     "at": 2
+    },
+    {
+     "a": "b",
+     "b": "c",
+     "c": "amber",
+     "at": 3
+    }
+   ],
+   "note": {
+    "t": "Đa niệu: > 50 mL/kg/ngày hoặc > 3 L/ngày · không làm nghiệm pháp nhịn nước khi đã tăng natri",
+    "at": 3,
+    "c": "amber",
+    "y": 40
+   },
+   "lines": [
+    "Chẩn đoán tăng natri bắt đầu bằng thể tích, lượng nước tiểu và áp lực thẩm thấu niệu.",
+    "Áp lực thẩm thấu niệu trên 700 mi li ô xmôn mỗi ký nghĩa là vasopressin đang hoạt động đầy đủ, thận đã cô đặc tối đa: nước mất ngoài thận hoặc người bệnh không được cung cấp nước.",
+    "Dưới 300, trong khi natri máu cao, là nước tiểu loãng không phù hợp: nghĩ tới rối loạn vasopressin, tức đái tháo nhạt trung ương hoặc do thận.",
+    "Copeptin nền trên 21,4 pi cô mol mỗi lít gợi ý kháng vasopressin, tức đái tháo nhạt do thận. Đa niệu được định nghĩa khi trên 50 mi li lít mỗi ký mỗi ngày hoặc trên 3 lít mỗi ngày. Và nghiệm pháp nhịn nước chống chỉ định khi người bệnh đã tăng natri."
+   ],
+   "id": "s04"
+  },
+  {
+   "layout": "formula",
+   "rail": "tn",
+   "chapter": "Thiếu nước",
+   "title": "Tính thiếu nước tự do",
+   "ref": "Tomkins 2026, tr. 4 · Adrogué–Madias 2000, Bảng 2, tr. 1495, 1497",
+   "main": {
+    "tag": "THIẾU NƯỚC",
+    "c": "blue",
+    "t": "Thiếu nước (L) = TBW × cân nặng × (Na − 140) / 140",
+    "d": "TBW: 0,6 nam &lt; 65 tuổi · 0,5 nữ &lt; 65, nam &gt; 65 · 0,45 nữ &gt; 65 tuổi",
+    "at": 0
+   },
+   "op": "CỘNG THÊM",
+   "op_at": 1,
+   "options": [
+    {
+     "t": "Nước mất tiếp diễn",
+     "d": "nước tiểu, tiêu hóa, mất không nhận biết",
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "t": "Adrogué–Madias",
+     "d": "ΔNa khi giữ 1 L dịch = (Na + K dịch − Na máu) / (TBW + 1)",
+     "at": 2,
+     "c": "teal"
+    },
+    {
+     "t": "Đo lại, không tin công thức",
+     "d": "Na mỗi 12 giờ hoặc dày hơn lúc đầu",
+     "at": 3,
+     "c": "coral"
+    }
+   ],
+   "lines": [
+    "Thiếu nước tự do được ước tính bằng tổng lượng nước cơ thể nhân với tỷ lệ natri vượt quá 140. Hệ số tổng lượng nước cơ thể là 0,6 ở nam dưới 65 tuổi, 0,5 ở nữ dưới 65 và nam trên 65, 0,45 ở nữ trên 65.",
+    "Con số này chỉ là phần đã mất. Phải cộng thêm lượng nước đang mất tiếp diễn qua nước tiểu, tiêu hóa và mất không nhận biết; công thức đánh giá thấp nhu cầu khi người bệnh mất dịch nhược trương.",
+    "Công thức Adrogué và Madias ước tính natri thay đổi bao nhiêu khi giữ lại 1 lít một loại dịch, giúp so sánh các loại dịch.",
+    "Nhưng mọi công thức đều chỉ là điểm khởi đầu. Đo lại natri và điện giải ít nhất mỗi 12 giờ, dày hơn lúc đầu, và điều chỉnh theo kết quả thật."
+   ],
+   "id": "s05"
+  },
+  {
+   "layout": "compare",
+   "rail": "tn",
+   "chapter": "Chọn dịch",
+   "title": "Chọn dịch: natri trong mỗi lít",
+   "ref": "Adrogué–Madias 2000, tr. 1495, 1497 · Tomkins 2026, tr. 4",
+   "head": [
+    "Dịch",
+    "Na (mmol/L)",
+    "Vai trò"
+   ],
+   "widths": "1.4fr 0.8fr 2fr",
+   "rows": [
+    {
+     "cells": [
+      "Nước uống / qua ống thông",
+      "0",
+      "<b>Ưu tiên</b> khi đường tiêu hóa dùng được"
+     ],
+     "at": 0,
+     "c": "teal"
+    },
+    {
+     "cells": [
+      "Glucose 5%",
+      "0",
+      "Đường tĩnh mạch chính · coi chừng tăng đường huyết"
+     ],
+     "at": 1,
+     "c": "blue"
+    },
+    {
+     "cells": [
+      "NaCl 0,2% trong glucose 5% · NaCl 0,45%",
+      "34 · 77",
+      "Khi cần thêm thể tích"
+     ],
+     "at": 1,
+     "c": "violet"
+    },
+    {
+     "cells": [
+      "Ringer lactat · NaCl 0,9%",
+      "130 · 154",
+      "Chỉ để hồi sức khi sốc giảm thể tích"
+     ],
+     "at": 2,
+     "c": "amber"
+    },
+    {
+     "cells": [
+      "Tăng thể tích",
+      "—",
+      "Lợi tiểu <b>kèm</b> bù nước tự do · giảm natri đưa vào"
+     ],
+     "at": 3,
+     "c": "coral"
+    }
+   ],
+   "lines": [
+    "Về chọn dịch, ưu tiên nước uống hoặc nước qua ống thông dạ dày khi đường tiêu hóa dùng được.",
+    "Đường tĩnh mạch dùng glucose 5%, không có natri; hoặc muối 0,2% trong glucose 5%, muối 0,45% khi người bệnh cần thêm thể tích.",
+    "Muối 0,9% chứa 154 mi li mol natri mỗi lít, không phù hợp để hạ natri, trừ khi suy tuần hoàn rõ; khi sốc giảm thể tích, dùng dịch đẳng trương để hồi sức trước rồi mới bù nước tự do.",
+    "Với tăng natri có tăng thể tích: lợi tiểu kèm bù nước tự do, vì lợi tiểu đơn độc thải nước nhiều hơn natri và làm nặng thêm tăng natri; đồng thời giảm natri đưa vào, như thuốc đang pha trong muối 0,9%."
+   ],
+   "id": "s06"
+  },
+  {
+   "layout": "compare",
+   "rail": "tn",
+   "chapter": "Tốc độ",
+   "title": "Tốc độ hạ natri: khuyến cáo kinh điển",
+   "ref": "Adrogué–Madias 2000, tr. 1494–1495 · Tomkins 2026, tr. 2 · Sterns 2019, tr. 1–2",
+   "head": [
+    "Bối cảnh",
+    "Tốc độ",
+    "Cơ sở"
+   ],
+   "widths": "1.2fr 1.5fr 1.6fr",
+   "rows": [
+    {
+     "cells": [
+      "Tăng natri vài giờ (quá tải natri)",
+      "<b>1 mmol/L/giờ</b>",
+      "Cải thiện tiên lượng, không tăng phù não"
+     ],
+     "at": 0,
+     "c": "teal"
+    },
+    {
+     "cells": [
+      "Kéo dài hoặc không rõ",
+      "<b>≤ 0,5 mmol/L/giờ</b> · 10 mmol/L/ngày · đích 145",
+      "Ý kiến chuyên gia"
+     ],
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "cells": [
+      "Nguồn gốc giới hạn",
+      "Trẻ nhũ nhi",
+      "Co giật khi bù dịch nhanh; không co giật ở 27 trẻ ≤ 0,5 mmol/L/giờ"
+     ],
+     "at": 2,
+     "c": "violet"
+    }
+   ],
+   "lines": [
+    "Khuyến cáo kinh điển của Adrogué và Madias năm 2000: tăng natri xảy ra trong vài giờ, như quá tải natri, có thể hạ 1 mi li mol mỗi lít mỗi giờ; điều này cải thiện tiên lượng mà không tăng nguy cơ phù não, vì não chưa kịp thích nghi.",
+    "Tăng natri kéo dài hoặc không rõ thời gian: hạ không quá 0,5 mi li mol mỗi lít mỗi giờ, mục tiêu giảm khoảng 10 mỗi ngày, đích 145. Tổng quan của Tomkins năm 2026 vẫn giữ con số này như ý kiến chuyên gia.",
+    "Nhưng con số 0,5 bắt nguồn từ đâu? Từ dữ liệu nhi khoa: trẻ nhũ nhi co giật khi bù dịch nhanh, và không có co giật ở 27 trẻ được điều chỉnh từ 0,5 trở xuống. Chưa có dữ liệu tương tự ở người lớn."
+   ],
+   "id": "s07"
+  },
+  {
+   "layout": "bars",
+   "rail": "tn",
+   "chapter": "Bằng chứng mới",
+   "title": "Hạ nhanh có hại ở người lớn không?",
+   "ref": "Chauhan 2019, tr. 1, 4, 6 · Kitisin 2025, tr. 1, 3 · Sterns 2019, tr. 1–2 · nghiên cứu quan sát",
+   "groups": [
+    {
+     "t": "Chauhan 2019 (MIMIC-III, n = 449)",
+     "d": "aOR tử vong 30 ngày, nhanh > 0,5 mmol/L/giờ",
+     "at": 0,
+     "c": "amber",
+     "bars": [
+      {
+       "k": "Nhập viện đã tăng Na",
+       "v": 1.3,
+       "lab": "1,3 (0,5–3,7)"
+      },
+      {
+       "k": "Mốc 1,0",
+       "v": 1.0,
+       "lab": "1,0"
+      }
+     ]
+    },
+    {
+     "t": "Kitisin 2025 (phân tích gộp)",
+     "d": "OR tử vong, nhanh trong 24 giờ đầu",
+     "at": 1,
+     "c": "teal",
+     "hl": true,
+     "bars": [
+      {
+       "k": "Nhanh 24 giờ đầu",
+       "v": 0.48,
+       "lab": "0,48 (0,31–0,73)"
+      },
+      {
+       "k": "Mốc 1,0",
+       "v": 1.0,
+       "lab": "1,0"
+      }
+     ]
+    }
+   ],
+   "max": 1.6,
+   "notes": [
+    {
+     "t": "Mắc phải trong viện: aOR 1,3 (0,8–2,3)",
+     "c": "teal",
+     "at": 0
+    },
+    {
+     "t": "Kitisin chung: OR 0,68 (0,38–1,24), I² 95%",
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "t": "Sterns: không có co giật, phù não ở 46 ca mạn",
+     "c": "violet",
+     "at": 1
+    }
+   ],
+   "lines": [
+    "Hai nghiên cứu gần đây thách thức con số 0,5. Chauhan năm 2019 phân tích 449 bệnh nhân hồi sức có natri trên 155: điều chỉnh nhanh hơn 0,5 mỗi giờ không làm tăng tử vong 30 ngày, tỷ số chênh hiệu chỉnh 1,3 với khoảng tin cậy rộng qua 1, ở cả nhóm tăng natri lúc nhập viện lẫn mắc phải trong viện. Bài bình luận của Sterns ghi nhận không có co giật hay phù não ở 46 ca tăng natri mạn có ghi chép diễn tiến.",
+    "Phân tích gộp của Kitisin năm 2025 thậm chí thấy điều chỉnh nhanh trong 24 giờ đầu đi kèm tử vong thấp hơn, tỷ số chênh 0,48, dù kết quả gộp chung không có ý nghĩa và độ không đồng nhất rất cao. Sterns kết luận chưa có báo cáo thuyết phục về phù não do điều chỉnh nhanh tăng natri ở người lớn, và nếu đã hạ vượt đích thì không cần nâng natri trở lại. Thực tế lâm sàng ngược lại: điều chỉnh chưa đủ mới phổ biến; trong nghiên cứu của Bataille, 45% người có huyết áp trung bình dưới 70 vẫn nhận dịch nhược trương."
+   ],
+   "id": "s08"
+  },
+  {
+   "layout": "cards",
+   "rail": "tn",
+   "chapter": "Phòng ngừa",
+   "title": "Phòng tăng natri mắc phải trong hồi sức",
+   "ref": "Hardenberg 2024, tr. 2, 4 · Van Regenmortel 2018, tr. 411–415 · ban-goc mục 9.3",
+   "cards": [
+    {
+     "tag": "DUNG MÔI",
+     "t": "Pha thuốc trong glucose 5%",
+     "d": "Hardenberg 2024: Na > 150 trong 8 ngày đầu 6,6% so với 20% (P = 0,019)",
+     "c": "teal",
+     "at": 0
+    },
+    {
+     "tag": "NATRI ẨN",
+     "t": "131 mmol natri mỗi ngày",
+     "d": "Van Regenmortel: vượt khuyến cáo 1 mmol/kg/ngày, chưa tính thuốc pha",
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "tag": "NƯỚC TỰ DO",
+     "t": "Nước qua ống thông mỗi ngày",
+     "d": "người thở máy không uống được theo khát",
+     "c": "blue",
+     "at": 2
+    },
+    {
+     "tag": "THEO DÕI",
+     "t": "Na mỗi ngày · cân bằng nước",
+     "d": "để ý lợi niệu thẩm thấu, đa niệu, sốt",
+     "c": "coral",
+     "at": 3
+    }
+   ],
+   "lines": [
+    "Tăng natri mắc phải trong hồi sức phần lớn phòng được. Một can thiệp rất đơn giản: pha thuốc trong glucose 5% thay cho muối 0,9% khi tương hợp. Nghiên cứu của Hardenberg năm 2024 cho thấy tỷ lệ natri trên 150 trong 8 ngày đầu giảm từ 20% xuống 6,6%.",
+    "Van Regenmortel năm 2018 tính được người bệnh hồi sức nhận trung bình 131 mi li mol natri mỗi ngày, vượt khuyến cáo 1 mi li mol mỗi ký mỗi ngày, mà chưa tính natri ẩn trong thuốc pha.",
+    "Người thở máy không uống theo khát được, nên cần chủ động cho nước tự do qua ống thông.",
+    "Và theo dõi natri mỗi ngày, cân bằng nước, đặc biệt khi có lợi niệu thẩm thấu do mannitol hay tăng đường huyết, đa niệu, sốt."
+   ],
+   "id": "s09"
+  },
+  {
+   "layout": "quiz",
+   "rail": "tn",
+   "chapter": "Tình huống",
+   "title": "Tình huống: chấn thương sọ não ngày 5",
+   "ref": "Ca giả định · áp dụng Tomkins 2026, tr. 4 · Adrogué–Madias 2000, tr. 1495 · Hardenberg 2024",
+   "case": "Nam 60 tuổi, 70 kg, chấn thương sọ não thở máy ngày 5. Na 158 (ngày 2: 142). Nước tiểu 2 L/ngày, ALTT niệu 650. Đang dùng mannitol và nhiều thuốc pha NaCl 0,9%.",
+   "case_at": 0,
+   "q": "Nhận định nào đúng?",
+   "q_at": 1,
+   "options": [
+    "NaCl 0,9% để hạ từ từ",
+    "≈ 5,4 L + nước mất tiếp; nước qua ống thông, đổi dung môi",
+    "Thiếu nước ≈ 2,3 L, bù trong 1 giờ",
+    "Nghiệm pháp nhịn nước"
+   ],
+   "answer": 1,
+   "answer_at": 3,
+   "explain": "0,6 × 70 × 18/140 ≈ 5,4 L + 2 L/ngày nước tiểu · đích giảm ~10 mmol/L/ngày",
+   "countdown": {
+    "after": 2,
+    "s": 8
+   },
+   "lines": [
+    "Tình huống cuối. Một người đàn ông 60 tuổi, 70 ký, chấn thương sọ não, thở máy ngày thứ 5. Natri 158, trong khi ngày thứ 2 là 142. Nước tiểu 2 lít mỗi ngày, áp lực thẩm thấu niệu 650. Đang dùng mannitol và nhiều thuốc pha trong muối 0,9%.",
+    "Câu hỏi: nhận định nào đúng?",
+    "Quý vị có thể tạm dừng video để suy nghĩ.",
+    "Đáp án: thiếu nước khoảng 5,4 lít, tính bằng 0,6 nhân 70 nhân 18 chia 140. Con số này chưa gồm khoảng 2 lít nước tiểu mỗi ngày đang mất tiếp do lợi niệu thẩm thấu, phải cộng thêm. Đây là tăng natri mắc phải trong hồi sức, do nguồn natri từ thuốc pha và lợi niệu thẩm thấu. Xử trí: nước qua ống thông hoặc glucose 5%, đổi dung môi pha thuốc, đích giảm khoảng 10 mi li mol mỗi lít mỗi ngày. Lưu ý ở chấn thương sọ não, mục tiêu natri do nhóm thần kinh quyết định. Nghiệm pháp nhịn nước thì chống chỉ định."
+   ],
+   "id": "s10"
+  },
+  {
+   "layout": "summary",
+   "rail": "tn",
+   "chapter": "Ôn tập",
+   "title": "Ôn tập toàn loạt: năm thông điệp",
+   "dense": true,
+   "items": [
+    {
+     "t": "Hạ natri là dư nước · chẩn đoán bằng ALTT niệu rồi Na niệu",
+     "d": "SIAD là chẩn đoán loại trừ (cortisol, TSH)",
+     "at": 0,
+     "c": "blue"
+    },
+    {
+     "t": "Triệu chứng nặng: 150 mL NaCl 3%/20 phút, tới +5 mmol/L",
+     "d": "bolus không tăng quá đà (SALSA)",
+     "at": 1,
+     "c": "coral"
+    },
+    {
+     "t": "Giới hạn 10/8 (8 nếu nguy cơ ODS) · đích tăng 4–8/ngày",
+     "d": "ODS hiếm; điều chỉnh quá chậm cũng đáng lo",
+     "at": 2,
+     "c": "amber"
+    },
+    {
+     "t": "Quá đà: lợi niệu nước → glucose 5% + desmopressin 2 µg",
+     "d": "nước tiểu > 100 mL/giờ là báo động",
+     "at": 3,
+     "c": "violet"
+    },
+    {
+     "t": "Tăng natri: thiếu nước + mất tiếp diễn · không dùng NaCl 0,9%",
+     "d": "phòng bằng dung môi glucose 5% và nước tự do",
+     "at": 4,
+     "c": "teal"
+    }
+   ],
+   "lines": [
+    "Ôn tập toàn loạt. Hạ natri là rối loạn của nước; chẩn đoán bắt đầu bằng áp lực thẩm thấu niệu, rồi natri niệu; SIAD là chẩn đoán loại trừ.",
+    "Triệu chứng nặng: 150 mi li lít muối 3% trong 20 phút, lặp tới khi natri tăng 5; bolus không làm quá đà nhiều hơn.",
+    "Giới hạn 10 rồi 8, hoặc 8 với người nguy cơ mất myelin cao; nhưng cũng nhắm đích tăng 4 đến 8 mỗi ngày, vì điều chỉnh quá chậm cũng đi kèm kết cục xấu.",
+    "Quá đà chủ yếu do lợi niệu nước; kéo lại bằng glucose 5% và desmopressin 2 mi crô gam.",
+    "Tăng natri: tính thiếu nước cộng nước mất tiếp diễn, không dùng muối 0,9% để hạ natri, hạ nhanh trong 24 giờ đầu có lẽ an toàn hơn ta nghĩ, và phòng ngừa bằng dung môi glucose 5% cùng nước tự do. Cảm ơn quý đồng nghiệp đã theo dõi trọn loạt bài Rối loạn natri máu của Thư Viện Y Khoa Online. Chúc quý vị vững tay trong những ca khó."
+   ],
+   "id": "s11"
+  }
+ ]
+}

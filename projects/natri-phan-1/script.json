@@ -1,0 +1,908 @@
+{
+ "title": "Rối loạn natri máu – Phần 1: Sinh lý và tiếp cận chẩn đoán hạ natri",
+ "theme": "benh-hoc",
+ "tts": "vieneu",
+ "vieneu": {
+  "voice": "Adam"
+ },
+ "voice": "vi-VN-NamMinhNeural",
+ "rate": "-8%",
+ "series": "THƯ VIỆN Y KHOA ONLINE",
+ "subtitle": "Bệnh học Hồi sức cấp cứu",
+ "part": "Rối loạn natri máu · Phần 1/4",
+ "source_short": "Nguồn: ECPG 2014 · Verbalis 2013 · SfE 2016 · RCT và phân tích gộp đến 2026",
+ "sign": "Thư Viện Y Khoa Online",
+ "lexicon": {
+  "Seethapathy": "xi ta pa thi",
+  "Pakchotanon": "pắc chô ta nôn",
+  "Hardenberg": "hác đần bớc",
+  "mmol/L/giờ": "mi li mol mỗi lít mỗi giờ",
+  "MacMillan": "mắc mi lan",
+  "mL/kg/giờ": "mi li lít mỗi ký mỗi giờ",
+  "g/kg/ngày": "gam mỗi ký mỗi ngày",
+  "Verbalis": "véc ba lít",
+  "Adrogué": "a đờ rô ghê",
+  "Tomkins": "tôm kin",
+  "Chauhan": "chau han",
+  "Kitisin": "ki ti xin",
+  "Garrahy": "ga ra hi",
+  "Refardt": "rê phát",
+  "Mohmand": "mô măn",
+  "mOsm/kg": "mi li ô xmôn mỗi ký",
+  "Madias": "ma đi át",
+  "Sterns": "xtơn",
+  "NaHCO3": "na bi các bô nát",
+  "mmol/L": "mi li mol mỗi lít",
+  "mL/giờ": "mi li lít mỗi giờ",
+  "pmol/L": "pi cô mol mỗi lít",
+  "ESICM": "e ét i xê em",
+  "SALSA": "san sa",
+  "Kamel": "ca men",
+  "AVP-D": "a vê pê đê",
+  "AVP-R": "a vê pê e rờ",
+  "SIADH": "ét i a đê hát",
+  "NSIAD": "en ét i a đê",
+  "SGLT2": "ét gờ en tê hai",
+  "mL/kg": "mi li lít mỗi ký",
+  "mg/dL": "mi li gam mỗi đề xi lít",
+  "ECPG": "e xê pê gờ",
+  "ERBP": "e rờ bê pê",
+  "Ayus": "a dút",
+  "Sood": "xút",
+  "SIAD": "ét i a đê",
+  "FEUA": "phân suất thải a xít uric",
+  "ACTH": "a xê tê hát",
+  "MDMA": "em đê em a",
+  "SSRI": "ét ét rờ i",
+  "NaCl": "na cờ lo",
+  "SfE": "ét ép e",
+  "HIT": "hít",
+  "AVP": "a vê pê",
+  "ODS": "ô đê ét",
+  "CPM": "xê pê em",
+  "TBW": "tổng lượng nước cơ thể",
+  "MRI": "em rờ i",
+  "TSH": "tê ét hát",
+  "KCl": "ca cờ lo",
+  "KTC": "khoảng tin cậy",
+  "µg": "mi crô gam",
+  "OR": "tỷ số chênh",
+  "RR": "nguy cơ tương đối"
+ },
+ "brand": {
+  "next": "Phần 2: Hạ natri có triệu chứng: NaCl 3% và tốc độ điều chỉnh"
+ },
+ "rail": [
+  {
+   "k": "sl",
+   "t": "Sinh lý, phân loại"
+  },
+  {
+   "k": "cd",
+   "t": "Chẩn đoán"
+  },
+  {
+   "k": "cc",
+   "t": "Cấp cứu"
+  },
+  {
+   "k": "td",
+   "t": "Tốc độ, quá đà"
+  },
+  {
+   "k": "md",
+   "t": "Hạ natri mạn"
+  },
+  {
+   "k": "tn",
+   "t": "Tăng natri"
+  }
+ ],
+ "scenes": [
+  {
+   "layout": "title",
+   "chapter": "Mở đầu",
+   "kicker": "RỐI LOẠN NATRI MÁU · PHẦN 1/4",
+   "title": "Hạ natri máu:<br>sinh lý và tiếp cận chẩn đoán",
+   "subtitle": "Trương lực · vasopressin · thích nghi của não · lưu đồ áp lực thẩm thấu niệu",
+   "badges": [
+    {
+     "t": "15–30% bệnh nhân nội trú",
+     "c": "coral",
+     "at": 1
+    },
+    {
+     "t": "Bước 1: áp lực thẩm thấu niệu",
+     "c": "teal",
+     "at": 2
+    },
+    {
+     "t": "ECPG 2014 · Verbalis 2013",
+     "c": "blue",
+     "at": 3
+    }
+   ],
+   "note": "Tổng hợp: ECPG 2014 (ESICM–ESE–ERBP) · Verbalis 2013 · SfE 2016 · Funk 2010 · Darmon 2014 · Adrogué–Madias 2000",
+   "note_at": 3,
+   "lines": [
+    "Thưa quý đồng nghiệp, chào mừng quý vị đến với loạt bài Rối loạn natri máu ở người bệnh nặng, gồm bốn phần, bám theo hướng dẫn châu Âu năm 2014, đồng thuận chuyên gia Mỹ năm 2013 và các nghiên cứu mới đến năm 2026.",
+    "Hạ natri là rối loạn điện giải thường gặp nhất trong bệnh viện. Điều khó không nằm ở con số, mà ở hai câu hỏi: vì sao natri thấp, và nên nâng nhanh đến đâu.",
+    "Phần một trả lời câu hỏi thứ nhất. Chúng ta đi từ sinh lý nước, vai trò của vasopressin, sự thích nghi của não, đến lưu đồ chẩn đoán bắt đầu bằng một xét nghiệm rất rẻ: áp lực thẩm thấu niệu.",
+    "Ba phần sau lần lượt bàn về cấp cứu hạ natri có triệu chứng, điều chỉnh quá đà và hạ natri mạn, và cuối cùng là tăng natri máu ở người bệnh nặng."
+   ],
+   "id": "s01"
+  },
+  {
+   "layout": "box",
+   "rail": "sl",
+   "chapter": "Định nghĩa",
+   "title": "Hạ natri là rối loạn của nước",
+   "ref": "ECPG 2014, mục 5, tr. 9; mục 6.1, tr. 17–18 · Verbalis 2013, tr. S7",
+   "box": {
+    "tag": "ĐỊNH NGHĨA",
+    "t": "Natri huyết thanh <b>&lt; 135 mmol/L</b> · bản chất là <b>dư nước tương đối</b> so với tổng natri và kali cơ thể, thường có vasopressin tác động",
+    "at": 0,
+    "c": "coral",
+    "size": 32
+   },
+   "notes": [
+    {
+     "tag": "SINH HÓA",
+     "t": "Nhẹ 130–135 · vừa 125–129 · sâu &lt; 125 mmol/L (đo bằng điện cực chọn lọc ion)",
+     "at": 1,
+     "c": "teal"
+    },
+    {
+     "tag": "THỜI GIAN",
+     "t": "Cấp &lt; 48 giờ · mạn ≥ 48 giờ · không rõ thì coi là mạn",
+     "at": 2,
+     "c": "amber"
+    },
+    {
+     "tag": "TRIỆU CHỨNG",
+     "t": "Trung bình nặng · nặng (không có nhóm \"không triệu chứng\")",
+     "at": 3,
+     "c": "blue"
+    }
+   ],
+   "lines": [
+    "Hạ natri được định nghĩa khi natri huyết thanh dưới 135 mi li mol mỗi lít. Nhưng điều cần khắc sâu là: về bản chất đây là rối loạn của nước, dư nước tương đối so với tổng lượng natri và kali của cơ thể, và hầu như luôn có vasopressin tham gia.",
+    "Hướng dẫn châu Âu, ECPG 2014, phân loại theo sinh hóa: nhẹ từ 130 đến 135, vừa từ 125 đến 129, và sâu khi dưới 125. Họ cố ý dùng chữ sâu thay cho nặng để khỏi lẫn với mức độ triệu chứng.",
+    "Theo thời gian, hạ natri cấp là khi biết chắc xuất hiện dưới 48 giờ, mạn là từ 48 giờ trở lên. Quan trọng: nếu không xác định được, hãy coi là mạn, trừ khi có bằng chứng ngược lại.",
+    "Theo triệu chứng, chỉ có hai nhóm: trung bình nặng và nặng. ECPG cố ý bỏ nhóm không triệu chứng, vì ngay cả hạ natri nhẹ vẫn có những rối loạn kín đáo như dáng đi không vững và giảm tập trung."
+   ],
+   "id": "s02"
+  },
+  {
+   "layout": "stats",
+   "rail": "sl",
+   "chapter": "Dịch tễ",
+   "title": "Hạ natri ở bệnh viện và hồi sức",
+   "ref": "ECPG 2014, tr. 1, 9 · Verbalis 2013, tr. S7–S8 · Funk 2010, tr. 306–307 · Darmon 2014, tr. 395–397",
+   "tiles": [
+    {
+     "tag": "NỘI TRÚ",
+     "v": 30,
+     "pre": "đến ",
+     "suf": "%",
+     "l": "Bệnh nhân nội trú có hạ natri",
+     "d": "15–20% ca nhập viện cấp cứu",
+     "c": "teal",
+     "at": 0
+    },
+    {
+     "tag": "HỒI SỨC · ÁO",
+     "v": 17.7,
+     "dec": 1,
+     "suf": "%",
+     "l": "Hạ natri lúc nhập hồi sức",
+     "d": "151.486 bệnh nhân (Funk 2010)",
+     "c": "blue",
+     "at": 1
+    },
+    {
+     "tag": "MẮC PHẢI ICU",
+     "v": 9.8,
+     "dec": 1,
+     "suf": "%",
+     "l": "Hạ natri mới vào ngày 3",
+     "d": "ở người có natri bình thường ngày 1 (Darmon 2014)",
+     "c": "amber",
+     "at": 2
+    },
+    {
+     "tag": "NGÃ",
+     "v": 21,
+     "suf": "%",
+     "l": "Tỷ lệ ngã khi hạ natri \"không triệu chứng\"",
+     "d": "so với 5% ở nhóm chứng",
+     "c": "coral",
+     "at": 3
+    }
+   ],
+   "cols": 4,
+   "lines": [
+    "Về dịch tễ, hạ natri gặp ở 15 đến 20% ca nhập viện cấp cứu và đến 30% bệnh nhân nội trú.",
+    "Trong hồi sức, đoàn hệ hơn 150 nghìn bệnh nhân ở Áo ghi nhận 17,7% có hạ natri ngay lúc nhập khoa.",
+    "Và hạ natri còn sinh ra ngay trong khoa: ở Pháp, gần 10% người có natri bình thường ngày đầu xuất hiện hạ natri mắc phải vào ngày thứ ba, phần lớn liên quan dịch truyền nhược trương và các kích thích tiết vasopressin.",
+    "Hạ natri mạn gọi là không triệu chứng nhưng không vô hại: tỷ lệ ngã ở khoa cấp cứu là 21% so với 5%, gãy xương 13% so với 4%. Ở hồi sức nội khoa, natri dưới 125 làm nguy cơ tử vong nội viện tăng hơn gấp đôi."
+   ],
+   "id": "s03"
+  },
+  {
+   "layout": "formula",
+   "rail": "sl",
+   "chapter": "Trương lực",
+   "title": "Áp lực thẩm thấu hiệu dụng",
+   "ref": "ECPG 2014, mục 5, tr. 12–13 · Verbalis 2013, Bảng 1, tr. S10",
+   "main": {
+    "tag": "TRƯƠNG LỰC",
+    "c": "blue",
+    "t": "ALTT hiệu dụng = 2 × (Na + K) + glucose",
+    "d": "đơn vị mmol/L · bình thường 280–295 mOsm/kg · urea, ethanol không kéo nước qua màng",
+    "at": 0
+   },
+   "op": "PHÂN LOẠI",
+   "op_at": 1,
+   "options": [
+    {
+     "t": "Nhược trương",
+     "d": "&lt; 280 · nguy cơ phù não",
+     "at": 1,
+     "c": "coral"
+    },
+    {
+     "t": "Đẳng trương",
+     "d": "280–295 · hạ natri giả",
+     "at": 2,
+     "c": "teal"
+    },
+    {
+     "t": "Ưu trương",
+     "d": "&gt; 295 · glucose, mannitol",
+     "at": 2,
+     "c": "amber"
+    }
+   ],
+   "lines": [
+    "Muốn hiểu hạ natri, phải phân biệt áp lực thẩm thấu toàn phần với áp lực thẩm thấu hiệu dụng, còn gọi là trương lực. Chỉ những chất không tự do qua màng tế bào mới kéo nước qua màng. Áp lực thẩm thấu hiệu dụng bằng hai lần tổng natri và kali, cộng glucose, tính theo mi li mol mỗi lít. Urea và ethanol làm tăng áp lực thẩm thấu đo được nhưng không kéo nước, nên không bảo vệ não.",
+    "Đa số hạ natri ở người bệnh là nhược trương, áp lực thẩm thấu dưới 280, và đây là thể gây phù não.",
+    "Đẳng trương gặp trong hạ natri giả do tăng lipid hoặc protein máu; ưu trương khi có chất thẩm thấu khác như glucose hay mannitol kéo nước từ tế bào ra. Hai thể này không được điều trị bằng muối ưu trương."
+   ],
+   "id": "s04"
+  },
+  {
+   "layout": "pathway",
+   "rail": "sl",
+   "chapter": "Vasopressin",
+   "title": "Vasopressin: thẩm thấu và không thẩm thấu",
+   "ref": "Verbalis 2013, Hình 2, tr. S8–S9 · ECPG 2014, mục 5, tr. 11–13 · vẽ lại, không phải hình gốc",
+   "steps": [
+    {
+     "n": "KÍCH THÍCH",
+     "t": "Thẩm thấu hoặc huyết động",
+     "d": "ngưỡng tiết thấp hơn ngưỡng khát · huyết áp giảm 5% đã tăng tiết",
+     "at": 0,
+     "c": "blue"
+    },
+    {
+     "n": "THỤ THỂ V2",
+     "t": "Tế bào chính ống góp",
+     "d": "cAMP → protein kinase A",
+     "at": 1,
+     "c": "violet"
+    },
+    {
+     "n": "AQUAPORIN-2",
+     "t": "Đưa kênh nước lên màng đỉnh",
+     "d": "tái hấp thu nước theo bậc thang tủy thận",
+     "at": 2,
+     "c": "teal"
+    },
+    {
+     "n": "HẬU QUẢ",
+     "t": "Giữ nước tự do",
+     "d": "nước tiểu cô đặc, natri máu giảm",
+     "at": 3,
+     "c": "coral"
+    }
+   ],
+   "lines": [
+    "Vasopressin, hay hormone chống bài niệu, được tiết khi áp lực thẩm thấu tăng, nhưng cũng khi thể tích hoặc huyết áp giảm. Chỉ cần huyết áp giảm 5% đã làm tăng vasopressin; khi giảm thể tích nặng, kích thích huyết động lấn át cả tín hiệu thẩm thấu.",
+    "Vasopressin gắn thụ thể V2 ở tế bào chính ống góp, hoạt hóa AMP vòng và protein kinase A.",
+    "Kênh nước aquaporin-2 được đưa lên màng đỉnh, nước được tái hấp thu theo bậc thang thẩm thấu của tủy thận.",
+    "Kết quả là nước tự do bị giữ lại. Vì vậy đau, buồn nôn, stress sau mổ, giảm thể tích, suy tim, xơ gan đều có thể gây hạ natri, nếu người bệnh tiếp tục nhận nước hoặc dịch nhược trương."
+   ],
+   "id": "s05"
+  },
+  {
+   "layout": "curve",
+   "rail": "sl",
+   "chapter": "Thích nghi của não",
+   "title": "Vì sao mốc 48 giờ quan trọng",
+   "ref": "ECPG 2014, mục 5, tr. 10 · Verbalis 2013, tr. S17–S18 · Sterns 2019, tr. 2 · minh hoạ định tính, không phải số liệu đo",
+   "xl": "Thời gian từ lúc natri giảm",
+   "yl": "Thể tích tế bào não",
+   "curves": [
+    {
+     "pts": [
+      [
+       0,
+       50
+      ],
+      [
+       8,
+       78
+      ],
+      [
+       20,
+       70
+      ],
+      [
+       40,
+       58
+      ],
+      [
+       60,
+       52
+      ],
+      [
+       100,
+       50
+      ]
+     ],
+     "c": "coral",
+     "label": "Hạ natri: phù rồi thích nghi",
+     "at": 0
+    },
+    {
+     "pts": [
+      [
+       60,
+       52
+      ],
+      [
+       70,
+       40
+      ],
+      [
+       82,
+       32
+      ],
+      [
+       100,
+       30
+      ]
+     ],
+     "c": "violet",
+     "label": "Nâng natri quá nhanh",
+     "at": 2,
+     "dash": true
+    }
+   ],
+   "points": [
+    {
+     "x": 8,
+     "y": 78,
+     "t": "Nguy cơ thoát vị (cấp)",
+     "c": "coral",
+     "at": 1,
+     "dx": 30,
+     "dy": -10
+    },
+    {
+     "x": 45,
+     "y": 57,
+     "t": "Đã thích nghi sau ~48 giờ",
+     "c": "teal",
+     "at": 1,
+     "dx": 40,
+     "dy": -40
+    },
+    {
+     "x": 92,
+     "y": 30,
+     "t": "Tế bào sao mất nước → ODS",
+     "c": "violet",
+     "at": 3,
+     "dx": -60,
+     "dy": 70
+    }
+   ],
+   "notes": [
+    {
+     "t": "Thải kali và chất thẩm thấu hữu cơ khỏi tế bào não: khoảng 24–48 giờ",
+     "c": "teal",
+     "at": 0
+    },
+    {
+     "t": "Cấp: phù não, thoát vị · mạn: hầu như không chết vì thoát vị",
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "t": "ODS: hai pha, khiếm khuyết thần kinh xuất hiện 1 đến vài ngày sau",
+     "c": "violet",
+     "at": 2
+    }
+   ],
+   "lines": [
+    "Khi natri giảm, nước đi vào tế bào não và não phù. Trong vài giờ đầu, nếu natri giảm nhanh, người bệnh có thể tử vong vì thoát vị não.",
+    "Nhưng não có cơ chế tự vệ: tế bào thải kali và các chất thẩm thấu hữu cơ ra ngoài, kéo nước theo, mất khoảng 24 đến 48 giờ. Đó chính là lý do mốc 48 giờ phân chia cấp và mạn. Người hạ natri mạn hầu như không chết vì thoát vị não.",
+    "Cái giá phải trả: tế bào đã thích nghi rất nhạy với việc nâng natri quá nhanh. Chất thẩm thấu hữu cơ được thu nhận trở lại chậm trong nhiều ngày, nên khi natri tăng nhanh, tế bào sao co lại và tổn thương.",
+    "Đó là hội chứng mất myelin do thẩm thấu, ODS, điển hình hai pha: người bệnh cải thiện lúc đầu, rồi một đến vài ngày sau xuất hiện liệt tứ chi, khó nói, khó nuốt, có thể vĩnh viễn. Chẩn đoán bằng cộng hưởng từ."
+   ],
+   "id": "s06"
+  },
+  {
+   "layout": "cards",
+   "rail": "cd",
+   "chapter": "Loại trừ",
+   "title": "Bước 0: loại trừ hạ natri không nhược trương",
+   "ref": "ECPG 2014, mục 6.2, Bảng 9–10, tr. 19–21",
+   "cards": [
+    {
+     "tag": "TĂNG ĐƯỜNG HUYẾT",
+     "t": "Cộng 2,4 mmol/L cho mỗi 5,5 mmol/L glucose tăng thêm",
+     "d": "Ví dụ: Na 120, glucose 500 mg/dL → Na thật ≈ 130",
+     "c": "amber",
+     "at": 0
+    },
+    {
+     "tag": "CHẤT THẨM THẤU KHÁC",
+     "t": "Mannitol · glycine · cản quang ưu trương",
+     "d": "Đẳng hoặc ưu trương: không cho muối ưu trương",
+     "c": "teal",
+     "at": 1
+    },
+    {
+     "tag": "HẠ NATRI GIẢ",
+     "t": "Triglyceride · protein · IVIG · đơn dòng",
+     "d": "Áp lực thẩm thấu đo bình thường; đo bằng khí máu",
+     "c": "blue",
+     "at": 2
+    },
+    {
+     "tag": "CÙNG MỘT MÁY",
+     "t": "Khí máu và sinh hóa chênh 5–10%",
+     "d": "Theo dõi bằng cùng phương pháp đo",
+     "c": "coral",
+     "at": 3
+    }
+   ],
+   "lines": [
+    "Bước đầu tiên luôn là xác nhận hạ natri nhược trương. Với tăng đường huyết, ECPG khuyến cáo hiệu chỉnh, mức 1D: cộng 2,4 mi li mol mỗi lít cho mỗi 5,5 mi li mol mỗi lít glucose vượt ngưỡng 5,5. Ví dụ natri 120 với glucose 500 mi li gam mỗi đề xi lít thì natri thật khoảng 130.",
+    "Các chất thẩm thấu hiệu dụng khác như mannitol, glycine trong cắt đốt nội soi tuyến tiền liệt, hay thuốc cản quang ưu trương gây hạ natri đẳng hoặc ưu trương.",
+    "Hạ natri giả gặp khi tăng nặng triglyceride hoặc protein, kể cả sau truyền globulin miễn dịch, do sai số của điện cực gián tiếp; áp lực thẩm thấu đo vẫn bình thường, đo lại bằng điện cực trực tiếp trên máy khí máu sẽ thấy natri thật.",
+    "Và một lưu ý thực hành: điện cực trực tiếp và gián tiếp có thể chênh 5 đến 10%. Khi theo dõi tốc độ điều chỉnh, đừng đổi qua lại giữa máy khí máu và phòng xét nghiệm. Áp lực thẩm thấu đo dưới 275 luôn là hạ natri nhược trương."
+   ],
+   "id": "s07"
+  },
+  {
+   "layout": "flow",
+   "rail": "cd",
+   "chapter": "Lưu đồ chẩn đoán",
+   "title": "Lưu đồ ECPG: hai xét nghiệm nước tiểu",
+   "ref": "ECPG 2014, mục 6.3, Hình 6, tr. 22–24 · vẽ lại, không phải hình gốc",
+   "nodes": [
+    {
+     "id": "h",
+     "t": "Hạ natri nhược trương",
+     "d": "không triệu chứng nặng",
+     "x": 200,
+     "y": 210,
+     "w": 300,
+     "h": 130,
+     "c": "blue",
+     "at": 0
+    },
+    {
+     "id": "u",
+     "t": "ALTT niệu",
+     "d": "mẫu tại chỗ (1D)",
+     "x": 560,
+     "y": 210,
+     "w": 260,
+     "h": 130,
+     "c": "violet",
+     "at": 0
+    },
+    {
+     "id": "lo",
+     "t": "≤ 100 mOsm/kg",
+     "d": "uống nhiều · ăn ít chất tan · bia",
+     "x": 560,
+     "y": 520,
+     "w": 330,
+     "h": 140,
+     "c": "green",
+     "at": 1
+    },
+    {
+     "id": "na",
+     "t": "Na niệu",
+     "d": "lấy cùng lúc với máu (1D)",
+     "x": 960,
+     "y": 210,
+     "w": 280,
+     "h": 130,
+     "c": "teal",
+     "at": 2
+    },
+    {
+     "id": "le",
+     "t": "≤ 30 mmol/L",
+     "d": "thể tích hiệu dụng thấp: suy tim, xơ gan, mất dịch",
+     "x": 960,
+     "y": 520,
+     "w": 340,
+     "h": 150,
+     "c": "amber",
+     "at": 2
+    },
+    {
+     "id": "gt",
+     "t": "> 30 mmol/L",
+     "d": "lợi tiểu? bệnh thận? → SIAD, suy thượng thận, mất muối",
+     "x": 1330,
+     "y": 520,
+     "w": 300,
+     "h": 150,
+     "c": "coral",
+     "at": 3
+    }
+   ],
+   "edges": [
+    {
+     "a": "h",
+     "b": "u",
+     "c": "violet",
+     "at": 0
+    },
+    {
+     "a": "u",
+     "b": "lo",
+     "c": "green",
+     "at": 1
+    },
+    {
+     "a": "u",
+     "b": "na",
+     "c": "teal",
+     "at": 2,
+     "label": "> 100"
+    },
+    {
+     "a": "na",
+     "b": "le",
+     "c": "amber",
+     "at": 2
+    },
+    {
+     "a": "na",
+     "b": "gt",
+     "c": "coral",
+     "at": 3
+    }
+   ],
+   "note": {
+    "t": "Có triệu chứng cấp hoặc nặng → điều trị NaCl 3% trước, chẩn đoán sau (Phần 2)",
+    "at": 0,
+    "c": "coral",
+    "y": 40
+   },
+   "lines": [
+    "Đây là lưu đồ chẩn đoán của ECPG, vẽ lại. Nếu người bệnh có triệu chứng cấp hoặc nặng, điều trị trước, chẩn đoán sau. Còn lại, bước đầu tiên là đọc áp lực thẩm thấu niệu của một mẫu nước tiểu tại chỗ, mức khuyến cáo 1D.",
+    "Nếu áp lực thẩm thấu niệu từ 100 trở xuống, thận đang pha loãng tối đa, vasopressin bị ức chế đúng mức. Nguyên nhân là nước vào quá nhiều so với khả năng thải: uống nhiều nguyên phát, ăn quá ít chất tan, hội chứng uống bia hoặc trà với bánh mì.",
+    "Nếu trên 100, đọc tiếp natri niệu trên mẫu lấy cùng lúc với máu. Natri niệu từ 30 trở xuống gợi ý thể tích động mạch hiệu dụng thấp: dịch ngoại bào tăng trong suy tim, xơ gan, hội chứng thận hư; hoặc giảm trong nôn, tiêu chảy, thoát dịch khoang thứ ba, lợi tiểu đã ngừng.",
+    "Natri niệu trên 30: hỏi lợi tiểu và bệnh thận trước. Nếu không có, dịch ngoại bào giảm thì nghĩ nôn, suy thượng thận nguyên phát, mất muối qua thận hoặc do não; dịch ngoại bào bình thường thì nghĩ SIAD, suy thượng thận thứ phát, suy giáp. Lưu đồ kém tin cậy ở người bệnh thận."
+   ],
+   "id": "s08"
+  },
+  {
+   "layout": "compare",
+   "rail": "cd",
+   "chapter": "Bằng chứng",
+   "title": "Vì sao không bắt đầu bằng khám thể tích",
+   "ref": "ECPG 2014, mục 6.3, tr. 22–23 · Fenske 2008",
+   "head": [
+    "Công cụ",
+    "Độ nhạy",
+    "Độ đặc hiệu",
+    "Ghi chú"
+   ],
+   "widths": "1.4fr 0.8fr 0.9fr 1.6fr",
+   "rows": [
+    {
+     "cells": [
+      "Đánh giá thể tích lâm sàng",
+      "0,5–0,8",
+      "0,3–0,5",
+      "Kém, dễ sai ở người già, phù"
+     ],
+     "at": 0,
+     "c": "coral"
+    },
+    {
+     "cells": [
+      "Na niệu > 30 mmol/L",
+      "0,87–1,0",
+      "0,52–0,83",
+      "Phân biệt đẳng với giảm thể tích"
+     ],
+     "at": 1,
+     "c": "teal"
+    },
+    {
+     "cells": [
+      "Na niệu khi dùng lợi tiểu",
+      "0,94",
+      "0,24",
+      "Mất giá trị"
+     ],
+     "at": 2,
+     "c": "amber"
+    },
+    {
+     "cells": [
+      "FEUA > 12% khi dùng lợi tiểu",
+      "0,86",
+      "1,0",
+      "Hứa hẹn, chưa thường quy"
+     ],
+     "at": 3,
+     "c": "violet"
+    }
+   ],
+   "lines": [
+    "Vì sao ECPG không bắt đầu bằng khám thể tích như sách cũ? Vì khám lâm sàng đánh giá thể tích chỉ có độ nhạy 0,5 đến 0,8 và độ đặc hiệu 0,3 đến 0,5, gần như tung đồng xu.",
+    "Natri niệu trên 30 phân biệt đẳng thể tích với giảm thể tích tốt hơn nhiều, độ nhạy 0,87 đến 1.",
+    "Nhưng ở người đang dùng lợi tiểu, độ đặc hiệu tụt còn 0,24. Đây là bẫy rất thường gặp ở người cao tuổi dùng thiazide.",
+    "Phân suất thải acid uric trên 12% giữ được độ đặc hiệu ở người dùng lợi tiểu, nhưng ECPG chưa khuyến cáo dùng thường quy. ECPG cũng khuyến cáo không đo vasopressin để chẩn đoán, và không làm nghiệm pháp tải nước vì nguy hiểm."
+   ],
+   "id": "s09"
+  },
+  {
+   "layout": "list",
+   "rail": "cd",
+   "chapter": "SIAD",
+   "title": "Tiêu chuẩn chẩn đoán SIAD",
+   "dense": true,
+   "ref": "ECPG 2014, Bảng 6, tr. 15 · Verbalis 2013, Bảng 2, tr. S11, S14",
+   "items": [
+    {
+     "t": "ALTT hiệu dụng < 275 mOsm/kg",
+     "d": "và ALTT niệu > 100 mOsm/kg",
+     "at": 0,
+     "c": "teal",
+     "n": "1"
+    },
+    {
+     "t": "Đẳng thể tích lâm sàng",
+     "d": "Na niệu > 30 mmol/L khi ăn uống bình thường",
+     "at": 0,
+     "c": "blue",
+     "n": "2"
+    },
+    {
+     "t": "Loại trừ suy thượng thận, suy giáp, suy tuyến yên, suy thận",
+     "d": "không dùng lợi tiểu gần đây",
+     "at": 1,
+     "c": "amber",
+     "n": "3"
+    },
+    {
+     "t": "Bổ sung: acid uric < 0,24 mmol/L · urea < 3,6 mmol/L",
+     "d": "FENa > 0,5% · FEurea > 55% · FEUA > 12%",
+     "at": 2,
+     "c": "violet",
+     "n": "4"
+    },
+    {
+     "t": "NaCl 0,9% không nâng được natri",
+     "d": "giảm thể tích: Na tăng sau 0,5–1 L · SIAD: Na không đổi hoặc giảm",
+     "at": 3,
+     "c": "coral",
+     "n": "5"
+    }
+   ],
+   "lines": [
+    "Hội chứng chống bài niệu không thích hợp, SIAD, là chẩn đoán loại trừ. Tiêu chuẩn bắt buộc gồm áp lực thẩm thấu hiệu dụng dưới 275, áp lực thẩm thấu niệu trên 100,",
+    "đẳng thể tích trên lâm sàng, natri niệu trên 30 khi ăn muối và uống nước bình thường,",
+    "và quan trọng nhất là đã loại trừ suy thượng thận, suy giáp, suy tuyến yên, suy thận, không dùng lợi tiểu gần đây. Đừng chẩn đoán SIAD khi chưa có cortisol.",
+    "Tiêu chuẩn bổ sung gồm acid uric và urea máu thấp, các phân suất thải natri, urea và acid uric tăng.",
+    "Đồng thuận Mỹ mô tả thêm nghiệm pháp truyền nửa đến một lít muối đẳng trương khi chưa rõ: người giảm thể tích bắt đầu tăng natri mà không quá tải, còn trong SIAD natri không đổi hoặc giảm thêm, vì natri được thải ra nước tiểu còn nước bị giữ lại."
+   ],
+   "id": "s10"
+  },
+  {
+   "layout": "compare",
+   "rail": "cd",
+   "chapter": "Mất muối não",
+   "title": "SIAD hay mất muối do não?",
+   "ref": "ECPG 2014, Bảng 11, tr. 26 · Verbalis 2013, tr. S13, S25–S26 · AHA/ASA 2023, tr. e333",
+   "head": [
+    "Đặc điểm",
+    "SIAD",
+    "Mất muối do não"
+   ],
+   "widths": "1.2fr 1.2fr 1.4fr",
+   "rows": [
+    {
+     "cells": [
+      "Thể tích tuần hoàn",
+      "Bình thường",
+      "<b>Giảm</b>, hạ huyết áp tư thế, ALTM trung tâm thấp"
+     ],
+     "at": 0,
+     "c": "teal"
+    },
+    {
+     "cells": [
+      "Lượng nước tiểu",
+      "Bình thường – thấp",
+      "<b>Cao</b>"
+     ],
+     "at": 1,
+     "c": "blue"
+    },
+    {
+     "cells": [
+      "Urea máu",
+      "Bình thường – thấp",
+      "Bình thường – cao"
+     ],
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "cells": [
+      "Acid uric máu",
+      "Thấp",
+      "Thấp – không phân biệt được"
+     ],
+     "at": 2,
+     "c": "violet"
+    },
+    {
+     "cells": [
+      "Tần suất ở phẫu thuật thần kinh",
+      "Phần lớn",
+      "3,7% (187 ca)"
+     ],
+     "at": 3,
+     "c": "coral"
+    }
+   ],
+   "lines": [
+    "Ở bệnh nhân thần kinh, câu hỏi kinh điển là SIAD hay mất muối do não. Khác biệt cốt lõi là thể tích: mất muối do não làm giảm thể tích thật, có hạ huyết áp tư thế, áp lực tĩnh mạch trung tâm thấp.",
+    "Lượng nước tiểu cao, urea máu bình thường hoặc cao.",
+    "Acid uric thấp ở cả hai, nên không dùng để phân biệt.",
+    "Thực tế, đa số hạ natri sau xuất huyết dưới nhện, chấn thương hay phẫu thuật thần kinh là SIAD: trong 187 ca liên tiếp, chỉ 3,7% là mất muối do não. Điều quan trọng hơn chẩn đoán phân biệt là: ở bệnh nhân xuất huyết dưới nhện, không hạn chế dịch, vì hạn chế dưới 1 lít mỗi ngày đi kèm nhồi máu não 80% so với 33%. Hướng dẫn AHA/ASA 2023 cho rằng dùng mineralocorticoid để điều trị thải natri niệu và hạ natri là hợp lý, mức 2a."
+   ],
+   "id": "s11"
+  },
+  {
+   "layout": "cards",
+   "rail": "cd",
+   "chapter": "Nguyên nhân thường gặp",
+   "title": "Những nguyên nhân không được bỏ sót",
+   "ref": "ECPG 2014, Bảng 7–8, tr. 15–18 · Verbalis 2013, tr. S12, S15, S25–S26",
+   "cards": [
+    {
+     "tag": "THIAZIDE",
+     "t": "73% hạ natri do lợi tiểu",
+     "d": "Phụ nữ lớn tuổi · luôn coi là mạn · dễ tái phát",
+     "c": "coral",
+     "at": 0
+    },
+    {
+     "tag": "THUỐC",
+     "t": "SSRI · carbamazepine · opioid · PPI · MDMA",
+     "d": "Desmopressin, oxytocin, terlipressin, cyclophosphamide",
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "tag": "SUY THƯỢNG THẬN",
+     "t": "Thiếu cortisol mất ức chế vasopressin",
+     "d": "Hydrocortisone 50–100 mg mỗi 8 giờ · coi chừng lợi niệu nước",
+     "c": "violet",
+     "at": 2
+    },
+    {
+     "tag": "ĂN ÍT CHẤT TAN",
+     "t": "Bia · trà và bánh mì",
+     "d": "Thận cần 50–100 mmol chất tan để thải 1 lít nước",
+     "c": "teal",
+     "at": 3
+    }
+   ],
+   "lines": [
+    "Một số nguyên nhân không được bỏ sót. Thiazide đứng đầu: 73% ca hạ natri do lợi tiểu là do thiazide đơn độc, thường ở phụ nữ lớn tuổi. Hạ natri do thiazide luôn được coi là mạn, và dễ tái phát nếu dùng lại.",
+    "Danh sách thuốc gây SIAD rất dài: thuốc chống trầm cảm nhóm SSRI, carbamazepine, opioid, thuốc ức chế bơm proton, thuốc lắc MDMA; và các chất giống vasopressin như desmopressin, oxytocin, terlipressin.",
+    "Suy thượng thận, nhất là thứ phát, có bệnh cảnh y hệt SIAD. Thiếu cortisol mất ức chế tiết vasopressin. Đồng thuận Mỹ dùng hydrocortisone liều stress 50 đến 100 mi li gam tiêm mỗi 8 giờ, và cảnh báo lợi niệu nước nhanh sau bù steroid.",
+    "Cuối cùng, người uống nhiều bia hoặc chỉ ăn trà với bánh mì: thận cần 50 đến 100 mi li mol chất tan để thải một lít nước, nên ăn quá ít thì không thải được nước dù vasopressin bị ức chế."
+   ],
+   "id": "s12"
+  },
+  {
+   "layout": "quiz",
+   "rail": "cd",
+   "chapter": "Tình huống",
+   "title": "Tình huống: đọc bộ xét nghiệm",
+   "ref": "Ca giả định · áp dụng ECPG 2014, Hình 6 và Bảng 6",
+   "case": "Nam 68 tuổi, viêm phổi, tỉnh, đau đầu nhẹ. Na 121, glucose bình thường, ALTT máu 255. ALTT niệu 480, Na niệu 62. Không dùng lợi tiểu. Huyết áp bình thường, không phù.",
+   "case_at": 0,
+   "q": "Bước cần làm trước khi kết luận SIAD?",
+   "q_at": 1,
+   "options": [
+    "Truyền NaCl 0,9% 2 lít",
+    "Đo cortisol và TSH",
+    "Đo vasopressin huyết tương",
+    "Nghiệm pháp tải nước"
+   ],
+   "answer": 1,
+   "answer_at": 3,
+   "explain": "ALTT niệu > 100, Na niệu > 30, đẳng thể tích → nghĩ SIAD do viêm phổi, nhưng phải loại trừ suy thượng thận và suy giáp trước. Không đo vasopressin (2D), không tải nước.",
+   "countdown": {
+    "after": 2,
+    "s": 8
+   },
+   "lines": [
+    "Tình huống. Một người đàn ông 68 tuổi viêm phổi, tỉnh, đau đầu nhẹ. Natri 121, glucose bình thường, áp lực thẩm thấu máu 255. Áp lực thẩm thấu niệu 480, natri niệu 62. Không dùng lợi tiểu, huyết áp bình thường, không phù.",
+    "Câu hỏi: cần làm gì trước khi kết luận SIAD?",
+    "Quý vị có thể tạm dừng video để suy nghĩ.",
+    "Đáp án là đo cortisol và TSH. Bộ xét nghiệm rất gợi ý SIAD do viêm phổi: nhược trương, nước tiểu cô đặc không phù hợp, natri niệu cao, đẳng thể tích. Nhưng SIAD là chẩn đoán loại trừ, phải loại suy thượng thận và suy giáp. Đo vasopressin thì ECPG khuyến cáo không làm, nghiệm pháp tải nước thì nguy hiểm, còn truyền 2 lít muối đẳng trương có thể làm natri giảm thêm. Ở phần hai và ba, chúng ta sẽ quay lại ca này để quyết định điều trị."
+   ],
+   "id": "s13"
+  },
+  {
+   "layout": "summary",
+   "rail": "cd",
+   "chapter": "Tổng kết",
+   "title": "Ghi nhớ phần 1",
+   "dense": true,
+   "items": [
+    {
+     "t": "Hạ natri là rối loạn của nước",
+     "d": "nhẹ 130–135 · vừa 125–129 · sâu < 125; không rõ thời gian thì coi là mạn",
+     "at": 0,
+     "c": "coral"
+    },
+    {
+     "t": "Mốc 48 giờ = thời gian não thích nghi",
+     "d": "cấp: thoát vị · mạn: dễ tổn thương khi nâng quá nhanh (ODS)",
+     "at": 1,
+     "c": "violet"
+    },
+    {
+     "t": "Loại trừ không nhược trương",
+     "d": "glucose +2,4 mmol/L mỗi 5,5 mmol/L; cùng một máy đo",
+     "at": 2,
+     "c": "amber"
+    },
+    {
+     "t": "ALTT niệu → Na niệu",
+     "d": "≤ 100: dư nước · Na niệu ≤ 30: thể tích hiệu dụng thấp",
+     "at": 3,
+     "c": "teal"
+    },
+    {
+     "t": "SIAD là chẩn đoán loại trừ",
+     "d": "cortisol, TSH, lợi tiểu · không hạn chế dịch ở xuất huyết dưới nhện",
+     "at": 4,
+     "c": "blue"
+    }
+   ],
+   "lines": [
+    "Tóm lại phần một. Hạ natri là rối loạn của nước; phân loại theo sinh hóa, theo thời gian và theo triệu chứng; không rõ thời gian thì coi là mạn.",
+    "Mốc 48 giờ phản ánh thời gian não thích nghi: hạ natri cấp đe dọa thoát vị não, hạ natri mạn lại dễ tổn thương khi nâng natri quá nhanh.",
+    "Luôn loại trừ hạ natri không nhược trương, hiệu chỉnh theo glucose, và theo dõi bằng cùng một phương pháp đo.",
+    "Chẩn đoán bắt đầu bằng áp lực thẩm thấu niệu, rồi natri niệu trên mẫu lấy cùng lúc với máu.",
+    "SIAD là chẩn đoán loại trừ. Ở phần hai, chúng ta bàn về cấp cứu hạ natri có triệu chứng: liều 150 mi li lít muối 3%, thử nghiệm SALSA, và cuộc tranh luận về tốc độ điều chỉnh. Cảm ơn quý đồng nghiệp đã theo dõi Thư Viện Y Khoa Online."
+   ],
+   "id": "s14"
+  }
+ ]
+}
