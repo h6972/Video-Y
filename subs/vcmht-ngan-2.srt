@@ -1,0 +1,23 @@
+1
+00:00:00,700 --> 00:00:06,710
+Nhiễm trùng mô mềm hoại tử: mổ trong 6 giờ hay để sáng mai, có khác gì không?
+
+2
+00:00:08,160 --> 00:00:14,664
+Khác rất nhiều. Phân tích gộp hơn 6 nghìn bệnh nhân: mổ trong 6 giờ, tử vong 19%;
+
+3
+00:00:14,514 --> 00:00:20,391
+trì hoãn, tử vong 32%. Mổ trong 12 giờ vẫn có lợi, nhưng ở ngưỡng 24 giờ,
+
+4
+00:00:20,241 --> 00:00:21,803
+lợi ích không còn.
+
+5
+00:00:22,003 --> 00:00:25,372
+Khuyến cáo: mổ càng sớm càng tốt, chậm nhất 12 giờ,
+
+6
+00:00:25,222 --> 00:00:31,558
+và đừng để chụp phim hay chuyển viện chắn trước phòng mổ. Xem trọn bài giảng ở link trong bio nhé!

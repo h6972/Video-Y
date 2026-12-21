@@ -1,0 +1,27 @@
+1
+00:00:00,700 --> 00:00:06,073
+Đã có kháng sinh phổ rộng, vì sao vẫn thêm clindamycin khi nghi liên cầu nhóm A?
+
+2
+00:00:07,523 --> 00:00:11,652
+Vì clindamycin ức chế vi khuẩn sản xuất độc tố,
+
+3
+00:00:11,502 --> 00:00:16,054
+độc lập với tính nhạy. Dùng trong 48 đến 72 giờ đầu;
+
+4
+00:00:15,904 --> 00:00:20,540
+nghiên cứu lớn nhất ghi nhận tử vong 6,5% so với 11%.
+
+5
+00:00:20,740 --> 00:00:24,310
+Nhưng không bao giờ dùng đơn độc, vì liên cầu có thể kháng.
+
+6
+00:00:24,510 --> 00:00:27,658
+Linezolid là lựa chọn thay thế không thua kém,
+
+7
+00:00:27,508 --> 00:00:32,807
+còn phủ thêm tụ cầu kháng methicillin. Xem trọn bài giảng ở link trong bio nhé!

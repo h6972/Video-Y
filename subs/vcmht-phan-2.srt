@@ -1,0 +1,383 @@
+1
+00:00:04,900 --> 00:00:06,094
+Thưa quý đồng nghiệp,
+
+2
+00:00:05,944 --> 00:00:09,675
+chào mừng quý vị trở lại với phần hai của loạt bài Viêm cân mạc hoại tử:
+
+3
+00:00:09,525 --> 00:00:10,570
+kiểm soát ổ nhiễm.
+
+4
+00:00:10,770 --> 00:00:11,499
+Ở phần một,
+
+5
+00:00:11,349 --> 00:00:16,030
+chúng ta đã thấy vì sao mô hoại tử không còn máu nuôi và kháng sinh không tới được. Hệ
+
+6
+00:00:15,880 --> 00:00:19,349
+quả trực tiếp là cắt lọc phẫu thuật mới là điều trị quyết định,
+
+7
+00:00:19,199 --> 00:00:24,880
+và thời gian từ lúc vào viện tới lần mổ đầu là yếu tố tiên lượng quan trọng nhất mà ta còn thay đổi được.
+
+8
+00:00:25,080 --> 00:00:29,671
+Phần này trả lời bốn câu hỏi: mổ trong bao nhiêu giờ, cắt lọc tới đâu, khi nào mổ lại,
+
+9
+00:00:29,521 --> 00:00:30,910
+và khi nào phải cắt cụt.
+
+10
+00:00:31,110 --> 00:00:33,894
+Dù quý vị là bác sĩ hồi sức không trực tiếp cầm dao,
+
+11
+00:00:33,744 --> 00:00:37,186
+chính quý vị thường là người quyết định thời điểm gọi phẫu thuật,
+
+12
+00:00:37,036 --> 00:00:39,820
+và là người theo dõi xem lần cắt lọc đã đủ hay chưa.
+
+13
+00:00:41,270 --> 00:00:46,872
+Bằng chứng về thời điểm mổ đến từ phân tích gộp của Nawijn năm 2020,
+
+14
+00:00:46,722 --> 00:00:50,160
+109 nghiên cứu với hơn 6 nghìn bệnh nhân,
+
+15
+00:00:50,010 --> 00:00:56,814
+tử vong chung 21,1%. Mổ trong 6 giờ đầu làm giảm tỷ số chênh tử vong còn 0,43. WSES
+
+16
+00:00:56,664 --> 00:01:03,790
+2022 diễn giải con số này thành tử vong 19% khi mổ trong 6 giờ so với 32% khi trì hoãn.
+
+17
+00:01:03,990 --> 00:01:07,900
+Mổ trong 12 giờ vẫn có lợi rõ, tỷ số chênh 0,41.
+
+18
+00:01:08,100 --> 00:01:11,328
+Nhưng ở ngưỡng 24 giờ, khác biệt không còn ý nghĩa,
+
+19
+00:01:11,178 --> 00:01:16,517
+tỷ số chênh 0,79 với khoảng tin cậy vắt qua 1. Đồng thuận Trung Quốc ghi nhận trì hoãn
+
+20
+00:01:16,367 --> 00:01:19,957
+trên 24 giờ làm nguy cơ tử vong tăng khoảng 9 lần. Lưu ý,
+
+21
+00:01:19,807 --> 00:01:24,000
+tỷ lệ cắt cụt không khác biệt ở bất kỳ ngưỡng nào: mổ sớm cứu mạng,
+
+22
+00:01:23,850 --> 00:01:25,750
+nhưng chưa chắc cứu được chi.
+
+23
+00:01:27,200 --> 00:01:28,430
+Từ bằng chứng đó,
+
+24
+00:01:28,280 --> 00:01:34,272
+WSES và Hội Nhiễm khuẩn Phẫu thuật châu Âu năm 2018 khuyến cáo phẫu thuật càng sớm càng tốt,
+
+25
+00:01:34,122 --> 00:01:39,670
+chậm nhất trong 12 giờ, mức 1B. Tổng quan của Hua đề nghị cắt lọc trong 6 đến 12 giờ.
+
+26
+00:01:39,870 --> 00:01:44,100
+Đồng thuận Trung Quốc nhấn mạnh không trì hoãn mổ để chờ ổn định hoàn toàn:
+
+27
+00:01:43,950 --> 00:01:48,398
+hồi sức hô hấp và tuần hoàn tiến hành song song với chuẩn bị mổ. Và như đã nói,
+
+28
+00:01:48,248 --> 00:01:50,900
+hình ảnh không được làm chậm phòng mổ, mức 1A.
+
+29
+00:01:51,100 --> 00:01:54,262
+Một thông điệp rất quan trọng với bệnh viện tuyến tỉnh:
+
+30
+00:01:54,112 --> 00:01:57,383
+nếu lần cắt lọc đầu có thể làm tại chỗ mà không chậm trễ,
+
+31
+00:01:57,233 --> 00:02:01,490
+đừng trì hoãn nó để chuyển người bệnh lên tuyến trên. Mổ trước, chuyển sau.
+
+32
+00:02:01,690 --> 00:02:06,779
+Về mức độ cắt lọc, WSES khuyến cáo giữ lại vùng da còn được tưới máu, mức 1C,
+
+33
+00:02:06,629 --> 00:02:09,280
+để giảm khuyết hổng cần tái tạo về sau.
+
+34
+00:02:10,730 --> 00:02:11,518
+Về kỹ thuật,
+
+35
+00:02:11,368 --> 00:02:15,666
+đồng thuận Trung Quốc mô tả đường rạch đi từ trung tâm tổn thương ra ngoại vi,
+
+36
+00:02:15,516 --> 00:02:19,760
+cắt bỏ mọi mô hoại tử cho tới khi gặp mô lành, chảy máu và dính chặt vào cân.
+
+37
+00:02:19,960 --> 00:02:23,826
+Có thể dùng 2 đến 4 mi li lít xanh methylen để đánh dấu mô hoại tử,
+
+38
+00:02:23,676 --> 00:02:28,430
+và tránh tiêm epinephrine pha loãng vì nó làm mờ ranh giới giữa mô sống và mô chết.
+
+39
+00:02:28,630 --> 00:02:33,500
+Không dùng ô xy già để rửa khi khoang sâu mà lỗ vào nhỏ, vì nguy cơ thuyên tắc khí.
+
+40
+00:02:33,700 --> 00:02:38,460
+Và luôn gửi mô sâu để nuôi cấy và giải phẫu bệnh. Đây là bệnh phẩm vi sinh tốt nhất ta có,
+
+41
+00:02:38,310 --> 00:02:40,970
+quyết định việc xuống thang kháng sinh ở phần ba.
+
+42
+00:02:42,420 --> 00:02:46,250
+Lần mổ đầu hiếm khi là lần cuối. Sau khi cắt lọc tới mô chảy máu,
+
+43
+00:02:46,450 --> 00:02:50,486
+WSES khuyến cáo mổ lại có kế hoạch sau 12 đến 24 giờ,
+
+44
+00:02:50,336 --> 00:02:53,932
+mức 1C. Hall đề nghị đánh giá lại trong 24 giờ,
+
+45
+00:02:53,782 --> 00:02:59,284
+còn IDSA ghi quay lại phòng mổ sau 24 đến 36 giờ. Đây là kế hoạch từ đầu,
+
+46
+00:02:59,134 --> 00:03:01,410
+không phải dấu hiệu thất bại.
+
+47
+00:03:01,610 --> 00:03:07,811
+Sau đó cắt lọc mỗi 1 đến 2 ngày cho tới khi không còn mô hoại tử. Trung vị cần 2 đến 3 lần cắt lọc,
+
+48
+00:03:07,661 --> 00:03:12,640
+và nhớ rằng khoảng 14% người bệnh chỉ thấy phù ở lần đầu, hoại tử rõ ở lần sau.
+
+49
+00:03:12,840 --> 00:03:17,470
+Khi đã sạch, vết thương được che phủ và tái tạo; ghép da thường sau 3 đến 6 tuần.
+
+50
+00:03:18,920 --> 00:03:21,020
+Cắt cụt chiếm khoảng 15% theo Hall,
+
+51
+00:03:20,870 --> 00:03:25,701
+8,4% trong số liệu của đồng thuận Trung Quốc. Chỉ định là khi nhiễm trùng không kiểm
+
+52
+00:03:25,551 --> 00:03:27,205
+soát được đe doạ tính mạng,
+
+53
+00:03:27,055 --> 00:03:30,270
+hoặc chi không còn cứu được; quyết định cần thận trọng.
+
+54
+00:03:30,470 --> 00:03:35,235
+Các yếu tố dự báo cắt cụt gồm creatinin từ 1,6 mi li gam mỗi đề xi lít trở lên,
+
+55
+00:03:35,085 --> 00:03:39,500
+và lactate cao; INFECT cho thấy lactate liên quan cả cắt cụt lẫn tử vong.
+
+56
+00:03:39,700 --> 00:03:44,401
+Liệu pháp áp lực âm được WSES xếp mức 1C, nhưng chưa có thử nghiệm ngẫu nhiên;
+
+57
+00:03:44,251 --> 00:03:46,034
+thường thay băng mỗi 72 giờ,
+
+58
+00:03:45,884 --> 00:03:50,410
+và đồng thuận Trung Quốc khuyên thận trọng khi đã xác định vi khuẩn kỵ khí.
+
+59
+00:03:50,610 --> 00:03:55,705
+Ghép da thường sau 3 đến 6 tuần. Người sống sót không hết bệnh khi ra viện:
+
+60
+00:03:55,555 --> 00:03:57,947
+tới 30% có di chứng thể chất nặng,
+
+61
+00:03:57,797 --> 00:04:01,640
+và nhiễm trùng da mô mềm tái phát tới 35% trong năm đầu.
+
+62
+00:04:03,090 --> 00:04:04,347
+Từ góc nhìn hồi sức,
+
+63
+00:04:04,197 --> 00:04:09,160
+có bốn thứ thường đứng chắn trước cửa phòng mổ. Thứ nhất là chụp CT cho người đang sốc.
+
+64
+00:04:09,360 --> 00:04:14,470
+Thứ hai là chờ thêm xét nghiệm, chờ LRINEC, như thể một con số thấp có thể trấn an ta.
+
+65
+00:04:14,670 --> 00:04:19,700
+Thứ ba là chuyển viện trước khi cắt lọc, khi lần cắt lọc đầu hoàn toàn làm được tại chỗ.
+
+66
+00:04:19,900 --> 00:04:24,788
+Thứ tư là đi tìm buồng oxy cao áp. Các tổng quan châu Âu thống nhất rằng oxy cao áp
+
+67
+00:04:24,638 --> 00:04:26,558
+không được làm chậm phẫu thuật,
+
+68
+00:04:26,408 --> 00:04:31,810
+và không phải lý do duy nhất để chuyển viện. Ta sẽ bàn bằng chứng của oxy cao áp ở phần bốn.
+
+69
+00:04:33,260 --> 00:04:37,570
+Tóm các con số của hành trình sau mổ: trung vị 2 đến 3 lần cắt lọc,
+
+70
+00:04:37,770 --> 00:04:40,000
+khoảng 15% cần cắt cụt,
+
+71
+00:04:40,200 --> 00:04:43,630
+tới 30% người sống sót có di chứng thể chất nặng,
+
+72
+00:04:43,830 --> 00:04:49,039
+và tới 35% bị nhiễm trùng da mô mềm tái phát trong năm đầu. Những con số này nhắc ta
+
+73
+00:04:48,889 --> 00:04:50,545
+theo dõi sát sau ra viện,
+
+74
+00:04:50,395 --> 00:04:54,460
+và tư vấn cho gia đình ngay từ đầu về một quá trình điều trị dài.
+
+75
+00:04:55,910 --> 00:05:01,102
+Tình huống. Người bệnh ở phần một đã được cắt lọc cẳng chân lúc 2 giờ sáng. Mười giờ sau,
+
+76
+00:05:00,952 --> 00:05:05,011
+vùng đỏ và phù lan thêm lên khoeo, vượt khỏi ranh giới đã vẽ trên da;
+
+77
+00:05:04,861 --> 00:05:09,260
+noradrenaline phải tăng liều, lactate tăng. Lịch mổ lại dự kiến sau 24 giờ.
+
+78
+00:05:09,460 --> 00:05:11,210
+Câu hỏi: xử trí thế nào?
+
+79
+00:05:11,410 --> 00:05:14,120
+Quý vị có thể tạm dừng video để suy nghĩ.
+
+80
+00:05:22,720 --> 00:05:23,258
+Đáp án:
+
+81
+00:05:23,108 --> 00:05:28,298
+đưa lại phòng mổ ngay. Tổn thương lan và sốc nặng lên nghĩa là ổ nhiễm chưa được kiểm soát,
+
+82
+00:05:28,148 --> 00:05:33,283
+lần cắt lọc đầu chưa đủ. Khoảng 12 đến 24 giờ là mốc chậm nhất cho lần mổ lại có kế hoạch,
+
+83
+00:05:33,133 --> 00:05:37,493
+không phải mốc bắt buộc phải chờ. Đổi sang meropenem không thay được dao mổ,
+
+84
+00:05:37,343 --> 00:05:42,090
+và chụp cộng hưởng từ chỉ làm mất thời gian. Đây cũng là lý do nên vẽ ranh giới tổn
+
+85
+00:05:41,940 --> 00:05:43,530
+thương lên da ngay từ đầu.
+
+86
+00:05:44,980 --> 00:05:50,387
+Tóm lại phần hai. Mổ càng sớm càng tốt, lý tưởng trong 6 giờ, chậm nhất trong 12 giờ;
+
+87
+00:05:50,237 --> 00:05:52,490
+ở ngưỡng 24 giờ lợi ích không còn.
+
+88
+00:05:52,690 --> 00:05:55,909
+Mổ trước, chuyển sau; không để chụp phim, xét nghiệm,
+
+89
+00:05:55,759 --> 00:05:58,920
+chuyển viện hay oxy cao áp đứng chắn trước phòng mổ.
+
+90
+00:05:59,120 --> 00:06:03,430
+Cắt lọc tới mô chảy máu, giữ da còn tưới máu, và luôn gửi mô sâu nuôi cấy.
+
+91
+00:06:03,630 --> 00:06:06,969
+Mổ lại có kế hoạch sau 12 đến 24 giờ, rồi mỗi 1 đến 2 ngày;
+
+92
+00:06:06,819 --> 00:06:09,780
+tổn thương lan tiến triển thì đưa lại phòng mổ ngay.
+
+93
+00:06:09,980 --> 00:06:14,387
+Ở phần ba, chúng ta bàn về trụ cột thứ hai: kháng sinh, từ phổ kinh nghiệm,
+
+94
+00:06:14,237 --> 00:06:15,466
+thuốc kháng độc tố,
+
+95
+00:06:15,316 --> 00:06:20,234
+liều cao trong 24 giờ đầu cho tới thời gian điều trị ngắn. Cảm ơn quý đồng nghiệp đã
+
+96
+00:06:20,084 --> 00:06:22,050
+theo dõi Thư Viện Y Khoa Online.

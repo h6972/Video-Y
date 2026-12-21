@@ -1,0 +1,611 @@
+1
+00:00:04,900 --> 00:00:09,804
+Thưa quý đồng nghiệp, chào mừng quý vị đến với loạt bài Viêm cân mạc hoại tử,
+
+2
+00:00:09,654 --> 00:00:13,323
+hay rộng hơn là nhiễm trùng mô mềm hoại tử, gồm bốn phần,
+
+3
+00:00:13,173 --> 00:00:17,274
+dựa trên hướng dẫn của Hội Phẫu thuật Cấp cứu Thế giới năm 2022,
+
+4
+00:00:17,124 --> 00:00:19,620
+Hội Bệnh Truyền nhiễm Hoa Kỳ năm 2014,
+
+5
+00:00:19,470 --> 00:00:24,250
+đồng thuận Trung Quốc năm 2025 và tổng quan của mạng lưới SURFAST năm 2025.
+
+6
+00:00:24,450 --> 00:00:28,751
+Đây là cấp cứu ngoại khoa. Bước thực hành quan trọng nhất không phải chọn kháng sinh nào,
+
+7
+00:00:28,601 --> 00:00:32,342
+mà là phân biệt được nhiễm trùng hoại tử với một viêm mô tế bào thông thường,
+
+8
+00:00:32,192 --> 00:00:35,000
+và khoảng một nửa số ca bị chẩn đoán nhầm ở lần khám đầu.
+
+9
+00:00:35,200 --> 00:00:39,829
+Không có dấu ấn sinh học hay thang điểm nào đủ nhạy để loại trừ bệnh. Vì vậy phần một
+
+10
+00:00:39,679 --> 00:00:41,093
+tập trung vào bệnh sinh,
+
+11
+00:00:40,943 --> 00:00:42,938
+giải thích vì sao bệnh khó nhận ra,
+
+12
+00:00:42,788 --> 00:00:46,310
+và vào những tín hiệu lâm sàng buộc ta phải gọi phẫu thuật viên.
+
+13
+00:00:46,510 --> 00:00:50,508
+Ba phần sau bàn về kiểm soát ổ nhiễm, kháng sinh, và cuối cùng là hồi sức,
+
+14
+00:00:50,358 --> 00:00:53,940
+điều trị hỗ trợ, hoại thư Fournier và dự phòng cho người tiếp xúc.
+
+15
+00:00:55,390 --> 00:00:57,623
+Nhiễm trùng mô mềm hoại tử hiếm,
+
+16
+00:00:57,473 --> 00:01:04,131
+từ 0,2 đến 6,9 ca mỗi 100 nghìn người mỗi năm. Nhưng khoảng một nửa số ca bị chẩn đoán nhầm lúc đầu;
+
+17
+00:01:03,981 --> 00:01:07,060
+đồng thuận Trung Quốc còn ghi tới 50 đến 75%.
+
+18
+00:01:07,260 --> 00:01:13,490
+Một lý do là sốt chỉ gặp ở khoảng 40% người bệnh. Chờ sốt mới nghĩ tới là bỏ lỡ hơn một nửa.
+
+19
+00:01:13,690 --> 00:01:18,800
+Tử vong gộp từ 67 nghiên cứu với hơn 3.300 bệnh nhân là 23,5%,
+
+20
+00:01:18,650 --> 00:01:24,160
+đã giảm từ khoảng 28% trước năm 2000 xuống khoảng 20% sau năm 2000.
+
+21
+00:01:24,360 --> 00:01:30,278
+Trong đoàn hệ tiến cứu INFECT ở Bắc Âu, người có sốc nhiễm khuẩn có tử vong 90 ngày 26%,
+
+22
+00:01:30,128 --> 00:01:36,112
+so với 9% ở người không sốc. Từ 25 đến 50% người bệnh vào viện đã có sốc hoặc suy hô hấp,
+
+23
+00:01:35,962 --> 00:01:38,800
+nên đây thực sự là bệnh của khoa hồi sức.
+
+24
+00:01:40,250 --> 00:01:43,779
+Có ba trục phân loại. Theo độ sâu, ta có viêm mô tế bào hoại tử,
+
+25
+00:01:43,629 --> 00:01:48,160
+viêm cân mạc hoại tử và hoại tử cơ; nhưng độ sâu thật chỉ biết được trong phòng mổ.
+
+26
+00:01:48,360 --> 00:01:51,645
+Theo vi sinh, type 1 là đa khuẩn, chiếm khoảng một nửa;
+
+27
+00:01:51,495 --> 00:01:55,351
+type 2 là đơn khuẩn liên cầu hoặc tụ cầu vàng; type 3 gồm Vibrio,
+
+28
+00:01:55,201 --> 00:01:57,175
+Aeromonas và Clostridium. Lưu ý,
+
+29
+00:01:57,025 --> 00:02:01,907
+các nguồn chưa thống nhất xếp Vibrio vào type 2 hay type 3. Kết quả cấy lại đến quá
+
+30
+00:02:01,757 --> 00:02:04,130
+muộn để quyết định kháng sinh đầu tiên.
+
+31
+00:02:04,330 --> 00:02:09,960
+Vì vậy các tác giả châu Âu hiện ưu tiên phân loại theo vị trí: chi chiếm khoảng 70%,
+
+32
+00:02:09,810 --> 00:02:13,223
+tầng sinh môn và sinh dục khoảng 15%, còn vùng cổ,
+
+33
+00:02:13,073 --> 00:02:17,920
+ngực bụng và hốc mắt mỗi vùng dưới 5%. Vị trí biết được ngay tại giường.
+
+34
+00:02:18,120 --> 00:02:23,340
+Trong INFECT, nhiễm trùng chi trên liên quan mạnh với liên cầu nhóm A, tỷ số chênh 7,8,
+
+35
+00:02:23,190 --> 00:02:28,060
+còn vùng bụng và hậu môn sinh dục liên quan với đa khuẩn, tỷ số chênh 8. Tuy vậy,
+
+36
+00:02:27,910 --> 00:02:32,722
+tổng quan của Hua nhấn mạnh vị trí tự nó chưa đủ để thay đổi kháng sinh ban đầu,
+
+37
+00:02:32,572 --> 00:02:35,170
+vốn tối thiểu vẫn là beta lactam phổ rộng.
+
+38
+00:02:36,620 --> 00:02:41,002
+Hãy đi theo bệnh sinh của thể do liên cầu nhóm A. Khoảng một nửa có vết rách da,
+
+39
+00:02:40,852 --> 00:02:42,853
+nhưng nửa còn lại không rõ ngõ vào,
+
+40
+00:02:42,703 --> 00:02:45,710
+và khoảng một phần tư chỉ có chấn thương đụng dập kín,
+
+41
+00:02:45,560 --> 00:02:51,370
+không rách da. Tổn thương mô sâu làm tăng biểu hiện vimentin trên tế bào tiền thân sinh cơ và đại thực bào,
+
+42
+00:02:51,220 --> 00:02:55,760
+và liên cầu từ một đợt vãng khuẩn huyết thoáng qua, thường từ hầu họng, bám vào đó.
+
+43
+00:02:55,960 --> 00:03:00,354
+Tại chỗ, vi khuẩn tiết hàng loạt độc tố: protease, streptolysin, DNase,
+
+44
+00:03:00,204 --> 00:03:03,822
+protein M. Chúng ức chế việc huy động bạch cầu trung tính,
+
+45
+00:03:03,672 --> 00:03:06,990
+nên ổ nhiễm lan mà phản ứng viêm trên da lại kín đáo.
+
+46
+00:03:07,190 --> 00:03:09,520
+Độc tố gây kết tập tiểu cầu với bạch cầu,
+
+47
+00:03:09,370 --> 00:03:12,710
+bít mao mạch. Mô thiếu máu và hoại tử lan dọc mặt phẳng cân,
+
+48
+00:03:12,560 --> 00:03:15,740
+nhanh hơn rất nhiều so với những gì ta nhìn thấy trên da.
+
+49
+00:03:15,940 --> 00:03:17,684
+Hậu quả là sốc và suy đa tạng,
+
+50
+00:03:17,534 --> 00:03:22,837
+trong khi vùng mô chết không còn máu nuôi nên kháng sinh không thể tới được. Đó là lý do cốt lõi:
+
+51
+00:03:22,687 --> 00:03:27,459
+điều trị quyết định là cắt bỏ mô hoại tử. Thể đa khuẩn thì khác ở chỗ vi khuẩn hiếu khí
+
+52
+00:03:27,309 --> 00:03:31,550
+và kỵ khí hiệp đồng trên nền mô mất sức sống và bạch cầu suy yếu do bệnh nền.
+
+53
+00:03:33,000 --> 00:03:35,925
+Về cơ địa, đái tháo đường gặp ở 22 đến 59%,
+
+54
+00:03:35,775 --> 00:03:42,184
+béo phì 17 đến 31%. Nhưng cần nhớ một phần tư người bệnh hoàn toàn không có yếu tố thuận lợi nào,
+
+55
+00:03:42,034 --> 00:03:44,830
+nhất là thể do liên cầu ở người trẻ khỏe.
+
+56
+00:03:45,030 --> 00:03:49,782
+Thuốc kháng viêm không steroid có thể che lấp đau và sốt, làm chậm chẩn đoán;
+
+57
+00:03:49,632 --> 00:03:54,923
+thử nghiệm ngẫu nhiên ở viêm mô tế bào không cho thấy ibuprofen làm tăng bệnh hoại tử,
+
+58
+00:03:54,773 --> 00:04:00,123
+nhưng cơ quan quản lý dược Pháp và NICE đều cảnh báo. Đồng thuận Trung Quốc lưu ý thuốc
+
+59
+00:03:59,973 --> 00:04:03,470
+ức chế SGLT-2 có thể làm tăng nguy cơ hoại thư Fournier.
+
+60
+00:04:03,670 --> 00:04:08,657
+Hoại thư sinh hơi do Clostridium thường theo sau chấn thương, khoảng 70% ca;
+
+61
+00:04:08,507 --> 00:04:11,394
+riêng Clostridium septicum gây thể tự phát,
+
+62
+00:04:11,244 --> 00:04:15,340
+và khi gặp phải nghĩ tới ung thư đại tràng hoặc giảm bạch cầu.
+
+63
+00:04:15,540 --> 00:04:20,100
+Vibrio và Aeromonas, cùng với Clostridium và hội chứng sốc độc tố liên cầu,
+
+64
+00:04:19,950 --> 00:04:25,863
+được Hua xếp vào nhóm tác nhân đi kèm tử vong cao. Khi nhuộm Gram hoặc cấy gợi ý các tác nhân này,
+
+65
+00:04:25,713 --> 00:04:29,450
+phác đồ kháng sinh cần điều chỉnh riêng, ta sẽ bàn ở phần ba.
+
+66
+00:04:30,900 --> 00:04:31,798
+Trên lâm sàng,
+
+67
+00:04:31,648 --> 00:04:36,022
+hãy nhớ ba tín hiệu. Thứ nhất là đau không tương xứng với tổn thương nhìn thấy,
+
+68
+00:04:35,872 --> 00:04:39,283
+đau lan ra ngoài vùng đỏ. Ở thể do liên cầu khởi phát từ sâu,
+
+69
+00:04:39,133 --> 00:04:42,490
+đau tăng dần có thể là triệu chứng duy nhất trong nhiều giờ.
+
+70
+00:04:42,690 --> 00:04:45,905
+Thứ hai là nhiễm độc toàn thân: tụt huyết áp, lú lẫn,
+
+71
+00:04:45,755 --> 00:04:48,680
+suy thận cấp mà ổ nhiễm trên da trông có vẻ nhẹ.
+
+72
+00:04:48,880 --> 00:04:53,362
+Thứ ba là tiến triển dù đã dùng kháng sinh tĩnh mạch. Đồng thuận Trung Quốc coi đỏ và
+
+73
+00:04:53,212 --> 00:04:56,470
+cứng lan nhanh khi đang dùng kháng sinh là dấu hiệu cảnh báo.
+
+74
+00:04:56,670 --> 00:05:01,917
+Các dấu hiệu kinh điển như bọng nước xuất huyết, lép bép dưới da, mất cảm giác,
+
+75
+00:05:01,767 --> 00:05:07,338
+da cứng như gỗ và hoại tử da là dấu muộn. Trong loạt của Goh, bọng nước chỉ gặp 26%,
+
+76
+00:05:07,188 --> 00:05:11,080
+hoại tử da 24%, lép bép 20%. Chờ những dấu này là đã muộn.
+
+77
+00:05:12,530 --> 00:05:18,489
+Phân tích gộp của Fernando năm 2019, 23 nghiên cứu với gần 6 nghìn bệnh nhân,
+
+78
+00:05:18,339 --> 00:05:21,960
+cho bức tranh rõ ràng. Sốt chỉ có độ nhạy 46%.
+
+79
+00:05:22,160 --> 00:05:26,254
+Bọng nước xuất huyết và tụt huyết áp có độ đặc hiệu trên 95%,
+
+80
+00:05:26,104 --> 00:05:30,715
+nhưng độ nhạy chỉ 21 đến 25%. Có những dấu này thì gần như chắc chắn,
+
+81
+00:05:30,565 --> 00:05:33,430
+nhưng không có thì không loại trừ được gì.
+
+82
+00:05:33,630 --> 00:05:36,796
+Thang LRINEC từ 6 điểm trở lên có độ nhạy 68,2%,
+
+83
+00:05:36,646 --> 00:05:40,439
+nghĩa là cứ ba người bệnh thật thì một người có điểm thấp;
+
+84
+00:05:40,289 --> 00:05:45,214
+ngưỡng 8 điểm độ nhạy chỉ còn 40,8%. Trong nghiên cứu gốc của Wong năm 2004,
+
+85
+00:05:45,064 --> 00:05:50,680
+giá trị tiên đoán rất cao, nhưng các nghiên cứu tiến cứu lớn sau đó không lặp lại được.
+
+86
+00:05:52,130 --> 00:05:58,432
+LRINEC gồm sáu xét nghiệm thường quy. CRP từ 150 mi li gam mỗi lít trở lên được 4 điểm,
+
+87
+00:05:58,282 --> 00:06:01,402
+nặng ký nhất; bạch cầu, hemoglobin, natri,
+
+88
+00:06:01,252 --> 00:06:07,413
+creatinin và glucose mỗi mục 1 hoặc 2 điểm. Ví dụ: một người bệnh có CRP 230, cộng 4;
+
+89
+00:06:07,263 --> 00:06:11,090
+bạch cầu 14, dưới 15, 0 điểm; hemoglobin 14, 0 điểm.
+
+90
+00:06:11,290 --> 00:06:19,081
+Natri 133, dưới 135, cộng 2; creatinin 160 mi crô mol mỗi lít, trên 141, cộng 2;
+
+91
+00:06:18,931 --> 00:06:20,800
+glucose 7, 0 điểm.
+
+92
+00:06:21,000 --> 00:06:24,840
+Tổng 8 điểm, nhóm nguy cơ cao theo phân tầng của đồng thuận Trung Quốc:
+
+93
+00:06:24,690 --> 00:06:28,270
+5 điểm trở xuống là thấp, 6 đến 7 trung bình, từ 8 trở lên là cao.
+
+94
+00:06:28,470 --> 00:06:33,399
+Thông điệp quan trọng nhất của cảnh này nằm ở dòng kết luận: điểm cao củng cố nghi ngờ,
+
+95
+00:06:33,249 --> 00:06:38,067
+nhưng điểm thấp không được dùng để loại trừ. Đồng thuận Trung Quốc còn giới thiệu các
+
+96
+00:06:37,917 --> 00:06:40,978
+thang mới như SIARI và LARINF với độ nhạy khoảng 84%,
+
+97
+00:06:40,828 --> 00:06:43,450
+nhưng cũng chưa đủ để thay thế khám lâm sàng.
+
+98
+00:06:44,900 --> 00:06:50,236
+Về hình ảnh, X-quang chỉ thấy khí trong mô ở chưa tới một nửa số ca, độ nhạy 48,9%,
+
+99
+00:06:50,086 --> 00:06:55,610
+nên Hội Phẫu thuật Cấp cứu Thế giới khuyến cáo không dùng X-quang để loại trừ, mức 1B.
+
+100
+00:06:55,810 --> 00:07:00,147
+Chụp cắt lớp vi tính tốt hơn nhiều: khí dọc cân có độ nhạy 88,5%,
+
+101
+00:06:59,997 --> 00:07:05,107
+độ đặc hiệu 93,3%. Tổng quan của Hua cho rằng CT có giá trị nhất ở vùng bụng,
+
+102
+00:07:04,957 --> 00:07:08,649
+tầng sinh môn và đầu cổ, nơi cần biết lan rộng tới đâu,
+
+103
+00:07:08,499 --> 00:07:11,870
+và dấu hiệu cân không ngấm thuốc là đặc hiệu nhất.
+
+104
+00:07:12,070 --> 00:07:15,164
+Cộng hưởng từ rất nhạy nhưng kém đặc hiệu và mất thời gian,
+
+105
+00:07:15,014 --> 00:07:16,860
+không phù hợp cho người bệnh nặng.
+
+106
+00:07:17,060 --> 00:07:19,967
+Siêu âm tại giường có thể dùng ở người không ổn định,
+
+107
+00:07:19,817 --> 00:07:22,672
+mức 2C. Và khuyến cáo mạnh nhất của mục này, mức 1A:
+
+108
+00:07:22,522 --> 00:07:27,197
+hình ảnh không bao giờ được làm chậm hội chẩn và phẫu thuật. Người bệnh sốc có nghi ngờ
+
+109
+00:07:27,047 --> 00:07:28,810
+lâm sàng thì đi thẳng phòng mổ.
+
+110
+00:07:30,260 --> 00:07:34,964
+Ghép lại, lưu đồ tiếp cận rất ngắn. Khi có một trong ba tín hiệu, ngay lập tức cấy máu,
+
+111
+00:07:34,814 --> 00:07:38,941
+bắt đầu kháng sinh phổ rộng và gọi phẫu thuật viên. Kháng sinh không chờ mổ,
+
+112
+00:07:38,791 --> 00:07:40,250
+cũng không chờ bệnh phẩm.
+
+113
+00:07:40,450 --> 00:07:44,840
+Nếu người bệnh sốc hoặc suy tạng, hồi sức trên đường tới phòng mổ, không chụp phim.
+
+114
+00:07:45,040 --> 00:07:49,110
+Nếu ổn định, có thể chụp CT, với điều kiện không làm chậm hội chẩn.
+
+115
+00:07:49,310 --> 00:07:50,551
+Trong mọi trường hợp,
+
+116
+00:07:50,401 --> 00:07:55,539
+thám sát phẫu thuật là tiêu chuẩn vàng để xác định chẩn đoán. Nghi ngờ hợp lý đã đủ để thám sát;
+
+117
+00:07:55,389 --> 00:07:58,500
+một lần mổ không thấy hoại tử vẫn tốt hơn một lần bỏ sót.
+
+118
+00:07:59,950 --> 00:08:03,449
+Nghiệm pháp ngón tay có thể làm tại giường: gây tê tại chỗ,
+
+119
+00:08:03,299 --> 00:08:07,195
+rạch khoảng 2 cm xuống tới cân sâu. Dương tính khi không chảy máu,
+
+120
+00:08:07,045 --> 00:08:12,020
+có dịch đục như nước rửa thịt, và ngón tay tách mô dưới da khỏi cân một cách dễ dàng.
+
+121
+00:08:12,220 --> 00:08:16,183
+Trong mổ, hình ảnh điển hình là cân xám đục, dịch loãng như nước rửa bát,
+
+122
+00:08:16,033 --> 00:08:18,690
+mô không chảy máu và cơ không co khi kích thích.
+
+123
+00:08:18,890 --> 00:08:23,355
+Một bẫy cần biết: khoảng 14% người bệnh chỉ thấy phù nề ở lần mổ đầu,
+
+124
+00:08:23,205 --> 00:08:26,732
+hoại tử rõ ở lần sau. Vì vậy mổ thì hai là thường quy,
+
+125
+00:08:26,582 --> 00:08:30,859
+ta sẽ bàn kỹ ở phần hai. Sinh thiết cắt lạnh được WSES xếp mức 1C,
+
+126
+00:08:30,709 --> 00:08:33,110
+nhưng có thể âm tính giả do lấy mẫu.
+
+127
+00:08:33,310 --> 00:08:37,035
+Về vi sinh, mẫu mô sâu lấy trong mổ dương tính khoảng 80%,
+
+128
+00:08:36,885 --> 00:08:41,780
+trong khi cấy máu chỉ 11 đến 60%. Hãy gửi mô, không gửi tăm bông quệt bề mặt.
+
+129
+00:08:43,230 --> 00:08:46,395
+Tình huống. Một người đàn ông 42 tuổi khỏe mạnh,
+
+130
+00:08:46,245 --> 00:08:50,540
+đau cẳng chân phải tăng dần trong 24 giờ sau khi va vào bậc thang,
+
+131
+00:08:50,390 --> 00:08:55,375
+không rách da. Ba ngày trước anh bị viêm họng và tự uống ibuprofen. Mạch 124,
+
+132
+00:08:55,225 --> 00:08:58,578
+huyết áp 92 trên 58. Cẳng chân chỉ sưng nhẹ, đỏ mờ,
+
+133
+00:08:58,428 --> 00:09:01,530
+nhưng đau vượt ra ngoài vùng đỏ. LRINEC 8 điểm.
+
+134
+00:09:01,730 --> 00:09:03,960
+Câu hỏi: việc cần làm ngay là gì?
+
+135
+00:09:04,160 --> 00:09:07,030
+Quý vị có thể tạm dừng video để suy nghĩ.
+
+136
+00:09:15,630 --> 00:09:20,061
+Đáp án: kháng sinh, hồi sức và gọi phẫu thuật thám sát ngay. Đau không tương xứng,
+
+137
+00:09:19,911 --> 00:09:20,740
+tụt huyết áp,
+
+138
+00:09:20,590 --> 00:09:25,177
+chấn thương đụng dập kín sau viêm họng và dùng thuốc kháng viêm không steroid là kiểu
+
+139
+00:09:25,027 --> 00:09:29,719
+mẫu của thể do liên cầu nhóm A khởi phát từ sâu. Người bệnh đang tụt huyết áp nên không
+
+140
+00:09:29,569 --> 00:09:31,598
+chụp cộng hưởng từ hay chờ chọc hút;
+
+141
+00:09:31,448 --> 00:09:33,060
+điểm LRINEC cao chỉ củng cố,
+
+142
+00:09:32,910 --> 00:09:37,550
+kể cả nếu điểm thấp thì quyết định vẫn vậy. Ta sẽ theo ca này vào phòng mổ ở phần hai.
+
+143
+00:09:39,000 --> 00:09:42,945
+Tóm lại phần một. Nhiễm trùng mô mềm hoại tử là cấp cứu ngoại khoa;
+
+144
+00:09:42,795 --> 00:09:45,778
+một nửa số ca bị chẩn đoán nhầm, sốt chỉ có ở 40%,
+
+145
+00:09:45,628 --> 00:09:48,270
+tử vong khoảng một phần năm đến một phần tư.
+
+146
+00:09:48,470 --> 00:09:52,920
+Độc tố vi khuẩn bít vi mạch, hoại tử lan theo cân nhanh hơn những gì thấy trên da,
+
+147
+00:09:52,770 --> 00:09:54,860
+và kháng sinh không tới được mô chết.
+
+148
+00:09:55,060 --> 00:09:58,519
+Hãy nhớ ba tín hiệu: đau không tương xứng, nhiễm độc toàn thân,
+
+149
+00:09:58,369 --> 00:10:00,410
+và tiến triển dù đã dùng kháng sinh.
+
+150
+00:10:00,610 --> 00:10:05,560
+LRINEC và hình ảnh chỉ hỗ trợ, không loại trừ được, và không được làm chậm phòng mổ.
+
+151
+00:10:05,760 --> 00:10:10,519
+Thám sát phẫu thuật là tiêu chuẩn vàng. Ở phần hai, chúng ta bàn về kiểm soát ổ nhiễm:
+
+152
+00:10:10,369 --> 00:10:11,752
+mổ trong bao nhiêu giờ,
+
+153
+00:10:11,602 --> 00:10:16,950
+cắt lọc tới đâu và vì sao phải mổ lại. Cảm ơn quý đồng nghiệp đã theo dõi Thư Viện Y Khoa Online.

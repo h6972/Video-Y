@@ -1,0 +1,583 @@
+1
+00:00:04,900 --> 00:00:06,092
+Thưa quý đồng nghiệp,
+
+2
+00:00:05,942 --> 00:00:10,010
+chào mừng quý vị đến với phần ba của loạt bài Viêm cân mạc hoại tử: kháng sinh.
+
+3
+00:00:10,210 --> 00:00:14,494
+Kháng sinh là trụ cột thứ hai bên cạnh dao mổ, và phải bắt đầu ngay khi nghi ngờ,
+
+4
+00:00:14,344 --> 00:00:16,280
+không chờ phẫu thuật hay bệnh phẩm.
+
+5
+00:00:16,480 --> 00:00:19,624
+Kháng sinh trong bệnh này phải đạt ba mục tiêu cùng lúc:
+
+6
+00:00:19,474 --> 00:00:24,062
+phổ đủ rộng vì đa số ca là đa khuẩn; giảm sản xuất độc tố khi nghi liên cầu nhóm A;
+
+7
+00:00:23,912 --> 00:00:27,270
+và đạt nồng độ đủ trong mô ở người bệnh sốc, phù và hoại tử.
+
+8
+00:00:27,470 --> 00:00:31,319
+Chúng ta sẽ đi qua phác đồ kinh nghiệm của các hội, thuốc kháng độc tố,
+
+9
+00:00:31,169 --> 00:00:35,851
+bảng liều 24 giờ đầu, kháng sinh theo tác nhân, và cuối cùng là câu hỏi thực hành nhất:
+
+10
+00:00:35,701 --> 00:00:36,580
+ngừng khi nào.
+
+11
+00:00:38,030 --> 00:00:44,803
+Mạng lưới SURFAST của vùng Đại Paris năm 2025 tóm tắt thành tám nguyên tắc. Hai nguyên tắc đầu:
+
+12
+00:00:44,653 --> 00:00:47,940
+kháng sinh tĩnh mạch luôn đi cùng phẫu thuật,
+
+13
+00:00:47,790 --> 00:00:52,750
+và không trì hoãn. WSES năm 2018 xếp kháng sinh sớm và mạnh ở mức 1B.
+
+14
+00:00:52,950 --> 00:00:57,188
+Phổ ban đầu phải rộng, phủ Gram dương và kỵ khí, Gram âm tuỳ vị trí;
+
+15
+00:00:57,038 --> 00:01:03,321
+WSES khuyến cáo phủ cả tụ cầu kháng methicillin và Gram âm theo kinh nghiệm. Khi nghi liên cầu nhóm A,
+
+16
+00:01:03,171 --> 00:01:07,650
+phối hợp beta lactam với một thuốc kháng độc tố trong 48 đến 72 giờ đầu.
+
+17
+00:01:07,850 --> 00:01:10,997
+Dùng liều cao, truyền kéo dài, theo dõi nồng độ thuốc,
+
+18
+00:01:10,847 --> 00:01:14,160
+và thêm aminoglycoside khi có nhiễm khuẩn huyết hoặc sốc.
+
+19
+00:01:14,360 --> 00:01:16,824
+Cuối cùng là xuống thang theo cấy mô,
+
+20
+00:01:16,674 --> 00:01:22,267
+và ngừng 48 đến 72 giờ sau lần cắt lọc cuối khi lâm sàng cải thiện. Lưu ý khung SURFAST
+
+21
+00:01:22,117 --> 00:01:24,581
+là tổng quan của một nhóm chuyên gia,
+
+22
+00:01:24,431 --> 00:01:26,270
+không phân hạng theo GRADE.
+
+23
+00:01:27,720 --> 00:01:33,061
+Các hội thống nhất về khung nhưng khác nhau ở mức mặc định phủ tụ cầu kháng
+
+24
+00:01:32,911 --> 00:01:36,106
+methicillin. WSES 2022 chia theo độ ổn định:
+
+25
+00:01:35,956 --> 00:01:39,428
+người bệnh ổn định dùng amoxicillin clavulanate,
+
+26
+00:01:39,278 --> 00:01:44,480
+hoặc ceftriaxone hay cefotaxime phối hợp metronidazole, cộng clindamycin.
+
+27
+00:01:44,680 --> 00:01:49,703
+Người bệnh không ổn định dùng piperacillin tazobactam, meropenem hoặc imipenem,
+
+28
+00:01:49,553 --> 00:01:55,070
+cộng linezolid hoặc một thuốc chống tụ cầu kháng methicillin khác, và cộng clindamycin.
+
+29
+00:01:55,270 --> 00:02:00,455
+IDSA năm 2014 khuyến cáo phác đồ rộng có vancomycin hoặc linezolid ngay từ đầu,
+
+30
+00:02:00,305 --> 00:02:05,682
+mức strong, chứng cứ low. Đồng thuận Trung Quốc đưa bốn phác đồ đều có vancomycin,
+
+31
+00:02:05,532 --> 00:02:07,020
+nhưng không ghi liều.
+
+32
+00:02:07,220 --> 00:02:12,489
+Nhóm châu Âu, ở vùng ít tụ cầu kháng methicillin, lấy beta lactam phổ rộng làm nền,
+
+33
+00:02:12,339 --> 00:02:16,868
+thêm aminoglycoside khi sốc, thêm clindamycin khi nghi liên cầu nhóm A,
+
+34
+00:02:16,718 --> 00:02:22,110
+và chỉ thêm thuốc chống tụ cầu kháng methicillin khi có yếu tố nguy cơ. Tại Việt Nam,
+
+35
+00:02:21,960 --> 00:02:24,700
+hãy theo kháng sinh đồ của từng bệnh viện.
+
+36
+00:02:26,150 --> 00:02:31,291
+Tổng quan của Hua đưa ra bốn nhóm yếu tố để mở rộng phổ. Thêm clindamycin khi bệnh cảnh
+
+37
+00:02:31,141 --> 00:02:32,553
+gợi ý liên cầu nhóm A:
+
+38
+00:02:32,403 --> 00:02:37,143
+nhiễm trùng ở chi hoặc đầu cổ, không bệnh nền, chấn thương đụng dập, tiêm chích,
+
+39
+00:02:36,993 --> 00:02:40,700
+dùng thuốc kháng viêm không steroid, mắc phải ngoài cộng đồng.
+
+40
+00:02:40,900 --> 00:02:45,532
+Thêm carbapenem khi có nguy cơ Gram âm kháng thuốc: nhiễm trùng bệnh viện,
+
+41
+00:02:45,382 --> 00:02:48,075
+đã dùng beta lactam hoặc quinolon gần đây,
+
+42
+00:02:47,925 --> 00:02:53,647
+tiền sử mang vi khuẩn sinh beta lactamase phổ rộng. SURFAST lưu ý ở vùng tỷ lệ này dưới 10%,
+
+43
+00:02:53,497 --> 00:02:56,554
+không dùng carbapenem chỉ vì một yếu tố đơn độc;
+
+44
+00:02:56,404 --> 00:02:59,400
+và carbapenem có thể thấm kém vào mô thiếu máu.
+
+45
+00:02:59,600 --> 00:03:04,970
+Thêm thuốc chống tụ cầu kháng methicillin khi người bệnh sống ở cơ sở chăm sóc dài hạn,
+
+46
+00:03:04,820 --> 00:03:09,950
+lọc máu, có thiết bị xuyên da hoặc tiền sử mang tụ cầu kháng methicillin. Ở trẻ em,
+
+47
+00:03:09,800 --> 00:03:14,390
+khoảng 30% chủng sinh độc tố PVL là kháng methicillin, nên phủ thường quy.
+
+48
+00:03:14,590 --> 00:03:19,456
+Và thêm amikacin khi có nhiễm khuẩn huyết hoặc sốc: phủ thêm trực khuẩn Gram âm,
+
+49
+00:03:19,306 --> 00:03:23,700
+kể cả chủng sinh beta lactamase phổ rộng, mà không phải dùng carbapenem.
+
+50
+00:03:25,150 --> 00:03:30,195
+SURFAST đưa ra ba lưu đồ kháng sinh kinh nghiệm theo vị trí giải phẫu. Khung này được
+
+51
+00:03:30,045 --> 00:03:32,440
+xây ở vùng ít tụ cầu kháng methicillin,
+
+52
+00:03:32,290 --> 00:03:37,220
+nhiều vi khuẩn sinh beta lactamase phổ rộng, nên phải áp dụng theo dịch tễ tại chỗ.
+
+53
+00:03:37,420 --> 00:03:40,331
+Với nhiễm trùng chi, lựa chọn dựa trên năm yếu tố:
+
+54
+00:03:40,181 --> 00:03:44,915
+mắc phải ở cộng đồng hay liên quan chăm sóc y tế, dị ứng beta lactam, dấu hiệu sốc,
+
+55
+00:03:44,765 --> 00:03:48,616
+bệnh nền, và bằng chứng cầu khuẩn Gram dương. Người không bệnh nền,
+
+56
+00:03:48,466 --> 00:03:54,470
+mắc ở cộng đồng mà soi thấy cầu khuẩn Gram dương xếp chuỗi có thể chỉ cần amoxicillin clavulanate làm nền.
+
+57
+00:03:54,670 --> 00:03:57,862
+Vùng bụng và tầng sinh môn trên 80% là đa khuẩn;
+
+58
+00:03:57,712 --> 00:04:01,220
+lựa chọn dựa trên dị ứng beta lactam và dấu hiệu sốc.
+
+59
+00:04:01,420 --> 00:04:05,605
+Vùng mặt cổ, gần một nửa xuất phát từ răng; lựa chọn dựa trên nguy cơ đa kháng,
+
+60
+00:04:05,455 --> 00:04:08,210
+dị ứng và độ nặng, và luôn phải nghĩ tới đường thở.
+
+61
+00:04:09,660 --> 00:04:14,731
+Clindamycin ức chế tổng hợp độc tố tại ribosome. Tác dụng kháng độc tố của nó độc lập
+
+62
+00:04:14,581 --> 00:04:16,121
+với tính nhạy của chủng,
+
+63
+00:04:15,971 --> 00:04:20,057
+và trong ổ nhiễm mật độ vi khuẩn cao, khi vi khuẩn tăng trưởng chậm,
+
+64
+00:04:19,907 --> 00:04:23,010
+clindamycin giữ hiệu lực trong khi penicillin giảm.
+
+65
+00:04:23,210 --> 00:04:29,136
+Nhưng clindamycin không bao giờ dùng đơn độc, vì liên cầu nhóm A có thể kháng:
+
+66
+00:04:28,986 --> 00:04:34,320
+tỷ lệ kháng macrolide dưới 5% ở Mỹ, 8,2% ở Đức và 18,3% ở Tây Ban Nha.
+
+67
+00:04:34,520 --> 00:04:37,159
+Linezolid cũng ức chế giải phóng độc tố,
+
+68
+00:04:37,009 --> 00:04:42,448
+và SURFAST đánh giá linezolid không thua clindamycin khi làm thuốc bổ trợ. Đây là lựa
+
+69
+00:04:42,298 --> 00:04:45,248
+chọn hợp lý ở nơi kháng clindamycin phổ biến,
+
+70
+00:04:45,098 --> 00:04:48,110
+với ưu điểm phủ thêm tụ cầu kháng methicillin.
+
+71
+00:04:48,310 --> 00:04:53,754
+Thuốc kháng độc tố được dùng trong 48 đến 72 giờ đầu. Ở người giảm bạch cầu trung tính,
+
+72
+00:04:53,604 --> 00:04:55,518
+nơi liên cầu nhóm A rất hiếm,
+
+73
+00:04:55,368 --> 00:05:01,420
+không thêm clindamycin. Và chưa có bằng chứng vancomycin hay daptomycin có tác dụng kháng độc tố.
+
+74
+00:05:02,870 --> 00:05:08,698
+Bằng chứng lâm sàng là quan sát. Nghiên cứu lớn nhất của Babiker năm 2021,
+
+75
+00:05:08,548 --> 00:05:13,455
+ghép điểm xu hướng trên 1.079 ca liên cầu nhóm A xâm lấn ở Mỹ:
+
+76
+00:05:13,305 --> 00:05:18,827
+tử vong trong viện 6,5% ở nhóm có clindamycin so với 11% ở nhóm không,
+
+77
+00:05:18,677 --> 00:05:22,740
+tỷ số chênh hiệu chỉnh 0,44, số cần điều trị là 20.
+
+78
+00:05:22,940 --> 00:05:27,018
+Hai lưu ý. Ở liên cầu tan máu beta không thuộc nhóm A hay B,
+
+79
+00:05:26,868 --> 00:05:31,272
+clindamycin bổ trợ lại có xu hướng tăng tử vong, tỷ số chênh 2,6,
+
+80
+00:05:31,122 --> 00:05:36,967
+dù không có ý nghĩa thống kê. Và Hall nhắc rằng đoàn hệ này chỉ có 12 ca nhiễm trùng mô
+
+81
+00:05:36,817 --> 00:05:38,408
+mềm hoại tử. Trước đó,
+
+82
+00:05:38,258 --> 00:05:43,644
+Carapetis trên 84 ca ghi nhận tử vong 30 ngày 15% khi có clindamycin so với 39%,
+
+83
+00:05:43,494 --> 00:05:45,870
+dù nhóm dùng clindamycin nặng hơn.
+
+84
+00:05:47,320 --> 00:05:52,229
+Hơn một nửa người bệnh có sốc lúc vào viện; thể tích phân bố tăng, albumin giảm,
+
+85
+00:05:52,079 --> 00:05:58,652
+thuốc khó khuếch tán vào mô hoại tử. Vì vậy SURFAST dùng liều đầy đủ trong 24 giờ đầu bất kể chức năng thận,
+
+86
+00:05:58,502 --> 00:06:00,258
+beta lactam truyền kéo dài:
+
+87
+00:06:00,108 --> 00:06:04,601
+piperacillin tazobactam nạp 4 gam rồi 4 gam mỗi 6 giờ truyền trong 4 giờ;
+
+88
+00:06:04,451 --> 00:06:08,110
+meropenem nạp 2 gam rồi 2 gam mỗi 8 giờ truyền trong 4 giờ.
+
+89
+00:06:08,310 --> 00:06:12,893
+Clindamycin 600 mi li gam mỗi 6 giờ hoặc 900 mi li gam mỗi 8 giờ;
+
+90
+00:06:12,743 --> 00:06:16,780
+linezolid 600 mi li gam mỗi 12 giờ, các nguồn thống nhất.
+
+91
+00:06:16,980 --> 00:06:23,091
+Vancomycin và daptomycin là nơi các nguồn lệch nhau nhiều nhất. SURFAST cho vancomycin
+
+92
+00:06:22,941 --> 00:06:28,290
+nạp 30 mi li gam mỗi ký rồi truyền liên tục 30 mi li gam mỗi ký mỗi 24 giờ;
+
+93
+00:06:28,140 --> 00:06:33,697
+WSES 2022 ghi 15 đến 20 mi li gam mỗi ký mỗi 8 giờ ở phần nhiễm trùng hoại tử,
+
+94
+00:06:33,547 --> 00:06:39,658
+nhưng mỗi 12 giờ ở phần nhiễm trùng da chung. Daptomycin dao động từ 4 đến 6 mi li gam
+
+95
+00:06:39,508 --> 00:06:46,590
+mỗi ký theo IDSA tới 10 theo SURFAST. Dấu sao trên bảng đánh dấu chỗ chính nguồn tự ghi hai giá trị.
+
+96
+00:06:46,790 --> 00:06:51,106
+Amikacin 25 mi li gam mỗi ký, gentamicin 5 đến 7 mi li gam mỗi ký,
+
+97
+00:06:50,956 --> 00:06:53,316
+một lần mỗi 24 giờ. Sau 24 giờ đầu,
+
+98
+00:06:53,166 --> 00:06:58,619
+chỉnh theo độ thanh thải creatinin và nồng độ thuốc đo trước liều thứ năm hoặc ở giờ
+
+99
+00:06:58,469 --> 00:07:03,290
+48. Quý đồng nghiệp vui lòng đối chiếu với chế phẩm và phác đồ tại đơn vị.
+
+100
+00:07:04,740 --> 00:07:08,734
+Khi đã có kết quả vi sinh, thu hẹp phổ. Với liên cầu nhóm A,
+
+101
+00:07:08,584 --> 00:07:13,475
+IDSA khuyến cáo penicillin phối hợp clindamycin, mức strong, chứng cứ low:
+
+102
+00:07:13,325 --> 00:07:16,551
+penicillin 2 đến 4 triệu đơn vị mỗi 4 đến 6 giờ,
+
+103
+00:07:16,401 --> 00:07:19,370
+clindamycin 600 đến 900 mi li gam mỗi 8 giờ.
+
+104
+00:07:19,570 --> 00:07:24,059
+Với tụ cầu vàng nhạy methicillin, dùng oxacillin hoặc cefazolin;
+
+105
+00:07:23,909 --> 00:07:27,720
+chủng kháng thì vancomycin, linezolid hoặc daptomycin.
+
+106
+00:07:27,920 --> 00:07:32,486
+Với Clostridium, phác đồ xác định là penicillin cộng clindamycin,
+
+107
+00:07:32,336 --> 00:07:36,630
+và lưu ý khoảng 5% Clostridium perfringens kháng clindamycin.
+
+108
+00:07:36,830 --> 00:07:39,877
+Với Vibrio, nhóm tetracycline là lựa chọn,
+
+109
+00:07:39,727 --> 00:07:45,532
+thay thế bằng cefotaxime hoặc ciprofloxacin. Aeromonas thường nhạy fluoroquinolon,
+
+110
+00:07:45,382 --> 00:07:50,980
+aminoglycoside, cephalosporin thế hệ ba, piperacillin tazobactam và carbapenem.
+
+111
+00:07:52,430 --> 00:07:57,287
+Thời gian kháng sinh là nơi thực hành thay đổi nhiều nhất. Các hướng dẫn cũ đề nghị
+
+112
+00:07:57,137 --> 00:08:00,690
+dùng tới khi không còn cần cắt lọc và hết sốt 48 đến 72 giờ;
+
+113
+00:08:00,540 --> 00:08:04,660
+trên thực tế các trung tâm dùng 7 đến 14 ngày, trung vị 9 đến 16 ngày.
+
+114
+00:08:04,860 --> 00:08:10,718
+Tổng quan của Mitaka năm 2026 tập hợp các dữ liệu mới. Hội Nhiễm khuẩn Phẫu thuật năm
+
+115
+00:08:10,568 --> 00:08:15,352
+2020 ủng hộ liệu trình dưới 7 ngày. Phân tích gộp của Lyons năm 2023,
+
+116
+00:08:15,202 --> 00:08:19,583
+bốn nghiên cứu, 532 bệnh nhân, không thấy khác biệt về tử vong,
+
+117
+00:08:19,433 --> 00:08:23,210
+tái phát hay cắt cụt giữa 7 ngày trở xuống và dài hơn.
+
+118
+00:08:23,410 --> 00:08:28,316
+Nghiên cứu của Kenneally dừng kháng sinh trong 48 giờ sau lần cắt lọc cuối giúp rút
+
+119
+00:08:28,166 --> 00:08:31,410
+ngắn nằm viện từ 10 xuống 7 ngày. Ở hoại thư Fournier,
+
+120
+00:08:31,260 --> 00:08:35,880
+Lauerman trên 168 bệnh nhân cũng không thấy khác biệt giữa các nhóm thời gian.
+
+121
+00:08:36,080 --> 00:08:40,929
+Vì vậy SURFAST và nhóm Pháp đề nghị ngừng 48 đến 72 giờ sau lần cắt lọc cuối,
+
+122
+00:08:40,779 --> 00:08:43,004
+khi lâm sàng cải thiện và hết sốt;
+
+123
+00:08:42,854 --> 00:08:48,314
+Hall thận trọng hơn với ít nhất 72 giờ và tổng 7 đến 14 ngày. Chuyển đường uống chỉ sau
+
+124
+00:08:48,164 --> 00:08:49,840
+khi đã cắt lọc hoàn toàn.
+
+125
+00:08:51,290 --> 00:08:55,645
+Tình huống. Người bệnh của chúng ta đang dùng piperacillin tazobactam,
+
+126
+00:08:55,495 --> 00:09:00,812
+vancomycin và clindamycin. Mô sâu trong mổ mọc Streptococcus pyogenes nhạy penicillin,
+
+127
+00:09:00,662 --> 00:09:04,657
+cấy máu cùng chủng. Đã mổ ba lần, lần cuối không còn mô hoại tử,
+
+128
+00:09:04,507 --> 00:09:07,240
+người bệnh vẫn cần noradrenaline liều thấp.
+
+129
+00:09:07,440 --> 00:09:09,510
+Câu hỏi: phác đồ tiếp theo là gì?
+
+130
+00:09:09,710 --> 00:09:12,260
+Quý vị có thể tạm dừng video để suy nghĩ.
+
+131
+00:09:20,860 --> 00:09:23,295
+Đáp án: penicillin cộng clindamycin,
+
+132
+00:09:23,145 --> 00:09:28,818
+và lên kế hoạch ngừng 48 đến 72 giờ sau lần cắt lọc cuối khi lâm sàng cải thiện. Đây là
+
+133
+00:09:28,668 --> 00:09:31,611
+nhiễm đơn khuẩn liên cầu nhóm A đã xác định,
+
+134
+00:09:31,461 --> 00:09:32,944
+đúng khuyến cáo IDSA;
+
+135
+00:09:32,794 --> 00:09:38,911
+bỏ vancomycin và phổ Gram âm không cần thiết. Clindamycin không bao giờ dùng đơn độc. Còn sốc,
+
+136
+00:09:38,761 --> 00:09:44,370
+ở phần bốn ta sẽ bàn về hội chứng sốc độc tố liên cầu và globulin miễn dịch tĩnh mạch.
+
+137
+00:09:45,820 --> 00:09:50,218
+Tóm lại phần ba. Kháng sinh bắt đầu ngay khi nghi ngờ, nền là beta lactam phổ rộng,
+
+138
+00:09:50,068 --> 00:09:52,930
+mở rộng theo yếu tố nguy cơ và kháng sinh đồ tại chỗ.
+
+139
+00:09:53,130 --> 00:09:58,572
+Thêm clindamycin hoặc linezolid trong 48 đến 72 giờ đầu khi nghi liên cầu nhóm A,
+
+140
+00:09:58,422 --> 00:10:01,120
+không bao giờ dùng clindamycin đơn độc.
+
+141
+00:10:01,320 --> 00:10:05,704
+Dùng liều đầy đủ trong 24 giờ đầu, truyền kéo dài, thêm amikacin khi sốc,
+
+142
+00:10:05,554 --> 00:10:08,430
+rồi chỉnh theo chức năng thận và nồng độ thuốc.
+
+143
+00:10:08,630 --> 00:10:10,700
+Thu hẹp phổ theo cấy mô sâu.
+
+144
+00:10:10,900 --> 00:10:15,940
+Và ngừng 48 đến 72 giờ sau lần cắt lọc cuối khi đã kiểm soát ổ nhiễm. Ở phần cuối,
+
+145
+00:10:15,790 --> 00:10:19,280
+chúng ta bàn về hồi sức, globulin miễn dịch, oxy cao áp,
+
+146
+00:10:19,130 --> 00:10:25,720
+hoại thư Fournier và dự phòng cho người tiếp xúc. Cảm ơn quý đồng nghiệp đã theo dõi Thư Viện Y Khoa Online.

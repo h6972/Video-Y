@@ -1,0 +1,583 @@
+1
+00:00:04,900 --> 00:00:06,114
+Thưa quý đồng nghiệp,
+
+2
+00:00:05,964 --> 00:00:09,610
+chào mừng quý vị đến với phần cuối của loạt bài Viêm cân mạc hoại tử.
+
+3
+00:00:09,810 --> 00:00:14,229
+Sau dao mổ và kháng sinh, phần còn lại là việc của khoa hồi sức: chống sốc,
+
+4
+00:00:14,079 --> 00:00:16,335
+xử trí hội chứng sốc độc tố liên cầu,
+
+5
+00:00:16,185 --> 00:00:20,605
+và quyết định có dùng các điều trị hỗ trợ như globulin miễn dịch tĩnh mạch,
+
+6
+00:00:20,455 --> 00:00:21,800
+oxy cao áp hay không.
+
+7
+00:00:22,000 --> 00:00:27,470
+Chúng ta cũng sẽ bàn về hoại thư Fournier theo Hội Tiết niệu châu Âu năm 2026,
+
+8
+00:00:27,320 --> 00:00:28,630
+các thể đặc biệt,
+
+9
+00:00:28,830 --> 00:00:30,511
+và một việc rất dễ quên:
+
+10
+00:00:30,361 --> 00:00:35,297
+dự phòng cho người tiếp xúc trong gia đình khi tác nhân là liên cầu nhóm A,
+
+11
+00:00:35,147 --> 00:00:39,380
+theo hướng dẫn của Cơ quan An ninh Y tế Vương quốc Anh năm 2023.
+
+12
+00:00:40,830 --> 00:00:46,365
+Hơn một nửa người bệnh có sốc lúc vào viện. WSES khuyến cáo hồi sức sớm và tích cực,
+
+13
+00:00:46,215 --> 00:00:50,403
+mức 1A, và dẫn theo Chiến dịch Sống còn Nhiễm khuẩn huyết 2021:
+
+14
+00:00:50,253 --> 00:00:55,852
+dịch tinh thể 30 mi li lít mỗi ký trong 3 giờ đầu, noradrenaline là vận mạch đầu tay,
+
+15
+00:00:55,702 --> 00:01:00,980
+thêm vasopressin khi cần, hydrocortisone 50 mi li gam mỗi 6 giờ khi sốc kéo dài.
+
+16
+00:01:01,180 --> 00:01:05,166
+Nét riêng thứ nhất là thoát mạch: trong hội chứng sốc độc tố liên cầu,
+
+17
+00:01:05,016 --> 00:01:09,003
+nhu cầu dịch có thể lên 10 đến 12 lít mỗi ngày, albumin máu giảm nặng;
+
+18
+00:01:08,853 --> 00:01:11,250
+cộng thêm vết mổ rộng tiết dịch liên tục.
+
+19
+00:01:11,450 --> 00:01:16,659
+Thứ hai, độc tố gây tan máu, hematocrit tụt nhanh mà không có đông máu nội mạch rải rác,
+
+20
+00:01:16,509 --> 00:01:21,200
+nên Stevens cho rằng hematocrit phản ánh nhu cầu truyền máu tốt hơn hemoglobin.
+
+21
+00:01:21,400 --> 00:01:25,098
+Thứ ba, sốc độc tố có thể gây bệnh cơ tim giảm động toàn bộ,
+
+22
+00:01:24,948 --> 00:01:28,350
+hồi phục hoàn toàn sau 3 đến 24 tháng ở người sống sót.
+
+23
+00:01:29,800 --> 00:01:34,781
+Đồng thuận Trung Quốc năm 2025 nhấn mạnh vài điểm chăm sóc nền. Đau tăng lên phải được
+
+24
+00:01:34,631 --> 00:01:38,151
+xem là dấu hiệu bệnh tiến triển cho tới khi chứng minh khác,
+
+25
+00:01:38,001 --> 00:01:40,510
+trước khi dùng thuốc giảm đau hay an thần.
+
+26
+00:01:40,710 --> 00:01:43,377
+Đây là nhóm nguy cơ cao huyết khối tĩnh mạch;
+
+27
+00:01:43,227 --> 00:01:46,620
+đánh giá nguy cơ trong 24 giờ đầu và ngay sau mỗi cuộc mổ.
+
+28
+00:01:46,820 --> 00:01:49,596
+Nhu cầu năng lượng có thể gấp đôi nhu cầu cơ bản;
+
+29
+00:01:49,446 --> 00:01:52,330
+hỗ trợ dinh dưỡng bắt đầu khi điểm sàng lọc trên 3.
+
+30
+00:01:52,530 --> 00:01:56,810
+Với nhiễm trùng vùng cổ, phù có thể đe doạ đường thở; khi cần kiểm soát lâu,
+
+31
+00:01:56,660 --> 00:01:59,907
+ưu tiên mở khí quản. Đồng thuận gợi ý corticoid ngắn hạn,
+
+32
+00:01:59,757 --> 00:02:03,384
+ví dụ dexamethasone 10 mi li gam, cho phù đường thở nhẹ đến vừa,
+
+33
+00:02:03,234 --> 00:02:06,808
+nhưng chính đồng thuận này không khuyến cáo corticoid liều cao;
+
+34
+00:02:06,658 --> 00:02:09,470
+đây là điểm chưa nhất quán, nên cân nhắc từng ca.
+
+35
+00:02:10,920 --> 00:02:16,691
+Cơ sở của globulin miễn dịch là trung hoà ngoại độc tố và siêu kháng nguyên của liên
+
+36
+00:02:16,541 --> 00:02:23,450
+cầu. Thử nghiệm của Darenberg năm 2003 ở hội chứng sốc độc tố liên cầu dừng sớm với chỉ 21 bệnh nhân:
+
+37
+00:02:23,300 --> 00:02:26,796
+tử vong 10% so với 36%, không có ý nghĩa thống kê,
+
+38
+00:02:26,646 --> 00:02:30,410
+nhưng điểm suy tạng cải thiện nhanh hơn ở ngày 2 và 3.
+
+39
+00:02:30,610 --> 00:02:36,642
+Phân tích gộp của Parks năm 2018 ở người sốc độc tố liên cầu đã dùng clindamycin:
+
+40
+00:02:36,492 --> 00:02:39,111
+tử vong giảm từ 33,7% xuống 15,7%,
+
+41
+00:02:38,961 --> 00:02:44,920
+nguy cơ tương đối 0,47 từ các nghiên cứu không ngẫu nhiên, số cần điều trị là 6.
+
+42
+00:02:45,120 --> 00:02:45,898
+Ngược lại,
+
+43
+00:02:45,748 --> 00:02:52,435
+thử nghiệm INSTINCT năm 2017 trên 100 bệnh nhân nhiễm trùng mô mềm hoại tử nói chung không thấy lợi ích:
+
+44
+00:02:52,285 --> 00:02:54,697
+điểm thể chất ở ngày 180 không khác,
+
+45
+00:02:54,547 --> 00:02:58,783
+tử vong 90 ngày 18% so với 22%. Nhưng chỉ 18% có liên cầu nhóm A,
+
+46
+00:02:58,633 --> 00:03:04,251
+nên thử nghiệm thiếu lực đúng ở nhóm có cơ sở sinh học nhất. Các nguồn chúng tôi đã đọc
+
+47
+00:03:04,101 --> 00:03:06,450
+không thống nhất một liều lâm sàng,
+
+48
+00:03:06,300 --> 00:03:08,650
+nên liều dùng theo phác đồ tại chỗ.
+
+49
+00:03:10,100 --> 00:03:13,693
+Đặt ba điều trị hỗ trợ cạnh nhau. Với globulin miễn dịch,
+
+50
+00:03:13,543 --> 00:03:19,069
+WSES và Hội Nhiễm khuẩn Phẫu thuật châu Âu gợi ý dùng khi nguyên nhân là liên cầu nhóm A,
+
+51
+00:03:18,919 --> 00:03:21,546
+mức 2B; IDSA cho rằng chưa đủ bằng chứng;
+
+52
+00:03:21,396 --> 00:03:27,224
+SURFAST chỉ cân nhắc từng ca khi suy tạng kéo dài dù đã kiểm soát ổ nhiễm. Kết luận thực hành:
+
+53
+00:03:27,074 --> 00:03:29,640
+dành cho liên cầu nhóm A kèm sốc độc tố.
+
+54
+00:03:29,840 --> 00:03:35,155
+Oxy cao áp chia hai cực: Uỷ ban Y học Cao áp châu Âu khuyến cáo Type 1, Level C,
+
+55
+00:03:35,005 --> 00:03:39,867
+trong khi IDSA khuyến cáo không dùng trong hoại thư sinh hơi, mức strong,
+
+56
+00:03:39,717 --> 00:03:45,355
+chứng cứ low. Bằng chứng chỉ là quan sát: dữ liệu Mỹ của Shaw, tử vong 5% so với 12%,
+
+57
+00:03:45,205 --> 00:03:47,356
+khác biệt chỉ ở nhóm nặng nhất;
+
+58
+00:03:47,206 --> 00:03:52,972
+sổ bộ Đan Mạch tỷ số chênh 0,40. Nhóm được oxy cao áp là nhóm đủ ổn định để vận chuyển,
+
+59
+00:03:52,822 --> 00:03:55,490
+nên sai lệch chọn bệnh rất khó loại bỏ.
+
+60
+00:03:55,690 --> 00:04:01,813
+Reltecimod chặn siêu kháng nguyên gắn vào thụ thể CD28 của tế bào T. Thử nghiệm pha ba
+
+61
+00:04:01,663 --> 00:04:05,355
+ACCUTE trên 290 bệnh nhân không đạt tiêu chí chính,
+
+62
+00:04:05,205 --> 00:04:06,188
+p bằng 0,14,
+
+63
+00:04:06,038 --> 00:04:12,717
+tử vong 28 ngày 15% ở cả hai nhóm. Tổng quan Cochrane năm 2018 chỉ tìm thấy ba thử nghiệm nhỏ,
+
+64
+00:04:12,567 --> 00:04:14,870
+bằng chứng chất lượng rất thấp.
+
+65
+00:04:16,320 --> 00:04:20,700
+Hoại thư Fournier là nhiễm trùng hoại tử đa khuẩn vùng tầng sinh môn,
+
+66
+00:04:20,550 --> 00:04:24,931
+quanh hậu môn và sinh dục ngoài. Tuổi khởi phát trung bình 50 đến 60,
+
+67
+00:04:24,781 --> 00:04:27,690
+80% có bệnh nền nặng, nhất là đái tháo đường,
+
+68
+00:04:27,540 --> 00:04:32,288
+và tử vong được báo cáo 20 đến 50%. Đường vào thường từ hậu môn trực tràng,
+
+69
+00:04:32,138 --> 00:04:35,170
+đường tiết niệu hoặc chấn thương vùng sinh dục.
+
+70
+00:04:35,370 --> 00:04:39,431
+Hội Tiết niệu châu Âu năm 2026 yêu cầu cắt lọc sớm, dưới 24 giờ,
+
+71
+00:04:39,281 --> 00:04:45,970
+và triệt để. Đồng thuận Trung Quốc nhấn mạnh đánh giá bệnh lý hậu môn trực tràng như rò hậu môn. Tinh hoàn,
+
+72
+00:04:45,820 --> 00:04:50,126
+quy đầu và thừng tinh thường được bảo tồn vì có nguồn cấp máu riêng;
+
+73
+00:04:49,976 --> 00:04:52,142
+khoảng 21% cần cắt một tinh hoàn,
+
+74
+00:04:51,992 --> 00:04:55,870
+và khí trong tinh hoàn trên hình ảnh gợi ý mô không còn sống.
+
+75
+00:04:56,070 --> 00:05:01,476
+Chuyển lưu phân được WSES và Hội Nhiễm khuẩn Phẫu thuật châu Âu gợi ý ở mức 2C,
+
+76
+00:05:01,326 --> 00:05:06,200
+nhưng WSES 2022 ghi nhận hậu môn nhân tạo không làm giảm số lần mổ lại;
+
+77
+00:05:06,050 --> 00:05:09,260
+quyết định cần bàn với ngoại tiêu hoá từng ca.
+
+78
+00:05:09,460 --> 00:05:11,956
+Chỉ số độ nặng hoại thư Fournier của Laor,
+
+79
+00:05:11,806 --> 00:05:16,145
+điểm trên 9 gợi ý tiên lượng xấu. Bảng điểm trong nhiều tài liệu bị in lỗi,
+
+80
+00:05:15,995 --> 00:05:20,558
+nên khi tính điểm hãy dùng bảng gốc. Về kháng sinh, vùng này trên 80% đa khuẩn,
+
+81
+00:05:20,408 --> 00:05:22,960
+phác đồ như phần ba, thêm amikacin khi sốc.
+
+82
+00:05:24,410 --> 00:05:28,287
+Ở người giảm bạch cầu trung tính, biểu hiện ban đầu kín đáo,
+
+83
+00:05:28,137 --> 00:05:30,399
+đơn khuẩn và Gram âm chiếm ưu thế,
+
+84
+00:05:30,249 --> 00:05:34,375
+tử vong 58 đến 76%. SURFAST khuyên dùng piperacillin tazobactam,
+
+85
+00:05:34,225 --> 00:05:38,661
+hoặc carbapenem nếu có nguy cơ vi khuẩn sinh beta lactamase phổ rộng,
+
+86
+00:05:38,511 --> 00:05:42,264
+thêm aminoglycoside khi sốc, phủ tụ cầu kháng methicillin,
+
+87
+00:05:42,114 --> 00:05:48,290
+và không thêm clindamycin. IDSA khuyến cáo phẫu thuật khi nhiễm đa khuẩn hoặc hoại tử tiến triển.
+
+88
+00:05:48,490 --> 00:05:51,255
+Trong thai kỳ, mọi beta lactam đều an toàn,
+
+89
+00:05:51,105 --> 00:05:54,114
+aminoglycoside ở liều chuẩn không gây độc thai,
+
+90
+00:05:53,964 --> 00:05:57,520
+và vancomycin được ưu tiên hơn daptomycin hay linezolid.
+
+91
+00:05:57,720 --> 00:06:02,387
+Ở trẻ em, khoảng 30% chủng tụ cầu sinh độc tố PVL là kháng methicillin,
+
+92
+00:06:02,237 --> 00:06:05,950
+nên khuyến cáo phủ tụ cầu kháng methicillin ngay từ đầu.
+
+93
+00:06:07,400 --> 00:06:12,296
+Người tiếp xúc hộ gia đình với một ca liên cầu nhóm A xâm lấn có nguy cơ mắc bệnh xâm
+
+94
+00:06:12,146 --> 00:06:17,097
+lấn thứ phát tăng tới 2.000 lần. Hướng dẫn Anh định nghĩa tiếp xúc gần là tiếp xúc kéo
+
+95
+00:06:16,947 --> 00:06:22,680
+dài kiểu hộ gia đình trong 7 ngày trước chẩn đoán tới 24 giờ sau khi ca chỉ điểm bắt đầu kháng sinh.
+
+96
+00:06:22,880 --> 00:06:27,226
+Dự phòng được đề nghị cho bốn nhóm nguy cơ cao: người từ 75 tuổi,
+
+97
+00:06:27,076 --> 00:06:32,325
+phụ nữ mang thai từ 37 tuần tới 28 ngày sau sinh, trẻ sơ sinh tới 28 ngày tuổi,
+
+98
+00:06:32,175 --> 00:06:34,649
+và người có thuỷ đậu đang hoạt động;
+
+99
+00:06:34,499 --> 00:06:38,070
+khi có từ hai ca trong một hộ thì dự phòng cho cả hộ.
+
+100
+00:06:38,270 --> 00:06:40,912
+Thuốc nên được cho trong 24 giờ, không chờ cấy,
+
+101
+00:06:40,762 --> 00:06:43,403
+và không quá 10 ngày sau chẩn đoán ca chỉ điểm;
+
+102
+00:06:43,253 --> 00:06:47,220
+người tiếp xúc được dặn theo dõi với ngưỡng nghi ngờ thấp trong 30 ngày.
+
+103
+00:06:47,420 --> 00:06:50,355
+Lựa chọn đầu tay là penicillin V trong 10 ngày;
+
+104
+00:06:50,205 --> 00:06:54,562
+dị ứng penicillin dùng azithromycin 5 ngày hoặc clarithromycin 10 ngày;
+
+105
+00:06:54,412 --> 00:06:59,539
+phụ nữ mang thai hoặc hậu sản dùng erythromycin 10 ngày. Hướng dẫn không ghi liều mà
+
+106
+00:06:59,389 --> 00:07:01,435
+dẫn chiếu dược thư quốc gia Anh,
+
+107
+00:07:01,285 --> 00:07:03,450
+nên liều theo dược thư tại đơn vị.
+
+108
+00:07:04,900 --> 00:07:09,301
+Ghép bốn phần lại thành một checklist sáu giờ đầu. Ngay khi nghi ngờ: cấy máu,
+
+109
+00:07:09,151 --> 00:07:13,771
+kháng sinh phổ rộng liều đầy đủ, thêm thuốc kháng độc tố nếu nghi liên cầu nhóm A,
+
+110
+00:07:13,621 --> 00:07:14,970
+thêm amikacin nếu sốc.
+
+111
+00:07:15,170 --> 00:07:18,375
+Gọi phẫu thuật viên ngay, không chụp phim nếu người bệnh sốc,
+
+112
+00:07:18,225 --> 00:07:21,880
+vẽ ranh giới tổn thương lên da; đồng thời hồi sức sốc và chuẩn bị máu.
+
+113
+00:07:22,080 --> 00:07:24,662
+Cắt lọc trong 6 giờ, chậm nhất 12 giờ,
+
+114
+00:07:24,512 --> 00:07:28,310
+gửi mô sâu nuôi cấy và lên lịch mổ lại sau 12 đến 24 giờ.
+
+115
+00:07:28,510 --> 00:07:30,241
+Khi có vi sinh: xuống thang,
+
+116
+00:07:30,091 --> 00:07:33,968
+cân nhắc globulin miễn dịch nếu là liên cầu nhóm A kèm sốc độc tố,
+
+117
+00:07:33,818 --> 00:07:37,300
+và đừng quên dự phòng cho người nhà thuộc nhóm nguy cơ cao.
+
+118
+00:07:38,750 --> 00:07:41,736
+Tình huống cuối. Một người đàn ông 63 tuổi,
+
+119
+00:07:41,586 --> 00:07:45,166
+đái tháo đường type 2 đang dùng thuốc ức chế SGLT-2,
+
+120
+00:07:45,016 --> 00:07:50,640
+có áp xe quanh hậu môn tự vỡ một tuần trước. Vào viện vì sưng đau bìu, sốt 38,8 độ,
+
+121
+00:07:50,490 --> 00:07:56,180
+huyết áp 85 trên 50 sau 2 lít dịch. Da bìu tím sẫm, có vùng hoại tử, lép bép khi ấn.
+
+122
+00:07:56,380 --> 00:07:58,770
+Câu hỏi: hướng xử trí đúng nhất là gì?
+
+123
+00:07:58,970 --> 00:08:01,680
+Quý vị có thể tạm dừng video để suy nghĩ.
+
+124
+00:08:10,280 --> 00:08:13,580
+Đáp án: kháng sinh phủ đa khuẩn kèm amikacin, hồi sức,
+
+125
+00:08:13,430 --> 00:08:17,721
+và cắt lọc triệt để ngay. Đây là hoại thư Fournier với sốc nhiễm khuẩn;
+
+126
+00:08:17,571 --> 00:08:22,679
+ngõ vào hậu môn trực tràng và thuốc ức chế SGLT-2 là các yếu tố liên quan. Kháng sinh
+
+127
+00:08:22,529 --> 00:08:24,487
+nền là piperacillin tazobactam,
+
+128
+00:08:24,337 --> 00:08:28,336
+hoặc carbapenem nếu nguy cơ vi khuẩn sinh beta lactamase phổ rộng,
+
+129
+00:08:28,186 --> 00:08:32,536
+thêm amikacin vì sốc. Hội Tiết niệu châu Âu yêu cầu cắt lọc dưới 24 giờ,
+
+130
+00:08:32,386 --> 00:08:37,844
+và người đang sốc thì càng sớm càng tốt. Tinh hoàn thường được bảo tồn vì có cấp máu riêng,
+
+131
+00:08:37,694 --> 00:08:41,810
+còn chuyển lưu phân là quyết định bàn sau, không đứng trước cuộc mổ.
+
+132
+00:08:43,260 --> 00:08:47,195
+Xin tóm lại toàn loạt bài. Thứ nhất, hãy nghĩ tới bệnh: đau không tương xứng,
+
+133
+00:08:47,045 --> 00:08:49,850
+nhiễm độc toàn thân, tiến triển dù đã dùng kháng sinh;
+
+134
+00:08:49,700 --> 00:08:51,570
+không thang điểm nào loại trừ được.
+
+135
+00:08:51,770 --> 00:08:56,226
+Thứ hai, dao mổ là điều trị quyết định: cắt lọc trong 6 đến 12 giờ,
+
+136
+00:08:56,076 --> 00:08:59,440
+mổ lại sau 12 đến 24 giờ, mổ trước rồi mới chuyển.
+
+137
+00:08:59,640 --> 00:09:02,451
+Thứ ba, kháng sinh bắt đầu ngay, liều đầy đủ,
+
+138
+00:09:02,301 --> 00:09:05,348
+thêm thuốc kháng độc tố khi nghi liên cầu nhóm A,
+
+139
+00:09:05,198 --> 00:09:07,950
+và ngừng 48 đến 72 giờ sau lần cắt lọc cuối.
+
+140
+00:09:08,150 --> 00:09:10,663
+Thứ tư, các điều trị hỗ trợ có chỗ đứng hẹp:
+
+141
+00:09:10,513 --> 00:09:13,563
+globulin miễn dịch cho liên cầu nhóm A kèm sốc độc tố,
+
+142
+00:09:13,413 --> 00:09:15,980
+oxy cao áp chỉ khi không làm chậm phẫu thuật.
+
+143
+00:09:16,180 --> 00:09:19,659
+Và cuối cùng, hoại thư Fournier cần cắt lọc dưới 24 giờ,
+
+144
+00:09:19,509 --> 00:09:24,653
+còn người nhà của ca liên cầu nhóm A cần được dự phòng trong 24 giờ. Cảm ơn quý đồng
+
+145
+00:09:24,503 --> 00:09:29,766
+nghiệp đã theo dõi trọn loạt bài Viêm cân mạc hoại tử của Thư Viện Y Khoa Online. Trọn
+
+146
+00:09:29,616 --> 00:09:32,560
+bộ chuyên đề có trên trang thuvienykhoa.online.

@@ -1,0 +1,58 @@
+[
+ {
+  "out": "thumbs/vcmht-phan-1.png",
+  "hook": "BỎ SÓT<br>HOẠI TỬ?",
+  "line2": "Nhận diện sớm",
+  "chips": [
+   "50% chẩn đoán nhầm",
+   "LRINEC không loại trừ"
+  ],
+  "badge": "PHẦN 1/4",
+  "tag": "Chẩn đoán",
+  "img": null,
+  "c": "coral",
+  "art": "<svg width=\"620\" height=\"560\" viewBox=\"0 0 620 560\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M250 30 L370 30 L380 300 L420 460 L520 480 L520 530 L250 530 L260 300 Z\" fill=\"rgba(244,114,182,.12)\" stroke=\"#fda4af\" stroke-width=\"8\" stroke-linejoin=\"round\"/><path d=\"M270 180 C310 220 300 280 340 320 C360 360 330 400 380 450\" fill=\"none\" stroke=\"#f43f5e\" stroke-width=\"22\" stroke-linecap=\"round\" opacity=\".85\"/><circle cx=\"470\" cy=\"150\" r=\"92\" fill=\"#f43f5e\" stroke=\"#fff\" stroke-width=\"6\"/><text x=\"470\" y=\"183.6\" text-anchor=\"middle\" font-family=\"Arial\" font-weight=\"800\" font-size=\"96\" fill=\"#fff\">?</text></svg>"
+ },
+ {
+  "out": "thumbs/vcmht-phan-2.png",
+  "hook": "MỔ TRONG<br>6 GIỜ!",
+  "line2": "Kiểm soát ổ nhiễm",
+  "chips": [
+   "Tử vong 19% vs 32%",
+   "Mổ lại 12–24 giờ"
+  ],
+  "badge": "PHẦN 2/4",
+  "tag": "Phẫu thuật",
+  "img": null,
+  "c": "amber",
+  "art": "<svg width=\"620\" height=\"560\" viewBox=\"0 0 620 560\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M250 30 L370 30 L380 300 L420 460 L520 480 L520 530 L250 530 L260 300 Z\" fill=\"rgba(244,114,182,.12)\" stroke=\"#fda4af\" stroke-width=\"8\" stroke-linejoin=\"round\"/><path d=\"M270 180 C310 220 300 280 340 320 C360 360 330 400 380 450\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"22\" stroke-linecap=\"round\" opacity=\".85\"/><circle cx=\"470\" cy=\"150\" r=\"92\" fill=\"#f59e0b\" stroke=\"#fff\" stroke-width=\"6\"/><text x=\"470\" y=\"175.2\" text-anchor=\"middle\" font-family=\"Arial\" font-weight=\"800\" font-size=\"72\" fill=\"#fff\">6h</text></svg>"
+ },
+ {
+  "out": "thumbs/vcmht-phan-3.png",
+  "hook": "THÊM<br>CLINDAMYCIN?",
+  "line2": "Kháng sinh đúng cách",
+  "chips": [
+   "Kháng độc tố 48–72 giờ",
+   "Ngừng sớm"
+  ],
+  "badge": "PHẦN 3/4",
+  "tag": "Kháng sinh",
+  "img": null,
+  "c": "violet",
+  "art": "<svg width=\"620\" height=\"560\" viewBox=\"0 0 620 560\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M250 30 L370 30 L380 300 L420 460 L520 480 L520 530 L250 530 L260 300 Z\" fill=\"rgba(244,114,182,.12)\" stroke=\"#fda4af\" stroke-width=\"8\" stroke-linejoin=\"round\"/><path d=\"M270 180 C310 220 300 280 340 320 C360 360 330 400 380 450\" fill=\"none\" stroke=\"#8b5cf6\" stroke-width=\"22\" stroke-linecap=\"round\" opacity=\".85\"/><circle cx=\"470\" cy=\"150\" r=\"92\" fill=\"#8b5cf6\" stroke=\"#fff\" stroke-width=\"6\"/><text x=\"470\" y=\"169.6\" text-anchor=\"middle\" font-family=\"Arial\" font-weight=\"800\" font-size=\"56\" fill=\"#fff\">ATB</text></svg>"
+ },
+ {
+  "out": "thumbs/vcmht-phan-4.png",
+  "hook": "FOURNIER<br>& SỐC ĐỘC TỐ",
+  "line2": "Hồi sức · hỗ trợ · dự phòng",
+  "chips": [
+   "IVIG",
+   "Cắt lọc < 24 giờ"
+  ],
+  "badge": "PHẦN 4/4",
+  "tag": "Hồi sức",
+  "img": null,
+  "c": "teal",
+  "art": "<svg width=\"620\" height=\"560\" viewBox=\"0 0 620 560\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M250 30 L370 30 L380 300 L420 460 L520 480 L520 530 L250 530 L260 300 Z\" fill=\"rgba(244,114,182,.12)\" stroke=\"#fda4af\" stroke-width=\"8\" stroke-linejoin=\"round\"/><path d=\"M270 180 C310 220 300 280 340 320 C360 360 330 400 380 450\" fill=\"none\" stroke=\"#14b8a6\" stroke-width=\"22\" stroke-linecap=\"round\" opacity=\".85\"/><circle cx=\"470\" cy=\"150\" r=\"92\" fill=\"#14b8a6\" stroke=\"#fff\" stroke-width=\"6\"/><text x=\"470\" y=\"169.6\" text-anchor=\"middle\" font-family=\"Arial\" font-weight=\"800\" font-size=\"56\" fill=\"#fff\">ICU</text></svg>"
+ }
+]
