@@ -1,0 +1,773 @@
+{
+ "title": "Viêm cân mạc hoại tử – Phần 3: Kháng sinh: phổ, kháng độc tố, liều, thời gian",
+ "theme": "benh-hoc",
+ "tts": "vieneu",
+ "vieneu": {
+  "voice": "Adam"
+ },
+ "voice": "vi-VN-NamMinhNeural",
+ "rate": "-8%",
+ "series": "THƯ VIỆN Y KHOA ONLINE",
+ "subtitle": "Bệnh học Hồi sức cấp cứu",
+ "part": "Viêm cân mạc hoại tử · Phần 3/4",
+ "source_short": "Nguồn: WSES 2022 · WSES/SIS-E 2018 · IDSA 2014 · SURFAST 2025 · Zhou 2025 · EAU 2026 · UKHSA 2023 · Hua 2023",
+ "sign": "Thư Viện Y Khoa Online",
+ "lexicon": {
+  "mg/kg/24 giờ": "mi li gam mỗi ký mỗi 24 giờ",
+  "Peetermans": "pi tơ man",
+  "Darenberg": "đa ren bớc",
+  "Kenneally": "ken nê li",
+  "Carapetis": "ca ra pê tít",
+  "amox/clav": "a mốc xi xi lin cla vu la nát",
+  "INSTINCT": "in xtinh",
+  "Fernando": "phéc năn đô",
+  "Charlier": "sác li ê",
+  "Hedetoft": "hê đờ tốp",
+  "Lauerman": "lau ơ man",
+  "Fournier": "phua ni ê",
+  "pip/tazo": "pi pe ra xi lin ta zô bác tam",
+  "SURFAST": "xơ phát",
+  "Babiker": "ba bi cơ",
+  "Stevens": "xti vần",
+  "LRINEC": "lờ ri nếch",
+  "LARINF": "la rinh",
+  "INFECT": "in phéc",
+  "ACCUTE": "a kiu",
+  "Nawijn": "na vai",
+  "Mitaka": "mi ta ka",
+  "SGLT-2": "ét gờ eo tê hai",
+  "µmol/L": "mi crô mol mỗi lít",
+  "mmol/L": "mi li mol mỗi lít",
+  "SIARI": "xi a ri",
+  "SIS-E": "ét i ét e",
+  "UKHSA": "u ca hát ét a",
+  "NICCE": "ních xi",
+  "Lyons": "lai ơn",
+  "NSAID": "thuốc kháng viêm không steroid",
+  "mg/kg": "mi li gam mỗi ký",
+  "mL/kg": "mi li lít mỗi ký",
+  "NSTI": "en ét tê i",
+  "FGSI": "ép gờ ét i",
+  "MRSA": "em rờ ét a",
+  "MSSA": "em ét ét a",
+  "ESBL": "e ét bê eo",
+  "IVIG": "i vê i gờ",
+  "STSS": "ét tê ét ét",
+  "iGAS": "i gát",
+  "WSES": "vê kép ét e ét",
+  "IDSA": "i đê ét a",
+  "ECHM": "e xê hát em",
+  "Laor": "la o",
+  "NPWT": "liệu pháp áp lực âm",
+  "SOFA": "sô pha",
+  "H2O2": "ô xy già",
+  "mg/L": "mi li gam mỗi lít",
+  "g/dL": "gam mỗi đề xi lít",
+  "GAS": "liên cầu nhóm A",
+  "EAU": "e a u",
+  "Goh": "gô",
+  "TDM": "theo dõi nồng độ thuốc",
+  "HBO": "oxy cao áp",
+  "PCS": "pê xê ét",
+  "CRP": "xê rờ pê",
+  "MRI": "em rờ i",
+  "NNT": "số cần điều trị",
+  "aOR": "tỷ số chênh hiệu chỉnh",
+  "aHR": "tỷ số nguy cơ hiệu chỉnh",
+  "PVL": "pê vê eo",
+  "CT": "xê tê",
+  "OR": "tỷ số chênh",
+  "RR": "nguy cơ tương đối"
+ },
+ "brand": {
+  "next": "Phần 4: Hồi sức, điều trị hỗ trợ, Fournier và dự phòng"
+ },
+ "rail": [
+  {
+   "k": "dn",
+   "t": "Định nghĩa, bệnh sinh"
+  },
+  {
+   "k": "cd",
+   "t": "Chẩn đoán"
+  },
+  {
+   "k": "pt",
+   "t": "Phẫu thuật"
+  },
+  {
+   "k": "ks",
+   "t": "Kháng sinh"
+  },
+  {
+   "k": "hs",
+   "t": "Hồi sức, hỗ trợ"
+  },
+  {
+   "k": "db",
+   "t": "Thể đặc biệt, dự phòng"
+  }
+ ],
+ "scenes": [
+  {
+   "layout": "title",
+   "chapter": "Mở đầu",
+   "kicker": "VIÊM CÂN MẠC HOẠI TỬ · PHẦN 3/4",
+   "title": "Kháng sinh:<br>phổ, kháng độc tố, liều, thời gian",
+   "subtitle": "Kinh nghiệm · kháng độc tố · liều · ngừng sớm",
+   "badges": [
+    {
+     "t": "Không chờ mổ",
+     "c": "coral",
+     "at": 1
+    },
+    {
+     "t": "Kháng độc tố 48–72 giờ",
+     "c": "violet",
+     "at": 2
+    },
+    {
+     "t": "Ngừng sớm",
+     "c": "teal",
+     "at": 3
+    }
+   ],
+   "note": "SURFAST 2025 · WSES 2022 · IDSA 2014<br>Hua 2023 · Babiker 2021 · Mitaka 2026",
+   "note_at": 3,
+   "lines": [
+    "Thưa quý đồng nghiệp, chào mừng quý vị đến với phần ba của loạt bài Viêm cân mạc hoại tử: kháng sinh.",
+    "Kháng sinh là trụ cột thứ hai bên cạnh dao mổ, và phải bắt đầu ngay khi nghi ngờ, không chờ phẫu thuật hay bệnh phẩm.",
+    "Kháng sinh trong bệnh này phải đạt ba mục tiêu cùng lúc: phổ đủ rộng vì đa số ca là đa khuẩn; giảm sản xuất độc tố khi nghi liên cầu nhóm A; và đạt nồng độ đủ trong mô ở người bệnh sốc, phù và hoại tử.",
+    "Chúng ta sẽ đi qua phác đồ kinh nghiệm của các hội, thuốc kháng độc tố, bảng liều 24 giờ đầu, kháng sinh theo tác nhân, và cuối cùng là câu hỏi thực hành nhất: ngừng khi nào."
+   ],
+   "id": "s01"
+  },
+  {
+   "layout": "list",
+   "rail": "ks",
+   "chapter": "Nguyên tắc",
+   "title": "Tám nguyên tắc của mạng lưới SURFAST",
+   "dense": true,
+   "ref": "Charlier 2025, Crit Care 29:431, pdf 4 · mức khuyến cáo theo WSES/SIS-E 2018",
+   "items": [
+    {
+     "t": "Tĩnh mạch, đi cùng phẫu thuật · không trì hoãn",
+     "d": "khởi trị ngay khi nghi ngờ (WSES: sớm, mạnh, 1B)",
+     "at": 0,
+     "c": "coral",
+     "n": "1–2"
+    },
+    {
+     "t": "Phổ rộng ban đầu",
+     "d": "Gram dương, kỵ khí, ± Gram âm theo vị trí (WSES: phủ MRSA, Gram âm 1C)",
+     "at": 1,
+     "c": "amber",
+     "n": "3"
+    },
+    {
+     "t": "Kháng độc tố khi nghi liên cầu nhóm A",
+     "d": "β-lactam + clindamycin hoặc linezolid 48–72 giờ đầu (1C)",
+     "at": 1,
+     "c": "violet",
+     "n": "4"
+    },
+    {
+     "t": "Tối ưu dược động học · aminoglycoside khi sốc",
+     "d": "liều cao, truyền kéo dài, đo nồng độ thuốc",
+     "at": 2,
+     "c": "teal",
+     "n": "5–6"
+    },
+    {
+     "t": "Xuống thang · thời gian ngắn",
+     "d": "theo cấy mô; 48–72 giờ sau cắt lọc cuối (1C)",
+     "at": 3,
+     "c": "blue",
+     "n": "7–8"
+    }
+   ],
+   "lines": [
+    "Mạng lưới SURFAST của vùng Đại Paris năm 2025 tóm tắt thành tám nguyên tắc. Hai nguyên tắc đầu: kháng sinh tĩnh mạch luôn đi cùng phẫu thuật, và không trì hoãn. WSES năm 2018 xếp kháng sinh sớm và mạnh ở mức 1B.",
+    "Phổ ban đầu phải rộng, phủ Gram dương và kỵ khí, Gram âm tuỳ vị trí; WSES khuyến cáo phủ cả tụ cầu kháng methicillin và Gram âm theo kinh nghiệm. Khi nghi liên cầu nhóm A, phối hợp beta lactam với một thuốc kháng độc tố trong 48 đến 72 giờ đầu.",
+    "Dùng liều cao, truyền kéo dài, theo dõi nồng độ thuốc, và thêm aminoglycoside khi có nhiễm khuẩn huyết hoặc sốc.",
+    "Cuối cùng là xuống thang theo cấy mô, và ngừng 48 đến 72 giờ sau lần cắt lọc cuối khi lâm sàng cải thiện. Lưu ý khung SURFAST là tổng quan của một nhóm chuyên gia, không phân hạng theo GRADE."
+   ],
+   "id": "s02"
+  },
+  {
+   "layout": "compare",
+   "rail": "ks",
+   "chapter": "Phác đồ kinh nghiệm",
+   "title": "Phác đồ kinh nghiệm: các hội nói gì",
+   "ref": "WSES 2022, pdf 16 · IDSA 2014, khuyến cáo 28, tr. 16 · Hall 5e ch. 77 · Zhou 2025, tr. 5",
+   "head": [
+    "Nguồn",
+    "Nền",
+    "Thêm"
+   ],
+   "widths": "1fr 1.8fr 1.8fr",
+   "rows": [
+    {
+     "cells": [
+      "WSES 2022 · ổn định",
+      "Amoxicillin/clavulanate · hoặc ceftriaxone hay cefotaxime + metronidazole",
+      "Clindamycin"
+     ],
+     "at": 0,
+     "c": "teal"
+    },
+    {
+     "cells": [
+      "WSES 2022 · không ổn định",
+      "Piperacillin/tazobactam · meropenem · imipenem",
+      "Linezolid hoặc thuốc chống MRSA khác + clindamycin"
+     ],
+     "at": 1,
+     "c": "coral",
+     "hl": true
+    },
+    {
+     "cells": [
+      "IDSA 2014 (strong, low)",
+      "Piperacillin/tazobactam hoặc carbapenem, hoặc ceftriaxone + metronidazole",
+      "Vancomycin hoặc linezolid"
+     ],
+     "at": 2,
+     "c": "amber"
+    },
+    {
+     "cells": [
+      "Hall · SURFAST (ít MRSA)",
+      "β-lactam phổ rộng",
+      "Aminoglycoside khi sốc · clindamycin khi nghi GAS · chống MRSA theo nguy cơ"
+     ],
+     "at": 3,
+     "c": "blue"
+    }
+   ],
+   "lines": [
+    "Các hội thống nhất về khung nhưng khác nhau ở mức mặc định phủ tụ cầu kháng methicillin. WSES 2022 chia theo độ ổn định: người bệnh ổn định dùng amoxicillin clavulanate, hoặc ceftriaxone hay cefotaxime phối hợp metronidazole, cộng clindamycin.",
+    "Người bệnh không ổn định dùng piperacillin tazobactam, meropenem hoặc imipenem, cộng linezolid hoặc một thuốc chống tụ cầu kháng methicillin khác, và cộng clindamycin.",
+    "IDSA năm 2014 khuyến cáo phác đồ rộng có vancomycin hoặc linezolid ngay từ đầu, mức strong, chứng cứ low. Đồng thuận Trung Quốc đưa bốn phác đồ đều có vancomycin, nhưng không ghi liều.",
+    "Nhóm châu Âu, ở vùng ít tụ cầu kháng methicillin, lấy beta lactam phổ rộng làm nền, thêm aminoglycoside khi sốc, thêm clindamycin khi nghi liên cầu nhóm A, và chỉ thêm thuốc chống tụ cầu kháng methicillin khi có yếu tố nguy cơ. Tại Việt Nam, hãy theo kháng sinh đồ của từng bệnh viện."
+   ],
+   "id": "s03"
+  },
+  {
+   "layout": "cards",
+   "rail": "ks",
+   "chapter": "Yếu tố nguy cơ",
+   "title": "Khi nào mở rộng phổ",
+   "ref": "Hua 2023, Hình 5, tr. e88 · Charlier 2025, pdf 3, 7–8",
+   "cards": [
+    {
+     "tag": "+ CLINDAMYCIN",
+     "t": "Gợi ý liên cầu nhóm A",
+     "d": "chi hoặc đầu cổ · không bệnh nền · đụng dập · tiêm chích · NSAID · cộng đồng",
+     "c": "violet",
+     "at": 0
+    },
+    {
+     "tag": "+ CARBAPENEM",
+     "t": "Nguy cơ Gram âm kháng thuốc",
+     "d": "bệnh viện · β-lactam, quinolon gần đây · tiền sử ESBL · du lịch vùng lưu hành",
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "tag": "+ CHỐNG MRSA",
+     "t": "Nguy cơ tụ cầu kháng methicillin",
+     "d": "chăm sóc dài hạn · lọc máu · thiết bị xuyên da · tiền sử MRSA · trẻ em",
+     "c": "coral",
+     "at": 2
+    },
+    {
+     "tag": "+ AMIKACIN",
+     "t": "Nhiễm khuẩn huyết, sốc",
+     "d": "phủ Gram âm, giúp dè sẻn carbapenem",
+     "c": "teal",
+     "at": 3
+    }
+   ],
+   "lines": [
+    "Tổng quan của Hua đưa ra bốn nhóm yếu tố để mở rộng phổ. Thêm clindamycin khi bệnh cảnh gợi ý liên cầu nhóm A: nhiễm trùng ở chi hoặc đầu cổ, không bệnh nền, chấn thương đụng dập, tiêm chích, dùng thuốc kháng viêm không steroid, mắc phải ngoài cộng đồng.",
+    "Thêm carbapenem khi có nguy cơ Gram âm kháng thuốc: nhiễm trùng bệnh viện, đã dùng beta lactam hoặc quinolon gần đây, tiền sử mang vi khuẩn sinh beta lactamase phổ rộng. SURFAST lưu ý ở vùng tỷ lệ này dưới 10%, không dùng carbapenem chỉ vì một yếu tố đơn độc; và carbapenem có thể thấm kém vào mô thiếu máu.",
+    "Thêm thuốc chống tụ cầu kháng methicillin khi người bệnh sống ở cơ sở chăm sóc dài hạn, lọc máu, có thiết bị xuyên da hoặc tiền sử mang tụ cầu kháng methicillin. Ở trẻ em, khoảng 30% chủng sinh độc tố PVL là kháng methicillin, nên phủ thường quy.",
+    "Và thêm amikacin khi có nhiễm khuẩn huyết hoặc sốc: phủ thêm trực khuẩn Gram âm, kể cả chủng sinh beta lactamase phổ rộng, mà không phải dùng carbapenem."
+   ],
+   "id": "s04"
+  },
+  {
+   "layout": "flow",
+   "rail": "ks",
+   "chapter": "Theo vị trí",
+   "title": "SURFAST: ba lưu đồ theo vị trí",
+   "ref": "Charlier 2025, Hình 1–3, pdf 5–8 · vẽ lại tóm tắt, không phải hình gốc",
+   "nodes": [
+    {
+     "id": "v",
+     "t": "Vị trí NSTI",
+     "d": "quyết định tại giường",
+     "x": 786,
+     "y": 200,
+     "w": 283,
+     "h": 120,
+     "c": "blue",
+     "at": 0
+    },
+    {
+     "id": "c",
+     "t": "Chi",
+     "d": "cộng đồng hay chăm sóc y tế · dị ứng β-lactam · sốc · bệnh nền · cầu khuẩn Gram dương",
+     "x": 292,
+     "y": 480,
+     "w": 416,
+     "h": 170,
+     "c": "teal",
+     "at": 1
+    },
+    {
+     "id": "b",
+     "t": "Bụng – tầng sinh môn",
+     "d": "&gt; 80% đa khuẩn · dị ứng β-lactam · sốc",
+     "x": 786,
+     "y": 480,
+     "w": 390,
+     "h": 170,
+     "c": "amber",
+     "at": 2
+    },
+    {
+     "id": "m",
+     "t": "Mặt – cổ",
+     "d": "do răng 47% · nguy cơ đa kháng · dị ứng · độ nặng · đường thở",
+     "x": 1275,
+     "y": 480,
+     "w": 390,
+     "h": 170,
+     "c": "violet",
+     "at": 3
+    }
+   ],
+   "edges": [
+    {
+     "a": "v",
+     "b": "c",
+     "c": "teal",
+     "at": 1
+    },
+    {
+     "a": "v",
+     "b": "b",
+     "c": "amber",
+     "at": 2
+    },
+    {
+     "a": "v",
+     "b": "m",
+     "c": "violet",
+     "at": 3
+    }
+   ],
+   "note": {
+    "t": "Khung xây ở vùng ít MRSA, nhiều ESBL · áp dụng theo dịch tễ tại chỗ",
+    "at": 0,
+    "c": "coral",
+    "y": 40
+   },
+   "lines": [
+    "SURFAST đưa ra ba lưu đồ kháng sinh kinh nghiệm theo vị trí giải phẫu. Khung này được xây ở vùng ít tụ cầu kháng methicillin, nhiều vi khuẩn sinh beta lactamase phổ rộng, nên phải áp dụng theo dịch tễ tại chỗ.",
+    "Với nhiễm trùng chi, lựa chọn dựa trên năm yếu tố: mắc phải ở cộng đồng hay liên quan chăm sóc y tế, dị ứng beta lactam, dấu hiệu sốc, bệnh nền, và bằng chứng cầu khuẩn Gram dương. Người không bệnh nền, mắc ở cộng đồng mà soi thấy cầu khuẩn Gram dương xếp chuỗi có thể chỉ cần amoxicillin clavulanate làm nền.",
+    "Vùng bụng và tầng sinh môn trên 80% là đa khuẩn; lựa chọn dựa trên dị ứng beta lactam và dấu hiệu sốc.",
+    "Vùng mặt cổ, gần một nửa xuất phát từ răng; lựa chọn dựa trên nguy cơ đa kháng, dị ứng và độ nặng, và luôn phải nghĩ tới đường thở."
+   ],
+   "id": "s05"
+  },
+  {
+   "layout": "cards",
+   "rail": "ks",
+   "chapter": "Kháng độc tố",
+   "title": "Clindamycin và linezolid",
+   "ref": "IDSA 2014, tr. 16, 30 · Hua 2023, tr. e88 · Peetermans 2020 · Charlier 2025, pdf 4, 7 · Hall 5e ch. 77",
+   "cards": [
+    {
+     "tag": "CƠ CHẾ",
+     "t": "Ức chế tổng hợp độc tố tại ribosome",
+     "d": "hiệu quả độc lập với tính nhạy · giữ hiệu lực khi vi khuẩn tăng trưởng chậm",
+     "c": "violet",
+     "at": 0
+    },
+    {
+     "tag": "KHÔNG ĐƠN ĐỘC",
+     "t": "GAS có thể kháng",
+     "d": "kháng macrolide &lt; 5% Mỹ · 8,2% Đức · 18,3% Tây Ban Nha",
+     "c": "coral",
+     "at": 1
+    },
+    {
+     "tag": "LINEZOLID",
+     "t": "Không thua clindamycin",
+     "d": "chọn khi kháng clindamycin phổ biến · phủ thêm MRSA",
+     "c": "teal",
+     "at": 2
+    },
+    {
+     "tag": "BAO LÂU · AI KHÔNG",
+     "t": "48–72 giờ đầu",
+     "d": "không thêm clindamycin khi giảm bạch cầu trung tính · vancomycin, daptomycin không phải thuốc kháng độc tố",
+     "c": "amber",
+     "at": 3
+    }
+   ],
+   "lines": [
+    "Clindamycin ức chế tổng hợp độc tố tại ribosome. Tác dụng kháng độc tố của nó độc lập với tính nhạy của chủng, và trong ổ nhiễm mật độ vi khuẩn cao, khi vi khuẩn tăng trưởng chậm, clindamycin giữ hiệu lực trong khi penicillin giảm.",
+    "Nhưng clindamycin không bao giờ dùng đơn độc, vì liên cầu nhóm A có thể kháng: tỷ lệ kháng macrolide dưới 5% ở Mỹ, 8,2% ở Đức và 18,3% ở Tây Ban Nha.",
+    "Linezolid cũng ức chế giải phóng độc tố, và SURFAST đánh giá linezolid không thua clindamycin khi làm thuốc bổ trợ. Đây là lựa chọn hợp lý ở nơi kháng clindamycin phổ biến, với ưu điểm phủ thêm tụ cầu kháng methicillin.",
+    "Thuốc kháng độc tố được dùng trong 48 đến 72 giờ đầu. Ở người giảm bạch cầu trung tính, nơi liên cầu nhóm A rất hiếm, không thêm clindamycin. Và chưa có bằng chứng vancomycin hay daptomycin có tác dụng kháng độc tố."
+   ],
+   "id": "s06"
+  },
+  {
+   "layout": "bars",
+   "rail": "ks",
+   "chapter": "Bằng chứng",
+   "title": "Babiker 2021: clindamycin bổ trợ",
+   "ref": "Babiker 2021, Lancet Infect Dis 21:697, tr. 1, 8, 10 · ghép điểm xu hướng, 1.079 ca GAS xâm lấn",
+   "groups": [
+    {
+     "t": "Tử vong trong viện",
+     "d": "aOR 0,44 (0,23–0,81) · số cần điều trị 20",
+     "at": 0,
+     "c": "violet",
+     "hl": true,
+     "bars": [
+      {
+       "k": "Có clindamycin",
+       "v": 6.5,
+       "lab": "6,5%"
+      },
+      {
+       "k": "Không",
+       "v": 11.0,
+       "lab": "11,0%"
+      }
+     ]
+    }
+   ],
+   "max": 14,
+   "notes": [
+    {
+     "t": "Liên cầu tan máu β không thuộc nhóm A, B: aOR 2,60 (0,94–7,52), xu hướng bất lợi",
+     "c": "teal",
+     "at": 0
+    },
+    {
+     "t": "Chỉ 12 ca NSTI trong đoàn hệ (Hall)",
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "t": "Carapetis, 84 ca: tử vong 30 ngày 15% so với 39%",
+     "c": "violet",
+     "at": 1
+    }
+   ],
+   "notes_w": 520,
+   "lines": [
+    "Bằng chứng lâm sàng là quan sát. Nghiên cứu lớn nhất của Babiker năm 2021, ghép điểm xu hướng trên 1.079 ca liên cầu nhóm A xâm lấn ở Mỹ: tử vong trong viện 6,5% ở nhóm có clindamycin so với 11% ở nhóm không, tỷ số chênh hiệu chỉnh 0,44, số cần điều trị là 20.",
+    "Hai lưu ý. Ở liên cầu tan máu beta không thuộc nhóm A hay B, clindamycin bổ trợ lại có xu hướng tăng tử vong, tỷ số chênh 2,6, dù không có ý nghĩa thống kê. Và Hall nhắc rằng đoàn hệ này chỉ có 12 ca nhiễm trùng mô mềm hoại tử. Trước đó, Carapetis trên 84 ca ghi nhận tử vong 30 ngày 15% khi có clindamycin so với 39%, dù nhóm dùng clindamycin nặng hơn."
+   ],
+   "id": "s07"
+  },
+  {
+   "layout": "compare",
+   "rail": "ks",
+   "chapter": "Liều 24 giờ đầu",
+   "title": "Liều người lớn, 24 giờ đầu: theo từng nguồn",
+   "ref": "Charlier 2025, Bảng 1 · WSES 2022, pdf 4, 16 · Hua 2023, tr. e87–e88 · IDSA 2014, Bảng 7",
+   "head": [
+    "Thuốc",
+    "SURFAST 2025",
+    "WSES 2022",
+    "Nguồn khác"
+   ],
+   "widths": "1.1fr 1.9fr 1.3fr 1.1fr",
+   "rows": [
+    {
+     "cells": [
+      "Piperacillin/tazobactam",
+      "Nạp 4 g/30 phút → 4 g mỗi 6 giờ truyền 4 giờ",
+      "4,5 g mỗi 6 giờ",
+      "Hua: 4 g mỗi 6 giờ"
+     ],
+     "at": 0,
+     "c": "teal"
+    },
+    {
+     "cells": [
+      "Meropenem",
+      "Nạp 2 g → 2 g mỗi 8 giờ truyền 4 giờ",
+      "1 g mỗi 8 giờ",
+      "Hua: 1–2 g mỗi 8 giờ"
+     ],
+     "at": 0,
+     "c": "blue"
+    },
+    {
+     "cells": [
+      "Clindamycin",
+      "600 mg mỗi 6 giờ hoặc 900 mg mỗi 8 giờ",
+      "600–900 mg mỗi 8 giờ",
+      "—"
+     ],
+     "at": 1,
+     "c": "violet"
+    },
+    {
+     "cells": [
+      "Linezolid",
+      "600 mg mỗi 12 giờ",
+      "600 mg mỗi 12 giờ",
+      "—"
+     ],
+     "at": 1,
+     "c": "teal"
+    },
+    {
+     "cells": [
+      "Vancomycin",
+      "Nạp 30 mg/kg → 30 mg/kg/24 giờ liên tục",
+      "Nạp 25–30 → 15–20 mg/kg mỗi 8 giờ*",
+      "Hua = SURFAST"
+     ],
+     "at": 2,
+     "c": "amber"
+    },
+    {
+     "cells": [
+      "Daptomycin",
+      "10 mg/kg/24 giờ",
+      "6–8 mg/kg/24 giờ*",
+      "Hua 8–12 · IDSA 4–6"
+     ],
+     "at": 2,
+     "c": "coral",
+     "hl": true
+    },
+    {
+     "cells": [
+      "Amikacin · gentamicin",
+      "25 mg/kg · 5–7 mg/kg mỗi 24 giờ",
+      "—",
+      "Hua: 25–30 · 5–8"
+     ],
+     "at": 3,
+     "c": "green"
+    }
+   ],
+   "lines": [
+    "Hơn một nửa người bệnh có sốc lúc vào viện; thể tích phân bố tăng, albumin giảm, thuốc khó khuếch tán vào mô hoại tử. Vì vậy SURFAST dùng liều đầy đủ trong 24 giờ đầu bất kể chức năng thận, beta lactam truyền kéo dài: piperacillin tazobactam nạp 4 gam rồi 4 gam mỗi 6 giờ truyền trong 4 giờ; meropenem nạp 2 gam rồi 2 gam mỗi 8 giờ truyền trong 4 giờ.",
+    "Clindamycin 600 mi li gam mỗi 6 giờ hoặc 900 mi li gam mỗi 8 giờ; linezolid 600 mi li gam mỗi 12 giờ, các nguồn thống nhất.",
+    "Vancomycin và daptomycin là nơi các nguồn lệch nhau nhiều nhất. SURFAST cho vancomycin nạp 30 mi li gam mỗi ký rồi truyền liên tục 30 mi li gam mỗi ký mỗi 24 giờ; WSES 2022 ghi 15 đến 20 mi li gam mỗi ký mỗi 8 giờ ở phần nhiễm trùng hoại tử, nhưng mỗi 12 giờ ở phần nhiễm trùng da chung. Daptomycin dao động từ 4 đến 6 mi li gam mỗi ký theo IDSA tới 10 theo SURFAST. Dấu sao trên bảng đánh dấu chỗ chính nguồn tự ghi hai giá trị.",
+    "Amikacin 25 mi li gam mỗi ký, gentamicin 5 đến 7 mi li gam mỗi ký, một lần mỗi 24 giờ. Sau 24 giờ đầu, chỉnh theo độ thanh thải creatinin và nồng độ thuốc đo trước liều thứ năm hoặc ở giờ 48. Quý đồng nghiệp vui lòng đối chiếu với chế phẩm và phác đồ tại đơn vị."
+   ],
+   "id": "s08"
+  },
+  {
+   "layout": "compare",
+   "rail": "ks",
+   "chapter": "Theo tác nhân",
+   "title": "Khi đã có vi sinh",
+   "ref": "IDSA 2014, Bảng 4, tr. 29, khuyến cáo 29 · Charlier 2025, pdf 7–8 · Peetermans 2020, Bảng 3",
+   "head": [
+    "Tác nhân",
+    "Phác đồ"
+   ],
+   "widths": "1fr 2.6fr",
+   "rows": [
+    {
+     "cells": [
+      "Liên cầu nhóm A",
+      "Penicillin 2–4 triệu đơn vị mỗi 4–6 giờ + clindamycin 600–900 mg mỗi 8 giờ (IDSA, strong, low)"
+     ],
+     "at": 0,
+     "c": "violet",
+     "hl": true
+    },
+    {
+     "cells": [
+      "<em>S. aureus</em>",
+      "Nhạy methicillin: oxacillin hoặc cefazolin · kháng: vancomycin, linezolid, daptomycin"
+     ],
+     "at": 1,
+     "c": "coral"
+    },
+    {
+     "cells": [
+      "<em>Clostridium</em>",
+      "Penicillin + clindamycin (strong, low) · ~5% <em>C. perfringens</em> kháng clindamycin"
+     ],
+     "at": 2,
+     "c": "amber"
+    },
+    {
+     "cells": [
+      "<em>Vibrio</em>",
+      "Tetracycline (doxycycline) · thay thế: cefotaxime, ciprofloxacin"
+     ],
+     "at": 3,
+     "c": "teal"
+    },
+    {
+     "cells": [
+      "<em>Aeromonas</em>",
+      "Nhạy fluoroquinolon, aminoglycoside, C3G, piperacillin/tazobactam, carbapenem"
+     ],
+     "at": 3,
+     "c": "blue"
+    }
+   ],
+   "lines": [
+    "Khi đã có kết quả vi sinh, thu hẹp phổ. Với liên cầu nhóm A, IDSA khuyến cáo penicillin phối hợp clindamycin, mức strong, chứng cứ low: penicillin 2 đến 4 triệu đơn vị mỗi 4 đến 6 giờ, clindamycin 600 đến 900 mi li gam mỗi 8 giờ.",
+    "Với tụ cầu vàng nhạy methicillin, dùng oxacillin hoặc cefazolin; chủng kháng thì vancomycin, linezolid hoặc daptomycin.",
+    "Với Clostridium, phác đồ xác định là penicillin cộng clindamycin, và lưu ý khoảng 5% Clostridium perfringens kháng clindamycin.",
+    "Với Vibrio, nhóm tetracycline là lựa chọn, thay thế bằng cefotaxime hoặc ciprofloxacin. Aeromonas thường nhạy fluoroquinolon, aminoglycoside, cephalosporin thế hệ ba, piperacillin tazobactam và carbapenem."
+   ],
+   "id": "s09"
+  },
+  {
+   "layout": "timeline",
+   "rail": "ks",
+   "chapter": "Thời gian",
+   "title": "Ngừng kháng sinh khi nào",
+   "ref": "WSES/SIS-E 2018 · IDSA 2014, tr. 30 · Charlier 2025 · Hall 5e ch. 77 · Mitaka 2026, tr. 2–3 · Lauerman 2017",
+   "events": [
+    {
+     "year": "Trước",
+     "t": "Hết sốt 48–72 giờ, không còn cắt lọc",
+     "d": "thực tế 7–14 ngày, trung vị 9–16 ngày",
+     "at": 0,
+     "c": "amber"
+    },
+    {
+     "year": "SIS 2020",
+     "t": "Dưới 7 ngày",
+     "d": "hướng dẫn Hội Nhiễm khuẩn Phẫu thuật",
+     "at": 1,
+     "c": "teal"
+    },
+    {
+     "year": "Lyons",
+     "t": "≤ 7 so với > 7 ngày",
+     "d": "4 nghiên cứu, 532 BN: không khác biệt",
+     "at": 1,
+     "c": "blue"
+    },
+    {
+     "year": "Kenneally",
+     "t": "Ngừng ≤ 48 giờ",
+     "d": "sau cắt lọc cuối · nằm viện 7 so với 10 ngày",
+     "at": 2,
+     "c": "violet"
+    },
+    {
+     "year": "Nay",
+     "t": "48–72 giờ sau lần cắt lọc cuối",
+     "d": "khi cải thiện, hết sốt (SURFAST, Hua)",
+     "at": 3,
+     "c": "coral"
+    }
+   ],
+   "note": {
+    "t": "Hall: ít nhất 72 giờ sau cắt lọc cuối, tổng 7–14 ngày tuỳ đáp ứng",
+    "at": 3,
+    "c": "teal"
+   },
+   "lines": [
+    "Thời gian kháng sinh là nơi thực hành thay đổi nhiều nhất. Các hướng dẫn cũ đề nghị dùng tới khi không còn cần cắt lọc và hết sốt 48 đến 72 giờ; trên thực tế các trung tâm dùng 7 đến 14 ngày, trung vị 9 đến 16 ngày.",
+    "Tổng quan của Mitaka năm 2026 tập hợp các dữ liệu mới. Hội Nhiễm khuẩn Phẫu thuật năm 2020 ủng hộ liệu trình dưới 7 ngày. Phân tích gộp của Lyons năm 2023, bốn nghiên cứu, 532 bệnh nhân, không thấy khác biệt về tử vong, tái phát hay cắt cụt giữa 7 ngày trở xuống và dài hơn.",
+    "Nghiên cứu của Kenneally dừng kháng sinh trong 48 giờ sau lần cắt lọc cuối giúp rút ngắn nằm viện từ 10 xuống 7 ngày. Ở hoại thư Fournier, Lauerman trên 168 bệnh nhân cũng không thấy khác biệt giữa các nhóm thời gian.",
+    "Vì vậy SURFAST và nhóm Pháp đề nghị ngừng 48 đến 72 giờ sau lần cắt lọc cuối, khi lâm sàng cải thiện và hết sốt; Hall thận trọng hơn với ít nhất 72 giờ và tổng 7 đến 14 ngày. Chuyển đường uống chỉ sau khi đã cắt lọc hoàn toàn."
+   ],
+   "id": "s10"
+  },
+  {
+   "layout": "quiz",
+   "rail": "ks",
+   "chapter": "Tình huống",
+   "title": "Tình huống: xuống thang",
+   "ref": "Ca giả định · áp dụng IDSA 2014 (khuyến cáo 29), Charlier 2025",
+   "case": "Ca phần 1–2: đang piperacillin/tazobactam + vancomycin + clindamycin. Mô sâu trong mổ mọc <em>S. pyogenes</em> nhạy penicillin; cấy máu cùng chủng. Đã mổ 3 lần, lần cuối sạch; vẫn cần noradrenaline liều thấp.",
+   "case_at": 0,
+   "q": "Phác đồ tiếp theo?",
+   "q_at": 1,
+   "options": [
+    "Giữ nguyên cả ba thuốc 14 ngày",
+    "Penicillin + clindamycin, dự kiến ngừng 48–72 giờ sau cắt lọc cuối khi cải thiện",
+    "Clindamycin đơn độc đường uống",
+    "Đổi sang meropenem + linezolid"
+   ],
+   "answer": 1,
+   "answer_at": 3,
+   "explain": "GAS xác định → penicillin + clindamycin (IDSA, strong, low); bỏ vancomycin và phổ Gram âm.",
+   "countdown": {
+    "after": 2,
+    "s": 8
+   },
+   "lines": [
+    "Tình huống. Người bệnh của chúng ta đang dùng piperacillin tazobactam, vancomycin và clindamycin. Mô sâu trong mổ mọc Streptococcus pyogenes nhạy penicillin, cấy máu cùng chủng. Đã mổ ba lần, lần cuối không còn mô hoại tử, người bệnh vẫn cần noradrenaline liều thấp.",
+    "Câu hỏi: phác đồ tiếp theo là gì?",
+    "Quý vị có thể tạm dừng video để suy nghĩ.",
+    "Đáp án: penicillin cộng clindamycin, và lên kế hoạch ngừng 48 đến 72 giờ sau lần cắt lọc cuối khi lâm sàng cải thiện. Đây là nhiễm đơn khuẩn liên cầu nhóm A đã xác định, đúng khuyến cáo IDSA; bỏ vancomycin và phổ Gram âm không cần thiết. Clindamycin không bao giờ dùng đơn độc. Còn sốc, ở phần bốn ta sẽ bàn về hội chứng sốc độc tố liên cầu và globulin miễn dịch tĩnh mạch."
+   ],
+   "id": "s11"
+  },
+  {
+   "layout": "summary",
+   "rail": "ks",
+   "chapter": "Tổng kết",
+   "title": "Ghi nhớ phần 3",
+   "dense": true,
+   "items": [
+    {
+     "t": "Ngay khi nghi ngờ, không chờ mổ",
+     "d": "β-lactam phổ rộng · mở rộng theo nguy cơ và dịch tễ tại chỗ",
+     "at": 0,
+     "c": "coral"
+    },
+    {
+     "t": "Kháng độc tố khi nghi GAS",
+     "d": "clindamycin hoặc linezolid 48–72 giờ · không đơn độc · aOR 0,44",
+     "at": 1,
+     "c": "violet"
+    },
+    {
+     "t": "Liều đầy đủ 24 giờ đầu",
+     "d": "truyền kéo dài · amikacin khi sốc · rồi chỉnh theo thận, nồng độ",
+     "at": 2,
+     "c": "teal"
+    },
+    {
+     "t": "Thu hẹp theo mô sâu",
+     "d": "GAS: penicillin + clindamycin",
+     "at": 3,
+     "c": "blue"
+    },
+    {
+     "t": "Ngừng 48–72 giờ sau cắt lọc cuối",
+     "d": "dữ liệu quan sát ủng hộ ≤ 7 ngày khi đã kiểm soát ổ",
+     "at": 4,
+     "c": "amber"
+    }
+   ],
+   "lines": [
+    "Tóm lại phần ba. Kháng sinh bắt đầu ngay khi nghi ngờ, nền là beta lactam phổ rộng, mở rộng theo yếu tố nguy cơ và kháng sinh đồ tại chỗ.",
+    "Thêm clindamycin hoặc linezolid trong 48 đến 72 giờ đầu khi nghi liên cầu nhóm A, không bao giờ dùng clindamycin đơn độc.",
+    "Dùng liều đầy đủ trong 24 giờ đầu, truyền kéo dài, thêm amikacin khi sốc, rồi chỉnh theo chức năng thận và nồng độ thuốc.",
+    "Thu hẹp phổ theo cấy mô sâu.",
+    "Và ngừng 48 đến 72 giờ sau lần cắt lọc cuối khi đã kiểm soát ổ nhiễm. Ở phần cuối, chúng ta bàn về hồi sức, globulin miễn dịch, oxy cao áp, hoại thư Fournier và dự phòng cho người tiếp xúc. Cảm ơn quý đồng nghiệp đã theo dõi Thư Viện Y Khoa Online."
+   ],
+   "id": "s12"
+  }
+ ]
+}

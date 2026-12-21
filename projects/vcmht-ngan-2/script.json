@@ -1,0 +1,140 @@
+{
+ "title": "Viêm cân mạc hoại tử – video ngắn 2",
+ "theme": "benh-hoc",
+ "tts": "vieneu",
+ "vieneu": {
+  "voice": "Mỹ Duyên",
+  "tempo": 1.15
+ },
+ "voice": "vi-VN-NamMinhNeural",
+ "rate": "-8%",
+ "series": "THƯ VIỆN Y KHOA ONLINE",
+ "subtitle": "Bệnh học Hồi sức cấp cứu",
+ "part": "Viêm cân mạc hoại tử · Video ngắn",
+ "source_short": "Nguồn: WSES 2022 · WSES/SIS-E 2018 · IDSA 2014 · SURFAST 2025 · Zhou 2025 · EAU 2026 · UKHSA 2023 · Hua 2023",
+ "sign": "Thư Viện Y Khoa Online",
+ "lexicon": {
+  "mg/kg/24 giờ": "mi li gam mỗi ký mỗi 24 giờ",
+  "Peetermans": "pi tơ man",
+  "Darenberg": "đa ren bớc",
+  "Kenneally": "ken nê li",
+  "Carapetis": "ca ra pê tít",
+  "amox/clav": "a mốc xi xi lin cla vu la nát",
+  "INSTINCT": "in xtinh",
+  "Fernando": "phéc năn đô",
+  "Charlier": "sác li ê",
+  "Hedetoft": "hê đờ tốp",
+  "Lauerman": "lau ơ man",
+  "Fournier": "phua ni ê",
+  "pip/tazo": "pi pe ra xi lin ta zô bác tam",
+  "SURFAST": "xơ phát",
+  "Babiker": "ba bi cơ",
+  "Stevens": "xti vần",
+  "LRINEC": "lờ ri nếch",
+  "LARINF": "la rinh",
+  "INFECT": "in phéc",
+  "ACCUTE": "a kiu",
+  "Nawijn": "na vai",
+  "Mitaka": "mi ta ka",
+  "SGLT-2": "ét gờ eo tê hai",
+  "µmol/L": "mi crô mol mỗi lít",
+  "mmol/L": "mi li mol mỗi lít",
+  "SIARI": "xi a ri",
+  "SIS-E": "ét i ét e",
+  "UKHSA": "u ca hát ét a",
+  "NICCE": "ních xi",
+  "Lyons": "lai ơn",
+  "NSAID": "thuốc kháng viêm không steroid",
+  "mg/kg": "mi li gam mỗi ký",
+  "mL/kg": "mi li lít mỗi ký",
+  "NSTI": "en ét tê i",
+  "FGSI": "ép gờ ét i",
+  "MRSA": "em rờ ét a",
+  "MSSA": "em ét ét a",
+  "ESBL": "e ét bê eo",
+  "IVIG": "i vê i gờ",
+  "STSS": "ét tê ét ét",
+  "iGAS": "i gát",
+  "WSES": "vê kép ét e ét",
+  "IDSA": "i đê ét a",
+  "ECHM": "e xê hát em",
+  "Laor": "la o",
+  "NPWT": "liệu pháp áp lực âm",
+  "SOFA": "sô pha",
+  "H2O2": "ô xy già",
+  "mg/L": "mi li gam mỗi lít",
+  "g/dL": "gam mỗi đề xi lít",
+  "GAS": "liên cầu nhóm A",
+  "EAU": "e a u",
+  "Goh": "gô",
+  "TDM": "theo dõi nồng độ thuốc",
+  "HBO": "oxy cao áp",
+  "PCS": "pê xê ét",
+  "CRP": "xê rờ pê",
+  "MRI": "em rờ i",
+  "NNT": "số cần điều trị",
+  "aOR": "tỷ số chênh hiệu chỉnh",
+  "aHR": "tỷ số nguy cơ hiệu chỉnh",
+  "PVL": "pê vê eo",
+  "CT": "xê tê",
+  "OR": "tỷ số chênh",
+  "RR": "nguy cơ tương đối"
+ },
+ "brand": {
+  "intro": false,
+  "outro_s": 3.5,
+  "next": "Trọn bài giảng: link ở bio · bình luận ghim"
+ },
+ "format": "vertical",
+ "scenes": [
+  {
+   "layout": "hook",
+   "kicker": "VIÊM CÂN MẠC HOẠI TỬ",
+   "hook": "Mổ trong 6 giờ<br>hay 24 giờ:<br>khác gì?",
+   "sub": "Thời điểm cắt lọc",
+   "c": "amber",
+   "lines": [
+    "Nhiễm trùng mô mềm hoại tử: mổ trong 6 giờ hay để sáng mai, có khác gì không?"
+   ],
+   "id": "s01"
+  },
+  {
+   "layout": "stats",
+   "chapter": "Nawijn 2020 · WSES 2022",
+   "title": "Mổ sớm cứu mạng",
+   "ref": "Nawijn 2020, 6.051 bệnh nhân · WSES 2022",
+   "tiles": [
+    {
+     "tag": "MỔ ≤ 6 GIỜ",
+     "v": 19,
+     "suf": "%",
+     "l": "Tử vong",
+     "d": "",
+     "c": "teal",
+     "at": 0
+    },
+    {
+     "tag": "TRÌ HOÃN",
+     "v": 32,
+     "suf": "%",
+     "l": "Tử vong",
+     "d": "",
+     "c": "coral",
+     "at": 0
+    }
+   ],
+   "cols": 2,
+   "note": {
+    "t": "WSES/SIS-E 2018: chậm nhất 12 giờ (1B)",
+    "at": 1,
+    "c": "amber"
+   },
+   "h": 330,
+   "lines": [
+    "Khác rất nhiều. Phân tích gộp hơn 6 nghìn bệnh nhân: mổ trong 6 giờ, tử vong 19%; trì hoãn, tử vong 32%. Mổ trong 12 giờ vẫn có lợi, nhưng ở ngưỡng 24 giờ, lợi ích không còn.",
+    "Khuyến cáo: mổ càng sớm càng tốt, chậm nhất 12 giờ, và đừng để chụp phim hay chuyển viện chắn trước phòng mổ. Xem trọn bài giảng ở link trong bio nhé!"
+   ],
+   "id": "s02"
+  }
+ ]
+}
