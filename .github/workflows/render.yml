@@ -62,7 +62,7 @@ jobs:
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
           pip install -q azure-cognitiveservices-speech edge-tts playwright
-          pip install -q vieneu soundfile numpy "onnxruntime==1.22.1"
+          pip install -q "vieneu==3.8.7" "tokenizers<1.0" soundfile numpy "onnxruntime==1.22.1"
           python -m playwright install --with-deps chromium
 
       - name: Giọng đọc → dựng hình → ghép tiếng
