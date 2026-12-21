@@ -1,0 +1,23 @@
+total 629.8 [('intro', 4.2), ('s01', 41.65), ('s02', 47.15), ('s03', 36.9), ('s04', 39.05), ('s05', 35.15), ('s06', 45.9), ('s07', 50.15), ('s08', 56.15), ('s09', 35.4), ('s10', 42.25), ('s11', 42.15), ('s12', 44.15), ('s13', 50.05), ('s14', 41.5), ('outro', 18)]
+onnxruntime 1.22.1
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Traceback (most recent call last):
+  File "/home/runner/work/Video-Y/Video-Y/engine/tts_vieneu.py", line 24, in <module>
+    tts.save(tts.infer(spoken(ln), voice=cfg["voice"]), p)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/vieneu/v3turbo.py", line 674, in infer
+    all_wavs = self._infer_chunks(
+               ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/vieneu/v3turbo.py", line 594, in _infer_chunks
+    wavs: List[np.ndarray] = [_one(ph) for ph in phs]
+                              ^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/vieneu/v3turbo.py", line 587, in _one
+    return self.engine.infer(
+           ^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/vieneu/_v3_turbo_engine/onnx_runtime_lite.py", line 405, in infer
+    rows = self._build_rows(phonemes, ref_codes, style_id)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/vieneu/_v3_turbo_engine/onnx_runtime_lite.py", line 293, in _build_rows
+    phone_ids = self.tokenizer.encode(phonemes, add_special_tokens=False).ids
+                ^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'tokenizers.Tokenizer' object has no attribute 'encode'
