@@ -1,0 +1,587 @@
+1
+00:00:04,900 --> 00:00:09,050
+Thưa quý đồng nghiệp, phần ba đi vào hai việc mà người làm hồi sức gặp hằng ngày.
+
+2
+00:00:09,250 --> 00:00:13,967
+Thứ nhất, điều chỉnh quá đà: vì sao natri có thể tăng vọt dù ta đã truyền đúng liều,
+
+3
+00:00:13,817 --> 00:00:15,000
+và làm sao kéo lại.
+
+4
+00:00:15,200 --> 00:00:21,110
+Ở đây có hai công cụ là glucose 5% và desmopressin, và ba chiến lược dùng desmopressin.
+
+5
+00:00:21,310 --> 00:00:26,148
+Thứ hai, hạ natri mạn không có triệu chứng nặng: hạn chế dịch, urea, vaptan,
+
+6
+00:00:25,998 --> 00:00:30,404
+thuốc ức chế SGLT2, và thử nghiệm HIT năm 2026 hỏi một câu rất thẳng:
+
+7
+00:00:30,254 --> 00:00:34,660
+điều trị tích cực để tăng natri có làm người bệnh sống lâu hơn không.
+
+8
+00:00:36,110 --> 00:00:38,777
+Phần lớn các ca quá đà không do muối ta truyền,
+
+9
+00:00:38,627 --> 00:00:42,579
+mà do lợi niệu nước. Khi nguyên nhân kích thích vasopressin được gỡ bỏ,
+
+10
+00:00:42,429 --> 00:00:47,239
+như bù đủ thể tích, bù cortisol, ngừng thiazide, ngừng desmopressin hay thuốc gây SIAD,
+
+11
+00:00:47,089 --> 00:00:49,220
+hoặc người bệnh thôi uống nhiều nước,
+
+12
+00:00:49,420 --> 00:00:52,550
+vasopressin giảm đột ngột, ống góp ngừng tái hấp thu nước,
+
+13
+00:00:52,400 --> 00:00:55,170
+và thận bắt đầu thải một lượng lớn nước tiểu loãng.
+
+14
+00:00:55,370 --> 00:01:00,788
+Dấu báo động là lượng nước tiểu tăng đột ngột trên 100 mi li lít mỗi giờ. Khi đó ECPG
+
+15
+00:01:00,638 --> 00:01:02,400
+khuyên đo natri mỗi 2 giờ.
+
+16
+00:01:02,600 --> 00:01:08,481
+Natri lúc này có thể tăng hơn 2 mi li mol mỗi lít mỗi giờ. Trong một nghiên cứu được ECPG dẫn,
+
+17
+00:01:08,331 --> 00:01:11,347
+40% ca quá đà là do lợi niệu nước. Và nhớ thêm:
+
+18
+00:01:11,197 --> 00:01:14,030
+bù kali làm natri tăng tương đương bù natri.
+
+19
+00:01:15,480 --> 00:01:17,477
+Khi natri đã vượt giới hạn,
+
+20
+00:01:17,327 --> 00:01:21,787
+tức tăng hơn 10 trong 24 giờ đầu hoặc hơn 8 cho mỗi 24 giờ sau,
+
+21
+00:01:21,637 --> 00:01:25,070
+ECPG khuyến cáo can thiệp kéo natri lại, mức 1D.
+
+22
+00:01:25,270 --> 00:01:29,180
+Bước một: ngừng ngay điều trị tích cực, kể cả muối đẳng trương đang chạy.
+
+23
+00:01:29,380 --> 00:01:34,937
+Bước hai: sau khi hội chẩn chuyên gia, truyền 10 mi li lít mỗi ký dịch không điện giải,
+
+24
+00:01:34,787 --> 00:01:37,050
+cụ thể là glucose 5%, trong 1 giờ.
+
+25
+00:01:37,250 --> 00:01:42,481
+Bước ba: thêm desmopressin 2 mi crô gam tĩnh mạch, không lặp lại sớm hơn mỗi 8 giờ;
+
+26
+00:01:42,331 --> 00:01:47,134
+theo dõi sát nước tiểu và cân bằng dịch, thận trọng quá tải ở người suy tim,
+
+27
+00:01:46,984 --> 00:01:52,215
+xơ gan. Đồng thuận Mỹ dùng phác đồ chậm hơn: glucose 5% 3 mi li lít mỗi ký mỗi giờ,
+
+28
+00:01:52,065 --> 00:01:54,787
+desmopressin 2 đến 4 mi crô gam mỗi 8 giờ,
+
+29
+00:01:54,637 --> 00:02:00,480
+đo natri mỗi giờ tới đích. Lưu ý desmopressin không đáng tin khi người bệnh đang dùng vaptan.
+
+30
+00:02:01,930 --> 00:02:07,632
+Có ba cách dùng desmopressin. Chủ động: cho ngay từ đầu, kèm muối 3% truyền chậm,
+
+31
+00:02:07,482 --> 00:02:12,430
+tức chặn hẳn đường thải nước rồi điều khiển natri bằng muối. Phản ứng:
+
+32
+00:02:12,280 --> 00:02:15,103
+cho khi lợi niệu nước bắt đầu. Cứu vãn:
+
+33
+00:02:14,953 --> 00:02:20,175
+cho khi đã vượt giới hạn. Trong tổng quan hệ thống của MacMillan năm 2015,
+
+34
+00:02:20,025 --> 00:02:24,561
+tỷ lệ tăng trên 8 trong 24 giờ là 27,6% với chiến lược chủ động,
+
+35
+00:02:24,411 --> 00:02:27,440
+so với 87,9% và 100% ở hai chiến lược kia.
+
+36
+00:02:27,640 --> 00:02:30,009
+Tỷ lệ phải hạ natri lại là 6,9%,
+
+37
+00:02:29,859 --> 00:02:35,765
+so với 57,6% và 93,8%. Liều khởi đầu trung vị là 2 mi crô gam. Nhưng đây là dữ liệu
+
+38
+00:02:35,615 --> 00:02:41,798
+quan sát. Thử nghiệm ngẫu nhiên nhỏ của Pakchotanon năm 2024 với 49 người bệnh chỉ thấy
+
+39
+00:02:41,648 --> 00:02:43,463
+quá đà 16,7% so với 28%,
+
+40
+00:02:43,313 --> 00:02:49,357
+không có ý nghĩa thống kê. Chiến lược chủ động là một lựa chọn hợp lý ở người có nguy
+
+41
+00:02:49,207 --> 00:02:52,409
+cơ mất myelin cao hoặc dự báo lợi niệu nước,
+
+42
+00:02:52,259 --> 00:02:56,847
+như cụ bà ngừng thiazide ở phần hai, nhưng cần nơi theo dõi sát,
+
+43
+00:02:56,697 --> 00:03:03,990
+vì người bệnh vẫn uống nước thì natri lại giảm. Và đừng bao giờ dùng vaptan cùng hoặc ngay sau muối 3%.
+
+44
+00:03:05,440 --> 00:03:07,934
+Với hạ natri mạn không có triệu chứng nặng,
+
+45
+00:03:07,784 --> 00:03:12,186
+nguyên tắc chung của ECPG là ngừng dịch và thuốc không thiết yếu gây hạ natri,
+
+46
+00:03:12,036 --> 00:03:16,710
+điều trị nguyên nhân. Với hạ natri nhẹ, không điều trị chỉ để làm đẹp con số natri.
+
+47
+00:03:16,910 --> 00:03:17,955
+Giảm thể tích:
+
+48
+00:03:17,805 --> 00:03:22,812
+bù muối 0,9% hoặc dịch tinh thể cân bằng 0,5 đến 1 mi li lít mỗi ký mỗi giờ,
+
+49
+00:03:22,662 --> 00:03:25,177
+mức 1B. Khi huyết động không ổn định,
+
+50
+00:03:25,027 --> 00:03:28,820
+nhu cầu hồi sức dịch lấn át nguy cơ tăng natri quá nhanh.
+
+51
+00:03:29,020 --> 00:03:33,503
+Tăng thể tích như suy tim, xơ gan: hạn chế dịch để tránh quá tải,
+
+52
+00:03:33,353 --> 00:03:35,970
+và ECPG khuyến cáo không dùng vaptan.
+
+53
+00:03:36,170 --> 00:03:40,242
+SIAD: bước một là hạn chế dịch; bước hai, tương đương nhau,
+
+54
+00:03:40,092 --> 00:03:45,825
+là urea 0,25 đến 0,5 gam mỗi ký mỗi ngày hoặc lợi tiểu quai liều thấp kèm muối uống.
+
+55
+00:03:45,675 --> 00:03:47,752
+ECPG không khuyến cáo vaptan,
+
+56
+00:03:47,602 --> 00:03:50,810
+khác với đồng thuận Mỹ. Chúng ta sẽ xem lý do.
+
+57
+00:03:52,260 --> 00:03:57,488
+Hạn chế dịch là nền tảng điều trị SIAD, nhưng phải làm đúng. Mục tiêu là tổng dịch vào,
+
+58
+00:03:57,338 --> 00:03:59,472
+kể cả dịch truyền và thức ăn lỏng,
+
+59
+00:03:59,322 --> 00:04:04,142
+thấp hơn lượng nước tiểu 24 giờ khoảng 500 mi li lít. Không hạn chế muối và đạm,
+
+60
+00:04:03,992 --> 00:04:07,410
+vì chính chất tan giúp thải nước. Hiệu quả cần vài ngày.
+
+61
+00:04:07,610 --> 00:04:12,970
+Đồng thuận Mỹ nêu các dấu hiệu dự báo thất bại: áp lực thẩm thấu niệu trên 500;
+
+62
+00:04:12,820 --> 00:04:17,785
+tổng natri và kali niệu lớn hơn natri máu; nước tiểu 24 giờ dưới 1,5 lít;
+
+63
+00:04:17,635 --> 00:04:21,280
+natri tăng dưới 2 mỗi ngày sau 24 đến 48 giờ hạn chế.
+
+64
+00:04:21,480 --> 00:04:24,054
+Khi tổng natri và kali niệu lớn hơn natri máu,
+
+65
+00:04:23,904 --> 00:04:26,690
+truyền muối đẳng trương sẽ làm nặng thêm hạ natri:
+
+66
+00:04:26,540 --> 00:04:30,590
+thận thải hết muối trong một lượng nước tiểu cô đặc, còn nước thì giữ lại.
+
+67
+00:04:30,790 --> 00:04:34,802
+Bằng chứng ngẫu nhiên đầu tiên là thử nghiệm của Garrahy năm 2020:
+
+68
+00:04:34,652 --> 00:04:38,020
+hạn chế dịch tăng natri 3 mi li mol mỗi lít vào ngày 4,
+
+69
+00:04:37,870 --> 00:04:43,813
+so với 1 khi không điều trị. Hiệu quả có thật nhưng khiêm tốn. Và ở bệnh nhân xuất huyết dưới nhện,
+
+70
+00:04:43,663 --> 00:04:45,510
+tuyệt đối tránh hạn chế dịch.
+
+71
+00:04:46,960 --> 00:04:50,961
+Khi hạn chế dịch thất bại, urea uống là lựa chọn rẻ và hiệu quả,
+
+72
+00:04:50,811 --> 00:04:55,594
+làm tăng thải nước tự do qua lợi niệu thẩm thấu. Liều 15 đến 60 gam mỗi ngày,
+
+73
+00:04:55,444 --> 00:04:57,099
+tăng dần 15 gam mỗi tuần;
+
+74
+00:04:56,949 --> 00:05:01,612
+theo ECPG là 0,25 đến 0,5 gam mỗi ký mỗi ngày. Urê máu có thể tăng gấp đôi,
+
+75
+00:05:01,462 --> 00:05:08,050
+đừng nhầm là suy thận. Một loạt ca nhỏ của Soupart cho thấy urea hiệu quả tương đương vaptan trong hai năm.
+
+76
+00:05:08,250 --> 00:05:12,333
+Tolvaptan, thuốc đối kháng thụ thể V2: 15 mi li gam ngày đầu,
+
+77
+00:05:12,183 --> 00:05:17,040
+tăng lên 30 rồi 60 nếu natri chưa đạt. Bắt buộc khởi trị trong bệnh viện,
+
+78
+00:05:16,890 --> 00:05:20,200
+đo natri mỗi 6 đến 8 giờ trong 24 đến 48 giờ đầu,
+
+79
+00:05:20,050 --> 00:05:26,196
+cho người bệnh uống theo khát. FDA năm 2013 giới hạn tối đa 30 ngày và tránh dùng ở bệnh gan,
+
+80
+00:05:26,046 --> 00:05:30,710
+kể cả xơ gan, vì nguy cơ tổn thương gan. Không dùng khi giảm thể tích.
+
+81
+00:05:30,910 --> 00:05:34,856
+Conivaptan tĩnh mạch: liều nạp 20 mi li gam trong 30 phút,
+
+82
+00:05:34,706 --> 00:05:38,260
+sau đó 20 hoặc 40 mi li gam mỗi ngày, tối đa 4 ngày.
+
+83
+00:05:38,460 --> 00:05:39,470
+Và hướng mới:
+
+84
+00:05:39,320 --> 00:05:44,696
+thuốc ức chế SGLT2. Thử nghiệm của Refardt năm 2020 trên 87 người SIAD nội trú:
+
+85
+00:05:44,546 --> 00:05:49,128
+empagliflozin 25 mi li gam mỗi ngày trong 4 ngày, kèm hạn chế dịch,
+
+86
+00:05:48,978 --> 00:05:55,081
+tăng natri trung vị 10 so với 7 mi li mol mỗi lít với giả dược. Đây là một thử nghiệm nhỏ,
+
+87
+00:05:54,931 --> 00:05:56,470
+chưa phải khuyến cáo.
+
+88
+00:05:57,920 --> 00:06:02,973
+Vì sao ECPG không khuyến cáo vaptan? Phân tích gộp của chính nhóm soạn thảo,
+
+89
+00:06:02,823 --> 00:06:05,619
+20 thử nghiệm với khoảng 2.900 bệnh nhân,
+
+90
+00:06:05,469 --> 00:06:10,844
+cho thấy vaptan tăng natri trung bình 4,3 mi li mol mỗi lít sau 3 đến 7 ngày. Thử
+
+91
+00:06:10,694 --> 00:06:14,780
+nghiệm SALT cũng cho thấy tolvaptan tăng natri trong 30 ngày.
+
+92
+00:06:14,980 --> 00:06:18,410
+Nhưng không giảm tử vong, nguy cơ tương đối 1,08.
+
+93
+00:06:18,610 --> 00:06:19,512
+Trong khi đó,
+
+94
+00:06:19,362 --> 00:06:24,025
+nguy cơ điều chỉnh quá nhanh tăng 61%. Cộng thêm nguy cơ độc gan và giá thành,
+
+95
+00:06:23,875 --> 00:06:29,059
+nhóm châu Âu kết luận lợi ích chưa đủ. Đồng thuận Mỹ thì xem vaptan là một lựa chọn cho
+
+96
+00:06:28,909 --> 00:06:30,969
+hạ natri đẳng hoặc tăng thể tích,
+
+97
+00:06:30,819 --> 00:06:33,920
+khởi trị trong bệnh viện. Về ngưỡng chức năng thận,
+
+98
+00:06:33,770 --> 00:06:37,507
+chính đồng thuận Mỹ ghi hai con số khác nhau, nên chỉ cần nhớ:
+
+99
+00:06:37,357 --> 00:06:39,590
+vaptan kém hiệu quả ở suy thận nặng.
+
+100
+00:06:41,040 --> 00:06:46,349
+Năm 2026, thử nghiệm HIT phân ngẫu nhiên 2.173 người hạ natri mạn dưới 130,
+
+101
+00:06:46,199 --> 00:06:48,137
+không có triệu chứng nặng,
+
+102
+00:06:47,987 --> 00:06:53,639
+ở 9 trung tâm châu Âu. Nhóm can thiệp được điều trị có mục tiêu theo thuật toán:
+
+103
+00:06:53,489 --> 00:06:57,078
+với SIAD là hạn chế dịch, rồi urea, rồi tolvaptan,
+
+104
+00:06:56,928 --> 00:07:00,999
+tăng cường nếu natri tăng dưới 2 mỗi ngày. Kết cục chính,
+
+105
+00:07:00,849 --> 00:07:06,570
+tử vong hoặc tái nhập viện trong 30 ngày, là 20,5% so với 21,8%, không khác biệt.
+
+106
+00:07:06,770 --> 00:07:12,909
+Dù nhóm can thiệp đạt natri bình thường nhiều hơn rõ, 60,4% so với 46,2%. Thông điệp:
+
+107
+00:07:12,759 --> 00:07:17,771
+với hạ natri nhẹ đến vừa, sửa con số không tự động cải thiện kết cục;
+
+108
+00:07:17,621 --> 00:07:24,958
+natri thấp phần nhiều là dấu chỉ của bệnh nền. Nhưng natri trung vị là 127 và chỉ 6,2% người dưới 120,
+
+109
+00:07:24,808 --> 00:07:28,270
+nên kết quả này không áp dụng cho hạ natri sâu.
+
+110
+00:07:29,720 --> 00:07:34,372
+Vài bối cảnh cần xử trí riêng. Xuất huyết dưới nhện do vỡ phình:
+
+111
+00:07:34,222 --> 00:07:39,155
+hướng dẫn AHA/ASA 2023 khuyến cáo theo dõi sát để giữ đẳng thể tích,
+
+112
+00:07:39,005 --> 00:07:45,697
+và cho rằng dùng mineralocorticoid như fludrocortisone là hợp lý để điều trị thải natri niệu,
+
+113
+00:07:45,547 --> 00:07:48,370
+mức 2a; tác dụng phụ chính là hạ kali.
+
+114
+00:07:48,570 --> 00:07:52,241
+Hạ natri do gắng sức như chạy marathon: là hạ natri cấp,
+
+115
+00:07:52,091 --> 00:07:55,511
+có triệu chứng nặng thì bolus 100 mi li lít muối 3%,
+
+116
+00:07:55,361 --> 00:08:00,793
+lặp lại hai lần nếu không cải thiện; không áp dụng giới hạn tốc độ của hạ natri mạn;
+
+117
+00:08:00,643 --> 00:08:04,880
+và chống chỉ định dịch nhược trương, Ringer lactat hay muối 0,9%.
+
+118
+00:08:05,080 --> 00:08:11,390
+Xơ gan: hướng dẫn AGA 2025 định nghĩa hạ natri ở người xơ gan có báng là natri dưới 130;
+
+119
+00:08:11,240 --> 00:08:15,520
+điều trị bằng hạn chế natri và nước 1 đến 1,5 lít mỗi ngày,
+
+120
+00:08:15,370 --> 00:08:19,370
+chỉnh lợi tiểu. Không dùng conivaptan, tránh tolvaptan.
+
+121
+00:08:19,570 --> 00:08:23,216
+Suy tim: triệu chứng nặng thì muối 3% kèm lợi tiểu quai;
+
+122
+00:08:23,066 --> 00:08:27,960
+nhẹ đến vừa thì hạn chế dịch 1 lít mỗi ngày, thêm lợi tiểu quai nếu quá tải.
+
+123
+00:08:29,410 --> 00:08:33,220
+Tình huống. Quay lại cụ bà 78 tuổi, nặng 45 ký,
+
+124
+00:08:33,070 --> 00:08:37,893
+natri 112 do thiazide. Sau hai liều muối 3%, bà hết co giật,
+
+125
+00:08:37,743 --> 00:08:41,008
+natri 117 lúc giờ thứ 2. Đến giờ thứ 10,
+
+126
+00:08:40,858 --> 00:08:45,680
+nước tiểu 250 mi li lít mỗi giờ trong 3 giờ liền, natri 122.
+
+127
+00:08:45,880 --> 00:08:48,830
+Câu hỏi: xử trí phù hợp nhất lúc này là gì?
+
+128
+00:08:49,030 --> 00:08:51,740
+Quý vị có thể tạm dừng video để suy nghĩ.
+
+129
+00:09:00,340 --> 00:09:02,642
+Đáp án: ngừng mọi dịch chứa natri,
+
+130
+00:09:02,492 --> 00:09:06,566
+truyền glucose 5% và tiêm desmopressin 2 mi crô gam tĩnh mạch,
+
+131
+00:09:06,416 --> 00:09:09,731
+đo natri mỗi 2 giờ. Natri đã tăng 10 trong 10 giờ,
+
+132
+00:09:09,581 --> 00:09:14,224
+trong khi bà có hạ kali và suy dinh dưỡng nên giới hạn là 8 mỗi 24 giờ;
+
+133
+00:09:14,074 --> 00:09:20,743
+và lượng nước tiểu trên 100 mi li lít mỗi giờ báo hiệu lợi niệu nước sau khi ngừng thiazide. Theo ECPG,
+
+134
+00:09:20,593 --> 00:09:25,174
+glucose 5% 10 mi li lít mỗi ký, tức khoảng 450 mi li lít, trong 1 giờ,
+
+135
+00:09:25,024 --> 00:09:29,731
+sau hội chẩn chuyên gia. Furosemide và tolvaptan đều làm thải thêm nước,
+
+136
+00:09:29,581 --> 00:09:31,250
+đẩy natri lên nhanh hơn.
+
+137
+00:09:32,700 --> 00:09:37,536
+Tóm lại phần ba. Điều chỉnh quá đà chủ yếu do lợi niệu nước; theo dõi lượng nước tiểu,
+
+138
+00:09:37,386 --> 00:09:39,170
+và tính cả kali bù vào tốc độ.
+
+139
+00:09:39,370 --> 00:09:45,187
+Khi vượt giới hạn: ngừng điều trị tích cực, glucose 5% 10 mi li lít mỗi ký trong 1 giờ,
+
+140
+00:09:45,037 --> 00:09:46,880
+desmopressin 2 mi crô gam.
+
+141
+00:09:47,080 --> 00:09:52,270
+Hạ natri mạn xử trí theo thể tích; SIAD bắt đầu bằng hạn chế dịch, rồi urea.
+
+142
+00:09:52,470 --> 00:09:56,300
+Vaptan tăng natri nhưng không giảm tử vong và tăng nguy cơ quá đà.
+
+143
+00:09:56,500 --> 00:10:01,328
+Và HIT 2026 nhắc rằng sửa con số không đồng nghĩa cải thiện kết cục. Ở phần bốn,
+
+144
+00:10:01,178 --> 00:10:06,123
+chúng ta chuyển sang tăng natri máu ở người bệnh nặng: tính thiếu nước, chọn dịch,
+
+145
+00:10:05,973 --> 00:10:07,059
+tốc độ hạ natri,
+
+146
+00:10:06,909 --> 00:10:11,971
+và cách phòng tăng natri mắc phải trong khoa hồi sức. Cảm ơn quý đồng nghiệp đã theo
+
+147
+00:10:11,821 --> 00:10:13,550
+dõi Thư Viện Y Khoa Online.

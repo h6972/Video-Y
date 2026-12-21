@@ -1,0 +1,439 @@
+1
+00:00:04,900 --> 00:00:08,554
+Thưa quý đồng nghiệp, phần cuối của loạt bài dành cho tăng natri máu,
+
+2
+00:00:08,404 --> 00:00:10,890
+một rối loạn mà khoa hồi sức thường tự tạo ra.
+
+3
+00:00:11,090 --> 00:00:12,181
+Khác với hạ natri,
+
+4
+00:00:12,031 --> 00:00:16,365
+tăng natri kéo dài chỉ xảy ra khi người bệnh không uống được nước theo cơn khát:
+
+5
+00:00:16,215 --> 00:00:17,724
+đặt nội khí quản, an thần,
+
+6
+00:00:17,574 --> 00:00:21,960
+rối loạn ý thức. Nghĩa là người bệnh của chúng ta chính là nhóm nguy cơ cao nhất.
+
+7
+00:00:22,160 --> 00:00:27,028
+Chúng ta sẽ bàn về cách tính thiếu nước, chọn dịch, và một câu hỏi đang được xem lại:
+
+8
+00:00:26,878 --> 00:00:30,470
+có thật phải hạ natri chậm dưới 0,5 mi li mol mỗi lít mỗi giờ.
+
+9
+00:00:30,670 --> 00:00:35,620
+Cuối phần là cách phòng tăng natri mắc phải trong hồi sức, và phần ôn tập toàn loạt.
+
+10
+00:00:37,070 --> 00:00:42,467
+Trong nghiên cứu của Lindner ở Áo, 9% bệnh nhân hồi sức có natri trên 149,
+
+11
+00:00:42,317 --> 00:00:46,580
+và 77% trong số đó là tăng natri mắc phải ngay trong khoa.
+
+12
+00:00:46,780 --> 00:00:52,050
+Ở Pháp, 5,7% người có natri bình thường ngày đầu xuất hiện tăng natri vào ngày thứ ba.
+
+13
+00:00:52,250 --> 00:00:58,042
+Và tăng natri đi kèm tử vong cao: trong đoàn hệ hơn 150 nghìn bệnh nhân của Funk,
+
+14
+00:00:57,892 --> 00:01:00,967
+tử vong bệnh viện là 28,5% ở mức giới hạn,
+
+15
+00:01:00,817 --> 00:01:05,355
+45,3% ở mức nhẹ và 57,8% ở mức nặng. Ở chấn thương sọ não nặng,
+
+16
+00:01:05,205 --> 00:01:11,833
+tăng natri nặng làm nguy cơ tử vong tăng 8 lần. Phần lớn là liên quan chứ chưa chắc nhân quả,
+
+17
+00:01:11,683 --> 00:01:14,410
+nhưng đây là một rối loạn phòng được.
+
+18
+00:01:15,860 --> 00:01:21,513
+Tăng natri có ba cơ chế. Thứ nhất, mất nước thuần: mất không nhận biết qua da, hô hấp,
+
+19
+00:01:21,363 --> 00:01:25,801
+sốt; đái tháo nhạt trung ương, nay gọi là thiếu vasopressin, AVP-D;
+
+20
+00:01:25,651 --> 00:01:29,896
+hoặc đái tháo nhạt do thận, nay gọi là kháng vasopressin, AVP-R,
+
+21
+00:01:29,746 --> 00:01:34,440
+thường mắc phải do lithium, amphotericin B, tăng calci hay hạ kali máu.
+
+22
+00:01:34,640 --> 00:01:38,634
+Thứ hai, mất dịch nhược trương: lợi niệu thẩm thấu do glucose, urea, mannitol;
+
+23
+00:01:38,484 --> 00:01:40,950
+lợi tiểu quai; mất qua tiêu hóa, dẫn lưu, bỏng.
+
+24
+00:01:41,150 --> 00:01:44,340
+Thứ ba, quá tải natri: muối ưu trương, natri bicarbonate,
+
+25
+00:01:44,190 --> 00:01:48,180
+thuốc pha trong muối đẳng trương, nuôi ăn qua ống. Ở người bệnh hồi sức,
+
+26
+00:01:48,030 --> 00:01:49,780
+ba cơ chế này thường cộng lại.
+
+27
+00:01:51,230 --> 00:01:55,940
+Chẩn đoán tăng natri bắt đầu bằng thể tích, lượng nước tiểu và áp lực thẩm thấu niệu.
+
+28
+00:01:56,140 --> 00:02:01,655
+Áp lực thẩm thấu niệu trên 700 mi li ô xmôn mỗi ký nghĩa là vasopressin đang hoạt động đầy đủ,
+
+29
+00:02:01,505 --> 00:02:06,450
+thận đã cô đặc tối đa: nước mất ngoài thận hoặc người bệnh không được cung cấp nước.
+
+30
+00:02:06,650 --> 00:02:10,851
+Dưới 300, trong khi natri máu cao, là nước tiểu loãng không phù hợp:
+
+31
+00:02:10,701 --> 00:02:15,200
+nghĩ tới rối loạn vasopressin, tức đái tháo nhạt trung ương hoặc do thận.
+
+32
+00:02:15,400 --> 00:02:19,316
+Copeptin nền trên 21,4 pi cô mol mỗi lít gợi ý kháng vasopressin,
+
+33
+00:02:19,166 --> 00:02:24,126
+tức đái tháo nhạt do thận. Đa niệu được định nghĩa khi trên 50 mi li lít mỗi ký mỗi
+
+34
+00:02:23,976 --> 00:02:29,920
+ngày hoặc trên 3 lít mỗi ngày. Và nghiệm pháp nhịn nước chống chỉ định khi người bệnh đã tăng natri.
+
+35
+00:02:31,370 --> 00:02:37,928
+Thiếu nước tự do được ước tính bằng tổng lượng nước cơ thể nhân với tỷ lệ natri vượt
+
+36
+00:02:37,778 --> 00:02:42,810
+quá 140. Hệ số tổng lượng nước cơ thể là 0,6 ở nam dưới 65 tuổi,
+
+37
+00:02:42,660 --> 00:02:46,700
+0,5 ở nữ dưới 65 và nam trên 65, 0,45 ở nữ trên 65.
+
+38
+00:02:46,900 --> 00:02:51,347
+Con số này chỉ là phần đã mất. Phải cộng thêm lượng nước đang mất tiếp diễn qua nước tiểu,
+
+39
+00:02:51,197 --> 00:02:52,875
+tiêu hóa và mất không nhận biết;
+
+40
+00:02:52,725 --> 00:02:56,170
+công thức đánh giá thấp nhu cầu khi người bệnh mất dịch nhược trương.
+
+41
+00:02:56,370 --> 00:03:02,051
+Công thức Adrogué và Madias ước tính natri thay đổi bao nhiêu khi giữ lại 1 lít một loại dịch,
+
+42
+00:03:01,901 --> 00:03:03,640
+giúp so sánh các loại dịch.
+
+43
+00:03:03,840 --> 00:03:09,242
+Nhưng mọi công thức đều chỉ là điểm khởi đầu. Đo lại natri và điện giải ít nhất mỗi 12 giờ,
+
+44
+00:03:09,092 --> 00:03:12,070
+dày hơn lúc đầu, và điều chỉnh theo kết quả thật.
+
+45
+00:03:13,520 --> 00:03:14,310
+Về chọn dịch,
+
+46
+00:03:14,160 --> 00:03:18,150
+ưu tiên nước uống hoặc nước qua ống thông dạ dày khi đường tiêu hóa dùng được.
+
+47
+00:03:18,350 --> 00:03:24,824
+Đường tĩnh mạch dùng glucose 5%, không có natri; hoặc muối 0,2% trong glucose 5%,
+
+48
+00:03:24,674 --> 00:03:28,260
+muối 0,45% khi người bệnh cần thêm thể tích.
+
+49
+00:03:28,460 --> 00:03:33,146
+Muối 0,9% chứa 154 mi li mol natri mỗi lít, không phù hợp để hạ natri,
+
+50
+00:03:32,996 --> 00:03:36,257
+trừ khi suy tuần hoàn rõ; khi sốc giảm thể tích,
+
+51
+00:03:36,107 --> 00:03:40,210
+dùng dịch đẳng trương để hồi sức trước rồi mới bù nước tự do.
+
+52
+00:03:40,410 --> 00:03:44,009
+Với tăng natri có tăng thể tích: lợi tiểu kèm bù nước tự do,
+
+53
+00:03:43,859 --> 00:03:48,263
+vì lợi tiểu đơn độc thải nước nhiều hơn natri và làm nặng thêm tăng natri;
+
+54
+00:03:48,113 --> 00:03:52,000
+đồng thời giảm natri đưa vào, như thuốc đang pha trong muối 0,9%.
+
+55
+00:03:53,450 --> 00:03:58,330
+Khuyến cáo kinh điển của Adrogué và Madias năm 2000: tăng natri xảy ra trong vài giờ,
+
+56
+00:03:58,180 --> 00:04:01,503
+như quá tải natri, có thể hạ 1 mi li mol mỗi lít mỗi giờ;
+
+57
+00:04:01,353 --> 00:04:06,400
+điều này cải thiện tiên lượng mà không tăng nguy cơ phù não, vì não chưa kịp thích nghi.
+
+58
+00:04:06,600 --> 00:04:12,293
+Tăng natri kéo dài hoặc không rõ thời gian: hạ không quá 0,5 mi li mol mỗi lít mỗi giờ,
+
+59
+00:04:12,143 --> 00:04:14,396
+mục tiêu giảm khoảng 10 mỗi ngày,
+
+60
+00:04:14,246 --> 00:04:19,620
+đích 145. Tổng quan của Tomkins năm 2026 vẫn giữ con số này như ý kiến chuyên gia.
+
+61
+00:04:19,820 --> 00:04:23,321
+Nhưng con số 0,5 bắt nguồn từ đâu? Từ dữ liệu nhi khoa:
+
+62
+00:04:23,171 --> 00:04:25,637
+trẻ nhũ nhi co giật khi bù dịch nhanh,
+
+63
+00:04:25,487 --> 00:04:31,730
+và không có co giật ở 27 trẻ được điều chỉnh từ 0,5 trở xuống. Chưa có dữ liệu tương tự ở người lớn.
+
+64
+00:04:33,180 --> 00:04:38,892
+Hai nghiên cứu gần đây thách thức con số 0,5. Chauhan năm 2019 phân tích 449 bệnh nhân
+
+65
+00:04:38,742 --> 00:04:40,574
+hồi sức có natri trên 155:
+
+66
+00:04:40,424 --> 00:04:44,713
+điều chỉnh nhanh hơn 0,5 mỗi giờ không làm tăng tử vong 30 ngày,
+
+67
+00:04:44,563 --> 00:04:48,399
+tỷ số chênh hiệu chỉnh 1,3 với khoảng tin cậy rộng qua 1,
+
+68
+00:04:48,249 --> 00:04:53,832
+ở cả nhóm tăng natri lúc nhập viện lẫn mắc phải trong viện. Bài bình luận của Sterns
+
+69
+00:04:53,682 --> 00:04:59,200
+ghi nhận không có co giật hay phù não ở 46 ca tăng natri mạn có ghi chép diễn tiến.
+
+70
+00:04:59,400 --> 00:05:05,781
+Phân tích gộp của Kitisin năm 2025 thậm chí thấy điều chỉnh nhanh trong 24 giờ đầu đi kèm tử vong thấp hơn,
+
+71
+00:05:05,631 --> 00:05:06,771
+tỷ số chênh 0,48,
+
+72
+00:05:06,621 --> 00:05:11,663
+dù kết quả gộp chung không có ý nghĩa và độ không đồng nhất rất cao. Sterns kết luận
+
+73
+00:05:11,513 --> 00:05:16,439
+chưa có báo cáo thuyết phục về phù não do điều chỉnh nhanh tăng natri ở người lớn,
+
+74
+00:05:16,289 --> 00:05:21,331
+và nếu đã hạ vượt đích thì không cần nâng natri trở lại. Thực tế lâm sàng ngược lại:
+
+75
+00:05:21,181 --> 00:05:25,000
+điều chỉnh chưa đủ mới phổ biến; trong nghiên cứu của Bataille,
+
+76
+00:05:24,850 --> 00:05:28,960
+45% người có huyết áp trung bình dưới 70 vẫn nhận dịch nhược trương.
+
+77
+00:05:30,410 --> 00:05:36,300
+Tăng natri mắc phải trong hồi sức phần lớn phòng được. Một can thiệp rất đơn giản:
+
+78
+00:05:36,150 --> 00:05:42,320
+pha thuốc trong glucose 5% thay cho muối 0,9% khi tương hợp. Nghiên cứu của Hardenberg
+
+79
+00:05:42,170 --> 00:05:47,850
+năm 2024 cho thấy tỷ lệ natri trên 150 trong 8 ngày đầu giảm từ 20% xuống 6,6%.
+
+80
+00:05:48,050 --> 00:05:54,249
+Van Regenmortel năm 2018 tính được người bệnh hồi sức nhận trung bình 131 mi li mol natri mỗi ngày,
+
+81
+00:05:54,099 --> 00:05:59,320
+vượt khuyến cáo 1 mi li mol mỗi ký mỗi ngày, mà chưa tính natri ẩn trong thuốc pha.
+
+82
+00:05:59,520 --> 00:06:03,910
+Người thở máy không uống theo khát được, nên cần chủ động cho nước tự do qua ống thông.
+
+83
+00:06:04,110 --> 00:06:06,590
+Và theo dõi natri mỗi ngày, cân bằng nước,
+
+84
+00:06:06,440 --> 00:06:11,140
+đặc biệt khi có lợi niệu thẩm thấu do mannitol hay tăng đường huyết, đa niệu, sốt.
+
+85
+00:06:12,590 --> 00:06:17,607
+Tình huống cuối. Một người đàn ông 60 tuổi, 70 ký, chấn thương sọ não,
+
+86
+00:06:17,457 --> 00:06:23,518
+thở máy ngày thứ 5. Natri 158, trong khi ngày thứ 2 là 142. Nước tiểu 2 lít mỗi ngày,
+
+87
+00:06:23,368 --> 00:06:29,150
+áp lực thẩm thấu niệu 650. Đang dùng mannitol và nhiều thuốc pha trong muối 0,9%.
+
+88
+00:06:29,350 --> 00:06:31,260
+Câu hỏi: nhận định nào đúng?
+
+89
+00:06:31,460 --> 00:06:34,170
+Quý vị có thể tạm dừng video để suy nghĩ.
+
+90
+00:06:42,770 --> 00:06:44,891
+Đáp án: thiếu nước khoảng 5,4 lít,
+
+91
+00:06:44,741 --> 00:06:49,876
+tính bằng 0,6 nhân 70 nhân 18 chia 140. Con số này chưa gồm khoảng 2 lít nước tiểu mỗi
+
+92
+00:06:49,726 --> 00:06:52,252
+ngày đang mất tiếp do lợi niệu thẩm thấu,
+
+93
+00:06:52,102 --> 00:06:55,556
+phải cộng thêm. Đây là tăng natri mắc phải trong hồi sức,
+
+94
+00:06:55,406 --> 00:06:58,918
+do nguồn natri từ thuốc pha và lợi niệu thẩm thấu. Xử trí:
+
+95
+00:06:58,768 --> 00:07:02,338
+nước qua ống thông hoặc glucose 5%, đổi dung môi pha thuốc,
+
+96
+00:07:02,188 --> 00:07:06,685
+đích giảm khoảng 10 mi li mol mỗi lít mỗi ngày. Lưu ý ở chấn thương sọ não,
+
+97
+00:07:06,535 --> 00:07:11,670
+mục tiêu natri do nhóm thần kinh quyết định. Nghiệm pháp nhịn nước thì chống chỉ định.
+
+98
+00:07:13,120 --> 00:07:15,952
+Ôn tập toàn loạt. Hạ natri là rối loạn của nước;
+
+99
+00:07:15,802 --> 00:07:19,361
+chẩn đoán bắt đầu bằng áp lực thẩm thấu niệu, rồi natri niệu;
+
+100
+00:07:19,211 --> 00:07:20,870
+SIAD là chẩn đoán loại trừ.
+
+101
+00:07:21,070 --> 00:07:26,261
+Triệu chứng nặng: 150 mi li lít muối 3% trong 20 phút, lặp tới khi natri tăng 5;
+
+102
+00:07:26,111 --> 00:07:28,340
+bolus không làm quá đà nhiều hơn.
+
+103
+00:07:28,540 --> 00:07:31,889
+Giới hạn 10 rồi 8, hoặc 8 với người nguy cơ mất myelin cao;
+
+104
+00:07:31,739 --> 00:07:34,221
+nhưng cũng nhắm đích tăng 4 đến 8 mỗi ngày,
+
+105
+00:07:34,071 --> 00:07:36,770
+vì điều chỉnh quá chậm cũng đi kèm kết cục xấu.
+
+106
+00:07:36,970 --> 00:07:42,640
+Quá đà chủ yếu do lợi niệu nước; kéo lại bằng glucose 5% và desmopressin 2 mi crô gam.
+
+107
+00:07:42,840 --> 00:07:48,210
+Tăng natri: tính thiếu nước cộng nước mất tiếp diễn, không dùng muối 0,9% để hạ natri,
+
+108
+00:07:48,060 --> 00:07:51,366
+hạ nhanh trong 24 giờ đầu có lẽ an toàn hơn ta nghĩ,
+
+109
+00:07:51,216 --> 00:07:56,587
+và phòng ngừa bằng dung môi glucose 5% cùng nước tự do. Cảm ơn quý đồng nghiệp đã theo
+
+110
+00:07:56,437 --> 00:08:02,960
+dõi trọn loạt bài Rối loạn natri máu của Thư Viện Y Khoa Online. Chúc quý vị vững tay trong những ca khó.

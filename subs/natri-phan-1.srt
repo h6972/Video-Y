@@ -1,0 +1,683 @@
+1
+00:00:04,900 --> 00:00:06,443
+Thưa quý đồng nghiệp,
+
+2
+00:00:06,293 --> 00:00:12,083
+chào mừng quý vị đến với loạt bài Rối loạn natri máu ở người bệnh nặng, gồm bốn phần,
+
+3
+00:00:11,933 --> 00:00:14,472
+bám theo hướng dẫn châu Âu năm 2014,
+
+4
+00:00:14,322 --> 00:00:19,050
+đồng thuận chuyên gia Mỹ năm 2013 và các nghiên cứu mới đến năm 2026.
+
+5
+00:00:19,250 --> 00:00:24,623
+Hạ natri là rối loạn điện giải thường gặp nhất trong bệnh viện. Điều khó không nằm ở con số,
+
+6
+00:00:24,473 --> 00:00:28,200
+mà ở hai câu hỏi: vì sao natri thấp, và nên nâng nhanh đến đâu.
+
+7
+00:00:28,400 --> 00:00:33,206
+Phần một trả lời câu hỏi thứ nhất. Chúng ta đi từ sinh lý nước, vai trò của vasopressin,
+
+8
+00:00:33,056 --> 00:00:37,386
+sự thích nghi của não, đến lưu đồ chẩn đoán bắt đầu bằng một xét nghiệm rất rẻ:
+
+9
+00:00:37,236 --> 00:00:38,550
+áp lực thẩm thấu niệu.
+
+10
+00:00:38,750 --> 00:00:42,233
+Ba phần sau lần lượt bàn về cấp cứu hạ natri có triệu chứng,
+
+11
+00:00:42,083 --> 00:00:46,900
+điều chỉnh quá đà và hạ natri mạn, và cuối cùng là tăng natri máu ở người bệnh nặng.
+
+12
+00:00:48,350 --> 00:00:54,352
+Hạ natri được định nghĩa khi natri huyết thanh dưới 135 mi li mol mỗi lít. Nhưng điều cần khắc sâu là:
+
+13
+00:00:54,202 --> 00:00:56,475
+về bản chất đây là rối loạn của nước,
+
+14
+00:00:56,325 --> 00:00:59,975
+dư nước tương đối so với tổng lượng natri và kali của cơ thể,
+
+15
+00:00:59,825 --> 00:01:02,270
+và hầu như luôn có vasopressin tham gia.
+
+16
+00:01:02,470 --> 00:01:08,950
+Hướng dẫn châu Âu, ECPG 2014, phân loại theo sinh hóa: nhẹ từ 130 đến 135,
+
+17
+00:01:08,800 --> 00:01:10,576
+vừa từ 125 đến 129,
+
+18
+00:01:10,426 --> 00:01:18,360
+và sâu khi dưới 125. Họ cố ý dùng chữ sâu thay cho nặng để khỏi lẫn với mức độ triệu chứng.
+
+19
+00:01:18,560 --> 00:01:22,591
+Theo thời gian, hạ natri cấp là khi biết chắc xuất hiện dưới 48 giờ,
+
+20
+00:01:22,441 --> 00:01:27,043
+mạn là từ 48 giờ trở lên. Quan trọng: nếu không xác định được, hãy coi là mạn,
+
+21
+00:01:26,893 --> 00:01:28,870
+trừ khi có bằng chứng ngược lại.
+
+22
+00:01:29,070 --> 00:01:31,052
+Theo triệu chứng, chỉ có hai nhóm:
+
+23
+00:01:30,902 --> 00:01:34,340
+trung bình nặng và nặng. ECPG cố ý bỏ nhóm không triệu chứng,
+
+24
+00:01:34,190 --> 00:01:39,460
+vì ngay cả hạ natri nhẹ vẫn có những rối loạn kín đáo như dáng đi không vững và giảm tập trung.
+
+25
+00:01:40,910 --> 00:01:47,220
+Về dịch tễ, hạ natri gặp ở 15 đến 20% ca nhập viện cấp cứu và đến 30% bệnh nhân nội trú.
+
+26
+00:01:47,420 --> 00:01:48,505
+Trong hồi sức,
+
+27
+00:01:48,355 --> 00:01:54,050
+đoàn hệ hơn 150 nghìn bệnh nhân ở Áo ghi nhận 17,7% có hạ natri ngay lúc nhập khoa.
+
+28
+00:01:54,250 --> 00:01:56,990
+Và hạ natri còn sinh ra ngay trong khoa: ở Pháp,
+
+29
+00:01:56,840 --> 00:02:01,738
+gần 10% người có natri bình thường ngày đầu xuất hiện hạ natri mắc phải vào ngày thứ ba,
+
+30
+00:02:01,588 --> 00:02:06,000
+phần lớn liên quan dịch truyền nhược trương và các kích thích tiết vasopressin.
+
+31
+00:02:06,200 --> 00:02:10,496
+Hạ natri mạn gọi là không triệu chứng nhưng không vô hại:
+
+32
+00:02:10,346 --> 00:02:16,823
+tỷ lệ ngã ở khoa cấp cứu là 21% so với 5%, gãy xương 13% so với 4%. Ở hồi sức nội khoa,
+
+33
+00:02:16,673 --> 00:02:21,260
+natri dưới 125 làm nguy cơ tử vong nội viện tăng hơn gấp đôi.
+
+34
+00:02:22,710 --> 00:02:23,866
+Muốn hiểu hạ natri,
+
+35
+00:02:23,716 --> 00:02:27,729
+phải phân biệt áp lực thẩm thấu toàn phần với áp lực thẩm thấu hiệu dụng,
+
+36
+00:02:27,579 --> 00:02:32,068
+còn gọi là trương lực. Chỉ những chất không tự do qua màng tế bào mới kéo nước qua
+
+37
+00:02:31,918 --> 00:02:35,508
+màng. Áp lực thẩm thấu hiệu dụng bằng hai lần tổng natri và kali,
+
+38
+00:02:35,358 --> 00:02:36,196
+cộng glucose,
+
+39
+00:02:36,046 --> 00:02:41,489
+tính theo mi li mol mỗi lít. Urea và ethanol làm tăng áp lực thẩm thấu đo được nhưng không kéo nước,
+
+40
+00:02:41,339 --> 00:02:42,600
+nên không bảo vệ não.
+
+41
+00:02:42,800 --> 00:02:47,635
+Đa số hạ natri ở người bệnh là nhược trương, áp lực thẩm thấu dưới 280,
+
+42
+00:02:47,485 --> 00:02:49,350
+và đây là thể gây phù não.
+
+43
+00:02:49,550 --> 00:02:53,176
+Đẳng trương gặp trong hạ natri giả do tăng lipid hoặc protein máu;
+
+44
+00:02:53,026 --> 00:02:57,601
+ưu trương khi có chất thẩm thấu khác như glucose hay mannitol kéo nước từ tế bào ra.
+
+45
+00:02:57,451 --> 00:03:00,340
+Hai thể này không được điều trị bằng muối ưu trương.
+
+46
+00:03:01,790 --> 00:03:06,189
+Vasopressin, hay hormone chống bài niệu, được tiết khi áp lực thẩm thấu tăng,
+
+47
+00:03:06,039 --> 00:03:11,321
+nhưng cũng khi thể tích hoặc huyết áp giảm. Chỉ cần huyết áp giảm 5% đã làm tăng vasopressin;
+
+48
+00:03:11,171 --> 00:03:15,460
+khi giảm thể tích nặng, kích thích huyết động lấn át cả tín hiệu thẩm thấu.
+
+49
+00:03:15,660 --> 00:03:19,310
+Vasopressin gắn thụ thể V2 ở tế bào chính ống góp,
+
+50
+00:03:19,160 --> 00:03:21,970
+hoạt hóa AMP vòng và protein kinase A.
+
+51
+00:03:22,170 --> 00:03:24,789
+Kênh nước aquaporin-2 được đưa lên màng đỉnh,
+
+52
+00:03:24,639 --> 00:03:28,080
+nước được tái hấp thu theo bậc thang thẩm thấu của tủy thận.
+
+53
+00:03:28,280 --> 00:03:33,138
+Kết quả là nước tự do bị giữ lại. Vì vậy đau, buồn nôn, stress sau mổ, giảm thể tích,
+
+54
+00:03:32,988 --> 00:03:35,353
+suy tim, xơ gan đều có thể gây hạ natri,
+
+55
+00:03:35,203 --> 00:03:38,510
+nếu người bệnh tiếp tục nhận nước hoặc dịch nhược trương.
+
+56
+00:03:39,960 --> 00:03:43,970
+Khi natri giảm, nước đi vào tế bào não và não phù. Trong vài giờ đầu,
+
+57
+00:03:43,820 --> 00:03:47,550
+nếu natri giảm nhanh, người bệnh có thể tử vong vì thoát vị não.
+
+58
+00:03:47,750 --> 00:03:52,954
+Nhưng não có cơ chế tự vệ: tế bào thải kali và các chất thẩm thấu hữu cơ ra ngoài,
+
+59
+00:03:52,804 --> 00:03:53,817
+kéo nước theo,
+
+60
+00:03:53,667 --> 00:03:59,056
+mất khoảng 24 đến 48 giờ. Đó chính là lý do mốc 48 giờ phân chia cấp và mạn. Người hạ
+
+61
+00:03:58,906 --> 00:04:01,830
+natri mạn hầu như không chết vì thoát vị não.
+
+62
+00:04:02,030 --> 00:04:03,039
+Cái giá phải trả:
+
+63
+00:04:02,889 --> 00:04:07,437
+tế bào đã thích nghi rất nhạy với việc nâng natri quá nhanh. Chất thẩm thấu hữu cơ được
+
+64
+00:04:07,287 --> 00:04:09,408
+thu nhận trở lại chậm trong nhiều ngày,
+
+65
+00:04:09,258 --> 00:04:12,340
+nên khi natri tăng nhanh, tế bào sao co lại và tổn thương.
+
+66
+00:04:12,540 --> 00:04:16,054
+Đó là hội chứng mất myelin do thẩm thấu, ODS, điển hình hai pha:
+
+67
+00:04:15,904 --> 00:04:20,574
+người bệnh cải thiện lúc đầu, rồi một đến vài ngày sau xuất hiện liệt tứ chi, khó nói,
+
+68
+00:04:20,424 --> 00:04:23,570
+khó nuốt, có thể vĩnh viễn. Chẩn đoán bằng cộng hưởng từ.
+
+69
+00:04:25,020 --> 00:04:30,151
+Bước đầu tiên luôn là xác nhận hạ natri nhược trương. Với tăng đường huyết,
+
+70
+00:04:30,001 --> 00:04:32,475
+ECPG khuyến cáo hiệu chỉnh, mức 1D:
+
+71
+00:04:32,325 --> 00:04:38,253
+cộng 2,4 mi li mol mỗi lít cho mỗi 5,5 mi li mol mỗi lít glucose vượt ngưỡng 5,5. Ví dụ
+
+72
+00:04:38,103 --> 00:04:43,300
+natri 120 với glucose 500 mi li gam mỗi đề xi lít thì natri thật khoảng 130.
+
+73
+00:04:43,500 --> 00:04:46,060
+Các chất thẩm thấu hiệu dụng khác như mannitol,
+
+74
+00:04:45,910 --> 00:04:48,419
+glycine trong cắt đốt nội soi tuyến tiền liệt,
+
+75
+00:04:48,269 --> 00:04:51,650
+hay thuốc cản quang ưu trương gây hạ natri đẳng hoặc ưu trương.
+
+76
+00:04:51,850 --> 00:04:55,172
+Hạ natri giả gặp khi tăng nặng triglyceride hoặc protein,
+
+77
+00:04:55,022 --> 00:04:59,068
+kể cả sau truyền globulin miễn dịch, do sai số của điện cực gián tiếp;
+
+78
+00:04:58,918 --> 00:05:01,071
+áp lực thẩm thấu đo vẫn bình thường,
+
+79
+00:05:00,921 --> 00:05:04,800
+đo lại bằng điện cực trực tiếp trên máy khí máu sẽ thấy natri thật.
+
+80
+00:05:05,000 --> 00:05:06,548
+Và một lưu ý thực hành:
+
+81
+00:05:06,398 --> 00:05:11,834
+điện cực trực tiếp và gián tiếp có thể chênh 5 đến 10%. Khi theo dõi tốc độ điều chỉnh,
+
+82
+00:05:11,684 --> 00:05:16,877
+đừng đổi qua lại giữa máy khí máu và phòng xét nghiệm. Áp lực thẩm thấu đo dưới 275
+
+83
+00:05:16,727 --> 00:05:18,700
+luôn là hạ natri nhược trương.
+
+84
+00:05:20,150 --> 00:05:25,396
+Đây là lưu đồ chẩn đoán của ECPG, vẽ lại. Nếu người bệnh có triệu chứng cấp hoặc nặng,
+
+85
+00:05:25,246 --> 00:05:27,707
+điều trị trước, chẩn đoán sau. Còn lại,
+
+86
+00:05:27,557 --> 00:05:32,033
+bước đầu tiên là đọc áp lực thẩm thấu niệu của một mẫu nước tiểu tại chỗ,
+
+87
+00:05:31,883 --> 00:05:33,100
+mức khuyến cáo 1D.
+
+88
+00:05:33,300 --> 00:05:37,111
+Nếu áp lực thẩm thấu niệu từ 100 trở xuống, thận đang pha loãng tối đa,
+
+89
+00:05:36,961 --> 00:05:41,598
+vasopressin bị ức chế đúng mức. Nguyên nhân là nước vào quá nhiều so với khả năng thải:
+
+90
+00:05:41,448 --> 00:05:45,930
+uống nhiều nguyên phát, ăn quá ít chất tan, hội chứng uống bia hoặc trà với bánh mì.
+
+91
+00:05:46,130 --> 00:05:46,000
+Nếu trên 100,
+
+92
+00:05:46,850 --> 00:05:51,819
+đọc tiếp natri niệu trên mẫu lấy cùng lúc với máu. Natri niệu từ 30 trở xuống gợi ý thể
+
+93
+00:05:51,669 --> 00:05:53,481
+tích động mạch hiệu dụng thấp:
+
+94
+00:05:53,331 --> 00:05:58,023
+dịch ngoại bào tăng trong suy tim, xơ gan, hội chứng thận hư; hoặc giảm trong nôn,
+
+95
+00:05:57,873 --> 00:06:01,070
+tiêu chảy, thoát dịch khoang thứ ba, lợi tiểu đã ngừng.
+
+96
+00:06:01,270 --> 00:06:04,860
+Natri niệu trên 30: hỏi lợi tiểu và bệnh thận trước. Nếu không có,
+
+97
+00:06:04,710 --> 00:06:08,092
+dịch ngoại bào giảm thì nghĩ nôn, suy thượng thận nguyên phát,
+
+98
+00:06:07,942 --> 00:06:11,845
+mất muối qua thận hoặc do não; dịch ngoại bào bình thường thì nghĩ SIAD,
+
+99
+00:06:11,695 --> 00:06:15,650
+suy thượng thận thứ phát, suy giáp. Lưu đồ kém tin cậy ở người bệnh thận.
+
+100
+00:06:17,100 --> 00:06:23,418
+Vì sao ECPG không bắt đầu bằng khám thể tích như sách cũ? Vì khám lâm sàng đánh giá thể
+
+101
+00:06:23,268 --> 00:06:27,601
+tích chỉ có độ nhạy 0,5 đến 0,8 và độ đặc hiệu 0,3 đến 0,5,
+
+102
+00:06:27,451 --> 00:06:29,090
+gần như tung đồng xu.
+
+103
+00:06:29,290 --> 00:06:34,738
+Natri niệu trên 30 phân biệt đẳng thể tích với giảm thể tích tốt hơn nhiều,
+
+104
+00:06:34,588 --> 00:06:36,080
+độ nhạy 0,87 đến 1.
+
+105
+00:06:36,280 --> 00:06:38,251
+Nhưng ở người đang dùng lợi tiểu,
+
+106
+00:06:38,101 --> 00:06:42,830
+độ đặc hiệu tụt còn 0,24. Đây là bẫy rất thường gặp ở người cao tuổi dùng thiazide.
+
+107
+00:06:43,030 --> 00:06:47,655
+Phân suất thải acid uric trên 12% giữ được độ đặc hiệu ở người dùng lợi tiểu,
+
+108
+00:06:47,505 --> 00:06:53,409
+nhưng ECPG chưa khuyến cáo dùng thường quy. ECPG cũng khuyến cáo không đo vasopressin để chẩn đoán,
+
+109
+00:06:53,259 --> 00:06:56,140
+và không làm nghiệm pháp tải nước vì nguy hiểm.
+
+110
+00:06:57,590 --> 00:07:00,636
+Hội chứng chống bài niệu không thích hợp, SIAD,
+
+111
+00:07:00,486 --> 00:07:05,750
+là chẩn đoán loại trừ. Tiêu chuẩn bắt buộc gồm áp lực thẩm thấu hiệu dụng dưới 275,
+
+112
+00:07:05,600 --> 00:07:07,660
+áp lực thẩm thấu niệu trên 100,
+
+113
+00:07:07,860 --> 00:07:12,410
+đẳng thể tích trên lâm sàng, natri niệu trên 30 khi ăn muối và uống nước bình thường,
+
+114
+00:07:12,610 --> 00:07:17,410
+và quan trọng nhất là đã loại trừ suy thượng thận, suy giáp, suy tuyến yên, suy thận,
+
+115
+00:07:17,260 --> 00:07:21,240
+không dùng lợi tiểu gần đây. Đừng chẩn đoán SIAD khi chưa có cortisol.
+
+116
+00:07:21,440 --> 00:07:26,565
+Tiêu chuẩn bổ sung gồm acid uric và urea máu thấp, các phân suất thải natri,
+
+117
+00:07:26,415 --> 00:07:28,070
+urea và acid uric tăng.
+
+118
+00:07:28,270 --> 00:07:33,430
+Đồng thuận Mỹ mô tả thêm nghiệm pháp truyền nửa đến một lít muối đẳng trương khi chưa rõ:
+
+119
+00:07:33,280 --> 00:07:36,583
+người giảm thể tích bắt đầu tăng natri mà không quá tải,
+
+120
+00:07:36,433 --> 00:07:39,173
+còn trong SIAD natri không đổi hoặc giảm thêm,
+
+121
+00:07:39,023 --> 00:07:42,100
+vì natri được thải ra nước tiểu còn nước bị giữ lại.
+
+122
+00:07:43,550 --> 00:07:44,940
+Ở bệnh nhân thần kinh,
+
+123
+00:07:44,790 --> 00:07:49,281
+câu hỏi kinh điển là SIAD hay mất muối do não. Khác biệt cốt lõi là thể tích:
+
+124
+00:07:49,131 --> 00:07:52,776
+mất muối do não làm giảm thể tích thật, có hạ huyết áp tư thế,
+
+125
+00:07:52,626 --> 00:07:54,580
+áp lực tĩnh mạch trung tâm thấp.
+
+126
+00:07:54,780 --> 00:07:57,570
+Lượng nước tiểu cao, urea máu bình thường hoặc cao.
+
+127
+00:07:57,770 --> 00:08:00,960
+Acid uric thấp ở cả hai, nên không dùng để phân biệt.
+
+128
+00:08:01,160 --> 00:08:04,816
+Thực tế, đa số hạ natri sau xuất huyết dưới nhện,
+
+129
+00:08:04,666 --> 00:08:09,752
+chấn thương hay phẫu thuật thần kinh là SIAD: trong 187 ca liên tiếp,
+
+130
+00:08:09,602 --> 00:08:14,903
+chỉ 3,7% là mất muối do não. Điều quan trọng hơn chẩn đoán phân biệt là:
+
+131
+00:08:14,753 --> 00:08:18,695
+ở bệnh nhân xuất huyết dưới nhện, không hạn chế dịch,
+
+132
+00:08:18,545 --> 00:08:24,705
+vì hạn chế dưới 1 lít mỗi ngày đi kèm nhồi máu não 80% so với 33%. Hướng dẫn AHA/ASA
+
+133
+00:08:24,555 --> 00:08:30,929
+2023 cho rằng dùng mineralocorticoid để điều trị thải natri niệu và hạ natri là hợp lý,
+
+134
+00:08:30,779 --> 00:08:31,430
+mức 2a.
+
+135
+00:08:32,880 --> 00:08:36,738
+Một số nguyên nhân không được bỏ sót. Thiazide đứng đầu:
+
+136
+00:08:36,588 --> 00:08:40,114
+73% ca hạ natri do lợi tiểu là do thiazide đơn độc,
+
+137
+00:08:39,964 --> 00:08:44,616
+thường ở phụ nữ lớn tuổi. Hạ natri do thiazide luôn được coi là mạn,
+
+138
+00:08:44,466 --> 00:08:46,470
+và dễ tái phát nếu dùng lại.
+
+139
+00:08:46,670 --> 00:08:54,143
+Danh sách thuốc gây SIAD rất dài: thuốc chống trầm cảm nhóm SSRI, carbamazepine, opioid,
+
+140
+00:08:53,993 --> 00:09:01,466
+thuốc ức chế bơm proton, thuốc lắc MDMA; và các chất giống vasopressin như desmopressin,
+
+141
+00:09:01,316 --> 00:09:03,380
+oxytocin, terlipressin.
+
+142
+00:09:03,580 --> 00:09:05,932
+Suy thượng thận, nhất là thứ phát,
+
+143
+00:09:05,782 --> 00:09:11,566
+có bệnh cảnh y hệt SIAD. Thiếu cortisol mất ức chế tiết vasopressin. Đồng thuận Mỹ dùng
+
+144
+00:09:11,416 --> 00:09:15,646
+hydrocortisone liều stress 50 đến 100 mi li gam tiêm mỗi 8 giờ,
+
+145
+00:09:15,496 --> 00:09:18,690
+và cảnh báo lợi niệu nước nhanh sau bù steroid.
+
+146
+00:09:18,890 --> 00:09:22,327
+Cuối cùng, người uống nhiều bia hoặc chỉ ăn trà với bánh mì:
+
+147
+00:09:22,177 --> 00:09:25,614
+thận cần 50 đến 100 mi li mol chất tan để thải một lít nước,
+
+148
+00:09:25,464 --> 00:09:29,120
+nên ăn quá ít thì không thải được nước dù vasopressin bị ức chế.
+
+149
+00:09:30,570 --> 00:09:36,052
+Tình huống. Một người đàn ông 68 tuổi viêm phổi, tỉnh, đau đầu nhẹ. Natri 121,
+
+150
+00:09:35,902 --> 00:09:41,042
+glucose bình thường, áp lực thẩm thấu máu 255. Áp lực thẩm thấu niệu 480,
+
+151
+00:09:40,892 --> 00:09:45,690
+natri niệu 62. Không dùng lợi tiểu, huyết áp bình thường, không phù.
+
+152
+00:09:45,890 --> 00:09:48,840
+Câu hỏi: cần làm gì trước khi kết luận SIAD?
+
+153
+00:09:49,040 --> 00:09:51,670
+Quý vị có thể tạm dừng video để suy nghĩ.
+
+154
+00:10:00,270 --> 00:10:05,558
+Đáp án là đo cortisol và TSH. Bộ xét nghiệm rất gợi ý SIAD do viêm phổi: nhược trương,
+
+155
+00:10:05,408 --> 00:10:08,366
+nước tiểu cô đặc không phù hợp, natri niệu cao,
+
+156
+00:10:08,216 --> 00:10:11,234
+đẳng thể tích. Nhưng SIAD là chẩn đoán loại trừ,
+
+157
+00:10:11,084 --> 00:10:16,252
+phải loại suy thượng thận và suy giáp. Đo vasopressin thì ECPG khuyến cáo không làm,
+
+158
+00:10:16,102 --> 00:10:18,343
+nghiệm pháp tải nước thì nguy hiểm,
+
+159
+00:10:18,193 --> 00:10:23,063
+còn truyền 2 lít muối đẳng trương có thể làm natri giảm thêm. Ở phần hai và ba,
+
+160
+00:10:22,913 --> 00:10:26,110
+chúng ta sẽ quay lại ca này để quyết định điều trị.
+
+161
+00:10:27,560 --> 00:10:31,386
+Tóm lại phần một. Hạ natri là rối loạn của nước; phân loại theo sinh hóa,
+
+162
+00:10:31,236 --> 00:10:34,910
+theo thời gian và theo triệu chứng; không rõ thời gian thì coi là mạn.
+
+163
+00:10:35,110 --> 00:10:39,801
+Mốc 48 giờ phản ánh thời gian não thích nghi: hạ natri cấp đe dọa thoát vị não,
+
+164
+00:10:39,651 --> 00:10:43,020
+hạ natri mạn lại dễ tổn thương khi nâng natri quá nhanh.
+
+165
+00:10:43,220 --> 00:10:46,745
+Luôn loại trừ hạ natri không nhược trương, hiệu chỉnh theo glucose,
+
+166
+00:10:46,595 --> 00:10:48,810
+và theo dõi bằng cùng một phương pháp đo.
+
+167
+00:10:49,010 --> 00:10:51,560
+Chẩn đoán bắt đầu bằng áp lực thẩm thấu niệu,
+
+168
+00:10:51,410 --> 00:10:53,960
+rồi natri niệu trên mẫu lấy cùng lúc với máu.
+
+169
+00:10:54,160 --> 00:10:59,931
+SIAD là chẩn đoán loại trừ. Ở phần hai, chúng ta bàn về cấp cứu hạ natri có triệu chứng:
+
+170
+00:10:59,781 --> 00:11:02,806
+liều 150 mi li lít muối 3%, thử nghiệm SALSA,
+
+171
+00:11:02,656 --> 00:11:09,130
+và cuộc tranh luận về tốc độ điều chỉnh. Cảm ơn quý đồng nghiệp đã theo dõi Thư Viện Y Khoa Online.

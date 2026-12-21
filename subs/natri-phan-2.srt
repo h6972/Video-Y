@@ -1,0 +1,555 @@
+1
+00:00:04,900 --> 00:00:09,256
+Thưa quý đồng nghiệp, ở phần hai chúng ta trả lời câu hỏi khó nhất của hạ natri:
+
+2
+00:00:09,106 --> 00:00:10,570
+nâng natri nhanh đến đâu.
+
+3
+00:00:10,770 --> 00:00:15,754
+Có hai mối nguy ngược chiều. Nâng quá chậm khi người bệnh đang co giật thì não tiếp tục
+
+4
+00:00:15,604 --> 00:00:20,200
+phù. Nâng quá nhanh ở người hạ natri mạn thì có thể gây mất myelin do thẩm thấu.
+
+5
+00:00:20,400 --> 00:00:25,287
+Chúng ta sẽ đi qua cách xử trí giờ đầu bằng muối 3%, thử nghiệm ngẫu nhiên SALSA,
+
+6
+00:00:25,137 --> 00:00:27,510
+các giới hạn tốc độ của châu Âu và Mỹ,
+
+7
+00:00:27,710 --> 00:00:30,978
+và cuộc tranh luận mới từ năm 2023 đến 2026:
+
+8
+00:00:30,828 --> 00:00:35,300
+liệu điều chỉnh quá chậm có làm người bệnh tử vong nhiều hơn.
+
+9
+00:00:36,750 --> 00:00:41,321
+Nguyên tắc số một của cả châu Âu và Anh: quyết định xử trí dựa vào triệu chứng,
+
+10
+00:00:41,171 --> 00:00:45,294
+không dựa vào con số natri. Triệu chứng nặng gồm nôn, ngừng tim hô hấp,
+
+11
+00:00:45,144 --> 00:00:47,029
+ngủ gà sâu bất thường, co giật,
+
+12
+00:00:46,879 --> 00:00:50,330
+hôn mê với Glasgow từ 8 trở xuống. Khi có triệu chứng nặng,
+
+13
+00:00:50,180 --> 00:00:54,583
+nguy cơ phù não lấn át nguy cơ mất myelin, nên điều trị muối ưu trương ngay,
+
+14
+00:00:54,433 --> 00:00:56,150
+bất kể hạ natri cấp hay mạn.
+
+15
+00:00:56,350 --> 00:01:00,020
+Triệu chứng trung bình nặng là buồn nôn không nôn, lú lẫn, đau đầu.
+
+16
+00:01:00,220 --> 00:01:02,370
+Nhóm còn lại xử trí theo nguyên nhân.
+
+17
+00:01:02,570 --> 00:01:06,865
+Và một cảnh báo: khi natri trên 130, triệu chứng nặng hiếm khi do hạ natri;
+
+18
+00:01:06,715 --> 00:01:08,800
+hãy tìm nguyên nhân thần kinh khác.
+
+19
+00:01:10,250 --> 00:01:12,551
+Đây là lưu đồ giờ đầu của ECPG,
+
+20
+00:01:12,401 --> 00:01:18,450
+trùng khớp với hướng dẫn cấp cứu của Hội Nội tiết Anh năm 2016. Truyền tĩnh mạch ngay
+
+21
+00:01:18,300 --> 00:01:20,948
+150 mi li lít muối 3% trong 20 phút,
+
+22
+00:01:20,798 --> 00:01:24,210
+mức khuyến cáo 1D, tại nơi có thể theo dõi sát.
+
+23
+00:01:24,410 --> 00:01:25,953
+Sau 20 phút đo lại natri,
+
+24
+00:01:25,803 --> 00:01:30,354
+đồng thời truyền tiếp 150 mi li lít nữa trong lúc chờ kết quả. Lặp lại hai lần,
+
+25
+00:01:30,204 --> 00:01:33,920
+tức tối đa ba liều, hoặc tới khi natri tăng 5 mi li mol mỗi lít.
+
+26
+00:01:34,120 --> 00:01:38,389
+Nếu triệu chứng cải thiện sau khi natri tăng 5: ngừng muối ưu trương,
+
+27
+00:01:38,239 --> 00:01:41,075
+giữ ven bằng lượng muối 0,9% nhỏ nhất có thể,
+
+28
+00:01:40,925 --> 00:01:45,790
+và bắt đầu điều trị theo nguyên nhân. Đo natri sau 6 giờ, 12 giờ, rồi mỗi ngày.
+
+29
+00:01:45,990 --> 00:01:51,072
+Nếu không cải thiện: tiếp tục muối 3% nhắm tăng thêm 1 mi li mol mỗi lít mỗi giờ,
+
+30
+00:01:50,922 --> 00:01:55,761
+đo natri mỗi 4 giờ, dừng khi hết triệu chứng, khi natri đã tăng tổng cộng 10,
+
+31
+00:01:55,611 --> 00:01:58,318
+hoặc đạt 130, tùy điều kiện nào tới trước;
+
+32
+00:01:58,168 --> 00:02:01,180
+đồng thời tìm nguyên nhân khác của triệu chứng.
+
+33
+00:02:02,630 --> 00:02:08,001
+Một vài chi tiết thực hành. ECPG khuyên khoa dược trữ sẵn túi 150 mi li lít muối 3%,
+
+34
+00:02:07,851 --> 00:02:11,420
+để không mất thời gian pha khi người bệnh đang co giật.
+
+35
+00:02:11,620 --> 00:02:14,103
+Với người có thể trạng lệch chuẩn rõ,
+
+36
+00:02:13,953 --> 00:02:20,410
+có thể dùng liều theo cân nặng 2 mi li lít mỗi ký. Một cụ bà 45 ký sẽ nhận 90 mi li lít thay vì 150.
+
+37
+00:02:20,610 --> 00:02:24,127
+Đồng thuận Mỹ dùng 100 mi li lít trong 10 phút, lặp đến 3 lần,
+
+38
+00:02:23,977 --> 00:02:27,819
+mục tiêu tăng 4 đến 6. Họ có câu dễ nhớ: sáu trong sáu giờ rồi dừng,
+
+39
+00:02:27,669 --> 00:02:29,448
+nghĩa là với triệu chứng nặng,
+
+40
+00:02:29,298 --> 00:02:32,760
+tăng 6 trong 6 giờ đầu rồi không tăng thêm trong ngày hôm đó.
+
+41
+00:02:32,960 --> 00:02:35,642
+Muối 3% truyền qua tĩnh mạch ngoại vi được:
+
+42
+00:02:35,492 --> 00:02:40,942
+trong SALSA 98,3% người bệnh dùng đường ngoại vi. Và nhớ rằng bù kali cũng làm natri tăng,
+
+43
+00:02:40,792 --> 00:02:43,591
+phải tính vào tốc độ. Người đặt nội khí quản,
+
+44
+00:02:43,441 --> 00:02:47,890
+an thần không đánh giá được triệu chứng thì xử trí như nhóm đã cải thiện.
+
+45
+00:02:49,340 --> 00:02:54,976
+SALSA năm 2021 là thử nghiệm ngẫu nhiên đầu tiên so sánh hai cách dùng muối 3%:
+
+46
+00:02:54,826 --> 00:02:58,518
+bolus nhanh ngắt quãng so với truyền liên tục chậm,
+
+47
+00:02:58,368 --> 00:03:04,074
+ở 178 người có natri từ 125 trở xuống kèm triệu chứng trung bình nặng hoặc nặng,
+
+48
+00:03:03,924 --> 00:03:07,268
+natri trung bình 118. Kết cục chính là quá đà,
+
+49
+00:03:07,118 --> 00:03:12,269
+tăng trên 12 trong 24 giờ hoặc trên 18 trong 48 giờ: 17,2% so với 24,2%,
+
+50
+00:03:12,119 --> 00:03:17,130
+không khác biệt có ý nghĩa. Nghĩa là bolus không làm quá đà nhiều hơn.
+
+51
+00:03:17,330 --> 00:03:23,940
+Ngược lại, nhóm bolus ít phải điều trị hạ natri lại hơn: 41,4% so với 57,1%,
+
+52
+00:03:23,790 --> 00:03:25,640
+số cần điều trị 6,3.
+
+53
+00:03:25,840 --> 00:03:31,757
+Và trong phân tích hậu kiểm, bolus giúp đạt mức tăng 5 đến 9 trong giờ đầu nhiều hơn,
+
+54
+00:03:31,607 --> 00:03:35,420
+32,2% so với 17,6%. Không có ca ODS nào ở cả hai nhóm,
+
+55
+00:03:35,270 --> 00:03:39,491
+có lẽ nhờ đo natri mỗi 6 giờ và hạ lại kịp thời. Thông điệp:
+
+56
+00:03:39,341 --> 00:03:45,257
+bolus là cách hợp lý để kéo người bệnh ra khỏi vùng nguy hiểm nhanh mà không tăng quá
+
+57
+00:03:45,107 --> 00:03:50,956
+đà. Một nghiên cứu nhỏ ở Ireland năm 2019 cũng cho thấy bolus cải thiện điểm Glasgow
+
+58
+00:03:50,806 --> 00:03:52,720
+nhanh hơn trong 6 giờ đầu.
+
+59
+00:03:54,170 --> 00:03:58,064
+Về giới hạn tốc độ. ECPG và Hội Nội tiết Anh thống nhất:
+
+60
+00:03:57,914 --> 00:04:01,608
+không tăng quá 10 mi li mol mỗi lít trong 24 giờ đầu,
+
+61
+00:04:01,458 --> 00:04:06,021
+và không quá 8 cho mỗi 24 giờ tiếp theo, tức dưới 18 trong 48 giờ,
+
+62
+00:04:05,871 --> 00:04:07,760
+cho đến khi natri đạt 130.
+
+63
+00:04:07,960 --> 00:04:10,295
+Đồng thuận Mỹ chia hai mức nguy cơ:
+
+64
+00:04:10,145 --> 00:04:14,416
+nguy cơ thường cho phép 10 đến 12 trong 24 giờ và 18 trong 48 giờ;
+
+65
+00:04:14,266 --> 00:04:18,350
+nhưng nguy cơ mất myelin cao thì chỉ 8 trong bất kỳ 24 giờ nào.
+
+66
+00:04:18,550 --> 00:04:22,813
+Điểm đáng giá của đồng thuận Mỹ là đặt cả đích tăng: 4 đến 8 mỗi ngày,
+
+67
+00:04:22,663 --> 00:04:27,925
+hoặc 4 đến 6 nếu nguy cơ cao. Bài tổng quan của Kamel năm 2026 diễn giải đây là mức tối
+
+68
+00:04:27,775 --> 00:04:30,746
+thiểu cần đạt. Giới hạn là trần không được vượt,
+
+69
+00:04:30,596 --> 00:04:33,390
+còn đích tăng nhắc ta đừng để natri đứng yên.
+
+70
+00:04:33,590 --> 00:04:37,643
+Theo dõi natri mỗi 4 đến 6 giờ khi đang điều chỉnh tích cực. Lưu ý:
+
+71
+00:04:37,493 --> 00:04:41,720
+hạ natri cấp thật sự, dưới 48 giờ, như ngộ độc nước khi chạy marathon,
+
+72
+00:04:41,570 --> 00:04:45,215
+thì não chưa thích nghi, không cần áp dụng các giới hạn này;
+
+73
+00:04:45,065 --> 00:04:48,710
+nhưng nếu không chắc cấp hay mạn, hãy theo giới hạn của mạn.
+
+74
+00:04:50,160 --> 00:04:56,870
+Ai cần giới hạn chặt nhất? Đồng thuận Mỹ nêu năm yếu tố nguy cơ cao. Thứ nhất,
+
+75
+00:04:56,720 --> 00:05:01,831
+natri từ 105 trở xuống. Trong tổng quan 54 ca ODS của ECPG,
+
+76
+00:05:01,681 --> 00:05:05,700
+96% có natri ban đầu dưới 120 và 85% dưới 115.
+
+77
+00:05:05,900 --> 00:05:07,883
+Thứ hai đến thứ tư: hạ kali máu,
+
+78
+00:05:07,733 --> 00:05:12,752
+nghiện rượu và suy dinh dưỡng. Trong 7 ca hủy myelin cầu não của đoàn hệ Seethapathy,
+
+79
+00:05:12,602 --> 00:05:15,730
+5 ca hạ kali, 4 ca nghiện rượu, 4 ca suy dinh dưỡng.
+
+80
+00:05:15,930 --> 00:05:21,504
+Và thứ năm là bệnh gan tiến triển. Phân tích gộp của See năm 2024 cho thấy 89% ca ODS
+
+81
+00:05:21,354 --> 00:05:23,419
+có ít nhất một yếu tố nguy cơ,
+
+82
+00:05:23,269 --> 00:05:29,481
+và những ca không có yếu tố nguy cơ thì cũng không được điều chỉnh nhanh. Thông điệp thực hành:
+
+83
+00:05:29,331 --> 00:05:31,906
+với người có một trong năm yếu tố này,
+
+84
+00:05:31,756 --> 00:05:35,480
+giới hạn là 8 mi li mol mỗi lít trong bất kỳ 24 giờ nào.
+
+85
+00:05:36,930 --> 00:05:39,996
+Một phát hiện quan trọng những năm gần đây:
+
+86
+00:05:39,846 --> 00:05:46,642
+ODS hiếm hơn chúng ta tưởng. Đoàn hệ hơn 22 nghìn lượt nhập viện ở Toronto chỉ ghi nhận 12 ca ODS,
+
+87
+00:05:46,492 --> 00:05:47,320
+tức 0,05%.
+
+88
+00:05:47,520 --> 00:05:54,230
+Ngay cả khi natri ban đầu dưới 120, tỷ lệ cũng chỉ khoảng 0,3%, tức 3 trên 1000.
+
+89
+00:05:54,430 --> 00:06:00,943
+Ở Boston, trong 3.274 người có natri dưới 120, có 7 ca hủy myelin cầu não, 0,2%;
+
+90
+00:06:00,793 --> 00:06:05,635
+và 5 trong 7 ca có tốc độ điều chỉnh 24 giờ từ 8 trở xuống,
+
+91
+00:06:05,485 --> 00:06:08,180
+tức nằm trong giới hạn cho phép.
+
+92
+00:06:08,380 --> 00:06:11,688
+Trong khi đó, điều chỉnh nhanh lại rất phổ biến:
+
+93
+00:06:11,538 --> 00:06:16,096
+gần một nửa người có natri 110 đến 119 bị tăng trên 8 trong 24 giờ,
+
+94
+00:06:15,946 --> 00:06:21,885
+và gần 70% khi natri dưới 110. Nghĩa là phần lớn người bị điều chỉnh nhanh không bị ODS,
+
+95
+00:06:21,735 --> 00:06:26,030
+và ODS vẫn có thể xảy ra ở người được điều chỉnh đúng giới hạn.
+
+96
+00:06:27,480 --> 00:06:28,299
+Năm 2026,
+
+97
+00:06:28,149 --> 00:06:34,688
+Mark và cộng sự công bố trên Annals of Internal Medicine đoàn hệ gần 14 nghìn người có
+
+98
+00:06:34,538 --> 00:06:41,003
+natri từ 120 trở xuống ở 21 bệnh viện Kaiser. So theo tốc độ điều chỉnh trong 24 giờ,
+
+99
+00:06:40,853 --> 00:06:47,392
+nguy cơ tử vong hoặc biến cố thần kinh muộn trong 90 ngày là 24,7% ở nhóm chậm dưới 8,
+
+100
+00:06:47,242 --> 00:06:53,930
+19,1% ở nhóm 8 đến 12, và 15,7% ở nhóm trên 12. Nhanh so với chậm giảm 9 điểm phần trăm.
+
+101
+00:06:54,130 --> 00:07:00,749
+Tử vong 90 ngày đi theo cùng chiều: 21,3%, 16,1% và 13,2%. Bệnh hủy myelin chỉ có 19 ca,
+
+102
+00:07:00,599 --> 00:07:04,939
+dưới 1%. Kết quả này cùng chiều với Seethapathy năm 2023:
+
+103
+00:07:04,789 --> 00:07:11,041
+nhóm tăng dưới 6 mỗi ngày có tỷ số chênh tử vong 30 ngày 2,13 so với nhóm 6 đến 10;
+
+104
+00:07:10,891 --> 00:07:17,363
+và phân tích gộp của Ayus năm 2025: điều chỉnh nhanh đi kèm tử vong nội viện thấp hơn,
+
+105
+00:07:17,213 --> 00:07:20,450
+tỷ số chênh 0,67, độ chắc chắn trung bình.
+
+106
+00:07:21,900 --> 00:07:24,702
+Đọc những dữ liệu này thế nào cho đúng? Thứ nhất,
+
+107
+00:07:24,552 --> 00:07:28,654
+tất cả đều là nghiên cứu quan sát. Người bệnh nặng, ung thư, nhiễm khuẩn,
+
+108
+00:07:28,504 --> 00:07:32,605
+xơ gan thường tăng natri chậm hơn, và cũng tử vong nhiều hơn vì bệnh nền;
+
+109
+00:07:32,455 --> 00:07:36,990
+trong đoàn hệ Boston, ung thư và nhiễm khuẩn là hai nguyên nhân tử vong hàng đầu.
+
+110
+00:07:37,190 --> 00:07:40,262
+Thứ hai, tín hiệu về ODS vẫn đi theo chiều ngược lại:
+
+111
+00:07:40,112 --> 00:07:44,619
+phân tích gộp của See cho thấy điều chỉnh nhanh làm nguy cơ ODS tăng gần 4 lần,
+
+112
+00:07:44,469 --> 00:07:47,100
+và phân tích độ nhạy của Ayus cũng thấy tăng.
+
+113
+00:07:47,300 --> 00:07:49,934
+Thứ ba, khi Seethapathy dùng điểm xu hướng,
+
+114
+00:07:49,784 --> 00:07:53,690
+nhóm trên 10 so với nhóm 6 đến 10 không còn khác biệt về tử vong.
+
+115
+00:07:53,890 --> 00:07:57,769
+Kết luận thực hành của loạt bài: vẫn giữ trần theo hướng dẫn, 10 rồi 8,
+
+116
+00:07:57,619 --> 00:08:01,077
+và 8 với người có yếu tố nguy cơ; nhưng đừng bỏ quên đích tăng,
+
+117
+00:08:00,927 --> 00:08:05,174
+cố gắng đạt khoảng 4 đến 8 mi li mol mỗi lít mỗi ngày. ODS hiếm nhưng tàn phế,
+
+118
+00:08:05,024 --> 00:08:09,270
+còn điều chỉnh quá chậm có thể là dấu hiệu, hoặc nguyên nhân, của kết cục xấu.
+
+119
+00:08:10,720 --> 00:08:16,491
+Tình huống. Cụ bà 78 tuổi, nặng 45 ký, dùng thiazide ba tháng, ăn kém, nôn hai ngày,
+
+120
+00:08:16,341 --> 00:08:21,510
+vào viện vì co giật toàn thể. Natri 112, kali 2,9, đường huyết bình thường.
+
+121
+00:08:21,710 --> 00:08:24,500
+Câu hỏi: xử trí và giới hạn nào phù hợp nhất?
+
+122
+00:08:24,700 --> 00:08:27,490
+Quý vị có thể tạm dừng video để suy nghĩ.
+
+123
+00:08:36,090 --> 00:08:41,351
+Đáp án là muối 3% theo cân nặng, 2 mi li lít mỗi ký, khoảng 90 mi li lít trong 20 phút,
+
+124
+00:08:41,201 --> 00:08:43,408
+đo lại và lặp tới khi natri tăng 5;
+
+125
+00:08:43,258 --> 00:08:47,579
+giới hạn 8 mi li mol mỗi lít trong 24 giờ. Co giật là triệu chứng nặng,
+
+126
+00:08:47,429 --> 00:08:49,342
+phải dùng muối ưu trương ngay,
+
+127
+00:08:49,192 --> 00:08:55,393
+không chờ chẩn đoán. Hạ kali và suy dinh dưỡng xếp bà vào nhóm nguy cơ mất myelin cao. Hai bẫy cần nhớ:
+
+128
+00:08:55,243 --> 00:08:58,625
+kali bù vào cũng làm natri tăng, và khi ngừng thiazide,
+
+129
+00:08:58,475 --> 00:09:03,560
+bà có thể bắt đầu tiểu nhiều nước tự do, natri tăng vọt. Đó chính là chủ đề phần ba.
+
+130
+00:09:05,010 --> 00:09:08,850
+Tóm lại phần hai. Triệu chứng nặng là chỉ định dùng muối 3% ngay,
+
+131
+00:09:08,700 --> 00:09:10,440
+bất kể hạ natri cấp hay mạn.
+
+132
+00:09:10,640 --> 00:09:15,600
+Liều chuẩn 150 mi li lít trong 20 phút, tối đa 3 liều, đến khi natri tăng 5;
+
+133
+00:09:15,450 --> 00:09:19,270
+theo cân nặng 2 mi li lít mỗi ký khi thể trạng lệch chuẩn.
+
+134
+00:09:19,470 --> 00:09:23,700
+SALSA cho thấy bolus không làm quá đà nhiều hơn và ít phải hạ lại hơn.
+
+135
+00:09:23,900 --> 00:09:28,770
+Trần là 10 rồi 8, hoặc 8 với người có yếu tố nguy cơ; đích tăng là 4 đến 8 mỗi ngày.
+
+136
+00:09:28,970 --> 00:09:34,454
+ODS hiếm, và dữ liệu quan sát mới cảnh báo cả việc điều chỉnh quá chậm. Ở phần ba,
+
+137
+00:09:34,304 --> 00:09:39,788
+chúng ta bàn về điều chỉnh quá đà: dự báo, hạ lại bằng glucose 5% và desmopressin,
+
+138
+00:09:39,638 --> 00:09:42,976
+rồi điều trị hạ natri mạn với hạn chế dịch, urea,
+
+139
+00:09:42,826 --> 00:09:48,700
+vaptan và thuốc ức chế SGLT2. Cảm ơn quý đồng nghiệp đã theo dõi Thư Viện Y Khoa Online.

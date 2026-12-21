@@ -1,0 +1,58 @@
+[
+ {
+  "out": "thumbs/natri-phan-1.png",
+  "hook": "NATRI 121:<br>VÌ SAO?",
+  "line2": "Lưu đồ chẩn đoán",
+  "chips": [
+   "ALTT niệu",
+   "SIAD"
+  ],
+  "badge": "PHẦN 1/4",
+  "tag": "Chẩn đoán",
+  "img": null,
+  "c": "teal",
+  "art": "<svg width=\"620\" height=\"560\" viewBox=\"0 0 620 560\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M310 40 C390 160 480 250 480 350 C480 450 400 520 310 520 C220 520 140 450 140 350 C140 250 230 160 310 40Z\" fill=\"rgba(125,211,252,.14)\" stroke=\"#7dd3fc\" stroke-width=\"8\"/><circle cx=\"310\" cy=\"355\" r=\"105\" fill=\"#14b8a6\" stroke=\"#fff\" stroke-width=\"6\"/><text x=\"310\" y=\"385\" text-anchor=\"middle\" font-family=\"Arial\" font-weight=\"800\" font-size=\"92\" fill=\"#fff\">Na<tspan font-size=\"56\" dy=\"-36\">+</tspan></text><text x=\"310\" y=\"200\" text-anchor=\"middle\" font-family=\"Arial\" font-weight=\"800\" font-size=\"46\" fill=\"#e0f2fe\">↓</text></svg>"
+ },
+ {
+  "out": "thumbs/natri-phan-2.png",
+  "hook": "CO GIẬT:<br>TRUYỀN GÌ?",
+  "line2": "NaCl 3% · tốc độ",
+  "chips": [
+   "150 mL / 20 phút",
+   "Giới hạn 10/8"
+  ],
+  "badge": "PHẦN 2/4",
+  "tag": "Cấp cứu",
+  "img": null,
+  "c": "coral",
+  "art": "<svg width=\"620\" height=\"560\" viewBox=\"0 0 620 560\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M310 40 C390 160 480 250 480 350 C480 450 400 520 310 520 C220 520 140 450 140 350 C140 250 230 160 310 40Z\" fill=\"rgba(125,211,252,.14)\" stroke=\"#7dd3fc\" stroke-width=\"8\"/><circle cx=\"310\" cy=\"355\" r=\"105\" fill=\"#f43f5e\" stroke=\"#fff\" stroke-width=\"6\"/><text x=\"310\" y=\"385\" text-anchor=\"middle\" font-family=\"Arial\" font-weight=\"800\" font-size=\"92\" fill=\"#fff\">Na<tspan font-size=\"56\" dy=\"-36\">+</tspan></text><text x=\"310\" y=\"200\" text-anchor=\"middle\" font-family=\"Arial\" font-weight=\"800\" font-size=\"46\" fill=\"#e0f2fe\">3%</text></svg>"
+ },
+ {
+  "out": "thumbs/natri-phan-3.png",
+  "hook": "NATRI<br>TĂNG VỌT!",
+  "line2": "Quá đà · hạ natri mạn",
+  "chips": [
+   "Desmopressin 2 µg",
+   "HIT 2026"
+  ],
+  "badge": "PHẦN 3/4",
+  "tag": "Quá đà",
+  "img": null,
+  "c": "violet",
+  "art": "<svg width=\"620\" height=\"560\" viewBox=\"0 0 620 560\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M310 40 C390 160 480 250 480 350 C480 450 400 520 310 520 C220 520 140 450 140 350 C140 250 230 160 310 40Z\" fill=\"rgba(125,211,252,.14)\" stroke=\"#7dd3fc\" stroke-width=\"8\"/><circle cx=\"310\" cy=\"355\" r=\"105\" fill=\"#8b5cf6\" stroke=\"#fff\" stroke-width=\"6\"/><text x=\"310\" y=\"385\" text-anchor=\"middle\" font-family=\"Arial\" font-weight=\"800\" font-size=\"92\" fill=\"#fff\">Na<tspan font-size=\"56\" dy=\"-36\">+</tspan></text><text x=\"310\" y=\"200\" text-anchor=\"middle\" font-family=\"Arial\" font-weight=\"800\" font-size=\"46\" fill=\"#e0f2fe\">↑↑</text></svg>"
+ },
+ {
+  "out": "thumbs/natri-phan-4.png",
+  "hook": "NATRI 158<br>Ở ICU",
+  "line2": "Thiếu nước tự do",
+  "chips": [
+   "Glucose 5%",
+   "Tốc độ hạ"
+  ],
+  "badge": "PHẦN 4/4",
+  "tag": "Tăng natri",
+  "img": null,
+  "c": "amber",
+  "art": "<svg width=\"620\" height=\"560\" viewBox=\"0 0 620 560\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M310 40 C390 160 480 250 480 350 C480 450 400 520 310 520 C220 520 140 450 140 350 C140 250 230 160 310 40Z\" fill=\"rgba(125,211,252,.14)\" stroke=\"#7dd3fc\" stroke-width=\"8\"/><circle cx=\"310\" cy=\"355\" r=\"105\" fill=\"#f59e0b\" stroke=\"#fff\" stroke-width=\"6\"/><text x=\"310\" y=\"385\" text-anchor=\"middle\" font-family=\"Arial\" font-weight=\"800\" font-size=\"92\" fill=\"#fff\">Na<tspan font-size=\"56\" dy=\"-36\">+</tspan></text><text x=\"310\" y=\"200\" text-anchor=\"middle\" font-family=\"Arial\" font-weight=\"800\" font-size=\"46\" fill=\"#e0f2fe\">↑</text></svg>"
+ }
+]

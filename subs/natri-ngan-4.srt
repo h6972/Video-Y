@@ -1,0 +1,27 @@
+1
+00:00:00,700 --> 00:00:08,235
+Người bệnh thở máy, natri 158. Truyền muối 0,9% để hạ natri được không?
+
+2
+00:00:09,685 --> 00:00:13,581
+Không. Muối 0,9% chứa 154 mi li mol natri mỗi lít,
+
+3
+00:00:13,431 --> 00:00:18,901
+chỉ dùng để hồi sức khi sốc. Hãy bù nước qua ống thông hoặc glucose 5%,
+
+4
+00:00:18,751 --> 00:00:21,674
+và nhớ cộng lượng nước đang mất tiếp.
+
+5
+00:00:21,874 --> 00:00:23,446
+Còn phòng ngừa:
+
+6
+00:00:23,296 --> 00:00:31,315
+pha thuốc trong glucose 5% thay vì muối 0,9% giảm tỷ lệ natri trên 150 từ 20% xuống
+
+7
+00:00:31,165 --> 00:00:35,677
+6,6%. Xem trọn bài giảng ở link trong bio nhé!

@@ -1,0 +1,27 @@
+1
+00:00:00,700 --> 00:00:06,216
+Người bệnh natri 112, đang co giật. Bạn truyền gì, bao nhiêu, trong bao lâu?
+
+2
+00:00:07,666 --> 00:00:09,685
+Theo hướng dẫn châu Âu:
+
+3
+00:00:09,535 --> 00:00:16,104
+150 mi li lít muối 3% trong 20 phút. Người nhỏ con thì tính 2 mi li lít mỗi ký.
+
+4
+00:00:16,304 --> 00:00:20,633
+Đo lại natri, lặp tối đa 3 liều, tới khi natri tăng 5.
+
+5
+00:00:20,833 --> 00:00:23,183
+Triệu chứng nặng thì truyền ngay,
+
+6
+00:00:23,033 --> 00:00:28,917
+không chờ chẩn đoán. Thử nghiệm SALSA cho thấy bolus không làm quá đà nhiều hơn truyền
+
+7
+00:00:28,767 --> 00:00:31,984
+chậm. Xem trọn bài giảng ở link trong bio nhé!
