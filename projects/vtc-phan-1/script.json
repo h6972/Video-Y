@@ -1,0 +1,858 @@
+{
+ "title": "Viêm tụy cấp – Phần 1: Chẩn đoán, phân độ và tiên lượng",
+ "theme": "benh-hoc",
+ "tts": "vieneu",
+ "vieneu": {
+  "voice": "Adam"
+ },
+ "voice": "vi-VN-NamMinhNeural",
+ "rate": "-8%",
+ "series": "THƯ VIỆN Y KHOA ONLINE",
+ "subtitle": "Bệnh học Hồi sức cấp cứu",
+ "part": "Viêm tụy cấp · Phần 1/4",
+ "source_short": "Nguồn: IAP/APA 2025 · ACG 2024 · SFAR 2022 · WSES 2019 · Atlanta 2012 · UEG 2026 · AGA 2020 · ESPEN",
+ "sign": "Thư Viện Y Khoa Online",
+ "lexicon": {
+  "đơn vị/kg/giờ": "đơn vị mỗi ký mỗi giờ",
+  "Enterococcus": "en tê rô cốc cút",
+  "kcal/kg/ngày": "ki lô ca lo mỗi ký mỗi ngày",
+  "Pseudomonas": "xi u đô mô nát",
+  "WATERFALL": "uô tơ phôn",
+  "WATERLAND": "uô tơ len",
+  "PROPATRIA": "prô pa tri a",
+  "PaO₂/FiO₂": "pê a ô hai trên phi ô hai",
+  "Balthazar": "ban tha da",
+  "mL/kg/giờ": "mi li lít mỗi ký mỗi giờ",
+  "g/kg/ngày": "gam mỗi ký mỗi ngày",
+  "Marshall": "mác san",
+  "Cochrane": "cốc ren",
+  "IAP/APA": "i a pê, a pê a",
+  "TENSION": "ten sần",
+  "POINTER": "poi nơ",
+  "Atlanta": "át lan ta",
+  "Candida": "can đi đa",
+  "iLATAM": "i la tam",
+  "APACHE": "a pa chi",
+  "PYTHON": "pai thon",
+  "PONCHO": "pôn chô",
+  "PANTER": "pan tơ",
+  "REDOXS": "ri đốc",
+  "Petrov": "pê tơ rốp",
+  "Ranson": "ran xơn",
+  "mL/giờ": "mi li lít mỗi giờ",
+  "µmol/L": "mi crô mol mỗi lít",
+  "ESPEN": "ét pen",
+  "BISAP": "bi sáp",
+  "HbA1c": "hát bê a một xê",
+  "NSAID": "thuốc kháng viêm không steroid",
+  "Imrie": "im ri",
+  "mL/kg": "mi li lít mỗi ký",
+  "mg/dL": "mi li gam mỗi đề xi lít",
+  "ng/mL": "na nô gam mỗi mi li lít",
+  "SFAR": "ét phe",
+  "WSES": "vê kép ét e ét",
+  "ESGE": "e ét gờ e",
+  "SIRS": "xơ",
+  "CTSI": "xê tê ét i",
+  "APEC": "a péc",
+  "ERCP": "e rờ xê pê",
+  "MRCP": "em rờ xê pê",
+  "LAMS": "lam",
+  "VARD": "va",
+  "APFC": "a pê ép xê",
+  "IL-6": "in tơ lơ kin sáu",
+  "FiO₂": "phi ô hai",
+  "PaO₂": "pê a ô hai",
+  "ARDS": "a rờ đê ét",
+  "mmHg": "mi li mét thuỷ ngân",
+  "mg/L": "mi li gam mỗi lít",
+  "mg/g": "mi li gam mỗi gam",
+  "IAP": "i a pê",
+  "ACG": "a xê gờ",
+  "UEG": "u e gờ",
+  "AGA": "a gờ a",
+  "DBC": "đê bê xê",
+  "EUS": "siêu âm nội soi",
+  "ANC": "a en xê",
+  "WON": "uôn",
+  "CRP": "xê rờ pê",
+  "PCT": "procalcitonin",
+  "Hct": "hematocrit",
+  "BUN": "bê u en",
+  "NRS": "en rờ ét",
+  "VAS": "va",
+  "PTH": "pê tê hát",
+  "P/F": "pê trên ép",
+  "AKI": "tổn thương thận cấp",
+  "MRI": "em rờ i",
+  "CCI": "xê xê i",
+  "aRR": "nguy cơ tương đối hiệu chỉnh",
+  "AUC": "diện tích dưới đường cong",
+  "PPV": "giá trị tiên đoán dương",
+  "CT": "xê tê",
+  "RR": "nguy cơ tương đối",
+  "OR": "tỷ số chênh",
+  "mL": "mi li lít"
+ },
+ "brand": {
+  "next": "Phần 2: 72 giờ đầu: dịch, giảm đau, nhập hồi sức"
+ },
+ "rail": [
+  {
+   "k": "dn",
+   "t": "Định nghĩa, bệnh sinh"
+  },
+  {
+   "k": "cd",
+   "t": "Chẩn đoán, phân độ"
+  },
+  {
+   "k": "hs",
+   "t": "Hồi sức 72 giờ đầu"
+  },
+  {
+   "k": "nt",
+   "t": "Nhiễm trùng, dinh dưỡng"
+  },
+  {
+   "k": "can",
+   "t": "Đường mật, can thiệp"
+  },
+  {
+   "k": "db",
+   "t": "Thể đặc biệt, theo dõi"
+  }
+ ],
+ "scenes": [
+  {
+   "layout": "title",
+   "chapter": "Mở đầu",
+   "kicker": "VIÊM TỤY CẤP · PHẦN 1/4",
+   "title": "Viêm tụy cấp:<br>chẩn đoán, phân độ, tiên lượng",
+   "subtitle": "2/3 tiêu chuẩn · Marshall · Atlanta 2012 · BISAP",
+   "badges": [
+    {
+     "t": "Hai đỉnh tử vong",
+     "c": "coral",
+     "at": 1
+    },
+    {
+     "t": "Suy tạng > 48 giờ",
+     "c": "amber",
+     "at": 2
+    },
+    {
+     "t": "Mốc tính từ lúc đau",
+     "c": "teal",
+     "at": 3
+    }
+   ],
+   "note": "IAP/APA 2025 · ACG 2024 · SFAR 2022<br>WSES 2019 · Atlanta 2012 · Petrov 2010",
+   "note_at": 3,
+   "lines": [
+    "Thưa quý đồng nghiệp, chào mừng quý vị đến với loạt bài Viêm tụy cấp gồm bốn phần, dựa trên hướng dẫn sửa đổi của Hội Tụy học Quốc tế và Hội Tụy học Hoa Kỳ năm 2025 với 96 câu hỏi lâm sàng, hướng dẫn của Hội Tiêu hoá Hoa Kỳ năm 2024, khuyến cáo của Hội Gây mê Hồi sức Pháp năm 2022 cho viêm tụy nặng trong hồi sức, và phân loại Atlanta sửa đổi năm 2012.",
+    "Viêm tụy cấp có hai đỉnh tử vong. Đỉnh sớm trong một đến hai tuần đầu do suy tạng trong viêm vô khuẩn; đỉnh muộn do hoại tử nhiễm trùng và nhiễm khuẩn huyết. Người làm hồi sức gặp cả hai.",
+    "Mức nặng không được quyết định bởi men tụy cao hay thấp, mà bởi suy tạng kéo dài quá 48 giờ và hoại tử nhiễm trùng.",
+    "Phần một trình bày bệnh sinh, chẩn đoán, phân độ và tiên lượng. Phần hai là 72 giờ đầu: dịch, giảm đau và nhập hồi sức. Phần ba bàn về kháng sinh, dinh dưỡng, đường mật và áp lực ổ bụng. Phần bốn là hoại tử nhiễm trùng, các thể đặc biệt và theo dõi sau xuất viện."
+   ],
+   "id": "s01"
+  },
+  {
+   "layout": "stats",
+   "rail": "dn",
+   "chapter": "Gánh nặng",
+   "title": "Đa số nhẹ, nhưng thể nặng tử vong cao",
+   "ref": "Mederos 2021, tr. 1 · Boxhoorn 2020, tr. 726 · Petrov 2010, tr. 816 · Garg 2019, tr. 3",
+   "tiles": [
+    {
+     "tag": "MỚI MẮC",
+     "v": 34,
+     "suf": "/100.000",
+     "l": "Người-năm, nước thu nhập cao",
+     "d": "bệnh tiêu hoá nhập viện cấp cứu thường gặp nhất",
+     "c": "teal",
+     "at": 0
+    },
+    {
+     "tag": "THỂ NẶNG",
+     "v": 20,
+     "pre": "~",
+     "suf": "%",
+     "l": "Thành vừa nặng hoặc nặng",
+     "d": "hoại tử và/hoặc suy tạng",
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "tag": "SUY TẠNG KÉO DÀI",
+     "v": 40,
+     "pre": "> ",
+     "suf": "%",
+     "l": "Tử vong",
+     "d": "thoáng qua: 1,4–10% (Garg 2019)",
+     "c": "violet",
+     "at": 3
+    },
+    {
+     "tag": "CẢ HAI",
+     "v": 43,
+     "suf": "%",
+     "l": "Suy tạng + hoại tử nhiễm trùng",
+     "d": "phân tích gộp Petrov 2010",
+     "c": "coral",
+     "at": 2
+    }
+   ],
+   "cols": 4,
+   "lines": [
+    "Tỷ lệ mới mắc viêm tụy cấp khoảng 34 ca mỗi 100 nghìn người mỗi năm ở các nước thu nhập cao; đây là bệnh tiêu hoá phải nhập viện cấp cứu thường gặp nhất.",
+    "Khoảng 80% là thể nhẹ hoặc vừa, tự giới hạn. Khoảng 20% thành thể vừa nặng hoặc nặng, có hoại tử và hoặc suy tạng, và tử vong ở nhóm này từ 20 đến 40%; khuyến cáo của Pháp ghi 13 đến 35%.",
+    "Khi có cả suy tạng và hoại tử nhiễm trùng, tử vong lên tới 43% trong phân tích gộp của Petrov năm 2010.",
+    "Suy tạng thoáng qua có tử vong từ 1,4 đến 10%, còn suy tạng kéo dài trên 40%. Vì vậy nhiệm vụ của ta ngay từ ngày đầu là nhận ra ai sẽ vào nhóm hai mươi phần trăm này."
+   ],
+   "id": "s02"
+  },
+  {
+   "layout": "pathway",
+   "rail": "dn",
+   "chapter": "Bệnh sinh",
+   "title": "Từ tế bào nang tụy đến suy đa tạng",
+   "ref": "Lee 2019, pdf 3–9 · Garg 2019, tr. 2–3 · Boxhoorn 2020, tr. 728 · vẽ lại, không phải hình gốc",
+   "steps": [
+    {
+     "n": "TẾ BÀO NANG",
+     "t": "Canxi nội bào tăng kéo dài",
+     "d": "sỏi, rượu, acid mật → trypsin hoạt hoá sớm, ty thể cạn ATP",
+     "at": 0,
+     "c": "blue"
+    },
+    {
+     "n": "VIÊM",
+     "t": "DAMPs, cytokin, acid béo",
+     "d": "lipase thuỷ phân mỡ quanh tụy → acid béo không bão hoà độc ty thể",
+     "at": 1,
+     "c": "violet"
+    },
+    {
+     "n": "TOÀN THÂN",
+     "t": "Thoát dịch khoang thứ ba",
+     "d": "cô đặc máu (Hct, BUN tăng) · hàng rào ruột hỏng",
+     "at": 2,
+     "c": "amber"
+    },
+    {
+     "n": "HAI PHA",
+     "t": "Suy tạng sớm · nhiễm trùng muộn",
+     "d": "nguyên phát: chỉ hỗ trợ · thứ phát: kiểm soát được",
+     "at": 3,
+     "c": "coral"
+    }
+   ],
+   "lines": [
+    "Sự kiện trung tâm là canxi nội bào tăng kéo dài trong tế bào nang tụy. Acid mật và rượu làm phóng thích canxi bất thường, dẫn tới trypsinogen bị hoạt hoá sớm ngay trong tế bào, hoạt hoá NF kappa B và rối loạn ty thể, cạn ATP. Sỏi kẹt ở bóng Vater còn làm tăng áp lực ống tụy.",
+    "Tế bào tổn thương giải phóng các phân tử báo động DAMPs và cytokin, chiêu mộ bạch cầu trung tính. Lipase thoát ra thuỷ phân triglycerid trong mỡ quanh tụy thành acid béo không bão hoà, độc với ty thể. Đây là cầu nối giải thích vì sao béo phì và tăng triglycerid đi kèm thể nặng.",
+    "Tăng tính thấm mao mạch gây thoát dịch vào khoang thứ ba: sau phúc mạc, ổ bụng, màng phổi. Hậu quả là giảm thể tích, cô đặc máu với hematocrit và bê u en tăng, giảm tưới máu tụy. Ruột liệt và thiếu máu niêm mạc làm hỏng hàng rào ruột, vi khuẩn chuyển vị, là nguồn gốc nhiễm trùng hoại tử về sau và là lý do của nuôi ăn đường ruột.",
+    "Garg mô tả suy tạng theo hai pha. Pha nguyên phát xảy ra sớm, do viêm vô khuẩn, cửa sổ điều trị hẹp, ta chỉ có thể hỗ trợ. Pha thứ phát xảy ra muộn, do nhiễm khuẩn huyết từ hoại tử nhiễm trùng, và kiểm soát được nếu xử trí ổ nhiễm đúng lúc. Hô hấp là hệ suy hay gặp nhất, còn suy tuần hoàn có tiên lượng tệ nhất."
+   ],
+   "id": "s03"
+  },
+  {
+   "layout": "cards",
+   "rail": "cd",
+   "chapter": "Chẩn đoán",
+   "title": "Chẩn đoán: 2 trong 3 tiêu chuẩn",
+   "ref": "Atlanta 2012, tr. 103 · IAP 2025 Q1 · SFAR R1.2.1, tr. 5 · ACG 2024, tr. 421 · Lee 2019, pdf 2",
+   "cards": [
+    {
+     "tag": "1 · LÂM SÀNG",
+     "t": "Đau thượng vị cấp, dữ dội, liên tục",
+     "d": "thường lan sau lưng, kèm buồn nôn, nôn",
+     "c": "teal",
+     "at": 0
+    },
+    {
+     "tag": "2 · SINH HOÁ",
+     "t": "Lipase (hoặc amylase) > 3 lần giới hạn trên",
+     "d": "men không tương quan mức nặng · không cần theo dõi lặp lại",
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "tag": "3 · HÌNH ẢNH",
+     "t": "Điển hình trên CT có cản quang",
+     "d": "ít hơn: MRI, siêu âm · cần khi men hoặc đau không điển hình",
+     "c": "blue",
+     "at": 2
+    },
+    {
+     "tag": "BẪY",
+     "t": "> 32% không tăng lipase tới 3 lần",
+     "d": "tăng triglycerid, rượu: amylase giả bình thường",
+     "c": "coral",
+     "at": 3,
+     "hl": true
+    }
+   ],
+   "lines": [
+    "Chẩn đoán viêm tụy cấp cần hai trong ba tiêu chuẩn, giữ nguyên từ Atlanta 2012 tới hướng dẫn năm 2025. Thứ nhất là đau bụng phù hợp: khởi phát cấp, đau thượng vị dữ dội, liên tục, thường lan ra sau lưng. Và hãy ghi lại giờ khởi đau, vì thời điểm khởi phát được tính từ lúc đau, không phải lúc vào viện; mọi mốc 48 giờ, 72 giờ, 4 tuần đều tính từ đây.",
+    "Thứ hai là lipase, hoặc amylase, tăng trên 3 lần giới hạn trên. Mức men không tương quan với mức nặng, và không cần đo lại hằng ngày để theo dõi diễn tiến.",
+    "Thứ ba là hình ảnh điển hình trên chụp cắt lớp có cản quang, ít hơn là cộng hưởng từ hay siêu âm. Hình ảnh chỉ cần khi một trong hai tiêu chuẩn kia không điển hình. Ở bệnh nhân hồi sức mà chẩn đoán còn nghi ngờ, khuyến cáo của Pháp đề nghị chụp sớm, vì chụp còn phát hiện các bệnh cần mổ như thủng tạng rỗng hay nhồi máu mạc treo.",
+    "Một bẫy quan trọng: hơn 32% bệnh nhân viêm tụy không tăng lipase tới 3 lần. Đến muộn thì men có thể đã giảm, còn trong viêm tụy do tăng triglycerid hay do rượu, amylase có thể giả bình thường. Lipase không tăng gấp ba không loại trừ viêm tụy."
+   ],
+   "id": "s04"
+  },
+  {
+   "layout": "list",
+   "rail": "cd",
+   "chapter": "Tìm nguyên nhân",
+   "title": "Tìm nguyên nhân ngay trong đợt nằm viện",
+   "ref": "IAP 2025 Q2–Q3, Q61 · SFAR R1.2.2 · ACG R1–R2 · Lee 2019, Bảng 1 · WSES C6",
+   "items": [
+    {
+     "t": "Sỏi mật 40–50% · rượu 20–30%",
+     "d": "ALT tăng gấp đôi lúc nhập: giá trị tiên đoán dương 88% cho sỏi, mất giá trị sau 48 giờ",
+     "at": 0,
+     "c": "teal"
+    },
+    {
+     "t": "Triglycerid đo sớm",
+     "d": "giảm nhanh khi nhịn ăn · > 1000 mg/dL gợi ý nguyên nhân (SFAR: > 2000)",
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "t": "Canxi, thuốc, sau ERCP, u · siêu âm bụng mọi bệnh nhân",
+     "d": "cường cận giáp · khối u ở người lớn tuổi đợt đầu · siêu âm lặp lại nếu không rõ",
+     "at": 2,
+     "c": "violet"
+    },
+    {
+     "t": "Vô căn: chỉ sau khi làm đủ",
+     "d": "siêu âm lại → siêu âm nội soi → MRCP → xét nghiệm gen",
+     "at": 3,
+     "c": "coral"
+    }
+   ],
+   "lines": [
+    "Tìm nguyên nhân phải làm ngay trong đợt nằm viện, vì nó quyết định điều trị. Ở nước phương Tây, sỏi mật chiếm 40 đến 50%, rượu 20 đến 30%. ALT tăng gấp đôi lúc nhập viện có giá trị tiên đoán dương 88% cho sỏi di chuyển, nhưng mất giá trị sau 48 giờ.",
+    "Triglycerid cần đo sớm, vì giảm rất nhanh khi người bệnh nhịn ăn. Trên 1000 mi li gam mỗi đề xi lít được coi là ngưỡng nguyên nhân; khuyến cáo của Pháp chặt hơn, trên 2000 mới gợi ý mạnh, dưới 1000 thường là hậu quả chứ không phải nguyên nhân.",
+    "Các nguyên nhân khác gồm tăng canxi do cường cận giáp, thuốc, sau nội soi mật tụy ngược dòng, khối u, di truyền, tự miễn. Khuyến cáo của Pháp ở mức một cộng: bệnh nhân hồi sức cần làm ngay men gan, bilirubin, triglycerid, canxi và siêu âm bụng.",
+    "Chỉ kết luận vô căn khi đã làm đủ. Sau đợt đầu không rõ nguyên nhân: siêu âm bụng lại sau xuất viện, không rõ thì siêu âm nội soi để tìm sỏi nhỏ và bùn mật, rồi cộng hưởng từ mật tụy, và cân nhắc xét nghiệm gen. Ở người lớn tuổi có đợt viêm tụy đầu tiên không rõ nguyên nhân, đừng quên khối u."
+   ],
+   "id": "s05"
+  },
+  {
+   "layout": "compare",
+   "rail": "cd",
+   "chapter": "Suy tạng",
+   "title": "Thang Marshall cải tiến: ≥ 2 điểm là suy tạng",
+   "ref": "Atlanta 2012, Bảng 1, tr. 106 · vẽ lại",
+   "head": [
+    "Hệ",
+    "1 điểm",
+    "2 điểm",
+    "3 điểm",
+    "4 điểm"
+   ],
+   "widths": "1.3fr 1fr 1.2fr 1fr 1fr",
+   "rows": [
+    {
+     "cells": [
+      "Hô hấp: PaO₂/FiO₂",
+      "301–400",
+      "201–300",
+      "101–200",
+      "≤ 101"
+     ],
+     "at": 0,
+     "c": "teal"
+    },
+    {
+     "cells": [
+      "Thận: creatinin mg/dL",
+      "1,4–1,8",
+      "1,9–3,6",
+      "3,6–4,9",
+      "&gt; 4,9"
+     ],
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "cells": [
+      "Tim mạch: HA tâm thu",
+      "&lt; 90, đáp ứng dịch",
+      "&lt; 90, không đáp ứng dịch",
+      "&lt; 90, pH &lt; 7,3",
+      "&lt; 90, pH &lt; 7,2"
+     ],
+     "at": 2,
+     "c": "coral",
+     "hl": true
+    },
+    {
+     "cells": [
+      "Ước FiO₂ khi thở oxy",
+      "2 L/phút: 25%",
+      "4 L/phút: 30%",
+      "6–8 L/phút: 40%",
+      "9–10 L/phút: 50%"
+     ],
+     "at": 3,
+     "c": "blue"
+    }
+   ],
+   "lines": [
+    "Suy tạng trong viêm tụy được chấm bằng thang Marshall cải tiến, chỉ ba hệ. Hô hấp chấm theo tỷ số pê a ô hai trên phi ô hai: 201 đến 300 là 2 điểm.",
+    "Thận chấm theo creatinin: từ 1,9 đến 3,6 mi li gam mỗi đề xi lít là 2 điểm. Người có suy thận mạn thì chấm theo mức xấu đi so với nền.",
+    "Tim mạch chấm theo huyết áp tâm thu dưới 90: đáp ứng dịch là 1 điểm, không đáp ứng dịch là 2 điểm. Từ 2 điểm trở lên ở bất kỳ hệ nào là suy tạng. Atlanta chọn thang này thay vì SOFA vì đơn giản, khách quan, dùng được ở mọi tuyến.",
+    "Ở người không thở máy, phi ô hai được ước theo lưu lượng oxy: khí trời 21%, 2 lít mỗi phút 25%, 4 lít 30%, 6 đến 8 lít 40%, 9 đến 10 lít 50%. Ta sẽ dùng cách ước này trong tình huống cuối bài."
+   ],
+   "id": "s06"
+  },
+  {
+   "layout": "compare",
+   "rail": "cd",
+   "chapter": "Phân độ",
+   "title": "Atlanta 2012 và DBC 2012",
+   "ref": "Atlanta 2012, Hộp 3, tr. 107–108 · DBC 2012, tr. 877 · WSES 2019, Bảng 2",
+   "head": [
+    "Mức",
+    "Atlanta 2012",
+    "DBC 2012"
+   ],
+   "widths": "0.8fr 2fr 1.8fr",
+   "rows": [
+    {
+     "cells": [
+      "Nhẹ",
+      "Không suy tạng, không biến chứng tại chỗ hay toàn thân",
+      "Không hoại tử, không suy tạng"
+     ],
+     "at": 0,
+     "c": "green"
+    },
+    {
+     "cells": [
+      "Vừa nặng",
+      "Suy tạng thoáng qua &lt; 48 giờ và/hoặc biến chứng tại chỗ, toàn thân",
+      "Hoại tử vô khuẩn và/hoặc suy tạng thoáng qua"
+     ],
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "cells": [
+      "Nặng",
+      "Suy tạng kéo dài &gt; 48 giờ, một hay nhiều tạng",
+      "Hoại tử nhiễm trùng HOẶC suy tạng kéo dài"
+     ],
+     "at": 2,
+     "c": "coral",
+     "hl": true
+    },
+    {
+     "cells": [
+      "Nguy kịch",
+      "—",
+      "Hoại tử nhiễm trùng VÀ suy tạng kéo dài"
+     ],
+     "at": 2,
+     "c": "violet"
+    },
+    {
+     "cells": [
+      "Thực hành",
+      "Suy tạng trong 24 giờ đầu: xử trí như thể nặng",
+      "Đánh giá lại ở 24 giờ, 48 giờ, ngày 7"
+     ],
+     "at": 3,
+     "c": "blue"
+    }
+   ],
+   "lines": [
+    "Phân loại Atlanta 2012 có ba mức. Thể nhẹ không có suy tạng và không có biến chứng tại chỗ hay toàn thân.",
+    "Thể vừa nặng có suy tạng thoáng qua, hồi phục trong vòng 48 giờ, và hoặc có biến chứng tại chỗ như ổ tụ dịch, hoặc biến chứng toàn thân, tức là đợt nặng lên của bệnh nền như bệnh mạch vành hay bệnh phổi mạn do viêm tụy thúc đẩy.",
+    "Thể nặng là suy tạng kéo dài trên 48 giờ. Phân loại dựa trên yếu tố quyết định, gọi tắt đê bê xê, ra cùng năm, thêm trục nhiễm trùng: nặng là hoại tử nhiễm trùng hoặc suy tạng kéo dài, và có thêm mức nguy kịch khi có cả hai.",
+    "Điểm thực hành then chốt: trong 48 giờ đầu ta chưa thể biết suy tạng sẽ thoáng qua hay kéo dài. Atlanta ghi rõ, bệnh nhân có suy tạng trong 24 giờ đầu phải được xử trí ban đầu như thể có thể là viêm tụy nặng. Mốc đánh giá lại thuận tiện là 24 giờ, 48 giờ và ngày thứ 7."
+   ],
+   "id": "s07"
+  },
+  {
+   "layout": "bars",
+   "rail": "cd",
+   "chapter": "Vì sao hai yếu tố",
+   "title": "Suy tạng và nhiễm trùng: hai yếu tố quyết định tử vong",
+   "ref": "Petrov 2010, phân tích gộp, tr. 816 · Garg 2019, tr. 3",
+   "groups": [
+    {
+     "t": "Suy tạng + hoại tử nhiễm trùng",
+     "d": "92/213",
+     "at": 0,
+     "c": "coral",
+     "hl": true,
+     "bars": [
+      {
+       "k": "Tử vong",
+       "v": 43,
+       "lab": "43%"
+      }
+     ]
+    },
+    {
+     "t": "Suy tạng, không nhiễm trùng",
+     "d": "87/387",
+     "at": 1,
+     "c": "amber",
+     "bars": [
+      {
+       "k": "Tử vong",
+       "v": 22,
+       "lab": "22%"
+      }
+     ]
+    },
+    {
+     "t": "Nhiễm trùng, không suy tạng",
+     "d": "10/93",
+     "at": 2,
+     "c": "violet",
+     "bars": [
+      {
+       "k": "Tử vong",
+       "v": 11,
+       "lab": "11%"
+      }
+     ]
+    }
+   ],
+   "max": 55,
+   "notes": [
+    {
+     "t": "Cả hai so với suy tạng đơn độc: RR 1,94 (KTC 95% 1,32–2,85)",
+     "c": "teal",
+     "at": 0
+    },
+    {
+     "t": "Suy tạng kéo dài sớm: tử vong 36–50% (Atlanta)",
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "t": "Mức \"nguy kịch\" có hơn suy tạng kéo dài? dữ liệu chưa thống nhất (Garg)",
+     "c": "violet",
+     "at": 2
+    }
+   ],
+   "notes_w": 380,
+   "lines": [
+    "Vì sao phân độ dựa trên hai yếu tố này? Phân tích gộp của Petrov năm 2010 cho thấy khi có cả suy tạng và hoại tử nhiễm trùng, tử vong 43%, 92 trên 213 bệnh nhân.",
+    "Suy tạng không nhiễm trùng có tử vong 22%. Khác biệt có ý nghĩa, nguy cơ tương đối 1,94.",
+    "Còn hoại tử nhiễm trùng mà không suy tạng, tử vong chỉ 11%. Atlanta còn ghi suy tạng kéo dài sớm có tử vong tới 36 đến 50%. Tuy vậy, Garg lưu ý dữ liệu chưa thống nhất về việc mức nguy kịch có thực sự tử vong cao hơn suy tạng kéo dài sớm không nhiễm trùng hay không. Với người làm hồi sức, thông điệp là: suy tạng là thứ ta phải hỗ trợ ngay, còn nhiễm trùng là thứ ta phải tìm và kiểm soát về sau."
+   ],
+   "id": "s08"
+  },
+  {
+   "layout": "gauge",
+   "rail": "cd",
+   "chapter": "Thang BISAP",
+   "title": "BISAP: cộng điểm trong 24 giờ đầu",
+   "ref": "Wu 2008, pdf 1–3 · WSES 2019, Bảng 4 · Mederos 2021, Bảng 2 · IAP 2025 Q4 · SFAR R1.1",
+   "max": 5,
+   "zones": [
+    {
+     "to": 2,
+     "t": "0–2: thấp",
+     "c": "green"
+    },
+    {
+     "to": 5,
+     "t": "≥ 3: dự báo nặng",
+     "c": "coral"
+    }
+   ],
+   "parts": [
+    {
+     "t": "BUN 32 mg/dL (&gt; 25): 1",
+     "v": 1,
+     "at": 1,
+     "c": "coral"
+    },
+    {
+     "t": "Tri giác bình thường: 0",
+     "v": 0,
+     "at": 1,
+     "c": "teal"
+    },
+    {
+     "t": "SIRS có: 1",
+     "v": 1,
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "t": "Tuổi 58 (≤ 60): 0",
+     "v": 0,
+     "at": 2,
+     "c": "blue"
+    },
+    {
+     "t": "Tràn dịch màng phổi trái: 1",
+     "v": 1,
+     "at": 2,
+     "c": "violet"
+    }
+   ],
+   "chip_cols": 3,
+   "verdict": "3 điểm → dự báo nặng · nhưng không thang nào đủ tốt",
+   "verdict_at": 3,
+   "lines": [
+    "Có nhiều thang tiên lượng: Ranson, Glasgow, APACHE II, nhưng chúng phức tạp và nhiều thang cần 48 giờ. BISAP gồm năm yếu tố, mỗi yếu tố 1 điểm, tính trong 24 giờ đầu. Lấy một ví dụ: nam 58 tuổi, bê u en 32, trên 25, cộng 1; tỉnh táo, 0 điểm; có hội chứng đáp ứng viêm toàn thân, cộng 1.",
+    "Tuổi 58, chưa quá 60, 0 điểm; tràn dịch màng phổi trái, cộng 1.",
+    "Tổng 3 điểm. Theo tổng quan của Mederos, BISAP từ 3 điểm trở lên dự báo thể nặng với độ đặc hiệu 91% nhưng độ nhạy chỉ 51%. Ở nhóm kiểm định hơn 17 nghìn ca, diện tích dưới đường cong dự báo tử vong là 0,82, ngang APACHE II.",
+    "Thông điệp ở dòng kết luận: không có thang nào đủ tốt. Hướng dẫn năm 2025 dùng hội chứng đáp ứng viêm toàn thân lúc nhập viện và còn kéo dài ở 48 giờ, kèm CRP hay in tơ lơ kin sáu, để dự báo thể nặng; khuyến cáo của Pháp nói rõ quyết định nhập hồi sức dựa trên đánh giá đa chuyên khoa chứ không dựa một thang điểm. Các chỉ dấu đơn lẻ hữu ích gồm hematocrit trên 44%, bê u en trên 20, CRP từ 150 mi li gam mỗi lít ở 72 giờ."
+   ],
+   "id": "s09"
+  },
+  {
+   "layout": "media",
+   "rail": "cd",
+   "chapter": "Hình ảnh",
+   "title": "CT viêm tụy xuất tiết và dấu Cullen",
+   "ref": "IAP 2025 Q7 · Atlanta 2012, tr. 103, 108 · Irwin & Rippe ch. 210 · TCC 8e ch. 89",
+   "panels": [
+    {
+     "src": "../../media/vtc/raw/ct-exsudativ.jpg",
+     "ar": 1.12,
+     "flex": 1.25,
+     "at": 0,
+     "cap": "CT có cản quang, lát ngang: viêm tụy cấp xuất tiết",
+     "credit": "Ảnh: Hellerhoff · CC BY-SA 3.0 · Wikimedia Commons",
+     "zoom": {
+      "x": 62,
+      "y": 45,
+      "s": 1.6,
+      "at": 1,
+      "out": 2
+     },
+     "marks": [
+      {
+       "type": "label",
+       "x": 47,
+       "y": 33,
+       "t": "Tụy phù, ngấm thuốc kém",
+       "c": "coral",
+       "at": 1
+      },
+      {
+       "type": "circle",
+       "x": 75,
+       "y": 52,
+       "r": 9,
+       "c": "amber",
+       "at": 1
+      },
+      {
+       "type": "label",
+       "x": 68,
+       "y": 66,
+       "t": "Dịch quanh tụy",
+       "c": "amber",
+       "at": 1
+      }
+     ]
+    },
+    {
+     "src": "../../media/vtc/raw/cullen.jpg",
+     "ar": 1.54,
+     "flex": 1,
+     "at": 2,
+     "cap": "Dấu Cullen: bầm quanh rốn",
+     "credit": "Ảnh: H. L. Fred, H. A. van Dijk · CC BY 2.0 · Wikimedia Commons",
+     "marks": [
+      {
+       "type": "circle",
+       "x": 54,
+       "y": 45,
+       "r": 14,
+       "c": "coral",
+       "at": 2
+      },
+      {
+       "type": "label",
+       "x": 30,
+       "y": 75,
+       "t": "Chảy máu sau phúc mạc",
+       "c": "coral",
+       "at": 2
+      }
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "tag": "KHÔNG THƯỜNG QUY",
+     "t": "CT khi chẩn đoán không chắc hoặc không đáp ứng",
+     "at": 0,
+     "c": "blue"
+    },
+    {
+     "tag": "THỜI ĐIỂM",
+     "t": "Đánh giá mức nặng: sớm nhất 72–96 giờ",
+     "at": 1,
+     "c": "teal"
+    },
+    {
+     "tag": "DẤU HIỆU MUỘN",
+     "t": "Cullen, Grey Turner: ít gặp, gợi ý thể nặng",
+     "at": 2,
+     "c": "coral"
+    }
+   ],
+   "notes_w": 360,
+   "lines": [
+    "Đây là hình chụp cắt lớp có cản quang của một ca viêm tụy cấp. Chụp cắt lớp không cần làm thường quy; chỉ định khi chẩn đoán không chắc, khi không đáp ứng điều trị hoặc lâm sàng xấu đi.",
+    "Trên lát cắt ngang, tụy phù to và ngấm thuốc kém hơn bình thường, kèm các vệt dịch thâm nhiễm mỡ quanh tụy, đặc biệt ở phía đuôi tụy. Khi cần đánh giá mức nặng, chụp sớm nhất 72 đến 96 giờ sau khởi phát.",
+    "Bên phải là dấu Cullen, vết bầm quanh rốn, cùng với dấu Grey Turner, vết bầm ở hông, gợi ý chảy máu sau phúc mạc. Hai dấu này ít gặp và thường báo hiệu thể nặng; không có chúng không có nghĩa là bệnh nhẹ."
+   ],
+   "id": "s10"
+  },
+  {
+   "layout": "compare",
+   "rail": "cd",
+   "chapter": "Ổ tụ dịch",
+   "title": "Bốn loại ổ tụ dịch theo mốc 4 tuần",
+   "ref": "Atlanta 2012, Hộp 1, tr. 107, 109–110 · IAP 2025 Q7 · vẽ lại",
+   "head": [
+    "Thể viêm tụy",
+    "&lt; 4 tuần",
+    "≥ 4 tuần (có vỏ)"
+   ],
+   "widths": "1.1fr 1.6fr 1.6fr",
+   "rows": [
+    {
+     "cells": [
+      "Phù nề kẽ",
+      "Ổ tụ dịch quanh tụy cấp (APFC): dịch đồng nhất, không vỏ, đa số tự hết",
+      "Nang giả tụy: thành rõ, dịch đồng nhất, không có thành phần đặc"
+     ],
+     "at": 0,
+     "c": "teal"
+    },
+    {
+     "cells": [
+      "Hoại tử",
+      "Ổ tụ dịch hoại tử cấp (ANC): không đồng nhất, có thành phần đặc, chưa vỏ",
+      "Hoại tử có vỏ bọc (WON): thành rõ bao kín"
+     ],
+     "at": 1,
+     "c": "coral",
+     "hl": true
+    },
+    {
+     "cells": [
+      "Mỗi loại",
+      "Có thể vô khuẩn hoặc nhiễm trùng",
+      "Thuật ngữ \"áp xe tụy\" không còn dùng"
+     ],
+     "at": 2,
+     "c": "violet"
+    },
+    {
+     "cells": [
+      "CT đánh giá mức nặng",
+      "Sớm nhất 72–96 giờ sau khởi phát",
+      "CT 5–7 ngày sau nhập viện xác định hoại tử tin cậy hơn"
+     ],
+     "at": 3,
+     "c": "blue"
+    }
+   ],
+   "lines": [
+    "Atlanta 2012 phân biệt bốn loại ổ tụ dịch theo hai trục: có hoại tử hay không, và trước hay sau mốc 4 tuần. Ở viêm tụy phù nề kẽ, trong 4 tuần đầu là ổ tụ dịch quanh tụy cấp, dịch đồng nhất, không vỏ, phần lớn tự hết; sau 4 tuần, nếu còn và có thành rõ thì gọi là nang giả tụy.",
+    "Ở viêm tụy hoại tử, trong 4 tuần đầu là ổ tụ dịch hoại tử cấp, không đồng nhất, có thành phần đặc, chưa có vỏ; sau khoảng 4 tuần hình thành vỏ, gọi là hoại tử có vỏ bọc. Atlanta nhấn mạnh: khi có mô hoại tử đặc trong ổ, không được gọi là nang giả.",
+    "Mỗi loại có thể vô khuẩn hoặc nhiễm trùng, và thuật ngữ áp xe tụy không còn được dùng.",
+    "Về thời điểm chụp: chụp cắt lớp không cần làm thường quy. Khi cần đánh giá mức nặng, chụp sớm nhất 72 đến 96 giờ sau khởi phát, vì hoại tử hình thành dần trong vài ngày đầu, chụp sớm hơn sẽ đánh giá thấp hoại tử."
+   ],
+   "id": "s11"
+  },
+  {
+   "layout": "quiz",
+   "rail": "cd",
+   "chapter": "Tình huống",
+   "title": "Tình huống: giờ 30 sau khởi đau",
+   "ref": "Ca giả định · áp dụng Atlanta 2012, Bảng 1 và tr. 108 · IAP 2025 Q15",
+   "case": "Nam 58 tuổi, viêm tụy do sỏi, BISAP 3. Giờ 30: PaO₂ 75 mmHg với oxy 6 L/phút; creatinin 2,1 mg/dL; HA tâm thu 100 mmHg.",
+   "case_at": 0,
+   "q": "Phân độ lúc này thế nào?",
+   "q_at": 1,
+   "options": [
+    "Viêm tụy nhẹ vì huyết áp còn ổn",
+    "Viêm tụy nặng: đã suy hai tạng",
+    "Chưa phân độ được: suy hai tạng < 48 giờ, xử trí như thể nặng, chuyển hồi sức",
+    "Vừa nặng: chờ CT để phân độ"
+   ],
+   "answer": 2,
+   "answer_at": 3,
+   "explain": "P/F ≈ 188 (3 điểm) · creatinin 2,1 (2 điểm) · nếu giờ 72 còn suy tạng → nặng.",
+   "countdown": {
+    "after": 2,
+    "s": 8
+   },
+   "lines": [
+    "Tình huống. Một người đàn ông 58 tuổi, béo phì, viêm tụy do sỏi, BISAP 3 điểm. Giờ thứ 30 sau khởi đau, pê a ô hai 75 mi li mét thuỷ ngân khi thở oxy 6 lít mỗi phút; creatinin 2,1 mi li gam mỗi đề xi lít; huyết áp tâm thu 100.",
+    "Câu hỏi: phân độ lúc này thế nào?",
+    "Quý vị có thể tạm dừng video để suy nghĩ.",
+    "Đáp án: chưa phân độ được, nhưng xử trí như thể nặng và chuyển hồi sức. Oxy 6 lít ước phi ô hai 40%, tỷ số pê trên ép khoảng 188, hô hấp 3 điểm; creatinin 2,1 là thận 2 điểm; tim mạch 0 điểm. Người bệnh đã suy hai tạng, nhưng mới ở giờ 30 nên chưa biết thoáng qua hay kéo dài. Theo hướng dẫn năm 2025, suy tạng Marshall từ 2 điểm là chỉ định nhập hồi sức. Nếu ở giờ 72 tỷ số pê trên ép còn dưới 300 hoặc creatinin còn từ 1,9 trở lên, đó là viêm tụy cấp nặng. Chụp cắt lớp không giúp phân độ lúc này. Ta sẽ theo ca này suốt loạt bài."
+   ],
+   "id": "s12"
+  },
+  {
+   "layout": "summary",
+   "rail": "cd",
+   "chapter": "Tổng kết",
+   "title": "Ghi nhớ phần 1",
+   "dense": true,
+   "items": [
+    {
+     "t": "Hai đỉnh tử vong",
+     "d": "sớm: suy tạng vô khuẩn · muộn: hoại tử nhiễm trùng · cả hai: 43%",
+     "at": 0,
+     "c": "coral"
+    },
+    {
+     "t": "Chẩn đoán 2/3, mốc tính từ lúc đau",
+     "d": "> 32% không tăng lipase gấp 3 · men không theo mức nặng",
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "t": "Nguyên nhân ngay trong đợt nằm viện",
+     "d": "men gan, triglycerid đo sớm, canxi, siêu âm bụng",
+     "at": 2,
+     "c": "teal"
+    },
+    {
+     "t": "Marshall ≥ 2 là suy tạng",
+     "d": "kéo dài > 48 giờ = nặng · suy tạng 24 giờ đầu: xử trí như nặng",
+     "at": 3,
+     "c": "violet"
+    },
+    {
+     "t": "Không thang nào đủ tốt",
+     "d": "SIRS lúc nhập và 48 giờ · CT sớm nhất 72–96 giờ",
+     "at": 4,
+     "c": "blue"
+    }
+   ],
+   "lines": [
+    "Tóm lại phần một. Viêm tụy cấp có hai đỉnh tử vong: sớm do suy tạng trong viêm vô khuẩn, muộn do hoại tử nhiễm trùng; có cả hai thì tử vong 43%.",
+    "Chẩn đoán cần hai trong ba tiêu chuẩn, mốc thời gian tính từ lúc đau; lipase không tăng gấp ba không loại trừ, và mức men không phản ánh mức nặng.",
+    "Tìm nguyên nhân ngay trong đợt nằm viện, nhớ đo triglycerid sớm.",
+    "Marshall cải tiến từ 2 điểm là suy tạng; kéo dài trên 48 giờ là viêm tụy nặng, và suy tạng trong 24 giờ đầu phải được xử trí như thể nặng.",
+    "Không thang tiên lượng nào đủ tốt, và chụp cắt lớp đánh giá mức nặng làm sớm nhất 72 đến 96 giờ. Ở phần hai, chúng ta bàn về 72 giờ đầu: truyền dịch bao nhiêu sau thử nghiệm WATERFALL, giảm đau thế nào, và khi nào chuyển hồi sức. Cảm ơn quý đồng nghiệp đã theo dõi Thư Viện Y Khoa Online."
+   ],
+   "id": "s13"
+  }
+ ]
+}

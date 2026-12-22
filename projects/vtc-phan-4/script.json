@@ -1,0 +1,730 @@
+{
+ "title": "Viêm tụy cấp – Phần 4: Hoại tử nhiễm trùng, thể đặc biệt và sau xuất viện",
+ "theme": "benh-hoc",
+ "tts": "vieneu",
+ "vieneu": {
+  "voice": "Adam"
+ },
+ "voice": "vi-VN-NamMinhNeural",
+ "rate": "-8%",
+ "series": "THƯ VIỆN Y KHOA ONLINE",
+ "subtitle": "Bệnh học Hồi sức cấp cứu",
+ "part": "Viêm tụy cấp · Phần 4/4",
+ "source_short": "Nguồn: IAP/APA 2025 · ACG 2024 · SFAR 2022 · WSES 2019 · Atlanta 2012 · UEG 2026 · AGA 2020 · ESPEN",
+ "sign": "Thư Viện Y Khoa Online",
+ "lexicon": {
+  "đơn vị/kg/giờ": "đơn vị mỗi ký mỗi giờ",
+  "Enterococcus": "en tê rô cốc cút",
+  "kcal/kg/ngày": "ki lô ca lo mỗi ký mỗi ngày",
+  "Pseudomonas": "xi u đô mô nát",
+  "WATERFALL": "uô tơ phôn",
+  "WATERLAND": "uô tơ len",
+  "PROPATRIA": "prô pa tri a",
+  "PaO₂/FiO₂": "pê a ô hai trên phi ô hai",
+  "Balthazar": "ban tha da",
+  "mL/kg/giờ": "mi li lít mỗi ký mỗi giờ",
+  "g/kg/ngày": "gam mỗi ký mỗi ngày",
+  "Marshall": "mác san",
+  "Cochrane": "cốc ren",
+  "IAP/APA": "i a pê, a pê a",
+  "TENSION": "ten sần",
+  "POINTER": "poi nơ",
+  "Atlanta": "át lan ta",
+  "Candida": "can đi đa",
+  "iLATAM": "i la tam",
+  "APACHE": "a pa chi",
+  "PYTHON": "pai thon",
+  "PONCHO": "pôn chô",
+  "PANTER": "pan tơ",
+  "REDOXS": "ri đốc",
+  "Petrov": "pê tơ rốp",
+  "Ranson": "ran xơn",
+  "mL/giờ": "mi li lít mỗi giờ",
+  "µmol/L": "mi crô mol mỗi lít",
+  "ESPEN": "ét pen",
+  "BISAP": "bi sáp",
+  "HbA1c": "hát bê a một xê",
+  "NSAID": "thuốc kháng viêm không steroid",
+  "Imrie": "im ri",
+  "mL/kg": "mi li lít mỗi ký",
+  "mg/dL": "mi li gam mỗi đề xi lít",
+  "ng/mL": "na nô gam mỗi mi li lít",
+  "SFAR": "ét phe",
+  "WSES": "vê kép ét e ét",
+  "ESGE": "e ét gờ e",
+  "SIRS": "xơ",
+  "CTSI": "xê tê ét i",
+  "APEC": "a péc",
+  "ERCP": "e rờ xê pê",
+  "MRCP": "em rờ xê pê",
+  "LAMS": "lam",
+  "VARD": "va",
+  "APFC": "a pê ép xê",
+  "IL-6": "in tơ lơ kin sáu",
+  "FiO₂": "phi ô hai",
+  "PaO₂": "pê a ô hai",
+  "ARDS": "a rờ đê ét",
+  "mmHg": "mi li mét thuỷ ngân",
+  "mg/L": "mi li gam mỗi lít",
+  "mg/g": "mi li gam mỗi gam",
+  "IAP": "i a pê",
+  "ACG": "a xê gờ",
+  "UEG": "u e gờ",
+  "AGA": "a gờ a",
+  "DBC": "đê bê xê",
+  "EUS": "siêu âm nội soi",
+  "ANC": "a en xê",
+  "WON": "uôn",
+  "CRP": "xê rờ pê",
+  "PCT": "procalcitonin",
+  "Hct": "hematocrit",
+  "BUN": "bê u en",
+  "NRS": "en rờ ét",
+  "VAS": "va",
+  "PTH": "pê tê hát",
+  "P/F": "pê trên ép",
+  "AKI": "tổn thương thận cấp",
+  "MRI": "em rờ i",
+  "CCI": "xê xê i",
+  "aRR": "nguy cơ tương đối hiệu chỉnh",
+  "AUC": "diện tích dưới đường cong",
+  "PPV": "giá trị tiên đoán dương",
+  "CT": "xê tê",
+  "RR": "nguy cơ tương đối",
+  "OR": "tỷ số chênh",
+  "mL": "mi li lít"
+ },
+ "brand": {
+  "next": "Trọn bộ chuyên đề: thuvienykhoa.online"
+ },
+ "rail": [
+  {
+   "k": "dn",
+   "t": "Định nghĩa, bệnh sinh"
+  },
+  {
+   "k": "cd",
+   "t": "Chẩn đoán, phân độ"
+  },
+  {
+   "k": "hs",
+   "t": "Hồi sức 72 giờ đầu"
+  },
+  {
+   "k": "nt",
+   "t": "Nhiễm trùng, dinh dưỡng"
+  },
+  {
+   "k": "can",
+   "t": "Đường mật, can thiệp"
+  },
+  {
+   "k": "db",
+   "t": "Thể đặc biệt, theo dõi"
+  }
+ ],
+ "scenes": [
+  {
+   "layout": "title",
+   "chapter": "Mở đầu",
+   "kicker": "VIÊM TỤY CẤP · PHẦN 4/4",
+   "title": "Hoại tử nhiễm trùng,<br>thể đặc biệt, sau xuất viện",
+   "subtitle": "Step-up · chờ khoảng 4 tuần · tăng triglycerid",
+   "badges": [
+    {
+     "t": "Nội khoa trước",
+     "c": "teal",
+     "at": 1
+    },
+    {
+     "t": "Hoãn tới khi vỏ hoá",
+     "c": "amber",
+     "at": 2
+    },
+    {
+     "t": "Từng bậc, xâm lấn tối thiểu",
+     "c": "coral",
+     "at": 3
+    }
+   ],
+   "note": "IAP/APA 2025 · AGA 2020 · ESGE 2018<br>PANTER 2010 · TENSION 2018 · POINTER 2021",
+   "note_at": 3,
+   "lines": [
+    "Thưa quý đồng nghiệp, chào mừng quý vị đến với phần cuối của loạt bài Viêm tụy cấp. Phần này bàn về đỉnh tử vong thứ hai: hoại tử nhiễm trùng.",
+    "Thông điệp đầu tiên là nội khoa trước: kháng sinh phổ rộng và dinh dưỡng tối ưu, và một phần đáng kể người bệnh khỏi mà không cần can thiệp.",
+    "Thông điệp thứ hai là kiên nhẫn: hoãn can thiệp tới khi ổ hoại tử có vỏ, thường khoảng 4 tuần.",
+    "Thông điệp thứ ba là đi từng bậc, từ dẫn lưu tới cắt lọc xâm lấn tối thiểu. Sau đó chúng ta bàn các thể đặc biệt, nhất là viêm tụy do tăng triglycerid, những điều không nên làm, và theo dõi sau xuất viện."
+   ],
+   "id": "s01"
+  },
+  {
+   "layout": "timeline",
+   "rail": "can",
+   "chapter": "Lịch sử can thiệp",
+   "title": "Từ mổ mở sớm đến từng bậc, hoãn, nội soi",
+   "ref": "PANTER 2010 · TENSION 2018 · POINTER 2021 · IAP 2025 Q37–Q44",
+   "events": [
+    {
+     "year": "Trước",
+     "t": "Mổ cắt hoại tử mở sớm",
+     "d": "nhiều chảy máu, suy tạng mới, tử vong",
+     "at": 0,
+     "c": "coral"
+    },
+    {
+     "year": "2010",
+     "t": "PANTER",
+     "d": "step-up hơn mổ mở",
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "year": "2018",
+     "t": "TENSION",
+     "d": "nội soi tương đương ngoại khoa, ít rò tụy",
+     "at": 2,
+     "c": "violet"
+    },
+    {
+     "year": "2021",
+     "t": "POINTER",
+     "d": "dẫn lưu ngay không hơn hoãn",
+     "at": 3,
+     "c": "teal"
+    }
+   ],
+   "note": {
+    "t": "Hoại tử chưa vỏ hoá: ranh giới mờ, mô chưa hoá lỏng → can thiệp sớm nhiều biến chứng",
+    "at": 3,
+    "c": "blue"
+   },
+   "lines": [
+    "Trước đây, hoại tử nhiễm trùng đồng nghĩa với mổ cắt hoại tử mở càng sớm càng tốt. Nhưng mổ khi hoại tử chưa vỏ hoá, ranh giới không rõ, mô chưa hoá lỏng, gây chảy máu, suy tạng mới và tử vong cao.",
+    "Năm 2010, thử nghiệm PANTER cho thấy chiến lược từng bậc, step-up, tốt hơn mổ mở.",
+    "Năm 2018, TENSION cho thấy step-up qua nội soi tương đương step-up ngoại khoa, với ít rò tụy hơn.",
+    "Năm 2021, POINTER trả lời câu hỏi thời điểm: dẫn lưu ngay khi chẩn đoán nhiễm trùng không tốt hơn chờ tới khi vỏ hoá."
+   ],
+   "id": "s02"
+  },
+  {
+   "layout": "bars",
+   "rail": "can",
+   "chapter": "Ba thử nghiệm",
+   "title": "PANTER, TENSION, POINTER",
+   "ref": "PANTER 2010, n = 88, tr. 1498 · TENSION 2018, n = 98, tr. 5 · POINTER 2021, n = 104, tr. 1375–1377",
+   "groups": [
+    {
+     "t": "PANTER: biến chứng nặng hoặc tử vong",
+     "d": "RR 0,57 (0,38–0,87) · 35% chỉ cần dẫn lưu",
+     "at": 0,
+     "c": "teal",
+     "hl": true,
+     "bars": [
+      {
+       "k": "Step-up",
+       "v": 40,
+       "lab": "40%"
+      },
+      {
+       "k": "Mổ mở",
+       "v": 69,
+       "lab": "69%"
+      }
+     ]
+    },
+    {
+     "t": "TENSION: biến chứng nặng hoặc tử vong",
+     "d": "RR 0,97 · nằm viện 53 so với 69 ngày",
+     "at": 1,
+     "c": "amber",
+     "bars": [
+      {
+       "k": "Nội soi",
+       "v": 43,
+       "lab": "43%"
+      },
+      {
+       "k": "Ngoại khoa",
+       "v": 45,
+       "lab": "45%"
+      }
+     ]
+    },
+    {
+     "t": "TENSION: rò tụy",
+     "d": "",
+     "at": 1,
+     "c": "violet",
+     "bars": [
+      {
+       "k": "Nội soi",
+       "v": 5,
+       "lab": "5%"
+      },
+      {
+       "k": "Ngoại khoa",
+       "v": 32,
+       "lab": "32%"
+      }
+     ]
+    },
+    {
+     "t": "POINTER: cắt lọc",
+     "d": "CCI 57 so với 58 · can thiệp 4,4 so với 2,6 lần",
+     "at": 2,
+     "c": "coral",
+     "bars": [
+      {
+       "k": "Dẫn lưu ngay",
+       "v": 51,
+       "lab": "51%"
+      },
+      {
+       "k": "Hoãn",
+       "v": 22,
+       "lab": "22%"
+      }
+     ]
+    }
+   ],
+   "max": 85,
+   "notes": [
+    {
+     "t": "POINTER: 39% nhánh hoãn khỏi chỉ bằng kháng sinh",
+     "c": "teal",
+     "at": 0
+    },
+    {
+     "t": "Dẫn lưu ngay: trung vị ngày 24",
+     "c": "amber",
+     "at": 1
+    }
+   ],
+   "notes_w": 330,
+   "lines": [
+    "PANTER ở 88 bệnh nhân: step-up giảm biến chứng nặng hoặc tử vong từ 69% xuống 40%, nguy cơ tương đối 0,57, chi phí giảm 12%, và 35% bệnh nhân nhánh step-up chỉ cần dẫn lưu qua da, không phải mổ lớn.",
+    "TENSION ở 98 bệnh nhân: step-up nội soi và step-up ngoại khoa có kết cục chính tương đương, 43% so với 45%, nhưng rò tụy chỉ 5% so với 32%, và thời gian nằm viện ngắn hơn, 53 so với 69 ngày.",
+    "POINTER ở 104 bệnh nhân: dẫn lưu ngay khi chẩn đoán nhiễm trùng, trung vị ngày 24, so với hoãn tới khi vỏ hoá. Điểm biến chứng gần như bằng nhau, 57 so với 58, nhưng nhánh dẫn lưu ngay cần trung bình 4,4 lần can thiệp so với 2,6, và phải cắt lọc 51% so với 22%. Đặc biệt, 39% nhánh hoãn được điều trị chỉ bằng kháng sinh, không cần dẫn lưu hay cắt lọc."
+   ],
+   "id": "s03"
+  },
+  {
+   "layout": "flow",
+   "rail": "can",
+   "chapter": "Chiến lược từng bậc",
+   "title": "Step-up: nội khoa trước, rồi từng bậc",
+   "ref": "Tổng hợp từ IAP 2025 Q32, Q35–Q44 · AGA 2020 BPA 6–15 · ESGE 2018 · SFAR R3.4–R3.5 · không phải hình gốc",
+   "nodes": [
+    {
+     "id": "k",
+     "t": "Kháng sinh + dinh dưỡng",
+     "d": "nghi hoặc xác định hoại tử nhiễm trùng",
+     "x": 163,
+     "y": 330,
+     "w": 284,
+     "h": 160,
+     "c": "teal",
+     "at": 0
+    },
+    {
+     "id": "o",
+     "t": "Ổn định",
+     "d": "tiếp tục, chờ vỏ hoá · một phần khỏi hẳn",
+     "x": 499,
+     "y": 200,
+     "w": 258,
+     "h": 130,
+     "c": "green",
+     "at": 1
+    },
+    {
+     "id": "x",
+     "t": "Thất bại bảo tồn",
+     "d": "sốt, bạch cầu tăng, nhiễm khuẩn huyết dù đã điều trị",
+     "x": 499,
+     "y": 480,
+     "w": 284,
+     "h": 170,
+     "c": "coral",
+     "at": 1
+    },
+    {
+     "id": "d",
+     "t": "Dẫn lưu",
+     "d": "qua da hoặc xuyên thành · LAMS nếu WON nhiễm trùng, hoại tử > 30%",
+     "x": 860,
+     "y": 400,
+     "w": 284,
+     "h": 190,
+     "c": "amber",
+     "at": 2
+    },
+    {
+     "id": "c",
+     "t": "Cắt lọc xâm lấn tối thiểu",
+     "d": "nội soi qua miệng hoặc sau phúc mạc (VARD)",
+     "x": 1315,
+     "y": 400,
+     "w": 309,
+     "h": 190,
+     "c": "violet",
+     "at": 3
+    }
+   ],
+   "edges": [
+    {
+     "a": "k",
+     "b": "o",
+     "c": "green",
+     "at": 1
+    },
+    {
+     "a": "k",
+     "b": "x",
+     "c": "coral",
+     "at": 1
+    },
+    {
+     "a": "x",
+     "b": "d",
+     "c": "amber",
+     "at": 2
+    },
+    {
+     "a": "d",
+     "b": "c",
+     "c": "violet",
+     "at": 3,
+     "label": "chưa đủ"
+    }
+   ],
+   "note": {
+    "t": "Hoãn can thiệp khoảng 4 tuần (3–4 tuần) · cắt lọc lý tưởng 4–6 tuần · tránh cắt lọc trong 2 tuần đầu",
+    "at": 3,
+    "c": "blue",
+    "y": 40
+   },
+   "lines": [
+    "Bước một luôn là nội khoa: kháng sinh phổ rộng tĩnh mạch và dinh dưỡng tối ưu, khuyến cáo mạnh của hướng dẫn năm 2025.",
+    "Nếu người bệnh ổn định, tiếp tục và chờ ổ hoại tử vỏ hoá; một phần khỏi hẳn mà không cần can thiệp. Thất bại điều trị bảo tồn được định nghĩa là sốt, bạch cầu tăng kéo dài hoặc xấu đi thành nhiễm khuẩn huyết dù đã kháng sinh và hỗ trợ đầy đủ.",
+    "Khi đó, bước hai là dẫn lưu: qua da hoặc qua nội soi xuyên thành dạ dày, tuỳ vị trí ổ và chuyên môn sẵn có. Qua nội soi, stent kim loại tự nở hai đầu loe, gọi tắt là LAMS, được ưu tiên khi hoại tử có vỏ bọc nhiễm trùng hoặc phần hoại tử đặc trên 30% thể tích ổ, và nên rút trong 4 tuần. Hội Phẫu thuật Cấp cứu Thế giới ghi dẫn lưu qua da giúp hoãn mổ hoặc khỏi hẳn ở 25 đến 60%.",
+    "Chỉ khi vẫn nhiễm khuẩn huyết dù đã kháng sinh và dẫn lưu đủ, mới lên bước ba: cắt lọc xâm lấn tối thiểu, qua nội soi đường miệng hoặc qua đường sau phúc mạc có video hỗ trợ. Về thời điểm, hoãn can thiệp để ổ hoại tử vỏ hoá, thường khoảng 3 đến 4 tuần; cắt lọc lý tưởng sau 4 đến 6 tuần, và tránh cắt lọc trong 2 tuần đầu. Can thiệp dẫn lưu sớm hơn chỉ khi thất bại nội khoa và ổ đã có vỏ một phần."
+   ],
+   "id": "s04"
+  },
+  {
+   "layout": "list",
+   "rail": "can",
+   "chapter": "Vai trò người làm hồi sức",
+   "title": "Người làm hồi sức làm gì trong lúc chờ",
+   "ref": "IAP 2025 Q6, Q35, Q49 · AGA 2020 BPA 1 · SFAR R3.5.2, R3.7 · ESGE 2018",
+   "items": [
+    {
+     "t": "Nhận ra thất bại điều trị bảo tồn",
+     "d": "và tìm nguồn nhiễm ngoài tụy trước",
+     "at": 0,
+     "c": "coral"
+    },
+    {
+     "t": "Hội chẩn đa chuyên khoa sớm",
+     "d": "tiêu hoá can thiệp, X quang can thiệp, ngoại khoa",
+     "at": 1,
+     "c": "teal",
+     "hl": true
+    },
+    {
+     "t": "Chuyển trung tâm khi không có chuyên môn",
+     "d": "nội soi can thiệp, dẫn lưu dưới CT · theo dõi chảy máu, thủng, di lệch stent sau thủ thuật",
+     "at": 1,
+     "c": "blue"
+    },
+    {
+     "t": "Chảy máu, giả phình động mạch",
+     "d": "nút mạch là lựa chọn đầu, thành công 88–100%",
+     "at": 3,
+     "c": "violet"
+    }
+   ],
+   "lines": [
+    "Trong những tuần chờ đợi, người làm hồi sức không đứng ngoài. Việc đầu tiên là nhận ra thất bại điều trị bảo tồn, và trước đó luôn tìm nguồn nhiễm ngoài tụy.",
+    "Thứ hai là hội chẩn đa chuyên khoa sớm, gồm tiêu hoá can thiệp, X quang can thiệp và ngoại khoa. Nơi không có nội soi can thiệp hay dẫn lưu dưới chụp cắt lớp thì chuyển người bệnh tới trung tâm.",
+    "Thứ ba là theo dõi sau thủ thuật: chảy máu, thủng, nhiễm khuẩn huyết sau dẫn lưu, di lệch stent.",
+    "Và cảnh giác chảy máu do giả phình động mạch, một biến chứng muộn đe doạ tính mạng: nút mạch là lựa chọn đầu, thành công 88 đến 100%."
+   ],
+   "id": "s05"
+  },
+  {
+   "layout": "cards",
+   "rail": "db",
+   "chapter": "Tăng triglycerid",
+   "title": "Viêm tụy do tăng triglycerid",
+   "ref": "IAP 2025 Q64–Q67, tr. 793 · SFAR R1.2.2, R2.11 · Marino 5e ch. 40 · iLATAM 2026, pdf 11 · WSES C6",
+   "cards": [
+    {
+     "tag": "NHẬN DIỆN",
+     "t": "TG > 1000 mg/dL",
+     "d": "SFAR: > 2000 gợi ý mạnh · tới 10% ca · có thể nặng hơn · amylase giả bình thường",
+     "c": "amber",
+     "at": 0
+    },
+    {
+     "tag": "ĐẦU TAY",
+     "t": "Insulin tĩnh mạch + nhịn ăn",
+     "d": "0,1–0,4 đơn vị/kg/giờ kèm glucose 5–10% (sách) · thực hành 0,1–0,3 · đường huyết mỗi 1–2 giờ, kali",
+     "c": "teal",
+     "at": 1,
+     "hl": true
+    },
+    {
+     "tag": "CHỌN LỌC",
+     "t": "Thay huyết tương",
+     "d": "suy tạng kéo dài kèm TG cao, nhất là suy thận · chống đông citrat, không heparin",
+     "c": "violet",
+     "at": 2
+    },
+    {
+     "tag": "SAU XUẤT VIỆN",
+     "t": "TG < 500 mg/dL",
+     "d": "fibrat · nuôi tĩnh mạch không lipid khi TG ≥ 400",
+     "c": "coral",
+     "at": 3
+    }
+   ],
+   "lines": [
+    "Viêm tụy do tăng triglycerid chiếm tới 10% ca theo hướng dẫn năm 2025, và có thể nặng hơn. Triglycerid trên 1000 mi li gam mỗi đề xi lít được coi là ngưỡng nguyên nhân; khuyến cáo của Pháp dùng ngưỡng 2000. Huyết thanh đục làm amylase có thể giả bình thường.",
+    "Chăm sóc chuẩn như mọi viêm tụy. Insulin là điều trị đầu tay để hạ triglycerid, khuyến cáo ở người đái tháo đường và có thể cân nhắc ở người không đái tháo đường; insulin tĩnh mạch kèm nhịn ăn 24 giờ giảm triglycerid 87%. Sách của Marino ghi liều 0,1 đến 0,4 đơn vị mỗi ký mỗi giờ kèm glucose 5 đến 10%, đích triglycerid dưới 500; thực hành thường dùng 0,1 đến 0,3 theo phác đồ tại chỗ, theo dõi đường huyết mỗi 1 đến 2 giờ và kali vì nguy cơ hạ đường huyết, hạ kali. Heparin trọng lượng phân tử thấp ngắn hạn có thể cân nhắc, nhưng không có liều chuẩn cho chỉ định này.",
+    "Thay huyết tương được cân nhắc khi suy tạng kéo dài kèm triglycerid cao, nhất là suy thận cấp, khuyến cáo có điều kiện, chứng cứ thấp; chưa có bằng chứng cải thiện kết cục. Khi thay huyết tương, chống đông bằng citrat, không dùng heparin.",
+    "Về dinh dưỡng, nhịn 48 giờ đầu rồi chế độ mềm ít mỡ, nuôi tĩnh mạch không cho lipid khi triglycerid từ 400. Sau xuất viện giữ triglycerid dưới 500, fibrat là thuốc hiệu quả nhất."
+   ],
+   "id": "s06"
+  },
+  {
+   "layout": "list",
+   "rail": "db",
+   "chapter": "Thể khác",
+   "title": "Các thể đặc biệt khác",
+   "ref": "IAP 2025 Q61–Q63, Q68–Q70, Q76–Q79 · ACG R6, tr. 429",
+   "items": [
+    {
+     "t": "Cường cận giáp",
+     "d": "đo PTH · canxi > 14 mg/dL hoặc rối loạn tri giác: hạ canxi cấp, NaCl 0,9%, không Ringer lactate",
+     "at": 0,
+     "c": "amber"
+    },
+    {
+     "t": "Sau ERCP: 3–5% · indomethacin 100 mg trực tràng",
+     "d": "dịch vừa phải + NSAID trực tràng trước hoặc ngay sau ERCP ở người nguy cơ cao · stent ống tụy khi cần",
+     "at": 1,
+     "c": "teal"
+    },
+    {
+     "t": "Thai kỳ",
+     "d": "siêu âm đầu tay, MRI khi cần · xử trí như người không mang thai · cắt túi mật quý hai, đầu quý ba",
+     "at": 2,
+     "c": "violet"
+    },
+    {
+     "t": "Tăng men không đau sau ERCP",
+     "d": "không phải viêm tụy sau ERCP",
+     "at": 3,
+     "c": "coral"
+    }
+   ],
+   "lines": [
+    "Cường cận giáp: nghi khi canxi máu tăng, đo hormon cận giáp. Canxi trên 14 mi li gam mỗi đề xi lít hoặc rối loạn tri giác cần hạ canxi cấp, dùng nước muối 0,9%, không dùng Ringer lactate, ngừng canxi và vitamin D.",
+    "Viêm tụy sau nội soi mật tụy ngược dòng gặp khoảng 3 đến 5%, khởi phát trong 24 giờ. Dự phòng bằng dịch Ringer lactate vừa phải quanh thủ thuật kèm thuốc kháng viêm không steroid đặt trực tràng; Hội Tiêu hoá Hoa Kỳ khuyến cáo indomethacin 100 mi li gam đặt trực tràng một liều trước hoặc ngay sau thủ thuật ở người nguy cơ cao, và đặt stent ống tụy khi vô tình đi vào ống tụy nhiều lần.",
+    "Thai kỳ: viêm tụy làm tăng sinh non và tử vong chu sinh. Siêu âm là hình ảnh đầu tay, cộng hưởng từ khi siêu âm không rõ; xử trí nhìn chung như người không mang thai, và thể nhẹ do sỏi nên cắt túi mật sớm, tốt nhất ở quý hai và đầu quý ba.",
+    "Và một lưu ý: tăng men tụy không kèm đau sau nội soi mật tụy không phải là viêm tụy sau thủ thuật."
+   ],
+   "id": "s07"
+  },
+  {
+   "layout": "compare",
+   "rail": "db",
+   "chapter": "Những điều không làm",
+   "title": "Đã bỏ: những thứ không nên làm",
+   "ref": "ban-goc 8.11 · IAP 2025 Q19–Q20, Q22–Q28, Q31, Q40, Q80 · WATERFALL · SFAR R2.1, R2.8, R2.10 · UEG 2026",
+   "head": [
+    "Biện pháp",
+    "Vì sao bỏ"
+   ],
+   "widths": "1.4fr 2fr",
+   "rows": [
+    {
+     "cells": [
+      "Dịch tích cực 3–5 mL/kg/giờ",
+      "Không giảm thể nặng, tăng quá tải, tăng tổn thương thận cấp"
+     ],
+     "at": 0,
+     "c": "coral"
+    },
+    {
+     "cells": [
+      "Kháng sinh dự phòng · probiotic",
+      "Không giảm nhiễm trùng, tử vong · probiotic tăng tử vong"
+     ],
+     "at": 0,
+     "c": "amber"
+    },
+    {
+     "cells": [
+      "Nhịn ăn kéo dài, nuôi tĩnh mạch toàn phần",
+      "Nuôi ruột giảm tử vong, nhiễm trùng"
+     ],
+     "at": 1,
+     "c": "teal"
+    },
+    {
+     "cells": [
+      "ERCP sớm khi không viêm đường mật",
+      "APEC: không lợi ích"
+     ],
+     "at": 1,
+     "c": "blue"
+    },
+    {
+     "cells": [
+      "Mổ cắt hoại tử mở sớm · FNA thường quy",
+      "Tăng biến chứng, tử vong · đa số không cần"
+     ],
+     "at": 2,
+     "c": "violet"
+    },
+    {
+     "cells": [
+      "Octreotide, gabexate, aprotinin, chống oxy hoá",
+      "Không thuốc nào giảm tử vong ở thể nặng"
+     ],
+     "at": 3,
+     "c": "coral",
+     "hl": true
+    }
+   ],
+   "lines": [
+    "Gom lại những điều đã bỏ. Dịch tích cực 3 đến 5 mi li lít mỗi ký mỗi giờ không giảm thể nặng mà tăng quá tải và tổn thương thận cấp. Kháng sinh dự phòng không giảm nhiễm trùng hay tử vong, còn probiotic làm tăng tử vong.",
+    "Nhịn ăn kéo dài và nuôi tĩnh mạch toàn phần thường quy đã nhường chỗ cho nuôi ruột. Nội soi mật tụy ngược dòng sớm khi không có viêm đường mật không có lợi.",
+    "Mổ cắt hoại tử mở sớm làm tăng biến chứng và tử vong; chọc hút kim nhỏ thường quy không cần.",
+    "Và các thuốc từng được thử như octreotide, somatostatin, gabexate, aprotinin, lexipafant hay chống oxy hoá, không thuốc nào giảm tử vong ở thể nặng. Viêm tụy cấp đến nay vẫn chưa có điều trị đích; điều trị là hỗ trợ đúng lúc và tránh gây hại."
+   ],
+   "id": "s08"
+  },
+  {
+   "layout": "list",
+   "rail": "db",
+   "chapter": "Sau xuất viện",
+   "title": "Xuất viện và theo dõi lâu dài",
+   "ref": "IAP 2025 Q82, Q84–Q91 · UEG 2026, 9.1 · iLATAM 2026, tr. 22",
+   "items": [
+    {
+     "t": "Tiêu chuẩn xuất viện",
+     "d": "ăn được, hết sốt, CRP hoặc bạch cầu cải thiện, cần rất ít giảm đau không opioid",
+     "at": 0,
+     "c": "teal"
+    },
+    {
+     "t": "Phòng tái phát theo nguyên nhân",
+     "d": "cắt túi mật · bỏ rượu · TG < 500 · điều trị cường cận giáp",
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "t": "Đái tháo đường, suy tụy ngoại tiết",
+     "d": "HbA1c mỗi 12 tháng từ tháng 3–6 · elastase phân < 100 mg/g → men tụy",
+     "at": 2,
+     "c": "violet"
+    },
+    {
+     "t": "Khoảng 20% còn đau dai dẳng hoặc tái phát",
+     "d": "theo dõi định kỳ (IAP mạnh, trung bình)",
+     "at": 3,
+     "c": "coral"
+    }
+   ],
+   "lines": [
+    "Người bệnh được xuất viện khi ổn định, ăn uống được, hết sốt, CRP hoặc bạch cầu cải thiện và chỉ cần rất ít thuốc giảm đau không opioid.",
+    "Phòng tái phát theo nguyên nhân: cắt túi mật với viêm tụy do sỏi, bỏ rượu, giữ triglycerid dưới 500, điều trị cường cận giáp.",
+    "Sau một đợt viêm tụy, người bệnh có nguy cơ tiền đái tháo đường và đái tháo đường: tầm soát bằng đường huyết và HbA1c mỗi 12 tháng, bắt đầu 3 đến 6 tháng sau khi hồi phục. Suy tụy ngoại tiết gặp từ 2,5 đến 34%; nghi khi có phân mỡ hoặc suy dinh dưỡng, elastase phân dưới 100 mi li gam mỗi gam thì bổ sung men tụy.",
+    "Khoảng 20% người bệnh còn đau dai dẳng hoặc tái phát sau ra viện. Hướng dẫn năm 2025 khuyến cáo mạnh theo dõi định kỳ sau xuất viện."
+   ],
+   "id": "s09"
+  },
+  {
+   "layout": "quiz",
+   "rail": "can",
+   "chapter": "Tình huống",
+   "title": "Tình huống: ngày 24, vẫn nhiễm khuẩn huyết",
+   "ref": "Ca giả định · áp dụng IAP 2025 Q35, Q38, Q40 · POINTER · AGA 2020 BPA 6",
+   "case": "Bệnh nhân các phần trước. Ngày 18: sốt, PCT 4,2 ng/mL, CT có khí trong ổ hoại tử → kháng sinh phổ rộng thấm tụy. Ngày 24: vẫn sốt, nhiễm khuẩn huyết, cần norepinephrine liều thấp. CT: ổ đã có vỏ một phần, sát thành sau phúc mạc trái.",
+   "case_at": 0,
+   "q": "Bước tiếp theo?",
+   "q_at": 1,
+   "options": [
+    "Mổ mở cắt hoại tử ngay",
+    "Đổi kháng sinh và chờ thêm 2 tuần dù đang xấu đi",
+    "Hội chẩn, dẫn lưu qua da sau phúc mạc (bước 1 step-up), cắt lọc tối thiểu nếu cần",
+    "Chọc hút kim nhỏ để xác định vi khuẩn rồi mới quyết định"
+   ],
+   "answer": 2,
+   "answer_at": 3,
+   "explain": "Thất bại bảo tồn → dẫn lưu sớm được phép (IAP Q38) · tránh mổ mở.",
+   "countdown": {
+    "after": 2,
+    "s": 8
+   },
+   "lines": [
+    "Tình huống cuối cùng. Vẫn là người bệnh của chúng ta. Ngày 18, sốt, procalcitonin 4,2, chụp cắt lớp có khí trong ổ hoại tử, đã bắt đầu kháng sinh phổ rộng thấm tụy. Đến ngày 24, người bệnh vẫn sốt, nhiễm khuẩn huyết, cần norepinephrine liều thấp. Chụp lại: ổ hoại tử đã có vỏ một phần, nằm sát thành sau phúc mạc trái.",
+    "Câu hỏi: bước tiếp theo là gì?",
+    "Quý vị có thể tạm dừng video để suy nghĩ.",
+    "Đáp án: hội chẩn đa chuyên khoa và dẫn lưu qua da qua đường sau phúc mạc trái, bước đầu tiên của step-up, rồi cắt lọc xâm lấn tối thiểu nếu vẫn nhiễm khuẩn. Đây là thất bại điều trị bảo tồn; hướng dẫn năm 2025 cho phép can thiệp sớm hơn 4 tuần bằng dẫn lưu qua da hoặc xuyên thành khi thất bại nội khoa và ổ đã có vỏ một phần. Mổ mở làm tăng biến chứng như PANTER cho thấy; chờ thêm hai tuần khi người bệnh đang xấu đi là không hợp lý; còn chọc hút kim nhỏ không thay đổi quyết định vì khí trong ổ đã gợi ý nhiễm trùng. Trong ca minh hoạ của chúng ta, đến tuần thứ 5 ổ thành hoại tử có vỏ bọc, được dẫn lưu xuyên thành bằng LAMS và cắt lọc nội soi; tuần thứ 10 cắt túi mật."
+   ],
+   "id": "s10"
+  },
+  {
+   "layout": "summary",
+   "rail": "db",
+   "chapter": "Tổng kết loạt",
+   "title": "Ghi nhớ toàn loạt",
+   "dense": true,
+   "items": [
+    {
+     "t": "Phần 1: suy tạng > 48 giờ quyết định mức nặng",
+     "d": "chẩn đoán 2/3 · Marshall ≥ 2 · không thang nào đủ tốt",
+     "at": 0,
+     "c": "coral"
+    },
+    {
+     "t": "Phần 2: dịch vừa phải, giảm đau đủ",
+     "d": "Ringer lactate 1,5 mL/kg/giờ · sốc: vận mạch sớm · opioid khi đau nặng",
+     "at": 1,
+     "c": "teal"
+    },
+    {
+     "t": "Phần 3: không dự phòng, ăn sớm, ERCP có chọn lọc",
+     "d": "PCT hỗ trợ · ống sau 72 giờ · đo áp lực ổ bụng",
+     "at": 2,
+     "c": "amber"
+    },
+    {
+     "t": "Phần 4: nội khoa trước, chờ khoảng 4 tuần, từng bậc",
+     "d": "PANTER · TENSION · POINTER · tăng triglycerid: insulin",
+     "at": 3,
+     "c": "violet"
+    },
+    {
+     "t": "Sau xuất viện",
+     "d": "cắt túi mật · TG < 500 · HbA1c mỗi 12 tháng · elastase phân",
+     "at": 4,
+     "c": "blue"
+    }
+   ],
+   "lines": [
+    "Xin tóm lại toàn loạt. Mức nặng của viêm tụy cấp được quyết định bởi suy tạng kéo dài quá 48 giờ và hoại tử nhiễm trùng; chẩn đoán cần hai trong ba tiêu chuẩn, và không thang tiên lượng nào thay được đánh giá lại nhiều lần.",
+    "Trong 72 giờ đầu: Ringer lactate vừa phải theo đích, vận mạch sớm khi sốc, giảm đau đủ với opioid khi đau nặng.",
+    "Không kháng sinh dự phòng, cho ăn sớm qua đường ruột, nội soi mật tụy ngược dòng chỉ khi viêm đường mật, và đo áp lực ổ bụng ở bệnh nhân nặng.",
+    "Với hoại tử nhiễm trùng: nội khoa trước, kiên nhẫn chờ vỏ hoá khoảng 4 tuần, và đi từng bậc từ dẫn lưu tới cắt lọc xâm lấn tối thiểu. Với tăng triglycerid, insulin là đầu tay.",
+    "Và đừng quên theo dõi sau xuất viện. Cảm ơn quý đồng nghiệp đã đồng hành cùng loạt bài Viêm tụy cấp. Tóm tắt và trọn bộ chuyên đề có trên thuvienykhoa.online. Hẹn gặp lại quý vị trong các chuyên đề tiếp theo của Thư Viện Y Khoa Online."
+   ],
+   "id": "s11"
+  }
+ ]
+}
