@@ -1,0 +1,813 @@
+{
+ "title": "Kiểm soát đường huyết ở người bệnh nặng – Phần 4: Insulin tại giường: pha, phác đồ, chuyển tiếp",
+ "theme": "benh-hoc",
+ "tts": "vieneu",
+ "vieneu": {
+  "voice": "Adam"
+ },
+ "voice": "vi-VN-NamMinhNeural",
+ "rate": "-8%",
+ "series": "THƯ VIỆN Y KHOA ONLINE",
+ "subtitle": "Seri Rối loạn đường huyết cấp · Chuyên đề 3",
+ "part": "Kiểm soát đường huyết ở người bệnh nặng · Phần 4/4",
+ "source_short": "Nguồn: SCCM 2024 · ADA 2026 · SCCM 2012 · JBDS · ESPEN 2023 · RCT và phân tích gộp đến 2026",
+ "sign": "Thư Viện Y Khoa Online",
+ "lexicon": {
+  "Van den Berghe": "van đen béc",
+  "LOGIC-Insulin": "lô gích in xu lin",
+  "NICE-SUGAR": "nai xơ su ga",
+  "Glucontrol": "glu côn trôn",
+  "CONTROLING": "côn trô linh",
+  "mg/kg/phút": "mi li gam mỗi ký mỗi phút",
+  "HALF-PINT": "háp pin",
+  "Griesdale": "gờ rít đeo",
+  "TGC-fast": "tê gê xê phát",
+  "Krinsley": "krin xli",
+  "Goldberg": "gôn bớc",
+  "COIITSS": "cô i ít",
+  "Bellomo": "be lô mô",
+  "Roberts": "rô bớt",
+  "EPaNIC": "ê pa ních",
+  "Leuven": "lơ ven",
+  "Wiener": "uy nơ",
+  "Yatabe": "da ta bê",
+  "Dungan": "đăn gân",
+  "mmol/L": "mi li mol mỗi lít",
+  "đv/giờ": "đơn vị mỗi giờ",
+  "mL/giờ": "mi li lít mỗi giờ",
+  "ESPEN": "e xpen",
+  "VRIII": "vê rờ ba i",
+  "VISEP": "vi xép",
+  "LUCID": "lu xít",
+  "Marik": "ma rích",
+  "Inoue": "i nô u ê",
+  "HbA1c": "hê mô glô bin a một xê",
+  "GLP-1": "gờ lờ pê một",
+  "SGLT2": "ét gờ en tê hai",
+  "mg/dL": "mi li gam mỗi đề xi lít",
+  "đv/kg": "đơn vị mỗi ký",
+  "đv/mL": "đơn vị mỗi mi li lít",
+  "SCCM": "ét xê xê em",
+  "JBDS": "giây bê đê ét",
+  "Yale": "dêu",
+  "MARD": "mác",
+  "NaCl": "na cờ lo",
+  "ADA": "a đê a",
+  "SSC": "ét ét xê",
+  "ACP": "a xê pê",
+  "Egi": "ê gi",
+  "SHR": "ét hát rờ",
+  "CGM": "xê gờ em",
+  "NPH": "en pê hát",
+  "DKA": "đê ca a",
+  "HHS": "hát hát ét",
+  "KCl": "ca cờ lo",
+  "KTC": "khoảng tin cậy",
+  "OR": "tỷ số chênh",
+  "RR": "nguy cơ tương đối",
+  "HR": "tỷ số nguy cơ"
+ },
+ "brand": {
+  "next": "Trọn bộ chuyên đề: thuvienykhoa.online"
+ },
+ "rail": [
+  {
+   "k": "sl",
+   "t": "Sinh lý bệnh"
+  },
+  {
+   "k": "bc",
+   "t": "Bằng chứng"
+  },
+  {
+   "k": "mt",
+   "t": "Ngưỡng, mục tiêu"
+  },
+  {
+   "k": "do",
+   "t": "Đo đường huyết"
+  },
+  {
+   "k": "in",
+   "t": "Insulin"
+  },
+  {
+   "k": "tg",
+   "t": "Tại giường"
+  }
+ ],
+ "scenes": [
+  {
+   "layout": "title",
+   "chapter": "Mở đầu",
+   "kicker": "KIỂM SOÁT ĐƯỜNG HUYẾT Ở NGƯỜI BỆNH NẶNG · PHẦN 4/4",
+   "title": "Insulin tại giường:<br>pha, phác đồ, chuyển tiếp",
+   "subtitle": "Pha 1 đv/mL · Yale, VRIII · chuyển tiếp · sai lầm",
+   "badges": [
+    {
+     "t": "50 đv / 50 mL",
+     "c": "teal",
+     "at": 1
+    },
+    {
+     "t": "Nền tiêm 2 giờ trước khi ngừng",
+     "c": "amber",
+     "at": 2
+    },
+    {
+     "t": "Ôn tập toàn loạt",
+     "c": "blue",
+     "at": 3
+    }
+   ],
+   "note": "Liều theo phác đồ đã kiểm định của từng khoa",
+   "note_at": 3,
+   "lines": [
+    "Thưa quý đồng nghiệp, chào mừng quý vị đến với phần cuối của loạt bài Kiểm soát đường huyết ở người bệnh nặng.",
+    "Ba phần trước cho biết nên làm gì. Phần này bàn cách làm việc đó mỗi giờ tại giường: pha insulin thế nào, phác đồ nào đạt chuẩn, xử trí ra sao khi glucose tụt, khi ngừng nuôi ăn, khi dùng corticoid.",
+    "Và cuối cùng là thời điểm dễ sai sót nhất: chuyển từ truyền tĩnh mạch sang tiêm dưới da, với một bài tính liều cụ thể.",
+    "Phần này khép lại bằng bảng sai lầm thường gặp và ôn tập toàn loạt."
+   ],
+   "id": "s01"
+  },
+  {
+   "layout": "flow",
+   "rail": "tg",
+   "chapter": "Lưu đồ",
+   "title": "Lưu đồ sáu bước tại giường",
+   "ref": "Chuyên đề mục 6.1 · tổng hợp từ SCCM 2024, ADA 2026, SCCM 2012, phác đồ Yale · không phải hình gốc",
+   "nodes": [
+    {
+     "id": "a",
+     "t": "1. Phát hiện ≥ 10",
+     "d": "máu ĐM/TM · đo lại xác nhận",
+     "x": 230,
+     "y": 230,
+     "w": 340,
+     "h": 140,
+     "c": "coral",
+     "at": 0
+    },
+    {
+     "id": "b",
+     "t": "2. Rà nguồn",
+     "d": "dextrose, dinh dưỡng, corticoid · HbA1c · loại DKA/HHS",
+     "x": 650,
+     "y": 230,
+     "w": 380,
+     "h": 140,
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "id": "c",
+     "t": "3. Insulin truyền TM",
+     "d": "phác đồ khoa · đích 7,8–10,0 · đo mỗi giờ",
+     "x": 1100,
+     "y": 230,
+     "w": 400,
+     "h": 140,
+     "c": "teal",
+     "at": 2
+    },
+    {
+     "id": "d",
+     "t": "4. Giãn lịch đo",
+     "d": "3 lần đạt → mỗi 2 giờ",
+     "x": 1100,
+     "y": 530,
+     "w": 380,
+     "h": 140,
+     "c": "blue",
+     "at": 3
+    },
+    {
+     "id": "e",
+     "t": "5. &lt; 3,9",
+     "d": "ngừng insulin · glucose · đo lại 15 phút",
+     "x": 650,
+     "y": 530,
+     "w": 380,
+     "h": 140,
+     "c": "violet",
+     "at": 4
+    },
+    {
+     "id": "f",
+     "t": "6. Chuyển tiếp",
+     "d": "ổn định, hết vận mạch → dưới da",
+     "x": 230,
+     "y": 530,
+     "w": 340,
+     "h": 140,
+     "c": "green",
+     "at": 5
+    }
+   ],
+   "edges": [
+    {
+     "a": "a",
+     "b": "b",
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "a": "b",
+     "b": "c",
+     "c": "teal",
+     "at": 2
+    },
+    {
+     "a": "c",
+     "b": "d",
+     "c": "blue",
+     "at": 3
+    },
+    {
+     "a": "d",
+     "b": "e",
+     "c": "violet",
+     "at": 4
+    },
+    {
+     "a": "e",
+     "b": "f",
+     "c": "green",
+     "at": 5
+    }
+   ],
+   "note": {
+    "t": "Không có tốc độ insulin theo cân nặng: liều truyền chỉnh theo glucose",
+    "at": 5,
+    "c": "coral",
+    "y": 40
+   },
+   "lines": [
+    "Đây là lưu đồ sáu bước, tổng hợp từ các khuyến cáo. Bước một: phát hiện glucose từ 10, đo bằng máu động mạch hoặc tĩnh mạch, hoặc mao mạch khi không sốc, và đo lại để xác nhận.",
+    "Bước hai: nếu vẫn từ 10, rà dextrose, dinh dưỡng và corticoid, lấy HbA1c, loại trừ toan ceton và tăng áp lực thẩm thấu, vốn có phác đồ riêng ở chuyên đề một.",
+    "Bước ba: bắt đầu insulin truyền tĩnh mạch theo phác đồ khoa, mục tiêu 7,8 đến 10, đo mỗi giờ.",
+    "Bước bốn: đạt mục tiêu ba lần liên tiếp thì giãn ra mỗi 2 giờ; quay lại mỗi giờ khi có thay đổi.",
+    "Bước năm: glucose dưới 3,9 thì ngừng insulin, cho glucose, đo lại sau 15 phút, khởi động lại ở tốc độ thấp hơn.",
+    "Bước sáu: khi ổn định, hết vận mạch, ăn được hoặc dinh dưỡng ổn định, chuyển sang tiêm dưới da. Lưu đồ cố ý không ghi tốc độ insulin theo cân nặng, vì liều truyền chỉnh theo glucose."
+   ],
+   "id": "s02"
+  },
+  {
+   "layout": "compare",
+   "rail": "in",
+   "chapter": "Phác đồ đạt chuẩn",
+   "title": "Năm tiêu chí tối thiểu của SCCM 2024",
+   "ref": "SCCM 2024, Bảng 5, pdf 9 · 13 RCT công cụ hỗ trợ quyết định: hạ ĐH &lt; 3,3 RR 0,74 (0,57–0,98), thời gian trong mục tiêu +14%",
+   "head": [
+    "Tiêu chí",
+    "Ý nghĩa"
+   ],
+   "widths": "1.1fr 2fr",
+   "rows": [
+    {
+     "cells": [
+      "Khuyến nghị tường minh",
+      "Người tại giường biết chính xác phải làm gì với từng mức glucose"
+     ],
+     "at": 1,
+     "c": "teal"
+    },
+    {
+     "cells": [
+      "Hành động tái lập được",
+      "Cùng tình huống được xử trí giống nhau"
+     ],
+     "at": 1,
+     "c": "blue"
+    },
+    {
+     "cells": [
+      "≥ 2 biến đầu vào",
+      "Mức glucose, tốc độ thay đổi, cơn hạ ĐH, lượng dinh dưỡng"
+     ],
+     "at": 2,
+     "c": "amber",
+     "hl": true
+    },
+    {
+     "cells": [
+      "≥ 2 biến đầu ra",
+      "Thay đổi tốc độ insulin, thời điểm đo tiếp theo"
+     ],
+     "at": 2,
+     "c": "violet"
+    },
+    {
+     "cells": [
+      "Vòng hở",
+      "Thầy thuốc có thể đồng ý hoặc không với khuyến nghị"
+     ],
+     "at": 3,
+     "c": "coral"
+    }
+   ],
+   "lines": [
+    "SCCM 2024 khuyến cáo insulin truyền tĩnh mạch liên tục thay cho tiêm dưới da ngắt quãng ở người lớn bệnh nặng, khuyến cáo có điều kiện, chắc chắn rất thấp. Bằng chứng mạnh hơn nằm ở cách dùng phác đồ: trong 13 thử nghiệm, công cụ hỗ trợ quyết định giảm hạ đường huyết dưới 3,3, nguy cơ tương đối 0,74, và tăng thời gian trong mục tiêu thêm 14%.",
+    "Hội đồng không chọn một phác đồ cụ thể, miễn là đáp ứng năm tiêu chí tối thiểu. Một: khuyến nghị tường minh. Hai: hành động tái lập được.",
+    "Ba: dùng từ hai biến đầu vào đặc hiệu người bệnh, như mức glucose và tốc độ thay đổi. Bốn: cho ra từ hai biến đầu ra, như thay đổi tốc độ insulin và thời điểm đo tiếp theo.",
+    "Năm: hệ thống vòng hở, thầy thuốc có quyền đồng ý hay không. Theo tiêu chí này, một bảng chỉ đọc mức glucose hiện tại để ra tốc độ insulin là chưa đủ."
+   ],
+   "id": "s03"
+  },
+  {
+   "layout": "box",
+   "rail": "in",
+   "chapter": "Pha thuốc",
+   "title": "Pha insulin bơm tiêm điện",
+   "ref": "JBDS 09, tr. 19 · SCCM 2012, KC 9, tr. 3266 · Goldberg 2004 (Yale) · Bảng 6.1 chuyên đề",
+   "box": {
+    "tag": "CÁCH PHA CHUẨN",
+    "t": "<b>50 đv insulin regular + NaCl 0,9% đủ 50 mL = 1 đv/mL</b><br>tốc độ mL/giờ = liều đv/giờ",
+    "at": 0,
+    "c": "teal",
+    "size": 34
+   },
+   "notes": [
+    {
+     "tag": "KỸ THUẬT",
+     "t": "Hút insulin bằng bơm tiêm insulin · bỏ thuốc pha sau 24 giờ · aspart, lispro dùng thay được",
+     "at": 1,
+     "c": "blue"
+    },
+    {
+     "tag": "MỒI DÂY",
+     "t": "Tráng bỏ 20 mL khi thay dây (SCCM 2012, dữ liệu túi PVC 100 mL) · Yale: 50 mL",
+     "at": 2,
+     "c": "amber"
+    },
+    {
+     "tag": "THEO DÕI",
+     "t": "Kali, natri mỗi ngày · ceton ở ĐTĐ týp 1 · bán huỷ TM ~7–8 phút",
+     "at": 3,
+     "c": "coral"
+    }
+   ],
+   "lines": [
+    "Cách pha chuẩn là 50 đơn vị insulin người tác dụng ngắn trong natri clorua 0,9% đủ 50 mi li lít, được nồng độ 1 đơn vị mỗi mi li lít. Ưu điểm lớn nhất: con số trên bơm tiêm điện tính bằng mi li lít mỗi giờ chính là liều đơn vị mỗi giờ, điều dưỡng không phải quy đổi.",
+    "Insulin được hút bằng bơm tiêm insulin, thuốc đã pha bỏ sau 24 giờ. Aspart hoặc lispro có thể dùng thay.",
+    "Khi thay dây mới, SCCM 2012 đề nghị tráng và bỏ 20 mi li lít, nhưng dữ liệu này lấy từ túi nhựa 100 mi li lít; thể tích tối ưu cho bơm tiêm điện chưa được báo cáo, phác đồ Yale dùng 50.",
+    "Insulin tĩnh mạch có thời gian bán huỷ chỉ khoảng 7 đến 8 phút, nên tác dụng mất nhanh khi ngừng. Người truyền kéo dài cần đo kali và natri hằng ngày, và theo dõi ceton ở người đái tháo đường týp 1."
+   ],
+   "id": "s04"
+  },
+  {
+   "layout": "cards",
+   "rail": "in",
+   "chapter": "Phác đồ Yale",
+   "title": "Phác đồ mẫu 1: Yale, hai biến đầu vào",
+   "ref": "Goldberg và cs. 2004, Hình 1, tr. 463 (52 BN, 69 lượt truyền; đạt mục tiêu sau trung vị 9 giờ) · không dùng cho DKA, HHS",
+   "cards": [
+    {
+     "tag": "KHỞI ĐẦU",
+     "t": "Bolus = tốc độ = glucose (mg/dL) ÷ 100",
+     "d": "Ví dụ 325 mg/dL → bolus 3,5 đv TM, truyền 3,5 đv/giờ (làm tròn 0,5)",
+     "c": "teal",
+     "at": 0
+    },
+    {
+     "tag": "CHỈNH LIỀU",
+     "t": "Theo mức glucose + mức thay đổi mỗi giờ",
+     "d": "Bước Δ tăng theo tốc độ: &lt; 3 đv/giờ là 0,5 · 3–6 là 1 · 6,5–9,5 là 1,5",
+     "c": "blue",
+     "at": 1,
+     "hl": true
+    },
+    {
+     "tag": "&lt; 50 mg/dL (2,8)",
+     "t": "Ngừng, 25 g dextrose 50% TM",
+     "d": "Đo mỗi 15 phút · ≥ 100 mg/dL: chờ 1 giờ, truyền lại 50% tốc độ cũ",
+     "c": "coral",
+     "at": 2
+    },
+    {
+     "tag": "LƯU Ý",
+     "t": "Mục tiêu gốc 5,6–7,7 mmol/L",
+     "d": "Muốn dùng với 7,8–10,0 phải tự chỉnh ngưỡng và kiểm định lại",
+     "c": "amber",
+     "at": 3
+    }
+   ],
+   "lines": [
+    "Phác đồ Yale được Goldberg và cộng sự công bố năm 2004 cho hồi sức nội khoa, không dùng cho toan ceton hay tăng áp lực thẩm thấu. Liều bolus và tốc độ khởi đầu đều bằng glucose tính theo mi li gam mỗi đề xi lít chia cho 100: glucose 325 thì bolus 3,5 đơn vị tĩnh mạch và truyền 3,5 đơn vị mỗi giờ.",
+    "Điểm khác biệt là Yale dùng hai biến đầu vào: mức glucose hiện tại và tốc độ thay đổi trong giờ qua. Cùng glucose 8 nhưng đang giảm nhanh thì cần giảm insulin, đang tăng thì cần tăng. Bước chỉnh không cố định mà tăng theo tốc độ đang truyền: dưới 3 đơn vị mỗi giờ thì bước là 0,5, từ 3 đến 6 thì bước là 1. Nhờ vậy Yale đáp ứng tiêu chí của SCCM.",
+    "Khi glucose dưới 50 mi li gam mỗi đề xi lít, tức 2,8, ngừng truyền, tiêm 25 gam dextrose 50% tĩnh mạch, đo mỗi 15 phút; khi lên từ 100, chờ 1 giờ rồi truyền lại với nửa tốc độ cũ.",
+    "Lưu ý quan trọng: mục tiêu gốc của Yale là 5,6 đến 7,7, thấp hơn mục tiêu hiện hành. Khoa nào muốn dùng với đích 7,8 đến 10 phải tự chỉnh các ngưỡng và kiểm định lại trước khi áp dụng."
+   ],
+   "id": "s05"
+  },
+  {
+   "layout": "compare",
+   "rail": "in",
+   "chapter": "VRIII",
+   "title": "Phác đồ mẫu 2: VRIII của JBDS (đv/giờ = mL/giờ)",
+   "ref": "JBDS 09, Bảng 3, tr. 20; Phụ lục 4, tr. 42 · viết cho người bệnh ngoài ICU · *xử trí hạ ĐH, &gt; 4,0 thì khởi động lại trong 20 phút",
+   "head": [
+    "Glucose mao mạch (mmol/L)",
+    "Thang giảm",
+    "Thang chuẩn",
+    "Thang tăng"
+   ],
+   "widths": "1.6fr 1fr 1fr 1fr",
+   "rows": [
+    {
+     "cells": [
+      "&lt; 4,0",
+      "0*",
+      "0*",
+      "0*"
+     ],
+     "at": 0,
+     "c": "violet"
+    },
+    {
+     "cells": [
+      "4,1–8,0",
+      "0,5",
+      "1",
+      "2"
+     ],
+     "at": 1,
+     "c": "teal"
+    },
+    {
+     "cells": [
+      "8,1–12,0",
+      "1",
+      "2",
+      "4"
+     ],
+     "at": 1,
+     "c": "teal"
+    },
+    {
+     "cells": [
+      "12,1–16,0",
+      "2",
+      "4",
+      "6"
+     ],
+     "at": 1,
+     "c": "blue"
+    },
+    {
+     "cells": [
+      "16,1–20,0",
+      "3",
+      "5",
+      "7"
+     ],
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "cells": [
+      "20,1–24,0",
+      "4",
+      "6",
+      "8"
+     ],
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "cells": [
+      "≥ 24,1",
+      "6",
+      "8",
+      "10"
+     ],
+     "at": 1,
+     "c": "coral"
+    }
+   ],
+   "lines": [
+    "VRIII của JBDS, tức phác đồ truyền insulin tốc độ thay đổi, được viết cho người bệnh nội khoa ngoài hồi sức, nhưng cấu trúc đơn giản hữu ích cho khoa chưa có phác đồ. Dưới 4 thì ngừng và xử trí hạ đường huyết.",
+    "Có ba thang: thang giảm cho người nhạy insulin, ví dụ cần không quá 24 đơn vị mỗi ngày; thang chuẩn cho đa số; thang tăng cho người kháng insulin, cần từ 100 đơn vị mỗi ngày. Bắt đầu ở thang chuẩn, nâng thang khi glucose trên 12 và không giảm qua hai lần đo, hạ thang khi glucose 4 đến 6 qua hai lần đo, đánh giá lại sau 6 giờ. Trong hồi sức cần nhớ ba khác biệt: JBDS dùng máu mao mạch trong khi người sốc nên dùng máu động mạch; VRIII đi kèm dịch nền chứa glucose, còn người bệnh hồi sức thường đã có dinh dưỡng; và VRIII chỉ có một biến đầu vào, nên chưa đủ năm tiêu chí của SCCM."
+   ],
+   "id": "s06"
+  },
+  {
+   "layout": "cards",
+   "rail": "in",
+   "chapter": "Tình huống thường gặp",
+   "title": "Hạ đường huyết, ngừng nuôi ăn, corticoid",
+   "ref": "SCCM 2012, tr. 3259 · JBDS 09, tr. 21 · ADA 2026 · JBDS 08, tr. 10–16 · ESPEN 2023, KC 23 · Bảng 5.3 chuyên đề",
+   "cards": [
+    {
+     "tag": "&lt; 3,9 KHI TRUYỀN",
+     "t": "Ngừng insulin + glucose TM",
+     "d": "Dextrose 50% 10–20 g, hoặc glucose 20% 75–100 mL, hoặc 10% 150–200 mL trong 15 phút · đo lại 15 phút",
+     "c": "violet",
+     "at": 0
+    },
+    {
+     "tag": "TÁI DIỄN",
+     "t": "Hạ thang insulin",
+     "d": "Không tăng dịch glucose vô hạn: sửa đúng nguyên nhân là liều insulin",
+     "c": "coral",
+     "at": 1,
+     "hl": true
+    },
+    {
+     "tag": "NGỪNG NUÔI ĂN",
+     "t": "Glucose 5% cùng tốc độ dịch nuôi đã ngừng",
+     "d": "Hoặc glucose 10% ở tốc độ thấp hơn để giảm thể tích · ghi sẵn trong phác đồ",
+     "c": "amber",
+     "at": 2
+    },
+    {
+     "tag": "CORTICOID",
+     "t": "Prednisolone sáng → NPH 10 đv sáng",
+     "d": "Tăng 10–20%/ngày · giảm, ngừng hydrocortisone → nhu cầu insulin giảm",
+     "c": "teal",
+     "at": 3
+    }
+   ],
+   "lines": [
+    "Khi glucose dưới 3,9 lúc đang truyền insulin, SCCM 2012 đề nghị ngừng insulin ngay và tiêm 10 đến 20 gam dextrose 50% tĩnh mạch, đo lại sau 15 phút, tránh điều chỉnh quá tay; JBDS dùng glucose 20% 75 đến 100 mi li lít hoặc glucose 10% 150 đến 200 mi li lít trong 15 phút, khi glucose trên 4 thì khởi động lại ở thang thấp hơn trong vòng 20 phút.",
+    "Khi hạ đường huyết tái diễn, JBDS ưu tiên hạ thang insulin hơn là tăng dịch glucose. Hạ đường huyết khi đang truyền insulin trước hết là dấu hiệu liều insulin không còn cân xứng với nguồn glucose.",
+    "Ngừng nuôi ăn ngoài kế hoạch là tình huống điển hình. SCCM 2012 đề nghị truyền glucose 5% cùng tốc độ với dịch nuôi ăn đã ngừng, hoặc glucose 10% để giảm thể tích dịch. Mọi phác đồ phải có một dòng viết sẵn cho tình huống này để điều dưỡng hành động ngay. Cũng nhớ ESPEN giới hạn glucose đưa vào không quá 5 mi li gam mỗi ký mỗi phút.",
+    "Với corticoid, prednisolone uống buổi sáng làm glucose tăng từ cuối buổi sáng đến buổi tối; JBDS dùng insulin NPH 10 đơn vị buổi sáng, tăng 10 đến 20% mỗi ngày. Hydrocortisone tĩnh mạch nhiều lần trong ngày làm glucose tăng suốt 24 giờ; ở người đang truyền insulin, khi giảm hoặc ngừng hydrocortisone thì nhu cầu insulin giảm theo và nguy cơ hạ đường huyết tăng."
+   ],
+   "id": "s07"
+  },
+  {
+   "layout": "list",
+   "rail": "in",
+   "chapter": "Chuyển tiếp",
+   "title": "Chuyển sang tiêm dưới da: ai, khi nào, bao nhiêu",
+   "dense": true,
+   "ref": "SCCM 2012, tr. 3267 · ADA 2026, tr. S342–S343 · JBDS 09, tr. 36 · SCCM 2024 không đề cập chuyển tiếp",
+   "items": [
+    {
+     "t": "Khi nào",
+     "d": "hết vận mạch, hết phù, không còn lịch nhịn ăn · JBDS: ăn được ít nhất một bữa",
+     "at": 0,
+     "c": "teal",
+     "n": "1"
+    },
+    {
+     "t": "Ai cần insulin dưới da",
+     "d": "ĐTĐ týp 1 · týp 2 dùng insulin · týp 2 truyền &gt; 0,5 đv/giờ · do stress truyền &gt; 1 đv/giờ",
+     "at": 1,
+     "c": "coral",
+     "n": "2"
+    },
+    {
+     "t": "Tính liều từ tốc độ ổn định 6–8 giờ",
+     "d": "ADA: ~60% tổng liều, nửa là nền · SCCM 2012 dẫn: nền 60–70% hoặc 80% · JBDS: tốc độ × 20, nửa là nền",
+     "at": 2,
+     "c": "amber",
+     "n": "3"
+    },
+    {
+     "t": "Chồng liều",
+     "d": "ADA: tiêm nền 2 giờ trước khi ngừng · SCCM 2012: 2–4 giờ · JBDS: ngừng ≥ 30 phút sau mũi tiêm",
+     "at": 3,
+     "c": "blue",
+     "n": "4"
+    },
+    {
+     "t": "Không có dữ liệu truyền",
+     "d": "JBDS: tổng liều 0,3 đv/kg (già yếu, suy thận 4–5) hoặc 0,5 đv/kg",
+     "at": 4,
+     "c": "violet",
+     "n": "5"
+    }
+   ],
+   "lines": [
+    "Chuyển tiếp là thời điểm dễ sai sót, và SCCM 2024 không đề cập vấn đề này. SCCM 2012 đề nghị trì hoãn đến khi hết vận mạch, hết phù và không còn lịch nhịn ăn làm thủ thuật; JBDS đặt điều kiện người bệnh ăn được ít nhất một bữa.",
+    "Không phải ai ngừng truyền cũng cần insulin dưới da. Những người cần là: đái tháo đường týp 1; týp 2 đang dùng insulin; týp 2 đang truyền trên 0,5 đơn vị mỗi giờ; và tăng đường huyết do stress đang truyền trên 1 đơn vị mỗi giờ.",
+    "Liều tính từ tốc độ truyền ổn định trung bình 6 đến 8 giờ. ADA lấy khoảng 60% tổng liều rồi chia nửa làm nền, nửa theo dinh dưỡng. Các nhóm SCCM 2012 dẫn tính trực tiếp phần nền bằng 60 đến 70%, hoặc 80%. JBDS nhân tốc độ với 20 thay vì 24 để giảm nguy cơ hạ đường huyết, rồi chia nửa làm nền.",
+    "Insulin nền cần thời gian để có tác dụng, còn insulin truyền mất tác dụng sau vài phút. ADA khuyến cáo tiêm nền 2 giờ trước khi ngừng truyền; SCCM 2012 đề nghị chồng 2 đến 4 giờ.",
+    "Với người chưa có dữ liệu truyền ổn định, JBDS tính theo cân nặng: tổng liều ngày 0,3 đơn vị mỗi ký cho người già yếu, suy thận giai đoạn 4 đến 5, suy gan nặng hoặc đái tháo đường týp 1 mới chẩn đoán, và 0,5 đơn vị mỗi ký cho người lớn khác."
+   ],
+   "id": "s08"
+  },
+  {
+   "layout": "stats",
+   "rail": "in",
+   "chapter": "Quy đổi 70 kg",
+   "title": "Quy đổi theo cân nặng: người bệnh 70 kg",
+   "ref": "Bảng 5.2 chuyên đề · tính từ hệ số của JBDS 09, tr. 36 và ADA 2026, tr. S343 · làm tròn 0,5 đv",
+   "tiles": [
+    {
+     "tag": "JBDS · 0,3 đv/kg",
+     "v": 21,
+     "suf": " đv",
+     "l": "Tổng liều ngày",
+     "d": "già yếu, suy thận 4–5, suy gan nặng, týp 1 mới",
+     "c": "violet",
+     "at": 0
+    },
+    {
+     "tag": "JBDS · 0,5 đv/kg",
+     "v": 35,
+     "suf": " đv",
+     "l": "Tổng liều ngày",
+     "d": "người lớn khác · nửa là nền",
+     "c": "teal",
+     "at": 1
+    },
+    {
+     "tag": "ADA · NỀN CÙNG TRUYỀN",
+     "v": 21,
+     "pre": "tới ",
+     "suf": " đv",
+     "l": "Analog nền 0,15–0,3 đv/kg = 10,5–21 đv",
+     "d": "giảm bật lại khi ngừng truyền",
+     "c": "amber",
+     "at": 2
+    }
+   ],
+   "cols": 3,
+   "note": {
+    "t": "Bảng theo cân nặng chỉ dùng cho liều dưới da · tốc độ truyền TM chỉnh theo glucose",
+    "at": 3,
+    "c": "coral"
+   },
+   "lines": [
+    "Áp dụng cho một người bệnh 70 ký. Theo JBDS, với hệ số 0,3 đơn vị mỗi ký, tổng liều ngày là 21 đơn vị.",
+    "Với hệ số 0,5, tổng liều ngày là 35 đơn vị, trong đó khoảng một nửa là insulin nền.",
+    "ADA còn nêu một cách phối hợp mới: tiêm insulin nền analog liều thấp 0,15 đến 0,3 đơn vị mỗi ký ngay trong lúc truyền tĩnh mạch, tức 10,5 đến 21 đơn vị cho người 70 ký. Cách này có thể rút ngắn thời gian truyền và giảm tăng đường huyết bật lại khi ngừng truyền, mà không tăng hạ đường huyết.",
+    "Nhắc lại: bảng theo cân nặng chỉ dùng cho liều dưới da; tốc độ truyền tĩnh mạch luôn chỉnh theo glucose, và liều cụ thể phải theo phác đồ đã kiểm định của khoa."
+   ],
+   "id": "s09"
+  },
+  {
+   "layout": "quiz",
+   "rail": "in",
+   "chapter": "Tình huống",
+   "title": "Tình huống: tính liều chuyển tiếp",
+   "ref": "Ca giả định (phụ lục 1, tình huống 2) · áp dụng ADA 2026, tr. S342–S343 · SCCM 2012 · JBDS 09",
+   "case": "Nam 58 tuổi, 70 kg, ĐTĐ týp 2 dùng insulin nền ở nhà, HbA1c 9,8%. Ngày 5: đã rút ống, ăn được, hết vận mạch. Insulin truyền ổn định 2 đv/giờ trong 8 giờ gần nhất.",
+   "case_at": 0,
+   "q": "Theo cách của ADA, liều insulin nền dưới da ban đầu?",
+   "q_at": 1,
+   "options": [
+    "48 đv/ngày",
+    "38 đv/ngày",
+    "Khoảng 14–15 đv/ngày",
+    "Không cần insulin nền"
+   ],
+   "answer": 2,
+   "answer_at": 3,
+   "explain": "2 × 24 = 48 đv · ~60% ≈ 29 đv · nền 14–15 + bữa ăn 14–15 · tiêm nền 2 giờ trước khi ngừng truyền",
+   "countdown": {
+    "after": 2,
+    "s": 8
+   },
+   "lines": [
+    "Tình huống. Một người đàn ông 58 tuổi, nặng 70 ký, đái tháo đường týp 2 đang dùng insulin nền ở nhà, HbA1c 9,8%, vào hồi sức vì viêm phổi phải thở máy. Ngày thứ 5, đã rút ống, ăn được, hết vận mạch. Insulin truyền ổn định 2 đơn vị mỗi giờ trong 8 giờ gần nhất.",
+    "Câu hỏi: theo cách của ADA, liều insulin nền dưới da ban đầu là bao nhiêu?",
+    "Quý vị có thể tạm dừng video để suy nghĩ.",
+    "Đáp án là khoảng 14 đến 15 đơn vị. Tổng liều 24 giờ ước tính là 2 nhân 24, bằng 48 đơn vị. ADA lấy khoảng 60%, tức 29 đơn vị mỗi ngày, chia thành insulin nền 14 đến 15 đơn vị và insulin bữa ăn 14 đến 15 đơn vị, kèm insulin hiệu chỉnh. Insulin nền được tiêm 2 giờ trước khi ngừng truyền. Nếu tính theo JBDS, 2 nhân 20 bằng 40, nửa làm nền là 20 đơn vị; theo các nhóm SCCM 2012 dẫn, nền là 29 đến 34 hoặc 38 đơn vị. Các con số khác nhau, nhưng với người vừa ăn lại, cách cho liều nền thấp hơn kèm theo dõi sát là an toàn hơn. Và người đái tháo đường đã dùng insulin ở nhà luôn cần insulin nền khi ngừng truyền."
+   ],
+   "id": "s10"
+  },
+  {
+   "layout": "compare",
+   "rail": "tg",
+   "chapter": "Sai lầm thường gặp",
+   "title": "Bảy sai lầm thường gặp tại giường",
+   "ref": "Bảng 6.5 chuyên đề · tổng hợp của người soạn từ chương 2–6",
+   "head": [
+    "Sai lầm",
+    "Vì sao sai",
+    "Cách làm đúng"
+   ],
+   "widths": "1.4fr 1.5fr 1.2fr",
+   "rows": [
+    {
+     "cells": [
+      "Nhắm 4,4–6,1",
+      "Tăng hạ ĐH nặng, không giảm tử vong",
+      "Mục tiêu 7,8–10,0"
+     ],
+     "at": 0,
+     "c": "coral"
+    },
+    {
+     "cells": [
+      "Chỉ dùng insulin hiệu chỉnh",
+      "Không có nền, glucose dao động",
+      "Truyền TM theo phác đồ"
+     ],
+     "at": 0,
+     "c": "amber"
+    },
+    {
+     "cells": [
+      "Máu đầu ngón khi sốc",
+      "Sai số lớn, không hằng định",
+      "Máu động mạch hoặc tĩnh mạch"
+     ],
+     "at": 1,
+     "c": "blue"
+    },
+    {
+     "cells": [
+      "Ngừng truyền không nền ở týp 1",
+      "Nguy cơ nhiễm toan ceton",
+      "Tiêm nền trước khi ngừng"
+     ],
+     "at": 1,
+     "c": "violet"
+    },
+    {
+     "cells": [
+      "Không có chỉ dẫn khi ngừng nuôi ăn",
+      "62% cơn hạ ĐH ở Leuven II",
+      "Glucose 5% cùng tốc độ, ghi sẵn"
+     ],
+     "at": 2,
+     "c": "teal"
+    },
+    {
+     "cells": [
+      "Tăng dịch glucose khi hạ ĐH tái diễn",
+      "Không sửa liều insulin quá cao",
+      "Hạ thang insulin"
+     ],
+     "at": 2,
+     "c": "coral"
+    },
+    {
+     "cells": [
+      "Chỉnh dịch nền theo glucose",
+      "Phá nguyên tắc VRIII",
+      "Chỉ chỉnh tốc độ insulin"
+     ],
+     "at": 3,
+     "c": "amber"
+    }
+   ],
+   "lines": [
+    "Bảng này gom bảy sai lầm hay gặp nhất. Nhắm 4,4 đến 6,1 làm tăng hạ đường huyết nặng mà không giảm tử vong. Chỉ dùng insulin hiệu chỉnh khi glucose đã cao, không có nền, làm glucose dao động; ADA không khuyến khích cách này, mức A.",
+    "Dùng máu đầu ngón tay khi sốc cho sai số lớn và không hằng định. Ngừng truyền mà không tiêm nền ở người đái tháo đường týp 1 có nguy cơ nhiễm toan ceton.",
+    "Phác đồ không có chỉ dẫn khi ngừng nuôi ăn, trong khi ngừng nuôi ăn liên quan 62% cơn hạ đường huyết ở Leuven hai. Và khi hạ đường huyết tái diễn, tăng dịch glucose thay vì giảm insulin là sửa sai chỗ.",
+    "Cuối cùng, với phác đồ kiểu VRIII, tốc độ dịch nền không được chỉnh theo glucose; chỉ tốc độ insulin thay đổi."
+   ],
+   "id": "s11"
+  },
+  {
+   "layout": "summary",
+   "rail": "tg",
+   "chapter": "Ôn tập toàn loạt",
+   "title": "Thông điệp của loạt bài",
+   "dense": true,
+   "items": [
+    {
+     "t": "Tăng ĐH là đáp ứng stress, chịu ảnh hưởng của điều trị",
+     "d": "ba miền là dấu chỉ tiên lượng, chưa phải đích đã chứng minh",
+     "at": 0,
+     "c": "violet"
+    },
+    {
+     "t": "Kiểm soát chặt 4,4–6,1 không còn là thường quy",
+     "d": "NICE-SUGAR, phân tích gộp · TGC-fast: không lợi, có thể làm an toàn",
+     "at": 1,
+     "c": "coral"
+    },
+    {
+     "t": "Bắt đầu ≥ 10 hai lần · mục tiêu 7,8–10,0",
+     "d": "6,1–7,8 chỉ ở trung tâm chọn lọc · ĐTĐ chưa có đích riêng",
+     "at": 2,
+     "c": "teal"
+    },
+    {
+     "t": "Đo đúng quan trọng ngang điều trị đúng",
+     "d": "mỗi giờ khi chưa ổn định · máu ĐM/TM khi sốc",
+     "at": 3,
+     "c": "blue"
+    },
+    {
+     "t": "Truyền TM theo phác đồ đạt 5 tiêu chí",
+     "d": "1 đv/mL · không dùng insulin hiệu chỉnh đơn thuần",
+     "at": 4,
+     "c": "amber"
+    },
+    {
+     "t": "Quy tắc viết sẵn cho chuyển tiếp, ngừng nuôi ăn, corticoid",
+     "d": "nền tiêm 2 giờ trước khi ngừng · týp 1 luôn cần nền",
+     "at": 5,
+     "c": "green"
+    }
+   ],
+   "lines": [
+    "Để khép lại loạt bài, xin tóm tắt các thông điệp chính. Một: tăng đường huyết trong bệnh nặng là một phần của đáp ứng stress, chịu ảnh hưởng mạnh của điều trị; mức glucose, dao động và hạ đường huyết là dấu chỉ tiên lượng, chưa phải đích điều trị đã được chứng minh.",
+    "Hai: kiểm soát chặt 4,4 đến 6,1 không còn là chiến lược thường quy. TGC-fast cho thấy khi không nuôi tĩnh mạch sớm và có phần mềm, kiểm soát chặt không có lợi nhưng có thể làm an toàn.",
+    "Ba: bắt đầu insulin khi glucose từ 10 hai lần liên tiếp, mục tiêu thực hành 7,8 đến 10; người đái tháo đường kiểm soát kém chưa có mục tiêu riêng.",
+    "Bốn: đo đúng quan trọng ngang điều trị đúng: mỗi giờ khi chưa ổn định, bằng máu động mạch hoặc tĩnh mạch khi sốc, dùng vận mạch hay phù.",
+    "Năm: insulin truyền tĩnh mạch theo phác đồ đạt năm tiêu chí, pha 1 đơn vị mỗi mi li lít; insulin hiệu chỉnh đơn thuần không còn được khuyến cáo.",
+    "Sáu: chuyển tiếp, ngừng nuôi ăn và corticoid cần quy tắc viết sẵn. Và bảy: nhiều câu hỏi vẫn còn mở, nên mỗi khoa cần một phác đồ đã kiểm định, theo dõi chỉ số chất lượng, và rà lại phác đồ mỗi khi có hạ đường huyết. Cảm ơn quý đồng nghiệp đã đồng hành cùng Thư Viện Y Khoa Online trong trọn loạt bài này."
+   ],
+   "id": "s12"
+  }
+ ]
+}

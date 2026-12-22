@@ -1,0 +1,125 @@
+{
+ "title": "Kiểm soát đường huyết ở người bệnh nặng – video ngắn 1",
+ "theme": "benh-hoc",
+ "tts": "vieneu",
+ "vieneu": {
+  "voice": "Mỹ Duyên",
+  "tempo": 1.15
+ },
+ "voice": "vi-VN-NamMinhNeural",
+ "rate": "-8%",
+ "series": "THƯ VIỆN Y KHOA ONLINE",
+ "subtitle": "Seri Rối loạn đường huyết cấp · Chuyên đề 3",
+ "part": "Kiểm soát đường huyết ở người bệnh nặng · Video ngắn",
+ "source_short": "Nguồn: SCCM 2024 · ADA 2026 · SCCM 2012 · JBDS · ESPEN 2023 · RCT và phân tích gộp đến 2026",
+ "sign": "Thư Viện Y Khoa Online",
+ "lexicon": {
+  "Van den Berghe": "van đen béc",
+  "LOGIC-Insulin": "lô gích in xu lin",
+  "NICE-SUGAR": "nai xơ su ga",
+  "Glucontrol": "glu côn trôn",
+  "CONTROLING": "côn trô linh",
+  "mg/kg/phút": "mi li gam mỗi ký mỗi phút",
+  "HALF-PINT": "háp pin",
+  "Griesdale": "gờ rít đeo",
+  "TGC-fast": "tê gê xê phát",
+  "Krinsley": "krin xli",
+  "Goldberg": "gôn bớc",
+  "COIITSS": "cô i ít",
+  "Bellomo": "be lô mô",
+  "Roberts": "rô bớt",
+  "EPaNIC": "ê pa ních",
+  "Leuven": "lơ ven",
+  "Wiener": "uy nơ",
+  "Yatabe": "da ta bê",
+  "Dungan": "đăn gân",
+  "mmol/L": "mi li mol mỗi lít",
+  "đv/giờ": "đơn vị mỗi giờ",
+  "mL/giờ": "mi li lít mỗi giờ",
+  "ESPEN": "e xpen",
+  "VRIII": "vê rờ ba i",
+  "VISEP": "vi xép",
+  "LUCID": "lu xít",
+  "Marik": "ma rích",
+  "Inoue": "i nô u ê",
+  "HbA1c": "hê mô glô bin a một xê",
+  "GLP-1": "gờ lờ pê một",
+  "SGLT2": "ét gờ en tê hai",
+  "mg/dL": "mi li gam mỗi đề xi lít",
+  "đv/kg": "đơn vị mỗi ký",
+  "đv/mL": "đơn vị mỗi mi li lít",
+  "SCCM": "ét xê xê em",
+  "JBDS": "giây bê đê ét",
+  "Yale": "dêu",
+  "MARD": "mác",
+  "NaCl": "na cờ lo",
+  "ADA": "a đê a",
+  "SSC": "ét ét xê",
+  "ACP": "a xê pê",
+  "Egi": "ê gi",
+  "SHR": "ét hát rờ",
+  "CGM": "xê gờ em",
+  "NPH": "en pê hát",
+  "DKA": "đê ca a",
+  "HHS": "hát hát ét",
+  "KCl": "ca cờ lo",
+  "KTC": "khoảng tin cậy",
+  "OR": "tỷ số chênh",
+  "RR": "nguy cơ tương đối",
+  "HR": "tỷ số nguy cơ"
+ },
+ "brand": {
+  "intro": false,
+  "outro_s": 3.5,
+  "next": "Trọn bài giảng: link ở bio · bình luận ghim"
+ },
+ "format": "vertical",
+ "scenes": [
+  {
+   "layout": "hook",
+   "kicker": "ĐƯỜNG HUYẾT HỒI SỨC",
+   "hook": "Đường huyết 12:<br>bắt đầu insulin chưa?<br>Đích bao nhiêu?",
+   "sub": "SCCM 2024 · ADA 2026",
+   "c": "coral",
+   "lines": [
+    "Người bệnh hồi sức, đường huyết 12. Bạn bắt đầu insulin chưa, và kéo xuống bao nhiêu?"
+   ],
+   "id": "s01"
+  },
+  {
+   "layout": "list",
+   "chapter": "Ngưỡng và mục tiêu",
+   "title": "10 chứ không phải 6",
+   "ref": "SCCM 2024, tr. 4–7 · ADA 2026, tr. S340",
+   "items": [
+    {
+     "t": "Bắt đầu: ≥ 10 mmol/L hai lần liên tiếp",
+     "d": "rà dextrose, dinh dưỡng, corticoid trước",
+     "at": 0,
+     "c": "coral",
+     "n": "1"
+    },
+    {
+     "t": "Mục tiêu 7,8–10,0 mmol/L",
+     "d": "ADA mức A · SCCM chấp nhận tới 11,1",
+     "at": 1,
+     "c": "teal",
+     "n": "2"
+    },
+    {
+     "t": "Không nhắm 4,4–7,7 mmol/L",
+     "d": "tăng hạ đường huyết nặng, không giảm tử vong",
+     "at": 2,
+     "c": "violet",
+     "n": "3"
+    }
+   ],
+   "lines": [
+    "Theo SCCM 2024: bắt đầu insulin khi đường huyết từ 10 trở lên hai lần liên tiếp. Nhưng trước đó, hãy xem người bệnh đang nhận bao nhiêu glucose.",
+    "Mục tiêu thực hành là 7,8 đến 10, mức A của ADA.",
+    "Và đừng kéo xuống 4,4 đến 7,7: hạ đường huyết nặng tăng mà tử vong không giảm. Xem trọn bài giảng ở link trong bio nhé!"
+   ],
+   "id": "s02"
+  }
+ ]
+}

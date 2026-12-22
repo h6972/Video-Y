@@ -1,0 +1,817 @@
+{
+ "title": "Kiểm soát đường huyết ở người bệnh nặng – Phần 3: Ngưỡng, mục tiêu và đo đường huyết",
+ "theme": "benh-hoc",
+ "tts": "vieneu",
+ "vieneu": {
+  "voice": "Adam"
+ },
+ "voice": "vi-VN-NamMinhNeural",
+ "rate": "-8%",
+ "series": "THƯ VIỆN Y KHOA ONLINE",
+ "subtitle": "Seri Rối loạn đường huyết cấp · Chuyên đề 3",
+ "part": "Kiểm soát đường huyết ở người bệnh nặng · Phần 3/4",
+ "source_short": "Nguồn: SCCM 2024 · ADA 2026 · SCCM 2012 · JBDS · ESPEN 2023 · RCT và phân tích gộp đến 2026",
+ "sign": "Thư Viện Y Khoa Online",
+ "lexicon": {
+  "Van den Berghe": "van đen béc",
+  "LOGIC-Insulin": "lô gích in xu lin",
+  "NICE-SUGAR": "nai xơ su ga",
+  "Glucontrol": "glu côn trôn",
+  "CONTROLING": "côn trô linh",
+  "mg/kg/phút": "mi li gam mỗi ký mỗi phút",
+  "HALF-PINT": "háp pin",
+  "Griesdale": "gờ rít đeo",
+  "TGC-fast": "tê gê xê phát",
+  "Krinsley": "krin xli",
+  "Goldberg": "gôn bớc",
+  "COIITSS": "cô i ít",
+  "Bellomo": "be lô mô",
+  "Roberts": "rô bớt",
+  "EPaNIC": "ê pa ních",
+  "Leuven": "lơ ven",
+  "Wiener": "uy nơ",
+  "Yatabe": "da ta bê",
+  "Dungan": "đăn gân",
+  "mmol/L": "mi li mol mỗi lít",
+  "đv/giờ": "đơn vị mỗi giờ",
+  "mL/giờ": "mi li lít mỗi giờ",
+  "ESPEN": "e xpen",
+  "VRIII": "vê rờ ba i",
+  "VISEP": "vi xép",
+  "LUCID": "lu xít",
+  "Marik": "ma rích",
+  "Inoue": "i nô u ê",
+  "HbA1c": "hê mô glô bin a một xê",
+  "GLP-1": "gờ lờ pê một",
+  "SGLT2": "ét gờ en tê hai",
+  "mg/dL": "mi li gam mỗi đề xi lít",
+  "đv/kg": "đơn vị mỗi ký",
+  "đv/mL": "đơn vị mỗi mi li lít",
+  "SCCM": "ét xê xê em",
+  "JBDS": "giây bê đê ét",
+  "Yale": "dêu",
+  "MARD": "mác",
+  "NaCl": "na cờ lo",
+  "ADA": "a đê a",
+  "SSC": "ét ét xê",
+  "ACP": "a xê pê",
+  "Egi": "ê gi",
+  "SHR": "ét hát rờ",
+  "CGM": "xê gờ em",
+  "NPH": "en pê hát",
+  "DKA": "đê ca a",
+  "HHS": "hát hát ét",
+  "KCl": "ca cờ lo",
+  "KTC": "khoảng tin cậy",
+  "OR": "tỷ số chênh",
+  "RR": "nguy cơ tương đối",
+  "HR": "tỷ số nguy cơ"
+ },
+ "brand": {
+  "next": "Phần 4: Insulin tại giường: pha, phác đồ, chuyển tiếp"
+ },
+ "rail": [
+  {
+   "k": "sl",
+   "t": "Sinh lý bệnh"
+  },
+  {
+   "k": "bc",
+   "t": "Bằng chứng"
+  },
+  {
+   "k": "mt",
+   "t": "Ngưỡng, mục tiêu"
+  },
+  {
+   "k": "do",
+   "t": "Đo đường huyết"
+  },
+  {
+   "k": "in",
+   "t": "Insulin"
+  },
+  {
+   "k": "tg",
+   "t": "Tại giường"
+  }
+ ],
+ "scenes": [
+  {
+   "layout": "title",
+   "chapter": "Mở đầu",
+   "kicker": "KIỂM SOÁT ĐƯỜNG HUYẾT Ở NGƯỜI BỆNH NẶNG · PHẦN 3/4",
+   "title": "Ngưỡng, mục tiêu<br>và đo đường huyết",
+   "subtitle": "Các hội · nhóm đặc biệt · mẫu máu · tần suất đo",
+   "badges": [
+    {
+     "t": "Bắt đầu ≥ 10 × 2 lần",
+     "c": "coral",
+     "at": 1
+    },
+    {
+     "t": "Mục tiêu 7,8–10,0",
+     "c": "teal",
+     "at": 2
+    },
+    {
+     "t": "Máu ĐM khi sốc",
+     "c": "blue",
+     "at": 3
+    }
+   ],
+   "note": "SCCM 2024 · ADA 2026 · SCCM 2012 · ESPEN 2023",
+   "note_at": 3,
+   "lines": [
+    "Thưa quý đồng nghiệp, chào mừng quý vị đến với phần ba của loạt bài Kiểm soát đường huyết ở người bệnh nặng.",
+    "Sau hai mươi năm thử nghiệm, các hướng dẫn hiện hành đồng thuận khá rộng về hai điểm: khi nào bắt đầu insulin, và mức nào không nên nhắm tới. Khác biệt còn lại nằm ở độ rộng của dải mục tiêu và một số nhóm đặc biệt.",
+    "Nửa sau của phần này bàn về một vấn đề hay bị xem nhẹ: mọi phác đồ chỉ an toàn bằng con số glucose mà nó dựa vào.",
+    "Đo bằng gì, lấy máu ở đâu và đo bao lâu một lần quan trọng ngang với câu hỏi mục tiêu bao nhiêu."
+   ],
+   "id": "s01"
+  },
+  {
+   "layout": "box",
+   "rail": "mt",
+   "chapter": "SCCM 2024",
+   "title": "Khuyến cáo trung tâm của SCCM 2024",
+   "ref": "SCCM 2024, tr. 4–7 (GRADE, người lớn và trẻ em) · SCCM 2012, khuyến cáo 1, tr. 3253",
+   "box": {
+    "tag": "CÓ ĐIỀU KIỆN · CHẮC CHẮN VỪA",
+    "t": "<b>Không</b> chỉnh insulin để giữ <b>4,4–7,7 mmol/L</b> · dải chấp nhận <b>7,8–11,1 mmol/L</b> (140–200 mg/dL)",
+    "at": 1,
+    "c": "coral",
+    "size": 32
+   },
+   "notes": [
+    {
+     "tag": "THỰC HÀNH TỐT",
+     "t": "Khởi động phác đồ khi ≥ 10 mmol/L hai lần liên tiếp · đánh giá glucose đang đưa vào trước",
+     "at": 0,
+     "c": "teal"
+    },
+    {
+     "tag": "TRUNG TÂM CHỌN LỌC",
+     "t": "6,1–7,8 mmol/L chấp nhận được nếu đo chính xác, phác đồ kiểm định",
+     "at": 2,
+     "c": "blue"
+    },
+    {
+     "tag": "SO VỚI 2012",
+     "t": "SCCM 2012: bắt đầu từ 8,3 mmol/L, chắc chắn rất thấp",
+     "at": 3,
+     "c": "amber"
+    }
+   ],
+   "lines": [
+    "SCCM 2024 là văn bản cập nhật nhất dành riêng cho người bệnh nặng, xây dựng theo GRADE. Về ngưỡng bắt đầu, hướng dẫn đưa ra một phát biểu thực hành tốt: khởi động phác đồ khi tăng đường huyết dai dẳng, hai giá trị liên tiếp từ 10 trở lên. Và trước khi bắt đầu insulin, hãy đánh giá lượng glucose đang đưa vào, từ dịch truyền, dinh dưỡng và thuốc.",
+    "Khuyến cáo trung tâm được phát biểu theo chiều phủ định: không chỉnh insulin để giữ glucose 4,4 đến 7,7, và dải chấp nhận được là 7,8 đến 11,1. Đây là khuyến cáo có điều kiện, mức chắc chắn vừa, dựa trên phân tích gộp với hạ đường huyết nặng nguy cơ tương đối 3,75 và tử vong không giảm.",
+    "Hội đồng cũng thừa nhận ở trung tâm chọn lọc, có phương tiện đo chính xác, phác đồ được kiểm định và theo dõi chặt, dải 6,1 đến 7,8 có thể chấp nhận được. Đây là cách SCCM dung hoà TGC-fast.",
+    "So với bản năm 2012 bắt đầu từ 8,3 với mức chắc chắn rất thấp, SCCM 2024 đã nâng ngưỡng lên 10, trùng với ADA và SSC."
+   ],
+   "id": "s02"
+  },
+  {
+   "layout": "compare",
+   "rail": "mt",
+   "chapter": "Các hội",
+   "title": "Ngưỡng bắt đầu và mục tiêu theo các hội",
+   "ref": "Bảng 3.1 chuyên đề · SCCM 2024, tr. 4–7 · ADA 2026, tr. S340 · ESPEN 2023, tr. 1686 · SSC 2026, KC 92 · ACP 2011 · JBDS 09, tr. 17, 21",
+   "head": [
+    "Hội, năm",
+    "Bắt đầu",
+    "Mục tiêu",
+    "Mức"
+   ],
+   "widths": "1fr 1fr 1.7fr 1.1fr",
+   "rows": [
+    {
+     "cells": [
+      "SCCM 2024",
+      "≥ 10, hai lần",
+      "Không 4,4–7,7 · chấp nhận 7,8–11,1",
+      "Có điều kiện, vừa"
+     ],
+     "at": 0,
+     "c": "coral"
+    },
+    {
+     "cells": [
+      "ADA 2026",
+      "≥ 10 dai dẳng",
+      "<b>7,8–10,0</b> · chặt hơn ở người chọn lọc",
+      "A (chặt hơn: B)"
+     ],
+     "at": 1,
+     "c": "teal",
+     "hl": true
+    },
+    {
+     "cells": [
+      "ESPEN 2023",
+      "&gt; 10",
+      "Không nêu",
+      "A (KC 54)"
+     ],
+     "at": 2,
+     "c": "amber"
+    },
+    {
+     "cells": [
+      "SSC 2026",
+      "≥ 10",
+      "Không nêu",
+      "Mạnh, vừa"
+     ],
+     "at": 2,
+     "c": "blue"
+    },
+    {
+     "cells": [
+      "ACP 2011",
+      "Không nêu",
+      "7,8–11,1 · không bình thường hoá",
+      "Mạnh, cao"
+     ],
+     "at": 3,
+     "c": "violet"
+    },
+    {
+     "cells": [
+      "JBDS (ngoài ICU)",
+      "&gt; 10,0",
+      "6–10 (chấp nhận 4–12)",
+      "Đồng thuận"
+     ],
+     "at": 3,
+     "c": "green"
+    }
+   ],
+   "lines": [
+    "Đặt các hội cạnh nhau, điểm đồng thuận rõ nhất là ngưỡng 10: SCCM 2024 yêu cầu hai lần liên tiếp.",
+    "ADA 2026 bắt đầu khi tăng dai dẳng từ 10, mức A, và giữ 7,8 đến 10 cho phần lớn người bệnh nặng, cũng mức A; mục tiêu chặt hơn có thể phù hợp ở người chọn lọc nếu không gây hạ đường huyết đáng kể, mức B.",
+    "ESPEN 2023 cho insulin khi glucose vượt 10 ở người được nuôi dưỡng, mức A; SSC 2026 khuyến cáo mạnh bắt đầu insulin từ 10 ở người nhiễm khuẩn huyết.",
+    "ACP 2011 khuyến cáo mạnh không bình thường hoá glucose, nếu dùng insulin thì giữ 7,8 đến 11,1; còn JBDS, viết cho người bệnh ngoài hồi sức, giữ 6 đến 10. Khác biệt duy nhất là cận trên: ADA 10, SCCM và ACP 11,1. Chuyên đề chọn 7,8 đến 10 làm mục tiêu thực hành, vì nằm trong cả hai dải và có mức A của ADA."
+   ],
+   "id": "s03"
+  },
+  {
+   "layout": "flow",
+   "rail": "mt",
+   "chapter": "Dải glucose",
+   "title": "Bản đồ dải glucose trong hồi sức",
+   "ref": "Bảng 3.2 chuyên đề · SCCM 2024 · ADA 2026, tr. S340–S341 · SCCM 2012, KC 2E · tổng hợp từ khuyến cáo, không phải hình gốc",
+   "nodes": [
+    {
+     "id": "a",
+     "t": "&lt; 3,9",
+     "d": "hạ đường huyết · ≤ 2,2 là nặng",
+     "x": 200,
+     "y": 230,
+     "w": 270,
+     "h": 140,
+     "c": "violet",
+     "at": 0
+    },
+    {
+     "id": "b",
+     "t": "4,4–7,7",
+     "d": "KHÔNG nhắm tới (SCCM 2024)",
+     "x": 520,
+     "y": 230,
+     "w": 290,
+     "h": 140,
+     "c": "coral",
+     "at": 1
+    },
+    {
+     "id": "c",
+     "t": "7,8–10,0",
+     "d": "mục tiêu thực hành (ADA, mức A)",
+     "x": 860,
+     "y": 230,
+     "w": 310,
+     "h": 140,
+     "c": "teal",
+     "at": 2
+    },
+    {
+     "id": "d",
+     "t": "10,0–11,1",
+     "d": "SCCM 2024 vẫn chấp nhận",
+     "x": 1200,
+     "y": 230,
+     "w": 290,
+     "h": 140,
+     "c": "amber",
+     "at": 2
+    },
+    {
+     "id": "e",
+     "t": "6,1–7,8",
+     "d": "chỉ ở trung tâm chọn lọc",
+     "x": 360,
+     "y": 520,
+     "w": 290,
+     "h": 140,
+     "c": "blue",
+     "at": 3
+    },
+    {
+     "id": "f",
+     "t": "≥ 10 × 2 lần",
+     "d": "bắt đầu insulin",
+     "x": 780,
+     "y": 520,
+     "w": 290,
+     "h": 140,
+     "c": "coral",
+     "at": 3
+    },
+    {
+     "id": "g",
+     "t": "≤ 13,9",
+     "d": "suy thận nặng, nguy cơ hạ ĐH cao (ADA)",
+     "x": 1180,
+     "y": 520,
+     "w": 320,
+     "h": 140,
+     "c": "green",
+     "at": 4
+    }
+   ],
+   "edges": [
+    {
+     "a": "a",
+     "b": "b",
+     "c": "violet",
+     "at": 1
+    },
+    {
+     "a": "b",
+     "b": "c",
+     "c": "teal",
+     "at": 2
+    },
+    {
+     "a": "c",
+     "b": "d",
+     "c": "amber",
+     "at": 2
+    }
+   ],
+   "note": {
+    "t": "Đơn vị mmol/L · 7,8 = 140 mg/dL · 10 = 180 mg/dL · 11,1 = 200 mg/dL",
+    "at": 0,
+    "c": "blue",
+    "y": 40
+   },
+   "lines": [
+    "Hãy hình dung các con số trên một trục. Dưới 3,9 là hạ đường huyết, từ 2,2 trở xuống là nặng.",
+    "Dải 4,4 đến 7,7 là vùng SCCM 2024 khuyến cáo không nhắm tới, vì đó là vùng của kiểm soát chặt trong các thử nghiệm.",
+    "Mục tiêu thực hành là 7,8 đến 10; SCCM 2024 chấp nhận rộng tới 11,1.",
+    "Dải 6,1 đến 7,8 chỉ chấp nhận ở trung tâm chọn lọc. Và insulin bắt đầu khi glucose từ 10 trở lên hai lần liên tiếp.",
+    "Ở người suy thận nặng, lọc máu, nguy cơ hạ đường huyết cao hoặc bệnh giai đoạn cuối, ADA chấp nhận glucose tới 13,9: nới phía trên để giảm nguy cơ ở phía dưới."
+   ],
+   "id": "s04"
+  },
+  {
+   "layout": "cards",
+   "rail": "mt",
+   "chapter": "Nhóm đặc biệt",
+   "title": "Các nhóm cần cân nhắc riêng",
+   "ref": "SCCM 2024, tr. 4–7 · SCCM 2012, KC 2E · ADA 2026 · JBDS 09 · TGC-fast · LUCID · HALF-PINT (Agus 2017)",
+   "cards": [
+    {
+     "tag": "PHẪU THUẬT TIM",
+     "t": "Xử trí như người bệnh nặng chung",
+     "d": "Phân nhóm: tử vong ICU RR 0,43 (2 RCT) nhưng hạ ĐH nặng RR 4,0 · ADA: 6,1–7,8 có thể phù hợp",
+     "c": "coral",
+     "at": 0
+    },
+    {
+     "tag": "TỔN THƯƠNG NÃO",
+     "t": "Tránh &lt; 5,6 mmol/L khi truyền insulin",
+     "d": "SCCM 2012 · JBDS: không để &lt; 6 ở đột quỵ, hội chứng vành cấp",
+     "c": "violet",
+     "at": 1
+    },
+    {
+     "tag": "CÓ ĐTĐ",
+     "t": "Chưa có mục tiêu riêng",
+     "d": "6 RCT: RR tử vong 1,12 (0,97–1,29), chắc chắn thấp · tránh kéo quá thấp ở HbA1c cao",
+     "c": "amber",
+     "at": 2
+    },
+    {
+     "tag": "TRẺ EM · HALF-PINT",
+     "t": "713 trẻ: chặt không lợi",
+     "d": "Nhiễm khuẩn 3,4% vs 1,1% · hạ ĐH 5,2% vs 2,0%",
+     "c": "teal",
+     "at": 3
+    }
+   ],
+   "lines": [
+    "Phẫu thuật tim là nơi kiểm soát chặt từng cho kết quả tốt nhất. Phân nhóm của SCCM 2024 thấy tử vong hồi sức giảm, nguy cơ tương đối 0,43, nhưng chỉ có 2 thử nghiệm, bị chi phối bởi một thử nghiệm, và hạ đường huyết nặng tăng với nguy cơ tương đối 4. Hội đồng kết luận xử trí như người bệnh nặng nói chung; ADA cho rằng 6,1 đến 7,8 có thể phù hợp nếu không gây hạ đường huyết đáng kể.",
+    "Ở người tổn thương não, SCCM 2012 đề nghị tránh glucose dưới 5,6 khi truyền insulin, và xử trí hạ đường huyết ngay khi glucose dưới 5,6. JBDS khuyên không để dưới 6 ở người đột quỵ và hội chứng vành cấp.",
+    "Với người đái tháo đường, SCCM 2024 ghi nhận tín hiệu tăng tử vong khi kiểm soát chặt trong 6 thử nghiệm, nguy cơ tương đối 1,12, mức chắc chắn thấp, nhưng chưa đủ bằng chứng để đặt mục tiêu riêng. Bằng chứng hiện có đủ để tránh kéo glucose quá thấp ở người HbA1c cao, nhưng chưa đủ để đặt mục tiêu cao hơn.",
+    "Ở trẻ em, thử nghiệm HALF-PINT trên 713 trẻ so sánh 4,4 đến 6,1 với 8,3 đến 10: số ngày không nằm hồi sức như nhau, nhưng nhóm chặt nhiều nhiễm khuẩn liên quan chăm sóc hơn, 3,4% so với 1,1%, và hạ đường huyết 5,2% so với 2%. SCCM 2024 khuyến cáo mạnh không nhắm 4,4 đến 7,7 ở trẻ bệnh nặng."
+   ],
+   "id": "s05"
+  },
+  {
+   "layout": "flow",
+   "rail": "do",
+   "chapter": "Mẫu máu",
+   "title": "Lấy máu ở đâu: thứ bậc mẫu máu",
+   "ref": "SCCM 2012 (chắc chắn vừa) · SCCM 2024 · Inoue 2013 · ADA 2026 · tổng hợp từ khuyến cáo, không phải hình gốc",
+   "nodes": [
+    {
+     "id": "a",
+     "t": "Máu động mạch",
+     "d": "gần huyết tương xét nghiệm nhất · ưu tiên máy khí máu",
+     "x": 300,
+     "y": 250,
+     "w": 380,
+     "h": 150,
+     "c": "teal",
+     "at": 0
+    },
+    {
+     "id": "v",
+     "t": "Máu tĩnh mạch",
+     "d": "chấp nhận nếu không lẫn dịch có dextrose",
+     "x": 780,
+     "y": 250,
+     "w": 380,
+     "h": 150,
+     "c": "blue",
+     "at": 1
+    },
+    {
+     "id": "c",
+     "t": "Mao mạch đầu ngón",
+     "d": "lệch khi tụt huyết áp, phù, vận mạch",
+     "x": 1260,
+     "y": 250,
+     "w": 380,
+     "h": 150,
+     "c": "coral",
+     "at": 2
+    },
+    {
+     "id": "r",
+     "t": "Không khớp lâm sàng?",
+     "d": "đo lại; vẫn vậy → gửi phòng xét nghiệm (ADA)",
+     "x": 780,
+     "y": 540,
+     "w": 520,
+     "h": 140,
+     "c": "amber",
+     "at": 4
+    }
+   ],
+   "edges": [
+    {
+     "a": "a",
+     "b": "v",
+     "c": "blue",
+     "at": 1,
+     "label": "kém hơn"
+    },
+    {
+     "a": "v",
+     "b": "c",
+     "c": "coral",
+     "at": 2,
+     "label": "kém hơn"
+    },
+    {
+     "a": "c",
+     "b": "r",
+     "c": "amber",
+     "at": 4
+    }
+   ],
+   "note": {
+    "t": "Sốc · vận mạch · phù nặng · truyền insulin kéo dài → máu động mạch hoặc tĩnh mạch",
+    "at": 3,
+    "c": "coral",
+    "y": 40
+   },
+   "lines": [
+    "Hướng dẫn SCCM đặt ra một thứ bậc mẫu máu. Mẫu động mạch cho kết quả gần với glucose huyết tương ở phòng xét nghiệm nhất.",
+    "Mẫu tĩnh mạch chấp nhận được nếu không lẫn dịch truyền, nhất là khi lấy qua catheter nhiều nòng đang truyền dextrose.",
+    "Mẫu mao mạch đầu ngón tay lệch không hằng định khi tụt huyết áp, phù hay dùng vận mạch. Và ngay cả với mẫu động mạch hoặc tĩnh mạch, máy đo tại giường vẫn có thể lệch hơn 20% so với phòng xét nghiệm.",
+    "Vì vậy SCCM 2012 đề nghị, mức chắc chắn vừa, dùng máu toàn phần động mạch hoặc tĩnh mạch thay cho máu đầu ngón tay ở người sốc, dùng vận mạch, phù ngoại vi nặng, và mọi người đang truyền insulin kéo dài. SCCM 2024 giữ cùng tinh thần ưu tiên máu động mạch hoặc tĩnh mạch.",
+    "Và quy tắc đơn giản của ADA: khi kết quả tại giường không khớp lâm sàng, đo lại; nếu lần hai vẫn tương tự, gửi mẫu về phòng xét nghiệm."
+   ],
+   "id": "s06"
+  },
+  {
+   "layout": "bars",
+   "rail": "do",
+   "chapter": "Độ chính xác",
+   "title": "Sai số lớn nhất ở đúng vùng nguy hiểm nhất",
+   "ref": "Inoue và cs. 2013 (tổng quan hệ thống, 21 nghiên cứu) · vùng hạ đường huyết: &lt; 81 mg/dL",
+   "groups": [
+    {
+     "t": "Máy cầm tay · máu mao mạch",
+     "d": "OR sai số ở vùng thấp · P = 0,03",
+     "at": 0,
+     "c": "amber",
+     "bars": [
+      {
+       "k": "OR",
+       "v": 1.84,
+       "lab": "1,84"
+      },
+      {
+       "k": "Mốc",
+       "v": 1.0,
+       "lab": "1,0"
+      }
+     ]
+    },
+    {
+     "t": "Máy cầm tay · máu động mạch",
+     "d": "OR sai số ở vùng thấp · P = 0,02",
+     "at": 1,
+     "c": "coral",
+     "hl": true,
+     "bars": [
+      {
+       "k": "OR",
+       "v": 2.33,
+       "lab": "2,33"
+      },
+      {
+       "k": "Mốc",
+       "v": 1.0,
+       "lab": "1,0"
+      }
+     ]
+    }
+   ],
+   "max": 2.9,
+   "notes": [
+    {
+     "t": "Máy khí máu có xu hướng chính xác hơn (P = 0,20)",
+     "c": "teal",
+     "at": 0
+    },
+    {
+     "t": "Phù, vận mạch, insulin đều tăng sai số",
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "t": "Máy báo 4,5 khi thật là 3,5 → vẫn tiếp tục insulin",
+     "c": "violet",
+     "at": 1
+    }
+   ],
+   "lines": [
+    "Tổng quan hệ thống của Inoue và cộng sự là dữ liệu tổng hợp về độ chính xác của các phương tiện đo trong hồi sức. Máy khí máu có xu hướng chính xác hơn máy cầm tay dùng máu động mạch, dù chưa có ý nghĩa thống kê. Nhưng ở vùng hạ đường huyết, sai số tăng rõ: tỷ số chênh 1,84 với máy cầm tay dùng máu mao mạch.",
+    "Và 2,33 với máy cầm tay dùng máu động mạch. Phù, vận mạch và insulin đều làm tăng sai số. Sai số lớn nhất xuất hiện đúng ở vùng mà sai số nguy hiểm nhất: một máy báo 4,5 trong khi glucose thật là 3,5 có thể khiến phác đồ tiếp tục insulin. Người đang truyền insulin, nhất là khi sốc hoặc phù, nên đo bằng máu động mạch, ưu tiên máy khí máu, và mọi giá trị thấp phải được kiểm lại."
+   ],
+   "id": "s07"
+  },
+  {
+   "layout": "compare",
+   "rail": "do",
+   "chapter": "Tần suất",
+   "title": "Đo bao lâu một lần khi truyền insulin",
+   "ref": "Bảng 4.1 chuyên đề · SCCM 2024, tr. 5, 9 · SCCM 2012, KC 5, tr. 3261 · ADA 2026, tr. S341 · JBDS 09, tr. 21–22 · Goldberg 2004 (Yale)",
+   "head": [
+    "Nguồn",
+    "Tần suất"
+   ],
+   "widths": "0.8fr 3fr",
+   "rows": [
+    {
+     "cells": [
+      "SCCM 2024",
+      "Mỗi giờ hoặc dày hơn khi chưa ổn định · có điều kiện, chắc chắn thấp · đo dày giảm hạ ĐH (6 RCT)"
+     ],
+     "at": 0,
+     "c": "coral"
+    },
+    {
+     "cells": [
+      "SCCM 2012",
+      "Mỗi 1–2 giờ · không ổn định: ít nhất mỗi giờ · sau hạ ĐH: mỗi 15 phút · không đo thường quy mỗi 4 giờ"
+     ],
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "cells": [
+      "ADA 2026",
+      "Mỗi 30 phút đến 2 giờ"
+     ],
+     "at": 1,
+     "c": "teal"
+    },
+    {
+     "cells": [
+      "JBDS 09",
+      "Mỗi giờ suốt thời gian truyền"
+     ],
+     "at": 1,
+     "c": "blue"
+    },
+    {
+     "cells": [
+      "Yale",
+      "Mỗi giờ tới khi 3 giá trị liên tiếp trong mục tiêu → mỗi 2 giờ → ổn định 12–24 giờ: mỗi 4 giờ · đổi tốc độ, dinh dưỡng, vận mạch, corticoid, lọc máu: quay lại mỗi giờ"
+     ],
+     "at": 2,
+     "c": "violet",
+     "hl": true
+    }
+   ],
+   "lines": [
+    "Với người đang truyền insulin, các hướng dẫn thống nhất phải đo dày. SCCM 2024 đề nghị mỗi giờ hoặc dày hơn, kể cả liên tục hoặc gần liên tục khi chưa ổn định. Bằng chứng gồm 6 thử nghiệm cho thấy đo dày giảm hạ đường huyết, dù không ảnh hưởng tử vong.",
+    "SCCM 2012 cụ thể hơn: mỗi 1 đến 2 giờ cho đa số, ít nhất mỗi giờ khi đang chỉnh catecholamine, corticoid hay dextrose, mỗi 15 phút sau hạ đường huyết, và không đo thường quy mỗi 4 giờ. ADA nêu mỗi 30 phút đến 2 giờ; JBDS mỗi giờ suốt thời gian truyền.",
+    "Phác đồ Yale đưa ra cách giãn hợp lý: mỗi giờ đến khi ba giá trị liên tiếp trong mục tiêu, rồi mỗi 2 giờ; ổn định 12 đến 24 giờ thì có thể mỗi 4 giờ. Và quay lại đo mỗi giờ khi đổi tốc độ truyền, thay đổi dinh dưỡng, vận mạch, corticoid, hay bắt đầu hoặc ngừng lọc máu."
+   ],
+   "id": "s08"
+  },
+  {
+   "layout": "stats",
+   "rail": "do",
+   "chapter": "Trễ đo và CGM",
+   "title": "Từng phút trễ đều có ý nghĩa · CGM đến đâu",
+   "ref": "SCCM 2012, tr. 3261 (6 069 đợt truyền, hồi cứu; 12 phút: mô hình hoá) · SCCM 2024 · ADA 2026 (mức B) · Si 2026 (một trung tâm)",
+   "tiles": [
+    {
+     "tag": "TRỄ ĐO",
+     "v": 21.8,
+     "dec": 1,
+     "l": "Phút trễ trung vị khi xảy ra hạ ĐH",
+     "d": "so với mốc 1 giờ · hồi cứu",
+     "c": "coral",
+     "at": 0
+    },
+    {
+     "tag": "MÔ HÌNH HOÁ",
+     "v": 12,
+     "l": "Phút trễ đã có thể gây hạ ĐH nặng",
+     "d": "ước tính từ mô hình",
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "tag": "CGM · CÔNG ĐIỀU DƯỠNG",
+     "v": 19,
+     "l": "Phút công điều dưỡng giảm mỗi 24 giờ (1 RCT)",
+     "d": "phần lớn dùng ngoài nhãn trong ICU",
+     "c": "teal",
+     "at": 2
+    },
+    {
+     "tag": "CGM · SO VỚI KHÍ MÁU",
+     "v": 10.69,
+     "dec": 2,
+     "pre": "MARD ",
+     "suf": "%",
+     "l": "Nhiễm khuẩn huyết, Trung Quốc",
+     "d": "chưa báo cáo kết cục lâm sàng",
+     "c": "blue",
+     "at": 3
+    }
+   ],
+   "cols": 4,
+   "note": {
+    "t": "ADA: chưa có CGM được FDA duyệt trong bệnh viện · CGM cá nhân dùng tiếp kèm đo tại giường xác nhận",
+    "at": 4,
+    "c": "violet"
+   },
+   "lines": [
+    "SCCM 2012 dẫn một phân tích hồi cứu 6 069 đợt truyền insulin: khi xảy ra hạ đường huyết, lần đo bị trễ trung vị 21,8 phút so với mốc 1 giờ.",
+    "Mô hình hoá còn gợi ý hạ đường huyết nặng có thể xảy ra khi lần đo trễ chỉ 12 phút. Một phác đồ đúng nhưng đo không đúng giờ vẫn có thể gây hạ đường huyết, nên phác đồ tốt phải ghi rõ thời điểm đo tiếp theo.",
+    "Theo dõi glucose liên tục, CGM, hấp dẫn vì có thể phát hiện xu hướng giảm trước khi glucose xuống thấp. SCCM 2024 ghi nhận CGM phần lớn là dùng ngoài nhãn trong hồi sức, vẫn phải kiểm lại bằng xét nghiệm tại giường; một thử nghiệm cho thấy CGM giảm 19 phút công điều dưỡng mỗi 24 giờ.",
+    "Một nghiên cứu ngẫu nhiên một trung tâm ở Trung Quốc năm 2026 trên người nhiễm khuẩn huyết ghi nhận chênh lệch tương đối tuyệt đối trung bình 10,69% so với khí máu động mạch, nhưng chưa báo cáo kết cục lâm sàng.",
+    "ADA 2026 nêu chưa có CGM nào được cơ quan quản lý Hoa Kỳ duyệt dùng trong bệnh viện; người đang dùng CGM cá nhân có thể tiếp tục, kèm đo tại giường để xác nhận. Tóm lại, CGM đầy hứa hẹn nhưng chưa thay được máu động mạch hoặc tĩnh mạch khi chỉnh insulin."
+   ],
+   "id": "s09"
+  },
+  {
+   "layout": "list",
+   "rail": "do",
+   "chapter": "Chỉ số chất lượng",
+   "title": "Ba chỉ số tối thiểu cho một khoa hồi sức",
+   "dense": true,
+   "ref": "SCCM 2012 · SCCM 2024 · gợi ý của người soạn (phụ lục 3)",
+   "items": [
+    {
+     "t": "Tỷ lệ giá trị glucose trong 7,8–10,0 mmol/L",
+     "d": "phát hiện phác đồ quá lỏng",
+     "at": 1,
+     "c": "teal",
+     "n": "1"
+    },
+    {
+     "t": "Tỷ lệ người bệnh có ít nhất một giá trị &lt; 3,9 và &lt; 2,2",
+     "d": "phát hiện phác đồ quá chặt",
+     "at": 2,
+     "c": "coral",
+     "n": "2"
+    },
+    {
+     "t": "Thời gian từ phát hiện đến xử trí hạ đường huyết",
+     "d": "đo chất lượng vận hành",
+     "at": 3,
+     "c": "amber",
+     "n": "3"
+    }
+   ],
+   "lines": [
+    "Một chương trình kiểm soát đường huyết không thể đánh giá bằng cảm nhận. SCCM 2012 khuyến cáo mọi chương trình cần chỉ số chất lượng và an toàn; SCCM 2024 đưa việc chuẩn hoá các chỉ số dao động và thời gian trong mục tiêu vào ưu tiên nghiên cứu.",
+    "Từ đó, một khoa có thể bắt đầu với ba chỉ số đơn giản, là gợi ý của người soạn. Thứ nhất, tỷ lệ giá trị glucose nằm trong 7,8 đến 10.",
+    "Thứ hai, tỷ lệ người bệnh có ít nhất một giá trị dưới 3,9 và dưới 2,2.",
+    "Thứ ba, thời gian từ lúc phát hiện đến lúc xử trí hạ đường huyết. Ba chỉ số này đủ để phát hiện phác đồ quá chặt hay quá lỏng, và tính được từ bảng theo dõi sẵn có."
+   ],
+   "id": "s10"
+  },
+  {
+   "layout": "quiz",
+   "rail": "do",
+   "chapter": "Tình huống",
+   "title": "Tình huống: máy đầu ngón báo 3,6",
+   "ref": "Ca giả định · áp dụng SCCM 2012 (mẫu máu; xử trí &lt; 3,9), Inoue 2013, ADA 2026, JBDS 09",
+   "case": "Nam 70 tuổi, sốc nhiễm khuẩn, norepinephrine liều cao, phù chi. Đang truyền insulin 3 đv/giờ. Điều dưỡng đo đầu ngón tay: 3,6 mmol/L. Một giờ trước: 6,2 mmol/L.",
+   "case_at": 0,
+   "q": "Xử trí phù hợp nhất?",
+   "q_at": 1,
+   "options": [
+    "Bỏ qua, vì mao mạch sai số khi sốc",
+    "Ngừng insulin, cho glucose theo phác đồ, kiểm lại ngay bằng máu động mạch, đo lại sau 15 phút",
+    "Giảm insulin còn một nửa, đo lại sau 2 giờ",
+    "Tăng dịch glucose 10%, giữ nguyên insulin"
+   ],
+   "answer": 1,
+   "answer_at": 3,
+   "explain": "&lt; 3,9: ngừng insulin, cho glucose, đo lại 15 phút · sốc, phù, vận mạch → kiểm lại máu động mạch",
+   "countdown": {
+    "after": 2,
+    "s": 8
+   },
+   "lines": [
+    "Tình huống. Một người đàn ông 70 tuổi sốc nhiễm khuẩn, norepinephrine liều cao, phù chi, đang truyền insulin 3 đơn vị mỗi giờ. Điều dưỡng đo đường huyết đầu ngón tay được 3,6; một giờ trước là 6,2.",
+    "Câu hỏi: xử trí nào phù hợp nhất?",
+    "Quý vị có thể tạm dừng video để suy nghĩ.",
+    "Đáp án là phương án thứ hai. Glucose dưới 3,9 khi đang truyền insulin thì ngừng insulin, cho glucose theo phác đồ và đo lại sau 15 phút. Không được bỏ qua chỉ vì nghĩ máy sai, vì sai số cũng có thể theo chiều ngược lại. Đồng thời, người bệnh đang sốc, dùng vận mạch và phù, nên máu đầu ngón tay không đáng tin: kiểm lại ngay bằng máu động mạch, ưu tiên máy khí máu, và từ nay đo bằng máu động mạch. Glucose giảm từ 6,2 xuống nhanh như vậy là tín hiệu để rà lại phác đồ và nguồn glucose. Còn tăng dịch glucose mà giữ insulin là sửa sai chỗ, chúng ta sẽ bàn ở phần bốn."
+   ],
+   "id": "s11"
+  },
+  {
+   "layout": "summary",
+   "rail": "do",
+   "chapter": "Tổng kết",
+   "title": "Ghi nhớ phần 3",
+   "dense": true,
+   "items": [
+    {
+     "t": "Bắt đầu khi ≥ 10 mmol/L hai lần liên tiếp",
+     "d": "rà nguồn glucose trước khi chọn tốc độ insulin",
+     "at": 0,
+     "c": "coral"
+    },
+    {
+     "t": "Mục tiêu 7,8–10,0 · không nhắm 4,4–7,7",
+     "d": "SCCM chấp nhận tới 11,1 · 6,1–7,8 chỉ ở trung tâm chọn lọc",
+     "at": 1,
+     "c": "teal"
+    },
+    {
+     "t": "Nhóm đặc biệt",
+     "d": "não: tránh &lt; 5,6 · suy thận nặng: tới 13,9 · ĐTĐ: chưa có đích riêng",
+     "at": 2,
+     "c": "violet"
+    },
+    {
+     "t": "Máu động mạch hoặc tĩnh mạch khi sốc, vận mạch, phù",
+     "d": "sai số máy cầm tay lớn nhất ở vùng thấp",
+     "at": 3,
+     "c": "blue"
+    },
+    {
+     "t": "Đo mỗi giờ khi chưa ổn định",
+     "d": "trễ đo là nguyên nhân hạ đường huyết · CGM chưa thay được",
+     "at": 4,
+     "c": "amber"
+    }
+   ],
+   "lines": [
+    "Tóm lại phần ba. Insulin bắt đầu khi glucose từ 10 trở lên hai lần liên tiếp, và trước đó hãy rà nguồn glucose đang đưa vào.",
+    "Mục tiêu thực hành 7,8 đến 10; không nhắm 4,4 đến 7,7; dải 6,1 đến 7,8 chỉ ở trung tâm chọn lọc.",
+    "Người tổn thương não tránh dưới 5,6; người suy thận nặng có thể chấp nhận tới 13,9; người đái tháo đường chưa có mục tiêu riêng.",
+    "Người sốc, dùng vận mạch hay phù cần máu động mạch hoặc tĩnh mạch, vì sai số máy cầm tay lớn nhất ở vùng thấp.",
+    "Và đo mỗi giờ khi chưa ổn định, vì trễ đo là một nguyên nhân hạ đường huyết. Ở phần cuối, chúng ta đi vào insulin tại giường: cách pha, hai phác đồ mẫu, chuyển sang tiêm dưới da và các bẫy thường gặp. Cảm ơn quý đồng nghiệp đã theo dõi Thư Viện Y Khoa Online."
+   ],
+   "id": "s12"
+  }
+ ]
+}
