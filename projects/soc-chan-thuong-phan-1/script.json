@@ -1,0 +1,836 @@
+{
+ "title": "Sốc chấn thương – Phần 1: Sinh lý bệnh: vì sao người chấn thương chết sớm",
+ "theme": "sinh-ly",
+ "tts": "vieneu",
+ "vieneu": {
+  "voice": "Adam"
+ },
+ "voice": "vi-VN-NamMinhNeural",
+ "rate": "-8%",
+ "series": "THƯ VIỆN Y KHOA ONLINE",
+ "subtitle": "Sốc chấn thương · seri Sốc (8)",
+ "part": "Sốc chấn thương · Phần 1/4",
+ "source_short": "Nguồn: ACS TQIP Transfusion in Trauma 2026 · ATLS 11 (2025) · European guideline 2023 · ESTES 2025 · WSES 2017/2019/2024 · AO Spine 2024 · BTF 4 · ERC 2025 · EAST 2015/2025 · PROMMTT · Brohi 2003 · Ditzel 2020 · Ferrada 2025 · Spaite 2017",
+ "sign": "Thư Viện Y Khoa Online",
+ "lexicon": {
+  "Gayet-Ageron": "ga dê a giơ rông",
+  "CRYOSTAT-2": "cờ rai ô xtát hai",
+  "WSES/EANS": "vê kép ét e ét và e a en ét",
+  "ACS TQIP": "a xê ét tê kíp",
+  "WSES-TBI": "vê kép ét e ét",
+  "AO Spine": "a ô xờ pai",
+  "FiiRST-2": "phớt hai",
+  "UK-REBOA": "iu kê rê bô a",
+  "Vasudeva": "va xu đê va",
+  "Richards": "ri chát",
+  "PROMMTT": "prôm",
+  "CRASH-2": "cờ rát hai",
+  "CRASH-3": "cờ rát ba",
+  "CONTROL": "con trôn",
+  "STASCIS": "xtát xít",
+  "MATTERs": "ma tơ",
+  "Ferrada": "phe ra đa",
+  "Holcomb": "hôn cơm",
+  "Nalliah": "na li a",
+  "Ibrahim": "ip ra him",
+  "mL/phút": "mi li lít mỗi phút",
+  "PROPPR": "prốp pơ",
+  "NASCIS": "nát xít",
+  "4F-PCC": "pê xê xê bốn yếu tố",
+  "rFVIIa": "yếu tố bảy hoạt hoá tái tổ hợp",
+  "Ditzel": "đít dơn",
+  "Spaite": "xpết",
+  "Seamon": "xi mân",
+  "Hauser": "hao dơ",
+  "Bulger": "bun giơ",
+  "mmol/L": "mi li mol mỗi lít",
+  "BTF 4": "bê tê ép bốn",
+  "ESTES": "e ét tét",
+  "REBOA": "rê bô a",
+  "LTOWB": "máu toàn phần nhóm O hiệu giá thấp",
+  "TRAIN": "trên",
+  "PATCH": "pát",
+  "SWiFT": "xuýt",
+  "TOWAR": "tô oa",
+  "TROOP": "trúp",
+  "Brohi": "brô hi",
+  "eFAST": "e phát",
+  "ROTEM": "rô tem",
+  "DDAVP": "đê đê a vê pê",
+  "PaCO₂": "pa CO hai",
+  "EtCO₂": "e tê CO hai",
+  "mL/kg": "mi li lít mỗi ký",
+  "mg/kg": "mi li gam mỗi ký",
+  "IU/kg": "đơn vị mỗi ký",
+  "mg/dL": "mi li gam mỗi đề xi lít",
+  "ATLS": "a tê eo ét",
+  "WSES": "vê kép ét e ét",
+  "EANS": "e a en ét",
+  "EAST": "i xờ",
+  "DOAC": "đô ác",
+  "Izzy": "i di",
+  "Lamb": "lam",
+  "Burt": "bớt",
+  "Kwon": "quan",
+  "FAST": "phát",
+  "ARDS": "a rờ đê ét",
+  "ROSC": "rót",
+  "aPTT": "a pê tê tê",
+  "PaO₂": "pa ô hai",
+  "SpO₂": "SpO hai",
+  "mmHg": "mi li mét thuỷ ngân",
+  "g/dL": "gam mỗi đề xi lít",
+  "ACS": "a xê ét",
+  "BTF": "bê tê ép",
+  "ERC": "e rờ xê",
+  "MHP": "em hát pê",
+  "ROC": "rốc",
+  "PCC": "pê xê xê",
+  "GCS": "gờ xê ét",
+  "ICP": "i xê pê",
+  "CPP": "xê pê pê",
+  "MAP": "máp",
+  "ISS": "i ét ét",
+  "VHA": "vê hát a",
+  "PEA": "pê e a",
+  "ALS": "a eo ét",
+  "RhD": "rờ hát đê",
+  "iCa": "can xi ion hoá",
+  "INR": "i en rờ",
+  "g/L": "gam mỗi lít",
+  "IO": "đường tuỷ xương"
+ },
+ "brand": {
+  "next": "Phần 2: 60 phút đầu và hồi sức kiểm soát tổn thương"
+ },
+ "scenes": [
+  {
+   "layout": "title",
+   "chapter": "Mở đầu",
+   "kicker": "SỐC CHẤN THƯƠNG · PHẦN 1/4",
+   "title": "Vì sao người chấn thương<br>chết sớm",
+   "subtitle": "Thời gian · đông máu · calci · đường thở · não và tuỷ",
+   "badges": [
+    {
+     "t": "60% tử vong trong 3 giờ",
+     "c": "coral",
+     "at": 1
+    },
+    {
+     "t": "Kim cương chết người",
+     "c": "amber",
+     "at": 2
+    },
+    {
+     "t": "Tuần hoàn trước đường thở",
+     "c": "teal",
+     "at": 3
+    }
+   ],
+   "note": "ATLS 11 · PROMMTT 2013 · Brohi 2003 · Ditzel 2020 · Vasudeva 2021 · Ferrada 2025 · Spaite 2017 · Nalliah 2025 · Izzy 2024",
+   "note_at": 3,
+   "lines": [
+    "Thưa quý đồng nghiệp, chào mừng quý vị đến với chuyên đề thứ tám của seri Sốc: sốc chấn thương.",
+    "Hãy bắt đầu bằng một người bệnh: nam 45 tuổi, tai nạn xe máy, huyết áp 78 trên 50, mạch 128, khung chậu mất vững, tri giác lơ mơ. Câu hỏi đầu tiên: đây chỉ là mất máu?",
+    "Phần một trả lời bằng sinh lý bệnh: vì sao người chấn thương chết sớm, vì sao đông máu hỏng ngay từ lúc nhập viện, và vì sao calci được xếp ngang hàng với nhiệt độ, toan và đông máu.",
+    "Chúng ta cũng sẽ thấy vì sao đặt ống nội khí quản sớm có thể làm ngừng tim, và vì sao chấn thương sọ não và tuỷ đảo ngược nhiều nguyên tắc quen thuộc. Phần sinh lý chung của sốc mất máu đã có ở chuyên đề 4, ở đây chỉ nhắc lại khi cần."
+   ],
+   "id": "s01"
+  },
+  {
+   "layout": "cards",
+   "chapter": "Một cụm, không phải một loại",
+   "title": "Sốc chấn thương là một cụm lâm sàng",
+   "ref": "ATLS 11, tr. 80, 82, 91, 96",
+   "cards": [
+    {
+     "tag": "MẤT MÁU",
+     "t": "Thường gặp nhất",
+     "d": "Ngoài cơ thể · ngực · bụng · khung chậu · xương dài",
+     "c": "coral",
+     "at": 0,
+     "hl": true
+    },
+    {
+     "tag": "TẮC NGHẼN",
+     "t": "Giải áp mới đỡ",
+     "d": "Tràn khí, tràn máu màng phổi áp lực · chèn ép tim",
+     "c": "blue",
+     "at": 1
+    },
+    {
+     "tag": "TIM",
+     "t": "Chấn thương tim kín",
+     "d": "Đụng dập · loạn nhịp · block · nhồi máu cơ tim gây tai nạn",
+     "c": "violet",
+     "at": 2
+    },
+    {
+     "tag": "PHÂN BỐ",
+     "t": "Sốc thần kinh",
+     "d": "Tổn thương tuỷ cổ, ngực cao · hiếm: phản vệ, nhiễm khuẩn",
+     "c": "amber",
+     "at": 3
+    }
+   ],
+   "lines": [
+    "ATLS bản 11 không xem sốc chấn thương là một loại sốc riêng. Mất máu là nguyên nhân thường gặp nhất, nhưng không phải duy nhất.",
+    "Có thể chồng sốc tắc nghẽn: tràn khí màng phổi áp lực, tràn máu màng phổi áp lực, chèn ép tim. Những trường hợp này không đáp ứng truyền máu cho tới khi được giải áp.",
+    "Có thể có sốc tim do chấn thương tim kín: từ loạn nhịp nhẹ tới suy tim. Ở người già, nhồi máu cơ tim có khi xảy ra trước và chính là nguyên nhân gây tai nạn.",
+    "Và sốc phân bố, mà cơ chế thường gặp nhất ở người chấn thương là tổn thương tuỷ sống gây sốc thần kinh. Mỗi loại cần một can thiệp riêng, nên khi người bệnh không đáp ứng hồi sức, việc đầu tiên là đi tìm nguyên nhân không do mất máu."
+   ],
+   "id": "s02"
+  },
+  {
+   "layout": "stats",
+   "chapter": "Thời gian",
+   "title": "Chết vì chảy máu xảy ra rất sớm",
+   "ref": "PROMMTT, Holcomb, JAMA Surg 2013, pdf 4, 6 · ERC 2025, tr. 110775–110776",
+   "tiles": [
+    {
+     "tag": "3 GIỜ ĐẦU",
+     "v": 60,
+     "suf": "%",
+     "l": "Tử vong do xuất huyết",
+     "d": "81% trong 6 giờ · 94% trong 24 giờ",
+     "c": "coral",
+     "at": 0
+    },
+    {
+     "tag": "TRUNG VỊ",
+     "v": 2.6,
+     "dec": 1,
+     "suf": " giờ",
+     "l": "Từ nhập viện tới tử vong",
+     "d": "Khoảng tứ phân vị 1,7–5,4",
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "tag": "CÓ THỂ PHÒNG",
+     "v": 29,
+     "suf": "%",
+     "l": "Tử vong trước viện, đô thị Mỹ",
+     "d": "Đức 15,1% · Úc 20% · chảy máu đứng đầu",
+     "c": "teal",
+     "at": 2
+    }
+   ],
+   "cols": 3,
+   "lines": [
+    "Nghiên cứu PROMMTT ở 10 trung tâm chấn thương cấp một của Mỹ theo dõi những người bệnh truyền từ 3 đơn vị máu trong 24 giờ.",
+    "60% số tử vong do xuất huyết xảy ra trong 3 giờ đầu, 81% trong 6 giờ, 94% trong 24 giờ. Trung vị từ lúc nhập viện tới tử vong chỉ 2,6 giờ.",
+    "ERC 2025 tổng hợp: tử vong chấn thương có thể phòng được trước viện là 15,1% ở đô thị Đức, 29% ở đô thị Mỹ, 20% ở Úc, và chảy máu ồ ạt là nguyên nhân hàng đầu.",
+    "Hệ quả thực hành rất rõ: mọi quyết định trong giờ đầu phải được đo bằng phút. Cầm máu, truyền máu và đưa người bệnh tới nơi cầm máu dứt điểm là cuộc chạy đua với đồng hồ."
+   ],
+   "id": "s03"
+  },
+  {
+   "layout": "bars",
+   "chapter": "Đông máu",
+   "title": "Rối loạn đông máu có ngay lúc nhập viện",
+   "ref": "Brohi, J Trauma 2003, tr. 1127–1128 · Richards 2023, tr. 4–5",
+   "groups": [
+    {
+     "t": "ISS ≤ 15",
+     "d": "Tỉ lệ rối loạn đông máu",
+     "at": 1,
+     "c": "teal",
+     "bars": [
+      {
+       "k": "ATC",
+       "v": 10.8,
+       "lab": "10,8%"
+      }
+     ]
+    },
+    {
+     "t": "ISS > 15",
+     "d": "Tỉ lệ rối loạn đông máu",
+     "at": 1,
+     "c": "amber",
+     "bars": [
+      {
+       "k": "ATC",
+       "v": 33.1,
+       "lab": "33,1%"
+      }
+     ]
+    },
+    {
+     "t": "ISS > 45",
+     "d": "Tỉ lệ rối loạn đông máu",
+     "at": 1,
+     "c": "coral",
+     "bars": [
+      {
+       "k": "ATC",
+       "v": 61.7,
+       "lab": "61,7%"
+      }
+     ]
+    },
+    {
+     "t": "Tử vong",
+     "d": "Có so với không rối loạn đông máu",
+     "at": 2,
+     "c": "coral",
+     "hl": true,
+     "bars": [
+      {
+       "k": "Có",
+       "v": 46.0,
+       "lab": "46,0%"
+      },
+      {
+       "k": "Không",
+       "v": 10.9,
+       "lab": "10,9%"
+      }
+     ]
+    }
+   ],
+   "max": 70,
+   "notes": [
+    {
+     "tag": "BROHI 2003",
+     "t": "24,4% chấn thương nặng có rối loạn đông máu ngay lúc vào cấp cứu",
+     "at": 0,
+     "c": "blue"
+    },
+    {
+     "tag": "KHÔNG DO DỊCH",
+     "t": "Dịch trước viện trung vị 800 mL · không tương quan với rối loạn đông máu",
+     "at": 0,
+     "c": "teal"
+    },
+    {
+     "tag": "DỊCH LÀM NẶNG",
+     "t": "Tinh thể > 1,5–2 L tăng tử vong · 1:1:1 chỉ còn 65% yếu tố đông máu",
+     "at": 3,
+     "c": "amber"
+    }
+   ],
+   "notes_w": 520,
+   "lines": [
+    "Năm 2003, Brohi lấy mẫu máu động mạch ngay khi người bệnh tới khoa cấp cứu và thấy 24,4% người chấn thương nặng đã có rối loạn đông máu cấp. Điều quan trọng: tình trạng này không tương quan với lượng dịch truyền trước viện, trung vị chỉ 800 mi li lít.",
+    "Tỉ lệ tăng theo độ nặng: 10,8% khi điểm ISS từ 15 trở xuống, 33,1% khi trên 15, và 61,7% khi trên 45.",
+    "Tử vong ở nhóm có rối loạn đông máu là 46%, so với 10,9%, và yếu tố này dự báo tử vong độc lập với độ nặng tổn thương. Nói cách khác, đông máu hỏng là hậu quả của chính chấn thương và sốc, không chỉ của pha loãng.",
+    "Nhưng dịch tinh thể làm tình hình nặng thêm: trên 1,5 đến 2 lít liên quan tăng tử vong. Ngay cả hỗn hợp 1:1:1 cũng chỉ đạt hematocrit 29% và 65% yếu tố đông máu. Đây là nền cho lập luận ủng hộ máu toàn phần ở phần hai."
+   ],
+   "id": "s04"
+  },
+  {
+   "layout": "cycle",
+   "chapter": "Kim cương chết người",
+   "title": "Từ tam chứng tới kim cương chết người",
+   "ref": "Ditzel, J Trauma Acute Care Surg 2020, tr. 4–12 · Vasudeva 2021, tr. 398–401",
+   "cx": 520,
+   "cy": 350,
+   "r": 260,
+   "center": "",
+   "center_at": 0,
+   "nodes": [
+    {
+     "t": "Hạ thân nhiệt",
+     "d": "< 35 °C",
+     "c": "blue",
+     "at": 0
+    },
+    {
+     "t": "Toan",
+     "d": "pH < 7,36",
+     "c": "amber",
+     "at": 0
+    },
+    {
+     "t": "Rối loạn đông máu",
+     "d": "INR ≥ 1,5",
+     "c": "coral",
+     "at": 0
+    },
+    {
+     "t": "Hạ calci",
+     "d": "Calci ion hoá thấp",
+     "c": "violet",
+     "at": 1
+    }
+   ],
+   "side": [
+    {
+     "tag": "TRƯỚC TRUYỀN MÁU",
+     "t": "Khoảng 55–56% đã hạ calci khi vào cấp cứu",
+     "at": 1,
+     "c": "violet"
+    },
+    {
+     "tag": "CITRAT",
+     "t": "1 đơn vị hồng cầu chứa 3 g · máu toàn phần 1,66 g",
+     "at": 2,
+     "c": "amber"
+    },
+    {
+     "tag": "TỬ VONG",
+     "t": "Calci ion hoá < 0,88 mmol/L: tăng gấp 3",
+     "at": 3,
+     "c": "coral"
+    },
+    {
+     "tag": "BẪY",
+     "t": "Mẫu ROTEM, TEG được tái calci hoá · che hạ calci",
+     "at": 4,
+     "c": "blue"
+    }
+   ],
+   "lines": [
+    "Tam chứng tử vong kinh điển gồm hạ thân nhiệt dưới 35 độ, toan máu và rối loạn đông máu. Năm 2020, Ditzel đề xuất thêm đỉnh thứ tư: hạ calci máu, thành kim cương chết người.",
+    "Điều bất ngờ là khoảng 55 đến 56% người chấn thương đã hạ calci ngay khi vào cấp cứu, trước khi nhận bất kỳ chế phẩm máu nào. Ở người truyền máu khối lượng lớn, tỉ lệ lên tới 85 đến 97%.",
+    "Truyền máu làm nặng thêm vì citrat: một đơn vị hồng cầu chứa 3 gam citrat, gần gấp đôi một đơn vị máu toàn phần. Truyền nhanh hơn một đơn vị mỗi 5 phút, hoặc chức năng gan giảm, citrat sẽ tích tụ.",
+    "Hạ calci liên quan tăng tử vong; ngưỡng calci ion hoá dưới 0,88 mi li mol mỗi lít làm tử vong tăng gấp 3 lần. Calci thấp còn làm giảm co bóp cơ tim và kéo dài QT.",
+    "Một bẫy xét nghiệm cần nhớ: mẫu ROTEM và TEG được tái calci hoá trước khi chạy, nên kết quả có thể bình thường trong khi người bệnh đang hạ calci. Phải đo calci ion hoá trên máy khí máu."
+   ],
+   "id": "s05"
+  },
+  {
+   "layout": "flow",
+   "chapter": "Đường thở",
+   "title": "Vì sao đặt ống sớm có thể làm ngừng tim",
+   "ref": "Ferrada, Lancet 2025, tr. 679–682 · ERC 2025, tr. 110758, 110777 · tổng hợp · không phải hình gốc",
+   "nodes": [
+    {
+     "id": "a",
+     "t": "Mất máu ồ ạt",
+     "d": "Sống nhờ co mạch do catecholamine",
+     "x": 300,
+     "y": 190,
+     "w": 460,
+     "h": 110,
+     "c": "coral",
+     "at": 0
+    },
+    {
+     "id": "b",
+     "t": "Khởi mê",
+     "d": "Cắt co mạch bù trừ",
+     "x": 888,
+     "y": 190,
+     "w": 460,
+     "h": 110,
+     "c": "amber",
+     "at": 0
+    },
+    {
+     "id": "c",
+     "t": "Thở áp lực dương",
+     "d": "Giảm thêm hồi lưu tĩnh mạch",
+     "x": 1476,
+     "y": 190,
+     "w": 460,
+     "h": 110,
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "id": "d",
+     "t": "Trụy mạch · ngừng tim",
+     "d": "Ngay sau đặt ống",
+     "x": 1476,
+     "y": 470,
+     "w": 460,
+     "h": 110,
+     "c": "coral",
+     "at": 1
+    },
+    {
+     "id": "e",
+     "t": "Tuần hoàn trước",
+     "d": "Cầm máu · truyền máu trước khởi mê",
+     "x": 300,
+     "y": 470,
+     "w": 460,
+     "h": 110,
+     "c": "teal",
+     "at": 2
+    },
+    {
+     "id": "f",
+     "t": "Buộc phải đặt",
+     "d": "Ketamin hoặc etomidat · giảm liều",
+     "x": 888,
+     "y": 470,
+     "w": 460,
+     "h": 110,
+     "c": "blue",
+     "at": 3
+    }
+   ],
+   "edges": [
+    {
+     "a": "a",
+     "b": "b",
+     "at": 0
+    },
+    {
+     "a": "b",
+     "b": "c",
+     "at": 1
+    },
+    {
+     "a": "c",
+     "b": "d",
+     "at": 1
+    },
+    {
+     "a": "e",
+     "b": "f",
+     "at": 3
+    }
+   ],
+   "note": {
+    "t": "Lơ mơ ở người sốc nặng thường do giảm tưới máu não · hồi sức tuần hoàn có thể phục hồi tri giác",
+    "at": 4,
+    "c": "amber",
+    "y": 650
+   },
+   "lines": [
+    "Người mất máu ồ ạt còn giữ được huyết áp là nhờ co mạch do catecholamine. Thuốc khởi mê cắt đứt cơ chế bù trừ đó.",
+    "Thông khí áp lực dương làm giảm thêm hồi lưu tĩnh mạch vốn đã cạn. Kết quả là tụt huyết áp ngay sau đặt ống, có khi ngừng tim.",
+    "Ferrada và cộng sự trên Lancet 2025 tổng hợp rằng trì hoãn đặt ống để cầm máu và truyền máu trước liên quan giảm tử vong 24 giờ và 30 ngày. ERC 2025 dẫn nghiên cứu quan sát ở người chảy máu ồ ạt có huyết áp tâm thu dưới 90: ưu tiên tuần hoàn trước đường thở cho tử vong 30 ngày thấp hơn.",
+    "Khi buộc phải đặt ống, dùng ketamin hoặc etomidat thay propofol, giảm liều, cân nhắc truyền máu trước khởi mê, cho oxy thụ động hoặc dụng cụ trên thanh môn trong lúc chờ. Can thiệp mạch cầm máu có thể làm dưới an thần.",
+    "Một điểm rất hay gặp: người sốc mất máu nặng lơ mơ thường do giảm tưới máu não, không phải chấn thương sọ não. Hồi sức tuần hoàn có thể phục hồi tri giác mà không cần đặt ống ngay. Dĩ nhiên, vẫn phải tránh SpO₂ dưới 90%."
+   ],
+   "id": "s06"
+  },
+  {
+   "layout": "curve",
+   "chapter": "Não",
+   "title": "Chấn thương sọ não: không có huyết áp an toàn",
+   "ref": "Vẽ lại theo Spaite, JAMA Surg 2017, E1–E7 · minh hoạ định tính",
+   "xl": "Huyết áp tâm thu thấp nhất trước viện (40 → 120 mmHg)",
+   "yl": "Nguy cơ tử vong hiệu chỉnh",
+   "curves": [
+    {
+     "pts": [
+      [
+       0,
+       92
+      ],
+      [
+       25,
+       72
+      ],
+      [
+       50,
+       52
+      ],
+      [
+       75,
+       32
+      ],
+      [
+       100,
+       12
+      ]
+     ],
+     "c": "coral",
+     "label": "Tuyến tính, không điểm uốn",
+     "at": 1
+    }
+   ],
+   "points": [
+    {
+     "x": 62,
+     "y": 42,
+     "t": "Mỗi +10 mmHg: odds tử vong −18,8%",
+     "c": "amber",
+     "at": 2,
+     "dx": 40,
+     "dy": -80
+    }
+   ],
+   "notes": [
+    {
+     "tag": "EPIC",
+     "t": "3.844 người chấn thương sọ não vừa – nặng",
+     "at": 0,
+     "c": "blue"
+    },
+    {
+     "tag": "110 → 100",
+     "t": "Nguy cơ tăng ngang 90 → 80",
+     "at": 3,
+     "c": "coral"
+    },
+    {
+     "tag": "THIẾU OXY",
+     "t": "Odds tử vong gần gấp đôi · OR 1,89",
+     "at": 4,
+     "c": "amber"
+    },
+    {
+     "tag": "GIỚI HẠN",
+     "t": "Quan sát · chưa chứng minh nâng HA cải thiện sống còn",
+     "at": 5,
+     "c": "teal"
+    }
+   ],
+   "lines": [
+    "Bây giờ đến não. Nghiên cứu EPIC của Spaite năm 2017 trên 3.844 người chấn thương sọ não vừa và nặng.",
+    "Quan hệ giữa huyết áp tâm thu thấp nhất trước viện, trong khoảng 40 đến 119, và nguy cơ tử vong là một đường thẳng, không có điểm uốn.",
+    "Mỗi 10 mi li mét thuỷ ngân tăng thêm giảm 18,8% odds tử vong.",
+    "Nghĩa là tụt từ 110 xuống 100 nguy hiểm ngang tụt từ 90 xuống 80. Ngưỡng 90 quen thuộc không phải là ngưỡng an toàn với não.",
+    "Thiếu oxy trước viện làm odds tử vong tăng gần gấp đôi, độc lập với huyết áp.",
+    "Đây là nghiên cứu quan sát, chưa chứng minh nâng huyết áp lên đích cao hơn cải thiện sống còn. Nhưng nó giải thích vì sao các hội bỏ hạ huyết áp cho phép khi có chấn thương sọ não nặng, như ta sẽ thấy ở phần hai."
+   ],
+   "id": "s07"
+  },
+  {
+   "layout": "compare",
+   "chapter": "Tuỷ",
+   "title": "Sốc thần kinh không phải sốc tuỷ",
+   "ref": "Nalliah 2025, pdf 1–4 · Izzy, Neurocrit Care 2024, tr. 57 · ATLS 11, tr. 85",
+   "head": [
+    "",
+    "Sốc thần kinh",
+    "Sốc tuỷ"
+   ],
+   "widths": "0.8fr 1.7fr 1.5fr",
+   "rows": [
+    {
+     "cells": [
+      "Bản chất",
+      "Sốc phân bố · suy tự chủ cấp",
+      "Mất phản xạ thoáng qua · không phải sốc tuần hoàn"
+     ],
+     "at": 0,
+     "c": "teal"
+    },
+    {
+     "cells": [
+      "Mức tổn thương",
+      "Tại hoặc trên T6 (cổ, ngực cao)",
+      "Bất kỳ mức nào"
+     ],
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "cells": [
+      "Biểu hiện",
+      "Tụt HA · nhịp chậm · da ấm · rối loạn điều nhiệt",
+      "Mất phản xạ hành – hang · bí tiểu · liệt mềm"
+     ],
+     "at": 2,
+     "c": "coral"
+    },
+    {
+     "cells": [
+      "Nguy hiểm",
+      "Không tăng nhịp, không co mạch bù được · có thể vô tâm thu",
+      "Dễ nhầm với sốc thần kinh"
+     ],
+     "at": 3,
+     "c": "violet"
+    }
+   ],
+   "lines": [
+    "Hai thuật ngữ hay bị dùng lẫn. Sốc thần kinh là sốc phân bố do suy tự chủ cấp; sốc tuỷ là mất phản xạ thoáng qua sau tổn thương tuỷ, không phải một tình trạng sốc tuần hoàn.",
+    "Sốc thần kinh xảy ra khi tổn thương tại hoặc trên T6, vì đường ra giao cảm tới tim và giường mạch tạng nằm ở cột trung gian bên từ T1 tới L2. Sốc tuỷ gặp ở bất kỳ mức nào.",
+    "Sốc thần kinh biểu hiện tụt huyết áp, nhịp chậm, da ấm và rối loạn điều nhiệt. Sốc tuỷ là mất phản xạ hành – hang, bí tiểu, liệt mềm.",
+    "Điểm nguy hiểm nhất của sốc thần kinh: mất phản xạ áp lực và giảm tiết norepinephrine, nên người bệnh không thể tăng nhịp hay co mạch bù trừ. Dây X chiếm ưu thế có thể gây nhịp chậm nặng, thậm chí vô tâm thu."
+   ],
+   "id": "s08"
+  },
+  {
+   "layout": "compare",
+   "chapter": "Phân biệt",
+   "title": "Phân biệt các loại sốc trong chấn thương",
+   "ref": "ATLS 11, tr. 82, 85, 92–94 · bảng tổng hợp",
+   "head": [
+    "",
+    "Mất máu",
+    "Tắc nghẽn",
+    "Thần kinh",
+    "Tim"
+   ],
+   "widths": "0.8fr 1.3fr 1.3fr 1.3fr 1.1fr",
+   "rows": [
+    {
+     "cells": [
+      "Mạch",
+      "Nhanh (có thể không: người già, chẹn beta)",
+      "Nhanh",
+      "<b>Chậm</b>",
+      "Loạn nhịp, block"
+     ],
+     "at": 0,
+     "c": "teal"
+    },
+    {
+     "cells": [
+      "Da",
+      "Lạnh, co mạch",
+      "Lạnh",
+      "<b>Ấm</b>",
+      "Lạnh"
+     ],
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "cells": [
+      "Dấu riêng",
+      "Nguồn chảy máu trên khám, eFAST",
+      "TM cổ nổi · mất rì rào · dịch màng tim",
+      "Liệt · mất trương lực hậu môn",
+      "ST chênh · loạn nhịp"
+     ],
+     "at": 2,
+     "c": "coral"
+    },
+    {
+     "cells": [
+      "Đáp ứng máu",
+      "Tạm thời nếu còn chảy",
+      "Không, tới khi giải áp",
+      "Một phần · cần vận mạch",
+      "Kém"
+     ],
+     "at": 3,
+     "c": "violet"
+    }
+   ],
+   "lines": [
+    "Bảng này giúp phân biệt nhanh tại giường. Sốc mất máu có mạch nhanh và da lạnh, nhưng mạch có thể không nhanh ở người già, người dùng chẹn beta hay mang máy tạo nhịp.",
+    "Sốc thần kinh ngược lại: mạch chậm, da ấm. Sốc tắc nghẽn và sốc tim đều lạnh.",
+    "Dấu riêng: nguồn chảy máu trên khám và eFAST; tĩnh mạch cổ nổi, mất rì rào phế nang, dịch màng tim với tắc nghẽn; liệt, tê, mất trương lực hậu môn với sốc thần kinh; ST chênh lên hay block nhĩ thất với chấn thương tim.",
+    "Và đáp ứng: sốc tắc nghẽn không đỡ cho tới khi được giải áp, sốc thần kinh chỉ đáp ứng một phần và cần vận mạch. Lưu ý ATLS: ở người hôn mê, rất khó chẩn đoán sốc thần kinh vì không khám được thiếu hụt thần kinh."
+   ],
+   "id": "s09"
+  },
+  {
+   "layout": "list",
+   "dense": true,
+   "chapter": "Bẫy",
+   "title": "Năm cái bẫy khi nhận diện",
+   "ref": "Nalliah 2025 · AO Spine 2024, tr. 188, 190 · Ferrada 2025, tr. 680 · ATLS 11, tr. 92–93, 209–211 · WSES 2017",
+   "items": [
+    {
+     "t": "Sốc thần kinh không loại trừ mất máu",
+     "d": "Không có nhịp nhanh dù đang chảy máu · luôn tìm nguồn chảy máu trước",
+     "c": "coral",
+     "at": 0,
+     "hl": true
+    },
+    {
+     "t": "Lơ mơ không đồng nghĩa chấn thương sọ não",
+     "d": "Thường do giảm tưới máu não",
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "t": "Người già: sinh hiệu đánh lừa",
+     "d": "Chẹn beta, chẹn kênh calci, máy tạo nhịp · khung chậu hay bị bỏ sót",
+     "c": "blue",
+     "at": 2
+    },
+    {
+     "t": "Thai phụ trông ổn định",
+     "d": "Có thể mất 1.200–1.500 mL trước khi có dấu hiệu",
+     "c": "violet",
+     "at": 3
+    },
+    {
+     "t": "Rượu, chất gây nghiện",
+     "d": "Làm giảm độ tin cậy của tri giác khi đánh giá đáp ứng",
+     "c": "teal",
+     "at": 4
+    }
+   ],
+   "lines": [
+    "Cái bẫy thứ nhất và nguy hiểm nhất: thấy liệt và nhịp chậm rồi quy hết tụt huyết áp cho sốc thần kinh. Người bệnh tổn thương tuỷ có thể đồng thời mất máu, và vì không bù trừ được, họ không có nhịp nhanh dù đang chảy máu. Luôn tìm và loại trừ nguồn chảy máu trước.",
+    "Thứ hai: lơ mơ ở người sốc nặng thường do giảm tưới máu, không nhất thiết là chấn thương sọ não.",
+    "Thứ ba: người già có sinh hiệu đánh lừa vì chẹn beta, chẹn kênh calci, máy tạo nhịp; chảy máu khung chậu ở người già rất hay bị bỏ sót.",
+    "Thứ tư: thai phụ khoẻ mạnh có thể mất 1.200 đến 1.500 mi li lít máu trước khi có dấu hiệu giảm thể tích, trong khi tưới máu tử cung đã giảm.",
+    "Thứ năm: rượu và chất gây nghiện làm tri giác không còn là thước đo đáng tin của đáp ứng hồi sức."
+   ],
+   "id": "s10"
+  },
+  {
+   "layout": "quiz",
+   "chapter": "Tình huống",
+   "title": "Tình huống: ngã cao 4 mét",
+   "ref": "Ca minh hoạ, đã thay đổi chi tiết nhận dạng · Nalliah 2025 · AO Spine 2024 · ATLS 11, tr. 85",
+   "case": "Nữ 30 tuổi, ngã cao 4 m. Liệt tứ chi mức C5. HA 72/40 mmHg, mạch 58 lần/phút, chi ấm. FAST: dịch quanh lách lượng vừa.",
+   "case_at": 0,
+   "q": "Nhận định nào đúng nhất?",
+   "q_at": 1,
+   "options": [
+    "Sốc thần kinh đơn thuần: chỉ cần vận mạch",
+    "Mạch chậm nên loại trừ mất máu",
+    "Sốc hỗn hợp: sốc thần kinh che sốc mất máu · cầm máu và truyền máu trước",
+    "Sốc tuỷ: chờ hết pha mất phản xạ"
+   ],
+   "answer": 2,
+   "answer_at": 3,
+   "countdown": {
+    "after": 2,
+    "s": 8
+   },
+   "explain": "Tổn thương C5 (trên T6) gây sốc thần kinh · mất bù trừ nên không có nhịp nhanh dù đang chảy máu · FAST dương tính = nguồn chảy máu · cầm máu lách, truyền máu, vận mạch là cầu nối",
+   "lines": [
+    "Tình huống. Nữ 30 tuổi ngã cao 4 mét, liệt tứ chi mức C5. Huyết áp 72 trên 40, mạch 58, chi ấm. FAST có dịch quanh lách lượng vừa.",
+    "Nhận định nào đúng nhất?",
+    "Quý vị có thể tạm dừng video để suy nghĩ.",
+    "Đáp án là C. Tổn thương C5 nằm trên T6 nên có sốc thần kinh, giải thích mạch chậm và chi ấm. Nhưng chính vì mất bù trừ giao cảm, người bệnh không thể tăng nhịp dù đang chảy máu, và FAST đã cho thấy nguồn chảy máu ở lách. Đây là sốc hỗn hợp: cầm máu và truyền máu trước, vận mạch chỉ là cầu nối. Sốc tuỷ là mất phản xạ, không giải thích tụt huyết áp. Chúng ta sẽ quay lại ca này ở phần bốn để bàn đích huyết áp."
+   ],
+   "id": "s11"
+  },
+  {
+   "layout": "summary",
+   "chapter": "Tổng kết",
+   "title": "Năm thông điệp mang về",
+   "dense": true,
+   "items": [
+    {
+     "t": "Một cụm, không phải một loại",
+     "d": "Mất máu thường nhất · luôn tìm tắc nghẽn, tim, thần kinh",
+     "c": "teal",
+     "at": 0
+    },
+    {
+     "t": "Đồng hồ tính bằng phút",
+     "d": "60% tử vong do chảy máu trong 3 giờ",
+     "c": "coral",
+     "at": 1
+    },
+    {
+     "t": "Đông máu hỏng từ đầu",
+     "d": "1/4 ca lúc nhập viện · tử vong 46% so với 10,9%",
+     "c": "amber",
+     "at": 2
+    },
+    {
+     "t": "Kim cương chết người",
+     "d": "Một nửa đã hạ calci trước truyền máu",
+     "c": "violet",
+     "at": 3
+    },
+    {
+     "t": "Tuần hoàn trước đường thở",
+     "d": "Não, tuỷ: không có huyết áp an toàn",
+     "c": "blue",
+     "at": 4
+    }
+   ],
+   "lines": [
+    "Tóm lại, thứ nhất: sốc chấn thương là một cụm lâm sàng. Mất máu thường gặp nhất, nhưng luôn phải tìm sốc tắc nghẽn, sốc tim và sốc thần kinh.",
+    "Thứ hai: 60% tử vong do chảy máu xảy ra trong 3 giờ đầu.",
+    "Thứ ba: một phần tư người chấn thương nặng đã có rối loạn đông máu ngay lúc nhập viện, không do dịch truyền.",
+    "Thứ tư: kim cương chết người thêm hạ calci, và khoảng một nửa đã hạ calci trước khi truyền máu.",
+    "Thứ năm: tuần hoàn trước đường thở ở người chảy máu ồ ạt, và với não và tuỷ thì không có huyết áp thấp nào là an toàn. Phần hai: 60 phút đầu và hồi sức kiểm soát tổn thương theo ACS 2026. Cảm ơn quý đồng nghiệp đã theo dõi Thư Viện Y Khoa Online."
+   ],
+   "id": "s12"
+  }
+ ]
+}

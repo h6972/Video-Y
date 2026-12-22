@@ -1,0 +1,829 @@
+{
+ "title": "Sốc chấn thương – Phần 4: Chấn thương sọ não, tuỷ, nhóm đặc biệt và tại giường",
+ "tts": "vieneu",
+ "vieneu": {
+  "voice": "Adam"
+ },
+ "voice": "vi-VN-NamMinhNeural",
+ "rate": "-8%",
+ "series": "THƯ VIỆN Y KHOA ONLINE",
+ "subtitle": "Sốc chấn thương · seri Sốc (8)",
+ "part": "Sốc chấn thương · Phần 4/4",
+ "source_short": "Nguồn: ACS TQIP Transfusion in Trauma 2026 · ATLS 11 (2025) · European guideline 2023 · ESTES 2025 · WSES 2017/2019/2024 · AO Spine 2024 · BTF 4 · ERC 2025 · EAST 2015/2025 · PROMMTT · Brohi 2003 · Ditzel 2020 · Ferrada 2025 · Spaite 2017",
+ "sign": "Thư Viện Y Khoa Online",
+ "lexicon": {
+  "Gayet-Ageron": "ga dê a giơ rông",
+  "CRYOSTAT-2": "cờ rai ô xtát hai",
+  "WSES/EANS": "vê kép ét e ét và e a en ét",
+  "ACS TQIP": "a xê ét tê kíp",
+  "WSES-TBI": "vê kép ét e ét",
+  "AO Spine": "a ô xờ pai",
+  "FiiRST-2": "phớt hai",
+  "UK-REBOA": "iu kê rê bô a",
+  "Vasudeva": "va xu đê va",
+  "Richards": "ri chát",
+  "PROMMTT": "prôm",
+  "CRASH-2": "cờ rát hai",
+  "CRASH-3": "cờ rát ba",
+  "CONTROL": "con trôn",
+  "STASCIS": "xtát xít",
+  "MATTERs": "ma tơ",
+  "Ferrada": "phe ra đa",
+  "Holcomb": "hôn cơm",
+  "Nalliah": "na li a",
+  "Ibrahim": "ip ra him",
+  "mL/phút": "mi li lít mỗi phút",
+  "PROPPR": "prốp pơ",
+  "NASCIS": "nát xít",
+  "4F-PCC": "pê xê xê bốn yếu tố",
+  "rFVIIa": "yếu tố bảy hoạt hoá tái tổ hợp",
+  "Ditzel": "đít dơn",
+  "Spaite": "xpết",
+  "Seamon": "xi mân",
+  "Hauser": "hao dơ",
+  "Bulger": "bun giơ",
+  "mmol/L": "mi li mol mỗi lít",
+  "BTF 4": "bê tê ép bốn",
+  "ESTES": "e ét tét",
+  "REBOA": "rê bô a",
+  "LTOWB": "máu toàn phần nhóm O hiệu giá thấp",
+  "TRAIN": "trên",
+  "PATCH": "pát",
+  "SWiFT": "xuýt",
+  "TOWAR": "tô oa",
+  "TROOP": "trúp",
+  "Brohi": "brô hi",
+  "eFAST": "e phát",
+  "ROTEM": "rô tem",
+  "DDAVP": "đê đê a vê pê",
+  "PaCO₂": "pa CO hai",
+  "EtCO₂": "e tê CO hai",
+  "mL/kg": "mi li lít mỗi ký",
+  "mg/kg": "mi li gam mỗi ký",
+  "IU/kg": "đơn vị mỗi ký",
+  "mg/dL": "mi li gam mỗi đề xi lít",
+  "ATLS": "a tê eo ét",
+  "WSES": "vê kép ét e ét",
+  "EANS": "e a en ét",
+  "EAST": "i xờ",
+  "DOAC": "đô ác",
+  "Izzy": "i di",
+  "Lamb": "lam",
+  "Burt": "bớt",
+  "Kwon": "quan",
+  "FAST": "phát",
+  "ARDS": "a rờ đê ét",
+  "ROSC": "rót",
+  "aPTT": "a pê tê tê",
+  "PaO₂": "pa ô hai",
+  "SpO₂": "SpO hai",
+  "mmHg": "mi li mét thuỷ ngân",
+  "g/dL": "gam mỗi đề xi lít",
+  "ACS": "a xê ét",
+  "BTF": "bê tê ép",
+  "ERC": "e rờ xê",
+  "MHP": "em hát pê",
+  "ROC": "rốc",
+  "PCC": "pê xê xê",
+  "GCS": "gờ xê ét",
+  "ICP": "i xê pê",
+  "CPP": "xê pê pê",
+  "MAP": "máp",
+  "ISS": "i ét ét",
+  "VHA": "vê hát a",
+  "PEA": "pê e a",
+  "ALS": "a eo ét",
+  "RhD": "rờ hát đê",
+  "iCa": "can xi ion hoá",
+  "INR": "i en rờ",
+  "g/L": "gam mỗi lít",
+  "IO": "đường tuỷ xương"
+ },
+ "brand": {
+  "next": "Trọn bộ chuyên đề: thuvienykhoa.online"
+ },
+ "scenes": [
+  {
+   "layout": "title",
+   "chapter": "Mở đầu",
+   "kicker": "SỐC CHẤN THƯƠNG · PHẦN 4/4",
+   "title": "Não, tuỷ, nhóm đặc biệt<br>và tại giường",
+   "subtitle": "Trình tự mổ · đích thần kinh · vận mạch · chống đông · checklist 60 phút",
+   "badges": [
+    {
+     "t": "Cầm máu trước, sọ sau",
+     "c": "coral",
+     "at": 1
+    },
+    {
+     "t": "Không corticoid",
+     "c": "amber",
+     "at": 2
+    },
+    {
+     "t": "Checklist 60 phút",
+     "c": "teal",
+     "at": 3
+    }
+   ],
+   "note": "WSES-TBI 2019 · BTF 4 · WSES/EANS 2024 · AO Spine 2024 · Izzy 2024 · ACS 2026 · ATLS 11 · Ferrada 2025 · liều đã kiểm",
+   "note_at": 3,
+   "lines": [
+    "Thưa quý đồng nghiệp, chào mừng quý vị đến với phần cuối của loạt bài Sốc chấn thương.",
+    "Phần hai đã cho thấy chấn thương sọ não và tổn thương tuỷ đảo ngược logic hạ huyết áp cho phép. Phần này đi tiếp: trình tự mổ, đích thần kinh, và chọn vận mạch trong sốc thần kinh.",
+    "Sau đó là ba nhóm đặc biệt, người cao tuổi, trẻ em, thai phụ, cùng hoá giải thuốc chống đông theo ACS 2026.",
+    "Cuối cùng, chúng ta gom tất cả thành một checklist 60 phút đầu, điểm lại những sai lầm thường gặp, và giải ca bệnh mở đầu của phần một."
+   ],
+   "id": "s01"
+  },
+  {
+   "layout": "flow",
+   "chapter": "Trình tự",
+   "title": "Đa chấn thương có chấn thương sọ não: ai mổ trước",
+   "ref": "WSES-TBI 2019, KC 1–3, 16 · WSES/EANS 2024, KC 1–2, 5 · tổng hợp · không phải hình gốc",
+   "nodes": [
+    {
+     "id": "a",
+     "t": "Chảy máu đe doạ tính mạng",
+     "d": "Mổ hoặc can thiệp mạch cầm máu ngay",
+     "x": 330,
+     "y": 190,
+     "w": 520,
+     "h": 110,
+     "c": "coral",
+     "at": 0
+    },
+    {
+     "id": "b",
+     "t": "Đánh giá thần kinh",
+     "d": "GCS vận động · đồng tử · CT sọ",
+     "x": 960,
+     "y": 190,
+     "w": 460,
+     "h": 110,
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "id": "c",
+     "t": "Mổ thần kinh khẩn",
+     "d": "Sau khi đã kiểm soát chảy máu",
+     "x": 1500,
+     "y": 190,
+     "w": 460,
+     "h": 110,
+     "c": "blue",
+     "at": 1
+    },
+    {
+     "id": "d",
+     "t": "Mổ đa hệ thống đồng thời",
+     "d": "Nếu có quy trình, phòng mổ lai",
+     "x": 960,
+     "y": 470,
+     "w": 520,
+     "h": 110,
+     "c": "violet",
+     "at": 2
+    },
+    {
+     "id": "e",
+     "t": "Tổn thương tuỷ",
+     "d": "Giữ thẳng trục · giải ép trong 24 giờ sau kiểm soát",
+     "x": 330,
+     "y": 470,
+     "w": 520,
+     "h": 110,
+     "c": "teal",
+     "at": 3
+    }
+   ],
+   "edges": [
+    {
+     "a": "a",
+     "b": "b",
+     "at": 1
+    },
+    {
+     "a": "b",
+     "b": "c",
+     "at": 1
+    },
+    {
+     "a": "a",
+     "b": "d",
+     "at": 2
+    },
+    {
+     "a": "a",
+     "b": "e",
+     "at": 3
+    }
+   ],
+   "note": {
+    "t": "Đồng thuận WSES-TBI 100% · WSES/EANS 98,9%",
+    "at": 0,
+    "c": "coral",
+    "y": 650
+   },
+   "lines": [
+    "WSES 2019 trả lời câu hỏi ai mổ trước bằng đồng thuận 100%: người có chảy máu đe doạ tính mạng phải được mổ hoặc can thiệp mạch cầm máu ngay.",
+    "Sau đó đánh giá GCS vận động, đồng tử, chụp CT sọ, và mổ thần kinh khẩn sau khi đã kiểm soát chảy máu.",
+    "Nếu cơ sở có quy trình và phòng mổ lai, có thể mổ đa hệ thống đồng thời.",
+    "Với tổn thương tuỷ, WSES và EANS 2024 cũng đặt cầm máu lên trước, luôn giữ thẳng trục cột sống khi đặt tư thế mổ cấp cứu, và mổ giải ép, cố định tốt nhất trong 24 giờ sau khi đã kiểm soát tình trạng đe doạ tính mạng. Thử nghiệm STASCIS: mổ trong 24 giờ cho 19,8% cải thiện từ hai bậc AIS trở lên, so với 8,8%."
+   ],
+   "id": "s02"
+  },
+  {
+   "layout": "list",
+   "dense": true,
+   "chapter": "Đích sọ não",
+   "title": "Chấn thương sọ não kèm sốc: các đích",
+   "ref": "WSES-TBI 2019, KC 4–10, 14 · BTF 4, tr. 9–12 · ACS 2026, tr. 30–32",
+   "items": [
+    {
+     "t": "CPP ≥ 60 mmHg · ICP > 22 thì điều trị",
+     "d": "BTF 4: CPP 60–70 · không đẩy CPP > 70 bằng dịch, vận mạch",
+     "c": "teal",
+     "at": 0
+    },
+    {
+     "t": "PaO₂ 60–100 · PaCO₂ 35–40 mmHg",
+     "d": "Không tăng thông khí dự phòng · chỉ tạm thời khi tụt kẹt",
+     "c": "blue",
+     "at": 1
+    },
+    {
+     "t": "Hb < 7 khi đang cầm máu · ≤ 9 sau cầm máu",
+     "d": "Cân nhắc truyền ở Hb ≤ 9 theo TRAIN (ACS 2026)",
+     "c": "amber",
+     "at": 2
+    },
+    {
+     "t": "Tiểu cầu > 50.000 · cao hơn nếu mổ thần kinh",
+     "d": "Kể cả đặt đầu dò ICP",
+     "c": "coral",
+     "at": 3
+    },
+    {
+     "t": "Mannitol 0,25–1 g/kg · không corticoid",
+     "d": "Tránh tụt HA · methylprednisolone liều cao: chống chỉ định (Level I)",
+     "c": "violet",
+     "at": 4
+    }
+   ],
+   "lines": [
+    "Đích tưới máu não: CPP từ 60 trở lên theo WSES, 60 đến 70 theo BTF 4, và điều trị khi ICP trên 22. BTF 4 cảnh báo không đẩy CPP trên 70 bằng dịch và vận mạch vì tăng nguy cơ suy hô hấp.",
+    "Khí máu: PaO₂ 60 đến 100, PaCO₂ 35 đến 40. Không tăng thông khí dự phòng, vì co mạch não và giảm hồi lưu ở người đang giảm thể tích; chỉ giảm PaCO₂ tạm thời kèm liệu pháp thẩm thấu khi có dấu tụt kẹt.",
+    "Hemoglobin: truyền khi dưới 7 trong lúc đang cầm máu. Sau cầm máu, ACS 2026 dựa trên thử nghiệm TRAIN khuyên cân nhắc truyền khi hemoglobin từ 9 trở xuống ở chấn thương sọ não và xuất huyết nội sọ.",
+    "Tiểu cầu trên 50 nghìn khi cầm máu, cao hơn nếu mổ thần kinh, kể cả đặt đầu dò ICP.",
+    "Thẩm thấu: BTF 4 giữ mannitol 0,25 đến 1 gam mỗi ký và tránh tụt huyết áp. Và không corticoid: methylprednisolone liều cao làm tăng tử vong, chống chỉ định với chứng cứ Level I."
+   ],
+   "id": "s03"
+  },
+  {
+   "layout": "compare",
+   "chapter": "Tuỷ",
+   "title": "Tổn thương tuỷ: WSES/EANS và AO Spine 2024",
+   "ref": "WSES/EANS 2024, KC 6–16 · AO Spine 2024, tr. 190, 196–209 · Izzy 2024, tr. 64",
+   "head": [
+    "",
+    "WSES/EANS 2024 (đa chấn thương)",
+    "AO Spine 2024"
+   ],
+   "widths": "0.8fr 1.8fr 1.8fr",
+   "rows": [
+    {
+     "cells": [
+      "MAP",
+      "<b>> 85</b> cả khi đang cầm máu (88,6%)",
+      "<b>75–80 tới 90–95</b> · không dùng hạ áp khi tự nhiên > 95"
+     ],
+     "at": 0,
+     "c": "coral",
+     "hl": true
+    },
+    {
+     "cells": [
+      "Thời gian",
+      "—",
+      "3–7 ngày · 24–72 giờ đầu nhạy nhất"
+     ],
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "cells": [
+      "Máu, đông máu",
+      "Hb < 7 · tiểu cầu > 50.000; 75–100.000 khi mổ cột sống · PT, aPTT < 1,5 lần",
+      "Không đề cập"
+     ],
+     "at": 2,
+     "c": "blue"
+    },
+    {
+     "cells": [
+      "Corticoid",
+      "Chống methylprednisolone (89,8%)",
+      "—"
+     ],
+     "at": 3,
+     "c": "violet"
+    }
+   ],
+   "lines": [
+    "Hai hướng dẫn năm 2024 nhìn tổn thương tuỷ từ hai góc. WSES và EANS viết cho bối cảnh đa chấn thương đang chảy máu: huyết áp trung bình trên 85, kể cả khi đang cầm máu và mổ cột sống cấp cứu; thấp hơn chỉ trong thời gian ngắn nhất.",
+    "AO Spine 2024 viết cho tổn thương tuỷ nói chung: tối thiểu 75 đến 80, không chủ động vượt 90 đến 95, trong 3 đến 7 ngày, nhưng không dùng thuốc hạ áp khi huyết áp tự nhiên trên 95. 24 đến 72 giờ đầu có lẽ là giai đoạn nhạy nhất.",
+    "WSES và EANS còn đặt đích máu: hemoglobin dưới 7 thì truyền, tiểu cầu trên 50 nghìn, 75 đến 100 nghìn khi mổ cột sống, PT và aPTT dưới 1,5 lần chứng. AO Spine không đề cập phần này.",
+    "Và methylprednisolone liều cao theo NASCIS: WSES và EANS khuyến cáo mạnh chống dùng, vì tăng nhiễm khuẩn, xuất huyết tiêu hoá, ARDS và tử vong."
+   ],
+   "id": "s04"
+  },
+  {
+   "layout": "cards",
+   "chapter": "Vận mạch",
+   "title": "Sốc thần kinh: chọn vận mạch",
+   "ref": "Izzy, Neurocrit Care 2024, tr. 55–56, 62–63 · AO Spine 2024, tr. 209",
+   "cards": [
+    {
+     "tag": "NOREPINEPHRIN",
+     "t": "Lựa chọn hợp lý",
+     "d": "α1 + β1: tụt HA và nhịp chậm cùng lúc",
+     "items": [
+      "Nhận định của người soạn",
+      "Izzy: α1 và β1 kèm dịch"
+     ],
+     "c": "teal",
+     "at": 0,
+     "hl": true
+    },
+    {
+     "tag": "PHENYLEPHRIN",
+     "t": "Thận trọng trên T6",
+     "d": "Chỉ α1 → nhịp chậm phản xạ",
+     "items": [
+      "Có thể ở tổn thương ngực thấp",
+      "Chỉ có giãn mạch"
+     ],
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "tag": "DOPAMIN",
+     "t": "Nhiều biến chứng tim",
+     "d": "So với phenylephrin",
+     "items": [
+      "Inoue: 69,2% so với 46,5%",
+      "Nhất là người già"
+     ],
+     "c": "coral",
+     "at": 2
+    },
+    {
+     "tag": "CỔ XUYÊN THẤU",
+     "t": "Bất động cổ có hại",
+     "d": "Tăng tử vong ở vết thương xuyên thấu",
+     "items": [
+      "Bảo vệ tuỷ ở chấn thương kín"
+     ],
+     "c": "violet",
+     "at": 3
+    }
+   ],
+   "lines": [
+    "Izzy 2024 khuyên phối hợp dịch với vận mạch có tác dụng an pha một và bê ta một để xử trí đồng thời tụt huyết áp và nhịp chậm. Theo nhận định của người soạn bài, norepinephrin là lựa chọn hợp lý vì đáp ứng cả hai.",
+    "Phenylephrin chỉ có tác dụng an pha một, nên dùng thận trọng khi tổn thương trên T6 vì gây nhịp chậm phản xạ; chỉ cân nhắc ở tổn thương ngực thấp chỉ có giãn mạch.",
+    "AO Spine để bác sĩ điều trị tự chọn vận mạch, nhưng phần bàn luận ghi nhận dopamin liên quan biến chứng tim mạch nhiều hơn phenylephrin, ví dụ nghiên cứu Inoue 69,2% so với 46,5%, nhất là ở người già.",
+    "Một điểm thường bị bỏ qua: bất động cột sống cổ bảo vệ tuỷ ở chấn thương kín, nhưng làm tăng tử vong ở vết thương xuyên thấu vùng cổ."
+   ],
+   "id": "s05"
+  },
+  {
+   "layout": "cards",
+   "chapter": "Nhóm đặc biệt",
+   "title": "Người cao tuổi, trẻ em, thai phụ",
+   "ref": "ACS 2026, tr. 9, 13–14, 20, 23–25, 32 · ATLS 11, tr. 92–93, 209–215 · Ferrada 2025, tr. 681",
+   "cards": [
+    {
+     "tag": "> 65 TUỔI",
+     "t": "Sinh hiệu đánh lừa",
+     "d": "Chỉ số sốc 0,9 · hỏi ngay chống đông",
+     "items": [
+      "Chẹn beta · máy tạo nhịp",
+      "Có thể cần HA cao hơn",
+      "Hb < 8 sau cầm máu"
+     ],
+     "c": "blue",
+     "at": 0
+    },
+    {
+     "tag": "TRẺ EM",
+     "t": "Không hạ HA cho phép",
+     "d": "Tụt HA khi đã mất > 40% thể tích",
+     "items": [
+      "15–20 mL/kg mỗi đợt máu",
+      "Acid tranexamic 25 mg/kg (≤ 2 g)",
+      "Theo dõi calci và kali"
+     ],
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "tag": "THAI PHỤ",
+     "t": "Điều trị mẹ là điều trị thai",
+     "d": "Mất 1.200–1.500 mL mới có dấu hiệu",
+     "items": [
+      "Đẩy tử cung sang trái",
+      "Truyền máu sớm",
+      "Rh âm: Kleihauer-Betke"
+     ],
+     "c": "violet",
+     "at": 2
+    }
+   ],
+   "lines": [
+    "Người trên 65 tuổi: sinh hiệu có thể bình thường dù đang sốc, vì chẹn beta, thuốc hạ áp, máy tạo nhịp. Dùng ngưỡng chỉ số sốc 0,9, hỏi ngay thuốc chống đông và kháng tiểu cầu, có thể cần huyết áp cao hơn, và sau cầm máu có thể lợi khi truyền ở hemoglobin dưới 8.",
+    "Trẻ em: không hạ huyết áp cho phép, vì tụt huyết áp chỉ xuất hiện khi đã mất trên 40% thể tích máu. Mỗi đợt 15 đến 20 mi li lít mỗi ký máu toàn phần hoặc 1:1:1, acid tranexamic 25 mi li gam mỗi ký, tối đa 2 gam, và theo dõi calci ion hoá cùng kali, vì máu dự trữ giàu kali.",
+    "Thai phụ: điều trị mẹ là cách tốt nhất điều trị thai. Thai phụ khoẻ có thể mất 1.200 đến 1.500 mi li lít máu trước khi có dấu hiệu, trong khi thai đã có thể suy. Đẩy tử cung sang trái bằng tay, kể cả khi phải giữ cột sống nằm ngửa, truyền máu sớm, và làm Kleihauer-Betke ở người Rh âm."
+   ],
+   "id": "s06"
+  },
+  {
+   "layout": "compare",
+   "chapter": "Chống đông",
+   "title": "Hoá giải thuốc chống đông (ACS 2026)",
+   "ref": "ACS 2026, tr. 42–46 · ATLS 11, Bảng 6-7, tr. 95 · liều đã kiểm",
+   "head": [
+    "Thuốc",
+    "Hoá giải đầu tay",
+    "Lưu ý"
+   ],
+   "widths": "1fr 2fr 1.6fr",
+   "rows": [
+    {
+     "cells": [
+      "Kháng vitamin K",
+      "<b>4F-PCC</b> 25–50 IU/kg theo INR, hoặc 1.500 IU · <b>kèm vitamin K</b> 5–10 mg TM chậm",
+      "Huyết tương 10–15 mL/kg là hàng hai"
+     ],
+     "at": 0,
+     "c": "teal"
+    },
+    {
+     "cells": [
+      "Ức chế Xa",
+      "<b>4F-PCC</b> 25 IU/kg (nhỏ) · 50 IU/kg (lớn) · hoặc 3.000 IU",
+      "Không dùng huyết tương · andexanet rút khỏi Mỹ 12/2025"
+     ],
+     "at": 1,
+     "c": "coral",
+     "hl": true
+    },
+    {
+     "cells": [
+      "Dabigatran",
+      "<b>Idarucizumab</b> 5 g TM",
+      "PCC hàng hai · lọc máu loại 60%"
+     ],
+     "at": 2,
+     "c": "amber"
+    },
+    {
+     "cells": [
+      "Kháng tiểu cầu + xuất huyết nội sọ cần mổ",
+      "Truyền tiểu cầu",
+      "Ticagrelor < 24 giờ khó hoá giải · DDAVP cân nhắc"
+     ],
+     "at": 3,
+     "c": "violet"
+    }
+   ],
+   "lines": [
+    "Hoá giải chống đông đã có ở chuyên đề 4; đây là bản cập nhật theo ACS 2026. Kháng vitamin K: PCC bốn yếu tố 25 đến 50 đơn vị mỗi ký theo INR, hoặc liều cố định 1.500 đơn vị, kèm vitamin K tĩnh mạch chậm; ATLS 11 ghi liều 5 đến 10 mi li gam. Huyết tương chỉ là hàng hai.",
+    "Thuốc ức chế Xa: PCC bốn yếu tố 25 đơn vị mỗi ký cho chảy máu nhỏ, 50 cho chảy máu lớn, hoặc cố định 3.000 đơn vị. Không dùng huyết tương. Andexanet đã rút khỏi thị trường Mỹ tháng 12 năm 2025.",
+    "Dabigatran: idarucizumab 5 gam tĩnh mạch; PCC hàng hai; lọc máu loại được khoảng 60% trong 2 đến 3 giờ.",
+    "Kháng tiểu cầu kèm xuất huyết nội sọ cần mổ: truyền tiểu cầu; aspirin thường một liều là đủ, ticagrelor trong 24 giờ sau liều khó hoá giải, và có thể cân nhắc một liều DDAVP. Lưu ý: xét nghiệm đông máu thường quy không dùng đơn độc để quyết định hoá giải."
+   ],
+   "id": "s07"
+  },
+  {
+   "layout": "flow",
+   "chapter": "Checklist",
+   "title": "Checklist 60 phút đầu",
+   "ref": "Tổng hợp từ ACS 2026, ATLS 11, ESTES 2025, ERC 2025 · không phải hình gốc",
+   "nodes": [
+    {
+     "id": "a",
+     "t": "1 · Cầm máu ngoài",
+     "d": "Ép · garô · đai chậu",
+     "x": 200,
+     "y": 190,
+     "w": 320,
+     "h": 120,
+     "c": "coral",
+     "at": 0
+    },
+    {
+     "id": "b",
+     "t": "2 · Kích hoạt",
+     "d": "Chỉ số sốc · ABC ≥ 2",
+     "x": 544,
+     "y": 190,
+     "w": 320,
+     "h": 120,
+     "c": "coral",
+     "at": 0
+    },
+    {
+     "id": "c",
+     "t": "3 · Đường truyền",
+     "d": "Trên cơ hoành · xét nghiệm",
+     "x": 888,
+     "y": 190,
+     "w": 320,
+     "h": 120,
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "id": "d",
+     "t": "4 · Máu, acid tranexamic",
+     "d": "Ngừng tinh thể · 2 g",
+     "x": 1232,
+     "y": 190,
+     "w": 320,
+     "h": 120,
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "id": "e",
+     "t": "5 · Calci",
+     "d": "Mỗi ≥ 2 đơn vị",
+     "x": 1576,
+     "y": 190,
+     "w": 320,
+     "h": 120,
+     "c": "teal",
+     "at": 2
+    },
+    {
+     "id": "f",
+     "t": "6 · Đích HA",
+     "d": "Theo tổn thương · trì hoãn đặt ống",
+     "x": 1576,
+     "y": 470,
+     "w": 320,
+     "h": 120,
+     "c": "teal",
+     "at": 2
+    },
+    {
+     "id": "g",
+     "t": "7 · eFAST",
+     "d": "CT chỉ khi HA > 60, không cần can thiệp ngay",
+     "x": 1232,
+     "y": 470,
+     "w": 320,
+     "h": 120,
+     "c": "blue",
+     "at": 3
+    },
+    {
+     "id": "h",
+     "t": "8 · Không đáp ứng",
+     "d": "Mổ, nút mạch, chuyển viện",
+     "x": 888,
+     "y": 470,
+     "w": 320,
+     "h": 120,
+     "c": "blue",
+     "at": 3
+    },
+    {
+     "id": "i",
+     "t": "9 · Chống đông",
+     "d": "Hoá giải theo thuốc",
+     "x": 544,
+     "y": 470,
+     "w": 320,
+     "h": 120,
+     "c": "violet",
+     "at": 4
+    },
+    {
+     "id": "j",
+     "t": "10 · Tạm dừng",
+     "d": "Sau 20–40 đơn vị",
+     "x": 200,
+     "y": 470,
+     "w": 320,
+     "h": 120,
+     "c": "violet",
+     "at": 4
+    }
+   ],
+   "edges": [
+    {
+     "a": "a",
+     "b": "b",
+     "at": 0
+    },
+    {
+     "a": "b",
+     "b": "c",
+     "at": 1
+    },
+    {
+     "a": "c",
+     "b": "d",
+     "at": 1
+    },
+    {
+     "a": "d",
+     "b": "e",
+     "at": 2
+    },
+    {
+     "a": "e",
+     "b": "f",
+     "at": 2
+    },
+    {
+     "a": "f",
+     "b": "g",
+     "at": 3
+    },
+    {
+     "a": "g",
+     "b": "h",
+     "at": 3
+    },
+    {
+     "a": "h",
+     "b": "i",
+     "at": 4
+    },
+    {
+     "a": "i",
+     "b": "j",
+     "at": 4
+    }
+   ],
+   "lines": [
+    "Gom lại thành checklist 60 phút đầu. Một: cầm máu ngoài và đai chậu. Hai: gọi đội chấn thương và kích hoạt quy trình chảy máu khối lượng lớn theo chỉ số sốc hoặc điểm ABC.",
+    "Ba: hai đường truyền lớn trên cơ hoành, lấy hai mẫu định nhóm, đông máu, fibrinogen, khí máu có lactate, calci ion hoá, kali. Bốn: acid tranexamic 2 gam nếu dưới 3 giờ, ngừng tinh thể, truyền máu toàn phần hoặc 1:1:1 qua máy truyền nhanh có làm ấm.",
+    "Năm: calci sau mỗi từ 2 đơn vị qua đường riêng. Sáu: đích huyết áp theo kiểu tổn thương, tránh SpO₂ dưới 90%, trì hoãn đặt ống nếu được.",
+    "Bảy: eFAST tìm tràn khí, chèn ép tim, máu ổ bụng; CT chỉ khi huyết áp tâm thu trên 60 và không cần can thiệp ngay. Tám: không đáp ứng thì đi mổ, nút mạch hoặc chuyển viện, và tìm nguyên nhân không do mất máu.",
+    "Chín: hoá giải thuốc chống đông theo loại thuốc. Mười: tạm dừng đánh giá sau 20 đến 40 đơn vị, dừng quy trình khi đã cầm máu."
+   ],
+   "id": "s08"
+  },
+  {
+   "layout": "compare",
+   "chapter": "Sai lầm",
+   "title": "Sáu sai lầm thường gặp",
+   "ref": "ban-goc mục 13.1 · tổng hợp từ ACS 2026, WSES, BTF 4, ERC 2025",
+   "head": [
+    "Sai lầm",
+    "Nên làm"
+   ],
+   "widths": "1.6fr 1.6fr",
+   "rows": [
+    {
+     "cells": [
+      "Truyền tinh thể lít nối lít để đạt huyết áp",
+      "Cầm máu và truyền máu"
+     ],
+     "at": 0,
+     "c": "coral"
+    },
+    {
+     "cells": [
+      "Hạ HA cho phép khi có sọ não nặng, tuỷ, trẻ em",
+      "Đích HA theo kiểu tổn thương"
+     ],
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "cells": [
+      "Quy tụt HA cho tuỷ mà không tìm nguồn chảy máu",
+      "Loại trừ chảy máu trước"
+     ],
+     "at": 2,
+     "c": "blue"
+    },
+    {
+     "cells": [
+      "Đặt ống ngay với liều khởi mê đầy đủ",
+      "Truyền máu trước · ketamin, etomidat giảm liều"
+     ],
+     "at": 3,
+     "c": "teal"
+    },
+    {
+     "cells": [
+      "Quên calci · truyền chung đường máu",
+      "Calci mỗi ≥ 2 đơn vị · đường riêng"
+     ],
+     "at": 4,
+     "c": "violet"
+    },
+    {
+     "cells": [
+      "Methylprednisolone cho tuỷ · tăng thông khí dự phòng",
+      "Không corticoid · PaCO₂ 35–40"
+     ],
+     "at": 5,
+     "c": "coral"
+    }
+   ],
+   "lines": [
+    "Sáu sai lầm thường gặp nhất. Một: truyền dịch tinh thể lít nối lít để đạt huyết áp, thay vì cầm máu và truyền máu.",
+    "Hai: áp dụng hạ huyết áp cho phép cho người có chấn thương sọ não nặng, tổn thương tuỷ, hay cho trẻ em.",
+    "Ba: quy tụt huyết áp cho tổn thương tuỷ mà không đi tìm nguồn chảy máu.",
+    "Bốn: đặt ống ngay ở người sốc mất máu nặng với liều khởi mê đầy đủ.",
+    "Năm: quên calci, hoặc truyền calci chung đường với máu.",
+    "Sáu: methylprednisolone cho tổn thương tuỷ, hoặc tăng thông khí dự phòng ở chấn thương sọ não. Ngoài ra còn những lỗi đã bàn: acid tranexamic sau 3 giờ, nút mạch đơn thuần cho khung chậu đang sốc, và ép tim kéo dài khi chưa xử trí nguyên nhân."
+   ],
+   "id": "s09"
+  },
+  {
+   "layout": "quiz",
+   "chapter": "Tình huống",
+   "title": "Tình huống: khung chậu mất vững kèm GCS 8",
+   "ref": "Ca minh hoạ phần 1, đã thay đổi chi tiết nhận dạng · ACS 2026 · WSES-TBI 2019 · WSES 2017 · EAST 2025",
+   "case": "Nam 45 tuổi, tai nạn xe máy 50 phút. GCS 8, HA 78/50, mạch 128, SpO₂ 93%. Khung chậu mất vững. eFAST: ít dịch Morison, không tràn khí, không dịch màng tim.",
+   "case_at": 0,
+   "q": "Kế hoạch nào đúng nhất?",
+   "q_at": 1,
+   "options": [
+    "Hạ HA cho phép, đích 80–90 · REBOA vùng III",
+    "Đặt ống ngay liều đầy đủ rồi chụp CT sọ",
+    "Đai chậu · truyền máu, acid tranexamic 2 g, calci · đích HA tâm thu ~110 · chèn gạc + cố định ngoài · CT sọ sau cầm máu",
+    "Truyền 3 lít tinh thể tới khi HA 110"
+   ],
+   "answer": 2,
+   "answer_at": 3,
+   "countdown": {
+    "after": 2,
+    "s": 8
+   },
+   "explain": "Có sọ não nặng → bỏ hạ HA cho phép, ~110 (ACS) hoặc > 100, MAP > 80 (WSES) · còn trong 3 giờ: acid tranexamic 2 g · WSES độ IV · EAST 2025 chống REBOA khung chậu · đặt ống sau truyền máu, khởi mê giảm liều",
+   "lines": [
+    "Quay lại ca bệnh mở đầu. Nam 45 tuổi, tai nạn xe máy 50 phút. GCS 8, huyết áp 78 trên 50, mạch 128, SpO₂ 93%, khung chậu mất vững. eFAST có ít dịch khoang Morison, không tràn khí, không dịch màng tim.",
+    "Kế hoạch nào đúng nhất?",
+    "Quý vị có thể tạm dừng video để suy nghĩ.",
+    "Đáp án là C. Có chấn thương sọ não nặng nên bỏ hạ huyết áp cho phép, nhắm huyết áp tâm thu khoảng 110 theo ACS, hoặc tối thiểu trên 100 và huyết áp trung bình trên 80 theo WSES. Đai chậu, truyền máu toàn phần hoặc 1:1:1, acid tranexamic 2 gam vì còn trong 3 giờ, calci sau mỗi 2 đơn vị. Đây là WSES độ bốn: chèn gạc trước phúc mạc kèm cố định ngoài, nút mạch nếu còn chảy; không REBOA theo EAST 2025. GCS 8 và thiếu oxy khiến cần đặt ống, nhưng sau khi đã truyền máu và với liều khởi mê giảm. CT sọ sau khi cầm máu, và nếu mổ thần kinh thì cần tiểu cầu cao hơn."
+   ],
+   "id": "s10"
+  },
+  {
+   "layout": "summary",
+   "chapter": "Tổng kết",
+   "title": "Tổng kết loạt bài Sốc chấn thương",
+   "dense": true,
+   "items": [
+    {
+     "t": "Một cụm lâm sàng, đồng hồ tính bằng phút",
+     "d": "60% tử vong do chảy máu trong 3 giờ",
+     "c": "coral",
+     "at": 0
+    },
+    {
+     "t": "Kim cương chết người · tuần hoàn trước đường thở",
+     "d": "Calci · đông máu · nhiệt độ · toan",
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "t": "Đích HA theo tổn thương",
+     "d": "90 · sọ não ~110 · tuỷ MAP > 85 · trẻ em không hạ",
+     "c": "teal",
+     "at": 2
+    },
+    {
+     "t": "Máu, acid tranexamic 2 g, calci",
+     "d": "Không dùng theo kinh nghiệm yếu tố VII, fibrinogen, PCC",
+     "c": "blue",
+     "at": 3
+    },
+    {
+     "t": "Kiểm soát nguồn · ngừng tim",
+     "d": "Khung chậu độ IV · REBOA tranh cãi · 4E",
+     "c": "violet",
+     "at": 4
+    }
+   ],
+   "lines": [
+    "Khép lại loạt bài: sốc chấn thương là một cụm lâm sàng, và 60% tử vong do chảy máu xảy ra trong 3 giờ đầu.",
+    "Kim cương chết người thêm hạ calci, và ở người chảy máu ồ ạt, tuần hoàn đi trước đường thở.",
+    "Đích huyết áp thay đổi theo kiểu tổn thương: 90, khoảng 110 khi có chấn thương sọ não, huyết áp trung bình trên 85 với tuỷ theo WSES, và trẻ em không hạ huyết áp cho phép.",
+    "Truyền máu toàn phần hoặc 1:1:1, acid tranexamic 2 gam trong 3 giờ, calci sau mỗi 2 đơn vị; không dùng theo kinh nghiệm yếu tố bảy, fibrinogen hay PCC.",
+    "Và cuối cùng, kiểm soát nguồn chảy máu là đích thật sự; ngừng tim do chấn thương cần phục hồi thể tích và giải áp trước ép tim. Cảm ơn quý đồng nghiệp đã đồng hành cùng chuyên đề thứ tám của seri Sốc trên Thư Viện Y Khoa Online."
+   ],
+   "id": "s11"
+  }
+ ]
+}

@@ -1,0 +1,825 @@
+{
+ "title": "Sốc chấn thương – Phần 2: 60 phút đầu và hồi sức kiểm soát tổn thương",
+ "tts": "vieneu",
+ "vieneu": {
+  "voice": "Adam"
+ },
+ "voice": "vi-VN-NamMinhNeural",
+ "rate": "-8%",
+ "series": "THƯ VIỆN Y KHOA ONLINE",
+ "subtitle": "Sốc chấn thương · seri Sốc (8)",
+ "part": "Sốc chấn thương · Phần 2/4",
+ "source_short": "Nguồn: ACS TQIP Transfusion in Trauma 2026 · ATLS 11 (2025) · European guideline 2023 · ESTES 2025 · WSES 2017/2019/2024 · AO Spine 2024 · BTF 4 · ERC 2025 · EAST 2015/2025 · PROMMTT · Brohi 2003 · Ditzel 2020 · Ferrada 2025 · Spaite 2017",
+ "sign": "Thư Viện Y Khoa Online",
+ "lexicon": {
+  "Gayet-Ageron": "ga dê a giơ rông",
+  "CRYOSTAT-2": "cờ rai ô xtát hai",
+  "WSES/EANS": "vê kép ét e ét và e a en ét",
+  "ACS TQIP": "a xê ét tê kíp",
+  "WSES-TBI": "vê kép ét e ét",
+  "AO Spine": "a ô xờ pai",
+  "FiiRST-2": "phớt hai",
+  "UK-REBOA": "iu kê rê bô a",
+  "Vasudeva": "va xu đê va",
+  "Richards": "ri chát",
+  "PROMMTT": "prôm",
+  "CRASH-2": "cờ rát hai",
+  "CRASH-3": "cờ rát ba",
+  "CONTROL": "con trôn",
+  "STASCIS": "xtát xít",
+  "MATTERs": "ma tơ",
+  "Ferrada": "phe ra đa",
+  "Holcomb": "hôn cơm",
+  "Nalliah": "na li a",
+  "Ibrahim": "ip ra him",
+  "mL/phút": "mi li lít mỗi phút",
+  "PROPPR": "prốp pơ",
+  "NASCIS": "nát xít",
+  "4F-PCC": "pê xê xê bốn yếu tố",
+  "rFVIIa": "yếu tố bảy hoạt hoá tái tổ hợp",
+  "Ditzel": "đít dơn",
+  "Spaite": "xpết",
+  "Seamon": "xi mân",
+  "Hauser": "hao dơ",
+  "Bulger": "bun giơ",
+  "mmol/L": "mi li mol mỗi lít",
+  "BTF 4": "bê tê ép bốn",
+  "ESTES": "e ét tét",
+  "REBOA": "rê bô a",
+  "LTOWB": "máu toàn phần nhóm O hiệu giá thấp",
+  "TRAIN": "trên",
+  "PATCH": "pát",
+  "SWiFT": "xuýt",
+  "TOWAR": "tô oa",
+  "TROOP": "trúp",
+  "Brohi": "brô hi",
+  "eFAST": "e phát",
+  "ROTEM": "rô tem",
+  "DDAVP": "đê đê a vê pê",
+  "PaCO₂": "pa CO hai",
+  "EtCO₂": "e tê CO hai",
+  "mL/kg": "mi li lít mỗi ký",
+  "mg/kg": "mi li gam mỗi ký",
+  "IU/kg": "đơn vị mỗi ký",
+  "mg/dL": "mi li gam mỗi đề xi lít",
+  "ATLS": "a tê eo ét",
+  "WSES": "vê kép ét e ét",
+  "EANS": "e a en ét",
+  "EAST": "i xờ",
+  "DOAC": "đô ác",
+  "Izzy": "i di",
+  "Lamb": "lam",
+  "Burt": "bớt",
+  "Kwon": "quan",
+  "FAST": "phát",
+  "ARDS": "a rờ đê ét",
+  "ROSC": "rót",
+  "aPTT": "a pê tê tê",
+  "PaO₂": "pa ô hai",
+  "SpO₂": "SpO hai",
+  "mmHg": "mi li mét thuỷ ngân",
+  "g/dL": "gam mỗi đề xi lít",
+  "ACS": "a xê ét",
+  "BTF": "bê tê ép",
+  "ERC": "e rờ xê",
+  "MHP": "em hát pê",
+  "ROC": "rốc",
+  "PCC": "pê xê xê",
+  "GCS": "gờ xê ét",
+  "ICP": "i xê pê",
+  "CPP": "xê pê pê",
+  "MAP": "máp",
+  "ISS": "i ét ét",
+  "VHA": "vê hát a",
+  "PEA": "pê e a",
+  "ALS": "a eo ét",
+  "RhD": "rờ hát đê",
+  "iCa": "can xi ion hoá",
+  "INR": "i en rờ",
+  "g/L": "gam mỗi lít",
+  "IO": "đường tuỷ xương"
+ },
+ "brand": {
+  "next": "Phần 3: Kiểm soát nguồn chảy máu và ngừng tim do chấn thương"
+ },
+ "scenes": [
+  {
+   "layout": "title",
+   "chapter": "Mở đầu",
+   "kicker": "SỐC CHẤN THƯƠNG · PHẦN 2/4",
+   "title": "60 phút đầu và<br>hồi sức kiểm soát tổn thương",
+   "subtitle": "Cầm máu · đích huyết áp · máu toàn phần · acid tranexamic · calci",
+   "badges": [
+    {
+     "t": "ACS TQIP 2026",
+     "c": "coral",
+     "at": 1
+    },
+    {
+     "t": "Đích HA theo tổn thương",
+     "c": "amber",
+     "at": 2
+    },
+    {
+     "t": "Calci mỗi 2 đơn vị",
+     "c": "teal",
+     "at": 3
+    }
+   ],
+   "note": "ACS TQIP Transfusion in Trauma 2026 · ATLS 11 · ESTES 2025 · WSES 2019/2024 · BTF 4 · AO Spine 2024 · Ibrahim 2026 · liều đã kiểm",
+   "note_at": 3,
+   "lines": [
+    "Thưa quý đồng nghiệp, chào mừng quý vị trở lại với loạt bài Sốc chấn thương. Phần hai bàn về 60 phút đầu.",
+    "Trục của phần này là hướng dẫn mới nhất của Hội Ngoại khoa Hoa Kỳ, ACS TQIP Transfusion in Trauma, công bố tháng 11 năm 2026, thay bản Massive Transfusion năm 2014.",
+    "Điểm then chốt là đích huyết áp không còn một con số chung, mà thay đổi theo kiểu tổn thương: có hay không chấn thương sọ não, tổn thương tuỷ, và người bệnh là trẻ em.",
+    "Chúng ta cũng sẽ cập nhật máu toàn phần, truyền máu RhD dương cho nữ tuổi sinh đẻ, acid tranexamic liều 2 gam và calci. Những phần đã giảng ở chuyên đề 4, như PROPPR hay acid tranexamic theo thời điểm, chỉ nhắc lại ngắn."
+   ],
+   "id": "s01"
+  },
+  {
+   "layout": "timeline",
+   "chapter": "Lịch sử",
+   "title": "Từ tam chứng tới ACS TQIP 2026",
+   "ref": "Brohi 2003 · Hauser 2010 · Holcomb 2013 · ACS 2026, tr. 4 · Rossaint 2023 · ATLS 11",
+   "events": [
+    {
+     "year": "2003",
+     "t": "Brohi",
+     "d": "Rối loạn đông máu có ngay lúc nhập viện",
+     "at": 0,
+     "c": "blue"
+    },
+    {
+     "year": "2010",
+     "t": "CONTROL",
+     "d": "Yếu tố VII hoạt hoá thất bại",
+     "at": 1,
+     "c": "coral"
+    },
+    {
+     "year": "2013",
+     "t": "PROMMTT",
+     "d": "Chết sớm · huyết tương, tiểu cầu sớm",
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "year": "2014",
+     "t": "ACS TQIP",
+     "d": "Truyền máu khối lượng lớn",
+     "at": 2,
+     "c": "teal"
+    },
+    {
+     "year": "2023–25",
+     "t": "European · ATLS 11",
+     "d": "xABCDE · bỏ Class I–IV",
+     "at": 2,
+     "c": "violet"
+    },
+    {
+     "year": "11/2026",
+     "t": "ACS TQIP 2026",
+     "d": "Máu toàn phần · calci · 2 g acid tranexamic",
+     "at": 3,
+     "c": "green"
+    }
+   ],
+   "lines": [
+    "Năm 2003 Brohi cho thấy rối loạn đông máu có ngay lúc nhập viện. Năm 2010, thử nghiệm CONTROL với yếu tố bảy hoạt hoá tái tổ hợp thất bại.",
+    "Năm 2013, PROMMTT cho thấy tử vong do chảy máu xảy ra rất sớm, và tỉ lệ huyết tương, tiểu cầu cao trong 6 giờ đầu liên quan sống còn.",
+    "Năm 2014, ACS ra hướng dẫn truyền máu khối lượng lớn. Giai đoạn 2023 đến 2025 có European guideline bản 6 và ATLS 11 với tiếp cận xABCDE, cầm máu ngoài trước tiên.",
+    "Và tháng 11 năm 2026, ACS TQIP Transfusion in Trauma: máu toàn phần ngang hàng 1:1:1, acid tranexamic 2 gam một lần, calci sau mỗi 2 đơn vị, truyền RhD dương cho nữ tuổi sinh đẻ, và tạm dừng đánh giá sau 20 đến 40 đơn vị."
+   ],
+   "id": "s02"
+  },
+  {
+   "layout": "flow",
+   "chapter": "Cầm máu ngoài",
+   "title": "xABCDE: chặn chảy máu trước",
+   "ref": "ESTES 2025, 1.1.2–1.1.6 · WSES-khung chậu 2017, pdf 8–9 · ACS 2026, tr. 8, 20–21 · tổng hợp · không phải hình gốc",
+   "nodes": [
+    {
+     "id": "a",
+     "t": "Chảy máu ngoài",
+     "d": "Ép tay → băng ép → garô",
+     "x": 300,
+     "y": 190,
+     "w": 460,
+     "h": 110,
+     "c": "coral",
+     "at": 0
+    },
+    {
+     "id": "b",
+     "t": "Đai chậu",
+     "d": "Ngang mấu chuyển lớn · tháo sớm, ≤ 24–48 giờ",
+     "x": 888,
+     "y": 190,
+     "w": 480,
+     "h": 110,
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "id": "c",
+     "t": "Đường truyền",
+     "d": "2 ngoại vi ≥ 16G · trên cơ hoành",
+     "x": 1476,
+     "y": 190,
+     "w": 460,
+     "h": 110,
+     "c": "blue",
+     "at": 2
+    },
+    {
+     "id": "d",
+     "t": "Tuỷ xương: chỉ là cầu nối",
+     "d": "50–100 mL/phút so với > 1.000 mL/phút",
+     "x": 1476,
+     "y": 470,
+     "w": 480,
+     "h": 110,
+     "c": "violet",
+     "at": 2
+    },
+    {
+     "id": "e",
+     "t": "Máy truyền nhanh có làm ấm",
+     "d": "Chống hạ thân nhiệt · làm ấm phòng",
+     "x": 888,
+     "y": 470,
+     "w": 480,
+     "h": 110,
+     "c": "teal",
+     "at": 3
+    },
+    {
+     "id": "f",
+     "t": "Xét nghiệm",
+     "d": "2 mẫu nhóm máu · khí máu, calci ion hoá · đông máu",
+     "x": 300,
+     "y": 470,
+     "w": 460,
+     "h": 110,
+     "c": "blue",
+     "at": 3
+    }
+   ],
+   "edges": [
+    {
+     "a": "a",
+     "b": "b",
+     "at": 1
+    },
+    {
+     "a": "b",
+     "b": "c",
+     "at": 2
+    },
+    {
+     "a": "c",
+     "b": "d",
+     "at": 2
+    },
+    {
+     "a": "d",
+     "b": "e",
+     "at": 3
+    },
+    {
+     "a": "e",
+     "b": "f",
+     "at": 3
+    }
+   ],
+   "note": {
+    "t": "Cầm máu cơ học đi trước truyền máu (ACS 2026)",
+    "at": 0,
+    "c": "coral",
+    "y": 650
+   },
+   "lines": [
+    "Chữ x trong xABCDE là chảy máu ngoài đe doạ tính mạng. ESTES 2025 mô tả bậc thang: ép tay, không mở ra kiểm tra lặp lại; rồi băng ép; rồi garô khi đe doạ tính mạng. ACS 2026 nhấn mạnh cầm máu cơ học đi trước truyền máu.",
+    "Nghi tổn thương vòng chậu kèm mất ổn định huyết động thì đặt đai chậu ngay, ngang mấu chuyển lớn và khớp mu. Đai thương mại tốt hơn quấn ga; tháo sớm nhất khi sinh lý cho phép, không để quá 24 đến 48 giờ vì hoại tử da.",
+    "Đường truyền: hai đường ngoại vi từ 16G trở lên ở chi trên. Nghi chảy máu khung chậu hoặc trong ngực thì dùng đường trên cơ hoành. Đường tuỷ xương chỉ là cầu nối: 50 đến 100 mi li lít mỗi phút, so với trên 1.000 mi li lít mỗi phút qua đường lớn với máy truyền nhanh.",
+    "Dùng máy truyền nhanh có làm ấm, làm ấm người bệnh và phòng hồi sức. Lấy hai mẫu định nhóm ở hai thời điểm khác nhau để chuyển sớm sang chế phẩm cùng nhóm, cùng khí máu, calci ion hoá, công thức máu và đông máu."
+   ],
+   "id": "s03"
+  },
+  {
+   "layout": "list",
+   "dense": true,
+   "chapter": "Kích hoạt",
+   "title": "Khi nào kích hoạt quy trình chảy máu khối lượng lớn",
+   "ref": "ACS 2026, tr. 8–9, 13–14, 19 · Richards 2023, tr. 1–2",
+   "items": [
+    {
+     "t": "Chỉ số sốc > 1,0 kèm HA tâm thu < 110 mmHg",
+     "d": "Chỉ số sốc = mạch ÷ HA tâm thu",
+     "c": "coral",
+     "at": 0
+    },
+    {
+     "t": "Điểm ABC ≥ 2",
+     "d": "Độ nhạy và đặc hiệu > 80%",
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "t": "> 3 đơn vị trong 1 giờ",
+     "d": "Trẻ em > 20 mL/kg · tốt hơn định nghĩa cũ > 10 đơn vị/24 giờ",
+     "c": "teal",
+     "at": 1
+    },
+    {
+     "t": "EtCO₂ < 25 mmHg",
+     "d": "Khi thở máy có kiểm soát · cơ chế phù hợp kèm mất ổn định",
+     "c": "blue",
+     "at": 2
+    },
+    {
+     "t": "Người > 65 tuổi: chỉ số sốc 0,9",
+     "d": "Tránh phân loại thiếu · trẻ em: HA tâm thu ≤ 70 + 2 × tuổi",
+     "c": "violet",
+     "at": 3,
+     "hl": true
+    }
+   ],
+   "lines": [
+    "ACS 2026 để từng cơ sở tự chọn tiêu chí kích hoạt, và nói rõ chưa có tiêu chí đơn lẻ nào vượt trội. Tiêu chí đầu tiên: chỉ số sốc trên 1,0 kèm huyết áp tâm thu dưới 110.",
+    "Điểm ABC từ 2 trở lên, với độ nhạy và độ đặc hiệu trên 80%. Hoặc đã cần trên 3 đơn vị trong 1 giờ, ở trẻ em trên 20 mi li lít mỗi ký; định nghĩa này tốt hơn định nghĩa cũ trên 10 đơn vị trong 24 giờ.",
+    "EtCO₂ dưới 25 khi thở máy có kiểm soát, hoặc cơ chế chấn thương phù hợp chảy máu đe doạ tính mạng kèm mất ổn định huyết động.",
+    "Với người trên 65 tuổi, ACS khuyên dùng ngưỡng chỉ số sốc 0,9 để tránh phân loại thiếu, vì sinh hiệu có thể bình thường dù đang sốc. Trẻ em: huyết áp tâm thu từ 70 cộng 2 lần tuổi trở xuống kèm dấu giảm tưới máu."
+   ],
+   "id": "s04"
+  },
+  {
+   "layout": "compare",
+   "chapter": "Đích huyết áp",
+   "title": "Đích huyết áp theo kiểu tổn thương (trước khi cầm máu xong)",
+   "ref": "ACS 2026, tr. 20 · WSES-TBI 2019, KC 5 · BTF 4, tr. 12 · ESTES 2.9.4 · WSES/EANS 2024, KC 6 · AO Spine 2024, tr. 199–202",
+   "head": [
+    "Kiểu tổn thương",
+    "Đích",
+    "Nguồn"
+   ],
+   "widths": "1.2fr 2.2fr 1.3fr",
+   "rows": [
+    {
+     "cells": [
+      "Người lớn, không chấn thương sọ não nặng",
+      "<b>HA tâm thu 90 mmHg</b> · hạ huyết áp cho phép",
+      "ACS 2026"
+     ],
+     "at": 0,
+     "c": "teal"
+    },
+    {
+     "cells": [
+      "Kèm chấn thương sọ não nặng",
+      "<b>HA tâm thu 110</b> (ACS, ESTES) · > 100 hoặc MAP > 80 (WSES) · BTF 4 theo tuổi: ≥ 100 hoặc ≥ 110",
+      "ACS · WSES-TBI · BTF 4"
+     ],
+     "at": 1,
+     "c": "coral",
+     "hl": true
+    },
+    {
+     "cells": [
+      "Kèm tổn thương tuỷ",
+      "<b>MAP > 85</b> (WSES/EANS) · MAP 75–80 tới 90–95 trong 3–7 ngày (AO Spine)",
+      "WSES/EANS · AO Spine"
+     ],
+     "at": 2,
+     "c": "amber"
+    },
+    {
+     "cells": [
+      "Trẻ em",
+      "<b>Không</b> hạ huyết áp cho phép",
+      "ACS 2026"
+     ],
+     "at": 3,
+     "c": "violet"
+    },
+    {
+     "cells": [
+      "Người già tăng huyết áp",
+      "Có thể cần HA cao hơn",
+      "ATLS 11"
+     ],
+     "at": 3,
+     "c": "blue"
+    }
+   ],
+   "lines": [
+    "Đây là bảng quan trọng nhất của loạt bài. Người lớn không có chấn thương sọ não nặng: ACS 2026 đặt đích huyết áp tâm thu 90 trước khi cầm máu xong, tức hạ huyết áp cho phép.",
+    "Có chấn thương sọ não nặng thì bỏ hạ huyết áp cho phép. ACS và ESTES nhắm 110. WSES 2019 nhắm trên 100 hoặc huyết áp trung bình trên 80. BTF 4 chia theo tuổi: từ 100 ở người 50 đến 69 tuổi, từ 110 ở người 15 đến 49 và trên 70 tuổi, mức chứng cứ Level III.",
+    "Có tổn thương tuỷ: WSES và EANS 2024 nhắm huyết áp trung bình trên 85 cả khi đang cầm máu, đồng thuận 88,6%. AO Spine 2024 linh hoạt hơn: tối thiểu 75 đến 80, không chủ động vượt 90 đến 95, trong 3 đến 7 ngày, khuyến cáo yếu, chứng cứ rất thấp.",
+    "Trẻ em không áp dụng hạ huyết áp cho phép; người già có tăng huyết áp trước đó có thể cần đích cao hơn. Theo nhận định của người soạn bài: dù chọn đích nào, cách đạt đích là cầm máu và truyền máu, không phải dịch tinh thể; vận mạch chỉ là cầu nối, và chưa có thử nghiệm ngẫu nhiên nào về đích huyết áp khi chấn thương sọ não hay tuỷ chồng lên chảy máu."
+   ],
+   "id": "s05"
+  },
+  {
+   "layout": "stats",
+   "chapter": "Dịch tinh thể",
+   "title": "Ngừng dịch tinh thể khi bắt đầu truyền máu",
+   "ref": "Richards 2023, tr. 4 · ACS 2026, Box 1, tr. 9; Box 4, tr. 13 · Ferrada 2025, tr. 681",
+   "tiles": [
+    {
+     "tag": "ARDS",
+     "v": 9,
+     "pre": "+",
+     "suf": "%",
+     "l": "Mỗi 500 mL tinh thể trong 6 giờ đầu",
+     "d": "Tăng nguy cơ ARDS",
+     "c": "coral",
+     "at": 0
+    },
+    {
+     "tag": "TỬ VONG",
+     "v": 1.5,
+     "dec": 1,
+     "pre": "> ",
+     "suf": " L",
+     "l": "Tinh thể > 1,5–2 lít",
+     "d": "Liên quan tăng tử vong",
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "tag": "TRẺ EM",
+     "v": 20,
+     "suf": " mL/kg",
+     "l": "Tối đa 1 bolus tinh thể",
+     "d": "Rồi chuyển sang máu",
+     "c": "teal",
+     "at": 2
+    }
+   ],
+   "cols": 3,
+   "lines": [
+    "Dịch tinh thể pha loãng yếu tố đông máu và làm thoái giáng lớp glycocalyx. Richards 2023: mỗi 500 mi li lít tinh thể trong 6 giờ đầu làm tăng 9% nguy cơ ARDS.",
+    "Tinh thể trên 1,5 đến 2 lít liên quan tăng tử vong. ACS 2026 viết ngắn gọn: bắt đầu chế phẩm máu và ngừng dịch tinh thể.",
+    "Ở trẻ em, Ferrada khuyên tối đa một bolus 20 mi li lít mỗi ký rồi chuyển sang máu toàn phần hoặc 1:1:1; ACS 2026 ghi ngừng tinh thể và truyền chế phẩm 10 đến 20 mi li lít mỗi ký mỗi đợt."
+   ],
+   "id": "s06"
+  },
+  {
+   "layout": "cards",
+   "chapter": "Máu toàn phần",
+   "title": "Máu toàn phần hay 1:1:1",
+   "ref": "ACS 2026, tr. 11, 22–23 · Richards 2023, tr. 5",
+   "cards": [
+    {
+     "tag": "MÁU TOÀN PHẦN O",
+     "t": "Hiệu giá thấp",
+     "d": "Anti-A, anti-B < 1:256 hoặc < 1:200",
+     "items": [
+      "Chưa có giới hạn trên số đơn vị",
+      "> 250 trung tâm Mỹ ưu tiên"
+     ],
+     "c": "coral",
+     "at": 0
+    },
+    {
+     "tag": "THÀNH PHẦN",
+     "t": "Đích 1:1:1",
+     "d": "Huyết tương, tiểu cầu ngay đợt đầu",
+     "items": [
+      "Hồng cầu O · huyết tương A hoặc AB",
+      "1 tiểu cầu gạn tách / 5–6 đơn vị hồng cầu"
+     ],
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "tag": "HUYẾT TƯƠNG A",
+     "t": "An toàn cấp cứu",
+     "d": "Anti-B thường hiệu giá thấp",
+     "items": [
+      "Nhóm AB chỉ 4% người hiến",
+      "Cả người lớn và trẻ em"
+     ],
+     "c": "teal",
+     "at": 2
+    }
+   ],
+   "lines": [
+    "ACS 2026 khuyến cáo máu toàn phần nhóm O hiệu giá thấp hoặc liệu pháp thành phần cho chảy máu đe doạ tính mạng, bất kể tuổi và giới. Máu toàn phần bắt buộc xét nghiệm hiệu giá anti-A và anti-B thấp, thường dưới 1 trên 256 hoặc 1 trên 200; dữ liệu hiện tại chưa đặt giới hạn trên số đơn vị.",
+    "Nếu dùng thành phần, phải theo tỉ lệ cân bằng với huyết tương và tiểu cầu ngay từ đợt đầu, đích 1:1:1. Một đơn vị tiểu cầu gạn tách tương đương 5 đến 6 đơn vị tiểu cầu tách từ máu toàn phần, truyền một đơn vị cho mỗi 5 đến 6 đơn vị hồng cầu.",
+    "Huyết tương nhóm A thường có anti-B hiệu giá thấp, dùng an toàn trong hồi sức cấp cứu, vì nhóm AB chỉ chiếm 4% người hiến. Lý do sinh học ủng hộ máu toàn phần: như phần một đã nói, hỗn hợp 1:1:1 chỉ còn 65% yếu tố đông máu."
+   ],
+   "id": "s07"
+  },
+  {
+   "layout": "bars",
+   "chapter": "Bằng chứng",
+   "title": "Máu toàn phần: phân tích gộp Ibrahim 2026",
+   "ref": "Ibrahim 2026, pdf 4–5, 7–8 · ACS 2026, tr. 8",
+   "groups": [
+    {
+     "t": "Tử vong 24 giờ",
+     "d": "Dân sự · GRADE trung bình",
+     "at": 0,
+     "c": "teal",
+     "hl": true,
+     "bars": [
+      {
+       "k": "OR",
+       "v": 0.73,
+       "lab": "0,73"
+      },
+      {
+       "k": "Mốc",
+       "v": 1.0,
+       "lab": "1,0"
+      }
+     ]
+    },
+    {
+     "t": "Tử vong 30 ngày",
+     "d": "Dân sự",
+     "at": 1,
+     "c": "teal",
+     "bars": [
+      {
+       "k": "OR",
+       "v": 0.76,
+       "lab": "0,76"
+      },
+      {
+       "k": "Mốc",
+       "v": 1.0,
+       "lab": "1,0"
+      }
+     ]
+    },
+    {
+     "t": "Quân sự",
+     "d": "Tử vong 24 giờ",
+     "at": 2,
+     "c": "amber",
+     "bars": [
+      {
+       "k": "OR",
+       "v": 0.99,
+       "lab": "0,99"
+      },
+      {
+       "k": "Mốc",
+       "v": 1.0,
+       "lab": "1,0"
+      }
+     ]
+    }
+   ],
+   "max": 1.45,
+   "notes": [
+    {
+     "tag": "24 GIỜ",
+     "t": "KTC 95% 0,57–0,93 · NNT 22",
+     "at": 0,
+     "c": "teal"
+    },
+    {
+     "tag": "THIẾT KẾ",
+     "t": "38/40 nghiên cứu là thuần tập · chỉ 2 RCT nhỏ",
+     "at": 3,
+     "c": "amber"
+    },
+    {
+     "tag": "TRƯỚC VIỆN",
+     "t": "SWiFT, TOWAR 2026: không giảm tử vong",
+     "at": 3,
+     "c": "coral"
+    }
+   ],
+   "notes_w": 500,
+   "lines": [
+    "Phân tích gộp Ibrahim 2026 gồm 24 nghiên cứu dân sự, 39.028 người bệnh: máu toàn phần giảm tử vong 24 giờ với OR 0,73, khoảng tin cậy 0,57 đến 0,93, số cần điều trị 22, GRADE trung bình.",
+    "Tử vong 30 ngày OR 0,76, và giảm khoảng 2,66 đơn vị hồng cầu trong 24 giờ.",
+    "Nhưng ở quân sự, OR là 0,99, không khác biệt.",
+    "Và cần đọc kỹ thiết kế: 38 trên 40 nghiên cứu là thuần tập, chỉ 2 thử nghiệm ngẫu nhiên nhỏ. Hai thử nghiệm ngẫu nhiên trước viện năm 2026, SWiFT và TOWAR, không thấy máu toàn phần giảm tử vong so với thành phần. Vì vậy ACS 2026 xếp máu toàn phần ngang hàng 1:1:1, và để đội cấp cứu ngoài viện chọn sản phẩm thuận tiện vận hành."
+   ],
+   "id": "s08"
+  },
+  {
+   "layout": "box",
+   "chapter": "RhD",
+   "title": "Nữ tuổi sinh đẻ: truyền RhD dương, đừng chờ",
+   "ref": "ACS 2026, tr. 11–12, Box 2–3",
+   "box": {
+    "tag": "ACS 2026",
+    "t": "Không có máu RhD âm → truyền máu RhD dương <b>ngay, không trì hoãn</b>",
+    "at": 0,
+    "c": "coral"
+   },
+   "notes": [
+    {
+     "tag": "NGUY CƠ",
+     "t": "Bệnh tan máu thai – sơ sinh nặng ở thai sau ước < 1%",
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "tag": "SAU ĐÓ",
+     "t": "Báo ngân hàng máu · ghi hồ sơ · tư vấn",
+     "at": 2,
+     "c": "teal"
+    },
+    {
+     "tag": "KHÁNG THỂ",
+     "t": "Sàng lọc ít nhất 14 tuần sau phơi nhiễm",
+     "at": 2,
+     "c": "blue"
+    },
+    {
+     "tag": "KHÔNG",
+     "t": "Không dùng globulin miễn dịch RhD nếu đã nhận hơn lượng nhỏ",
+     "at": 3,
+     "c": "violet"
+    }
+   ],
+   "lines": [
+    "Một thay đổi thực hành quan trọng của ACS 2026: ở nữ có khả năng sinh đẻ, nếu không có máu RhD âm thì truyền máu toàn phần hoặc hồng cầu RhD dương ngay, không trì hoãn.",
+    "Lý do: nguy cơ bệnh tan máu thai nhi – sơ sinh nặng ở các thai kỳ sau ước dưới 1%, trong khi chậm truyền máu đe doạ tính mạng ngay lúc này.",
+    "Sau đó báo ngân hàng máu, ghi vào hồ sơ, tư vấn người bệnh, và sàng lọc kháng thể ít nhất 14 tuần sau phơi nhiễm; nếu làm sớm hơn thì làm lại trong khoảng 14 tuần đến 6 tháng.",
+    "Không dùng globulin miễn dịch RhD nếu người bệnh đã nhận hơn một lượng nhỏ máu RhD dương."
+   ],
+   "id": "s09"
+  },
+  {
+   "layout": "list",
+   "dense": true,
+   "chapter": "Thuốc",
+   "title": "Acid tranexamic, calci và tạm dừng đánh giá (ACS 2026)",
+   "ref": "ACS 2026, tr. 11, 24–28, 32 · Gayet-Ageron 2018 · Rossaint 2023, R23 · liều đã kiểm",
+   "items": [
+    {
+     "t": "Acid tranexamic 2 g tiêm TM một lần",
+     "d": "Hoặc 1 g + 1 g · trong 3 giờ · tổng ≤ 2 g · trẻ em 25 mg/kg (≤ 2 g)",
+     "c": "coral",
+     "at": 0
+    },
+    {
+     "t": "Châu Âu: 1 g/10 phút + 1 g/8 giờ",
+     "d": "Mỗi 15 phút chậm mất ~10% lợi ích (chuyên đề 4)",
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "t": "Calci sau mỗi ≥ 2 đơn vị",
+     "d": "<b>Calci clorid 10% 20 mg/kg (≤ 1 g)</b> hoặc <b>gluconat 10% 40 mg/kg (≤ 2 g)</b>",
+     "c": "teal",
+     "at": 2,
+     "hl": true
+    },
+    {
+     "t": "Đường truyền riêng · calci ion hoá 1,0–1,3 mmol/L",
+     "d": "Không chung đường máu · tránh tăng calci",
+     "c": "blue",
+     "at": 3
+    },
+    {
+     "t": "Tạm dừng đánh giá sau 20–40 đơn vị",
+     "d": "Tiến triển · khả năng cầm máu · tiên lượng",
+     "c": "violet",
+     "at": 4
+    }
+   ],
+   "lines": [
+    "Acid tranexamic theo ACS 2026: người lớn 2 gam tiêm tĩnh mạch một lần, hoặc 1 gam rồi thêm 1 gam, càng sớm càng tốt và chỉ trong 3 giờ đầu; không dùng theo kinh nghiệm quá tổng 2 gam. Trẻ em 25 mi li gam mỗi ký, tối đa 2 gam.",
+    "European guideline vẫn dùng 1 gam trong 10 phút rồi 1 gam trong 8 giờ. Điểm chung là thời gian: mỗi 15 phút chậm mất khoảng 10% lợi ích, như chuyên đề 4 đã phân tích.",
+    "Calci: ACS 2026 khuyên cân nhắc bù sau mỗi từ 2 đơn vị máu toàn phần, huyết tương hoặc hồng cầu: calci clorid 10% 20 mi li gam mỗi ký, tối đa 1 gam, hoặc calci gluconat 10% 40 mi li gam mỗi ký, tối đa 2 gam. Người lớn từ 50 ký trở lên, thực tế là 10 mi li lít calci clorid 10% hoặc 20 mi li lít calci gluconat 10%. Lưu ý hai liều này không tương đương calci nguyên tố.",
+    "Truyền calci qua đường riêng, không chung đường với chế phẩm máu vì gây đông; giữ calci ion hoá 1,0 đến 1,3 và tránh bù quá tay, vì tăng calci cũng liên quan tử vong. Khuyến cáo này dựa trên dữ liệu quan sát, chưa có thử nghiệm ngẫu nhiên chứng minh giảm tử vong.",
+    "Sau khoảng 20 đến 40 đơn vị, cả nhóm tạm dừng đánh giá tiến triển, khả năng cầm máu và tiên lượng. Dừng quy trình khi đã kiểm soát chảy máu, người bệnh tử vong hoặc đổi mục tiêu điều trị, và báo ngay ngân hàng máu."
+   ],
+   "id": "s10"
+  },
+  {
+   "layout": "compare",
+   "chapter": "Đã bỏ",
+   "title": "Những thứ đã bỏ",
+   "ref": "Hauser 2010 · Bulger 2011 · da Luz 2025 · Burt 2025 · ACS 2026, tr. 23–25",
+   "head": [
+    "Can thiệp",
+    "Bằng chứng",
+    "Hiện nay"
+   ],
+   "widths": "1.2fr 2.2fr 1.3fr",
+   "rows": [
+    {
+     "cells": [
+      "Yếu tố VII hoạt hoá",
+      "CONTROL 2010: dừng sớm vì vô ích · tử vong chấn thương kín 11,0% so với 10,7%",
+      "Không dùng"
+     ],
+     "at": 0,
+     "c": "coral"
+    },
+    {
+     "cells": [
+      "Muối ưu trương trước viện",
+      "ROC 2011: sống 28 ngày 74,5% / 73,0% / 74,4% · dừng sớm",
+      "Không dùng thường quy"
+     ],
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "cells": [
+      "Fibrinogen, PCC theo kinh nghiệm",
+      "FiiRST-2 2025: dừng vì vô ích · Burt 2025: tử vong 24,1% so với 24,5%",
+      "Chỉ bù theo xét nghiệm"
+     ],
+     "at": 2,
+     "c": "blue"
+    }
+   ],
+   "lines": [
+    "Ba can thiệp từng được kỳ vọng nay đã bỏ. Yếu tố bảy hoạt hoá tái tổ hợp: thử nghiệm CONTROL năm 2010 dừng sớm vì vô ích, tử vong 30 ngày ở chấn thương kín 11,0% so với 10,7%.",
+    "Muối ưu trương trước viện: thử nghiệm ROC năm 2011 dừng sớm, sống 28 ngày gần như bằng nhau ở cả ba nhóm; ở nhóm không cần truyền máu, tử vong sớm còn cao hơn.",
+    "Fibrinogen và PCC theo kinh nghiệm: FiiRST-2 năm 2025 dừng vì vô ích; phân tích gộp Burt 2025 cho thấy bổ sung fibrinogen sớm không giảm tử vong, 24,1% so với 24,5%. ACS 2026: chỉ bù fibrinogen khi xét nghiệm cho thấy giảm, không dùng PCC hay yếu tố bảy theo kinh nghiệm."
+   ],
+   "id": "s11"
+  },
+  {
+   "layout": "quiz",
+   "chapter": "Tình huống",
+   "title": "Tình huống: người cao tuổi dùng chẹn beta",
+   "ref": "Ca minh hoạ · ACS 2026, tr. 9, 13–14, 19 · ATLS 11, tr. 92–93",
+   "case": "Nam 72 tuổi, ngã xe đạp, đang dùng chẹn beta. Mạch 100 lần/phút, HA 108/70 mmHg (chỉ số sốc 0,93). Da lạnh, đau bụng trái.",
+   "case_at": 0,
+   "q": "Nhận định nào phù hợp ACS 2026?",
+   "q_at": 1,
+   "options": [
+    "Chỉ số sốc < 1,0: chưa có nguy cơ chảy máu nặng",
+    "Truyền 2 lít tinh thể rồi đánh giá lại",
+    "Người > 65 tuổi dùng ngưỡng 0,9; chẹn beta che nhịp nhanh → coi là nguy cơ cao, chuẩn bị máu, tìm nguồn chảy máu",
+    "Chờ hemoglobin giảm mới quyết định"
+   ],
+   "answer": 2,
+   "answer_at": 3,
+   "countdown": {
+    "after": 2,
+    "s": 8
+   },
+   "explain": "> 65 tuổi: ngưỡng chỉ số sốc 0,9 để tránh phân loại thiếu · chẹn beta làm mất nhịp nhanh · hemoglobin là dấu hiệu muộn · tinh thể không phải cách đạt đích",
+   "lines": [
+    "Tình huống. Nam 72 tuổi ngã xe đạp, đang dùng chẹn beta. Mạch 100, huyết áp 108 trên 70, chỉ số sốc 0,93. Da lạnh, đau bụng trái.",
+    "Nhận định nào phù hợp với ACS 2026?",
+    "Quý vị có thể tạm dừng video để suy nghĩ.",
+    "Đáp án là C. Ở người trên 65 tuổi, ACS dùng ngưỡng chỉ số sốc 0,9 để tránh phân loại thiếu. Người này lại dùng chẹn beta, nên mạch 100 có khi là mức cao nhất họ có thể đạt. Da lạnh và đau bụng trái gợi ý chảy máu lách. Hãy coi là nguy cơ cao: chuẩn bị máu, làm eFAST, tìm nguồn chảy máu và hỏi ngay thuốc chống đông. Chờ hemoglobin giảm là chờ dấu hiệu muộn."
+   ],
+   "id": "s12"
+  },
+  {
+   "layout": "summary",
+   "chapter": "Tổng kết",
+   "title": "Năm thông điệp mang về",
+   "dense": true,
+   "items": [
+    {
+     "t": "Cầm máu ngoài trước tiên",
+     "d": "Ép · băng ép · garô · đai chậu · đường trên cơ hoành",
+     "c": "coral",
+     "at": 0
+    },
+    {
+     "t": "Đích HA theo tổn thương",
+     "d": "90 · sọ não 110 · tuỷ MAP > 85 · trẻ em không hạ",
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "t": "Ngừng tinh thể, truyền máu",
+     "d": "Máu toàn phần ngang 1:1:1 · RhD dương nếu cần",
+     "c": "teal",
+     "at": 2
+    },
+    {
+     "t": "Acid tranexamic 2 g · calci",
+     "d": "Trong 3 giờ · calci sau mỗi ≥ 2 đơn vị",
+     "c": "blue",
+     "at": 3
+    },
+    {
+     "t": "Không dùng theo kinh nghiệm",
+     "d": "Yếu tố VII · muối ưu trương · fibrinogen, PCC",
+     "c": "violet",
+     "at": 4
+    }
+   ],
+   "lines": [
+    "Tóm lại, thứ nhất: cầm máu ngoài trước tiên, đai chậu khi nghi tổn thương vòng chậu, đường truyền trên cơ hoành.",
+    "Thứ hai: đích huyết áp theo kiểu tổn thương: 90 khi không có chấn thương sọ não, khoảng 110 khi có, huyết áp trung bình trên 85 với tổn thương tuỷ theo WSES, và trẻ em không hạ huyết áp cho phép.",
+    "Thứ ba: ngừng dịch tinh thể, truyền máu toàn phần hoặc 1:1:1 từ đợt đầu, và không chờ máu RhD âm ở nữ tuổi sinh đẻ.",
+    "Thứ tư: acid tranexamic 2 gam trong 3 giờ, cân nhắc calci sau mỗi từ 2 đơn vị.",
+    "Thứ năm: không dùng yếu tố bảy, muối ưu trương, fibrinogen hay PCC theo kinh nghiệm. Phần ba: kiểm soát nguồn chảy máu, REBOA, mở ngực cấp cứu và ngừng tim do chấn thương. Cảm ơn quý đồng nghiệp đã theo dõi Thư Viện Y Khoa Online."
+   ],
+   "id": "s13"
+  }
+ ]
+}
