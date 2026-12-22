@@ -1,0 +1,761 @@
+{
+ "title": "Hạ đường huyết cấp cứu – Phần 3: Xử trí cơn hạ, hạ kéo dài và ngộ độc",
+ "theme": "benh-hoc",
+ "tts": "vieneu",
+ "vieneu": {
+  "voice": "Adam"
+ },
+ "voice": "vi-VN-NamMinhNeural",
+ "rate": "-8%",
+ "series": "THƯ VIỆN Y KHOA ONLINE",
+ "subtitle": "Seri Rối loạn đường huyết cấp · Chuyên đề 2",
+ "part": "Hạ đường huyết cấp cứu · Phần 3/4",
+ "source_short": "Nguồn: ADA 2026 · JBDS 2023 · IHSG · Endocrine Society 2009, 2023 · BYT 2014 · NICE-SUGAR · RCT đến 2024",
+ "sign": "Thư Viện Y Khoa Online",
+ "lexicon": {
+  "Humalog Mix25": "hiu ma lóc mích hai lăm",
+  "glibenclamid": "gli ben cla mít",
+  "dasiglucagon": "đa xi glu ca gông",
+  "NICE-SUGAR": "nai su ga",
+  "octreotide": "óc trê ô tít",
+  "APACHE II": "a pa chi hai",
+  "Hurtubise": "hơ tu bít",
+  "Glatstein": "gờ lát xờ tai",
+  "C-peptid": "xê pép tít",
+  "Wernicke": "vơ ni kê",
+  "Woollard": "un lát",
+  "Johansen": "giô han xen",
+  "Krinsley": "krin xờ li",
+  "glipizid": "gli pi dít",
+  "glargine": "gờ la gin",
+  "diazoxid": "đi a dô xít",
+  "acarbose": "a các bô",
+  "ADVANCE": "át văn",
+  "Whipple": "uýp pồ",
+  "Somogyi": "sô mô gi",
+  "Rickels": "rích cồ",
+  "Zoungas": "dun gát",
+  "ACCORD": "a cót",
+  "Fasano": "pha xa nô",
+  "Watson": "oát xơn",
+  "Kittah": "ki ta",
+  "mmol/L": "mi li mol mỗi lít",
+  "mOsm/L": "mi li ốt mol mỗi lít",
+  "nmol/L": "na nô mol mỗi lít",
+  "pmol/L": "pi cô mol mỗi lít",
+  "mL/giờ": "mi li lít mỗi giờ",
+  "ISPAD": "ít pát",
+  "IGF-2": "i gờ ép hai",
+  "NICTH": "u ngoài tế bào tiểu đảo",
+  "β-OHB": "bê ta hy đrô xi bu ty rát",
+  "Moore": "mua",
+  "Verma": "vơ ma",
+  "Edlow": "ét lâu",
+  "Amiel": "a mi en",
+  "Cryer": "crai ơ",
+  "mg/dL": "mi li gam mỗi đề xi lít",
+  "μU/mL": "mi cờ rô đơn vị mỗi mi li lít",
+  "g/giờ": "gam mỗi giờ",
+  "μg/kg": "mi cờ rô gam mỗi ký",
+  "JBDS": "giây bê đê ét",
+  "IHSG": "i hát ét gờ",
+  "HAAF": "hát a a ép",
+  "Hall": "hon",
+  "ADA": "a đê a",
+  "ĐTĐ": "đái tháo đường",
+  "CGM": "xê gờ em",
+  "TPN": "tê pê en",
+  "IGF": "i gờ ép",
+  "GCS": "gờ xê ét",
+  "Egi": "e gi",
+  "G10": "glucose mười phần trăm",
+  "G20": "glucose hai mươi phần trăm",
+  "G30": "glucose ba mươi phần trăm",
+  "G50": "glucose năm mươi phần trăm",
+  "D10": "đê mười",
+  "D50": "đê năm mươi",
+  "KTC": "khoảng tin cậy",
+  "μg": "mi cờ rô gam",
+  "OR": "tỷ số chênh",
+  "RR": "nguy cơ tương đối",
+  "HR": "tỷ số nguy cơ"
+ },
+ "brand": {
+  "next": "Phần 4: Hạ đường huyết trong hồi sức và tại giường"
+ },
+ "rail": [
+  {
+   "k": "dn",
+   "t": "Định nghĩa"
+  },
+  {
+   "k": "sl",
+   "t": "Sinh lý, hậu quả"
+  },
+  {
+   "k": "nn",
+   "t": "Nguyên nhân"
+  },
+  {
+   "k": "cd",
+   "t": "Chẩn đoán"
+  },
+  {
+   "k": "xt",
+   "t": "Xử trí cơn"
+  },
+  {
+   "k": "kd",
+   "t": "Kéo dài, ngộ độc"
+  },
+  {
+   "k": "hs",
+   "t": "Hồi sức, tại giường"
+  }
+ ],
+ "scenes": [
+  {
+   "layout": "title",
+   "chapter": "Mở đầu",
+   "kicker": "HẠ ĐƯỜNG HUYẾT CẤP CỨU · PHẦN 3/4",
+   "title": "Xử trí cơn hạ, hạ kéo dài<br>và ngộ độc",
+   "subtitle": "Bao nhiêu gram · nồng độ nào · khi nào dừng",
+   "badges": [
+    {
+     "t": "15–20 g",
+     "c": "teal",
+     "at": 1
+    },
+    {
+     "t": "G10 · G20",
+     "c": "amber",
+     "at": 2
+    },
+    {
+     "t": "Octreotide",
+     "c": "violet",
+     "at": 3
+    }
+   ],
+   "note": "JBDS 2023 · ADA 2026 · ES 2009 · Watson 2023 · RCT đến 2024",
+   "note_at": 3,
+   "lines": [
+    "Thưa quý đồng nghiệp, chào mừng quý vị đến với phần ba của loạt bài Hạ đường huyết cấp cứu.",
+    "Mục tiêu của xử trí cơn hạ rất đơn giản: đưa glucose về mức an toàn nhanh nhất bằng đường an toàn nhất mà người bệnh dùng được, rồi giữ cho cơn không quay lại. Phần này bắt đầu với glucose uống, bao nhiêu gram và đo lại khi nào.",
+    "Sau đó là câu hỏi đã kéo dài mười lăm năm: glucose tĩnh mạch nên dùng nồng độ nào và bao nhiêu gram; rồi vai trò, giới hạn của glucagon, và những việc phải làm sau khi hết cơn.",
+    "Nửa sau dành cho nhóm nguy hiểm nhất, cơn hạ kéo dài: vòng xoắn của sulfonylurea, octreotide, và quá liều insulin."
+   ],
+   "id": "s01"
+  },
+  {
+   "layout": "bars",
+   "rail": "xt",
+   "chapter": "Glucose uống",
+   "title": "Glucose uống: bao nhiêu gram, đo lại khi nào",
+   "ref": "JBDS 2023, tr. 11 (tổng hợp các nghiên cứu) · Bảng 3.1 chuyên đề",
+   "max": 100,
+   "h": 520,
+   "groups": [
+    {
+     "t": "Hết cơn sau một lần",
+     "d": "cận dưới của khoảng",
+     "at": 0,
+     "c": "teal",
+     "bars": [
+      {
+       "k": "20 g",
+       "v": 55,
+       "lab": "55–89%"
+      },
+      {
+       "k": "15 g",
+       "v": 32,
+       "lab": "32–63%"
+      }
+     ]
+    },
+    {
+     "t": "Còn hạ khi đo lại",
+     "d": "theo liều",
+     "at": 1,
+     "c": "coral",
+     "bars": [
+      {
+       "k": "&lt; 10 g",
+       "v": 57,
+       "lab": "57%"
+      },
+      {
+       "k": "10–20 g",
+       "v": 30,
+       "lab": "30%"
+      }
+     ]
+    },
+    {
+     "t": "Đạt mục tiêu ở liều 20 g",
+     "d": "theo thời điểm đo",
+     "at": 2,
+     "c": "blue",
+     "hl": true,
+     "bars": [
+      {
+       "k": "Phút 10",
+       "v": 89,
+       "lab": "89%"
+      },
+      {
+       "k": "Phút 5",
+       "v": 55,
+       "lab": "55%"
+      }
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "tag": "ĐIỀU TRỊ QUÁ TAY",
+     "t": "73% cơn dùng hơn 20 g, trung bình 32 g (típ 1)",
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "tag": "CÁC NGUỒN",
+     "t": "ADA 15 g · JBDS 15–20 g · ES 20 g · Watson 30 g · BYT 10–15 g",
+     "at": 3,
+     "c": "violet"
+    },
+    {
+     "tag": "CHUYÊN ĐỀ CHỌN",
+     "t": "15–20 g · đo lại sau 10–15 phút · tối đa 3 lần",
+     "at": 4,
+     "c": "teal"
+    }
+   ],
+   "lines": [
+    "Glucose nguyên chất hấp thu nhanh và là lựa chọn ưu tiên ở người còn tỉnh. Chất béo làm chậm đáp ứng, đạm làm tăng tiết insulin, nên sô-cô-la, kem hay sữa không phải lựa chọn đầu tiên. Về liều, JBDS tổng hợp: với 15 g, 32 đến 63% các cơn hết sau một lần; với 20 g, 55 đến 89%.",
+    "Dùng dưới 10 g thì 57% người bệnh vẫn còn hạ khi đo lại, so với 30% khi dùng 10 đến 20 g. Mặt trái là điều trị quá tay: trong một nghiên cứu ở người típ 1, 73% các cơn được điều trị bằng hơn 20 g, trung bình 32 g.",
+    "Về thời điểm đo lại, ở liều 20 g, 55% đạt mục tiêu ở phút thứ 5 so với 89% ở phút thứ 10, nên đo lại sớm nhất là sau 10 phút.",
+    "Các nguồn khác nhau về con số: ADA dùng 15 g, JBDS 15 đến 20 g, Endocrine Society 20 g, bài tổng quan của Watson và Edlow 30 g, còn phác đồ Bộ Y tế 10 đến 15 g và chưa có chu kỳ lặp lại.",
+    "Chuyên đề chọn 15 đến 20 g, tương đương 5 đến 7 viên dextrose, 150 đến 200 mi li lít nước trái cây, hoặc 3 đến 4 thìa đầy đường hoà nước. Đo lại sau 10 đến 15 phút, lặp lại tối đa ba lần. Người dùng acarbose chỉ dùng glucose nguyên chất."
+   ],
+   "id": "s02"
+  },
+  {
+   "layout": "bars",
+   "rail": "xt",
+   "chapter": "G10 hay G50",
+   "title": "Moore 2005: G10 so với G50",
+   "ref": "Moore và Woollard 2005, RCT tiền viện, 51 người · Bảng 3.2 chuyên đề · JBDS 2023",
+   "max": 30,
+   "h": 520,
+   "groups": [
+    {
+     "t": "Thời gian hồi phục (phút)",
+     "d": "trung vị",
+     "at": 0,
+     "c": "teal",
+     "bars": [
+      {
+       "k": "G10",
+       "v": 8,
+       "lab": "8"
+      },
+      {
+       "k": "G50",
+       "v": 8,
+       "lab": "8"
+      }
+     ]
+    },
+    {
+     "t": "Tổng liều glucose (g)",
+     "d": "trung vị",
+     "at": 1,
+     "c": "amber",
+     "hl": true,
+     "bars": [
+      {
+       "k": "G10",
+       "v": 10,
+       "lab": "10 g"
+      },
+      {
+       "k": "G50",
+       "v": 25,
+       "lab": "25 g"
+      }
+     ]
+    },
+    {
+     "t": "Glucose sau điều trị",
+     "d": "mmol/L, trung vị",
+     "at": 2,
+     "c": "blue",
+     "bars": [
+      {
+       "k": "G10",
+       "v": 6.2,
+       "lab": "6,2"
+      },
+      {
+       "k": "G50",
+       "v": 9.4,
+       "lab": "9,4"
+      }
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "tag": "ÁP LỰC THẨM THẤU",
+     "t": "G10 506 · G50 2 522 mOsm/L · viêm tĩnh mạch, thoát mạch, hoại tử",
+     "at": 3,
+     "c": "coral"
+    },
+    {
+     "tag": "HURTUBISE 2021",
+     "t": "Hết triệu chứng 95,9% (D10) so với 88,8% (D50) · chủ yếu quan sát",
+     "at": 4,
+     "c": "violet"
+    },
+    {
+     "tag": "VERMA 2024",
+     "t": "204 người · cần 25 g: 3%, 4%, 12% · có lỗi phương pháp",
+     "at": 4,
+     "c": "amber"
+    }
+   ],
+   "lines": [
+    "Thử nghiệm ngẫu nhiên của Moore và Woollard ở tiền viện tại Anh năm 2005 trên 51 người: nhân viên cấp cứu tiêm từng liều 5 g mỗi phút, bằng G10 hoặc G50, tới khi tỉnh hoàn toàn hoặc đủ 25 g. Thời gian hồi phục như nhau, trung vị 8 phút.",
+    "Nhưng tổng liều G10 cần dùng thấp hơn rõ, trung vị 10 so với 25 g; chỉ 12% nhóm G10 phải dùng tới 25 g so với 65% nhóm G50.",
+    "Glucose sau điều trị cũng thấp hơn, 6,2 so với 9,4. Tái phát trong 24 giờ là 18% ở cả hai nhóm. Bài học: đa số người bệnh không cần tới 25 g.",
+    "Vấn đề lớn hơn của G50 là an toàn mạch máu: áp lực thẩm thấu 2 522 so với 506 mi li ốt mol mỗi lít của G10, làm tăng nguy cơ viêm tĩnh mạch, thoát mạch và hoại tử da. Vì vậy JBDS ưu tiên glucose 10% hoặc 20%.",
+    "Tổng quan của Hurtubise năm 2021 cho kết quả cùng chiều: hết triệu chứng 95,9% với D10 so với 88,8% với D50, đổi lại cần liều bổ sung nhiều hơn. Thử nghiệm của Verma năm 2024 trên 204 người cũng cùng chiều nhưng có lỗi phương pháp. JBDS thừa nhận chưa có thử nghiệm chất lượng cao, nên bằng chứng còn yếu."
+   ],
+   "id": "s03"
+  },
+  {
+   "layout": "box",
+   "rail": "xt",
+   "chapter": "Glucose tĩnh mạch",
+   "title": "Glucose tĩnh mạch theo JBDS",
+   "ref": "JBDS 2023, tr. 14–17, 45 · BYT 2014, tr. 204–205",
+   "box": {
+    "tag": "NHÁNH C · HÔN MÊ, CO GIẬT, KHÔNG UỐNG ĐƯỢC",
+    "t": "<b>100 mL G20</b> với 400 mL/giờ hoặc <b>200 mL G10</b> với 800 mL/giờ, trong 15 phút",
+    "at": 0,
+    "c": "coral",
+    "size": 34
+   },
+   "notes": [
+    {
+     "tag": "KHOẢNG CHẾT",
+     "t": "Chai 100 mL G20 thực truyền khoảng 75 mL, tức khoảng 15 g: treo cả chai",
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "tag": "ĐƯỜNG TRUYỀN",
+     "t": "Truyền tiếp G20 thì qua đường trung tâm · G10 ngoại vi quá 24 giờ thì đổi vị trí",
+     "at": 2,
+     "c": "blue"
+    },
+    {
+     "tag": "SAU 10 PHÚT",
+     "t": "Đo lại · còn dưới 4,0 thì lặp lại · dai dẳng: G10 100 mL/giờ",
+     "at": 3,
+     "c": "teal"
+    },
+    {
+     "tag": "BYT 2014",
+     "t": "G50 10–25 g hoặc G30 50–100 mL trong 1–3 phút",
+     "at": 4,
+     "c": "violet"
+    }
+   ],
+   "lines": [
+    "Khuyến cáo của JBDS: 100 mi li lít G20 với tốc độ 400 mi li lít mỗi giờ, hoặc 200 mi li lít G10 với tốc độ 800 mi li lít mỗi giờ, trong 15 phút. Có bơm thì dùng, nhưng không trì hoãn điều trị vì chờ bơm. Liều cố định theo thể tích và nồng độ để kê đơn đơn giản trong cấp cứu.",
+    "Một chi tiết kỹ thuật hay bị bỏ qua là khoảng chết của dây: một chai 100 mi li lít G20 thực tế chỉ truyền vào người khoảng 75 mi li lít, tức khoảng 15 g, nên phải treo cả chai.",
+    "G20 có thể truyền ngắn qua tĩnh mạch ngoại vi lớn trong cấp cứu, nhưng nếu cần truyền tiếp thì chuyển sang đường trung tâm. G10 truyền ngoại vi quá 24 giờ thì đổi vị trí. Y lệnh phải ghi cả thể tích lẫn nồng độ, để không truyền hết một túi lớn.",
+    "Sau 10 phút đo lại; còn dưới 4,0 thì lặp lại liều. Khi hạ dai dẳng, truyền G10 100 mi li lít mỗi giờ.",
+    "Phác đồ Bộ Y tế 2014 dùng 10 đến 25 g G50, hoặc 50 đến 100 mi li lít G30, tiêm trong 1 đến 3 phút. Đây là khác biệt lớn nhất với hướng dẫn quốc tế. Ở nơi chỉ có G30 hoặc G50, chuyên đề đề xuất dùng liều 15 đến 20 g, tiêm chậm qua tĩnh mạch lớn và theo dõi thoát mạch."
+   ],
+   "id": "s04"
+  },
+  {
+   "layout": "cards",
+   "rail": "xt",
+   "chapter": "Glucagon",
+   "title": "Glucagon: hữu ích khi nào, vô ích khi nào",
+   "ref": "JBDS 2023 · Watson 2023 · Hall 2024 · Rickels 2016 (RCT bắt chéo, 75 người) · ADA 2026",
+   "cards": [
+    {
+     "tag": "CƠ CHẾ",
+     "t": "Cần glycogen gan · kích thích tiết insulin",
+     "d": "kém hiệu quả: nghiện rượu, suy gan, nhịn đói · nên tránh: ngộ độc sulfonylurea",
+     "at": 0,
+     "c": "coral"
+    },
+    {
+     "tag": "TRONG BỆNH VIỆN",
+     "t": "1 mg tiêm bắp, chỉ khi chưa có đường truyền",
+     "d": "chậm hơn glucose tĩnh mạch · mũi thứ hai: chỉ 1% đáp ứng",
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "tag": "RICKELS 2016",
+     "t": "Xịt mũi 3 mg 98,7% · tiêm bắp 100%",
+     "d": "không thua kém · 16 so với 13 phút · nôn 17% so với 12%",
+     "at": 2,
+     "c": "blue"
+    },
+    {
+     "tag": "SAU GLUCAGON",
+     "t": "Bữa phụ 40 g carbohydrate",
+     "d": "thay vì 20 g, để bù dự trữ glycogen",
+     "at": 3,
+     "c": "teal"
+    }
+   ],
+   "lines": [
+    "Glucagon huy động glycogen ở gan, nên chỉ hiệu quả khi gan còn dự trữ; đồng thời nó kích thích tiết insulin. Hai đặc điểm này quyết định tất cả. Ở người nghiện rượu, bệnh gan, suy dinh dưỡng hay nhịn đói kéo dài, glycogen đã cạn, nên ưu tiên glucose tĩnh mạch. Ở người ngộ độc sulfonylurea, glucagon kích thích tiết thêm insulin, nên Watson và Hall cho rằng nên tránh.",
+    "So với glucose tĩnh mạch, glucagon tiêm bắp hồi phục chậm hơn khoảng 10 đến 20 phút và thất bại nhiều hơn. Mũi thứ hai gần như vô ích: chỉ 1% người không đáp ứng mũi đầu sẽ đáp ứng mũi hai. Vì vậy JBDS chỉ dùng 1 mi li gam tiêm bắp khi chưa có đường truyền, tiếp tục tìm đường truyền, và chỉ tiêm một lần.",
+    "Ngoài bệnh viện, thử nghiệm bắt chéo của Rickels năm 2016 trên 75 người típ 1 cho thấy glucagon xịt mũi 3 mi li gam không thua kém tiêm bắp: thành công 98,7% so với 100%, thời gian 16 so với 13 phút. Giá trị của nó là người nhà dùng được mà không cần pha thuốc. ADA khuyến cáo kê glucagon cho mọi người dùng insulin hoặc có nguy cơ cao, mức A.",
+    "Glucagon gây buồn nôn, nôn, và vì lấy glycogen từ gan, sau khi hồi phục người bệnh cần bữa phụ 40 g carbohydrate thay vì 20 g."
+   ],
+   "id": "s05"
+  },
+  {
+   "layout": "list",
+   "rail": "xt",
+   "chapter": "Sau khi hết cơn",
+   "title": "Hết cơn chưa phải hết việc",
+   "dense": true,
+   "ref": "JBDS 2023 · ADA 2026 (khuyến cáo 6.19 mức B, 16.13 mức C) · ES 2009",
+   "items": [
+    {
+     "t": "Bữa phụ khoảng 20 g carbohydrate tác dụng kéo dài",
+     "d": "2 bánh quy, 1 lát bánh mì, 200–300 mL sữa · 40 g nếu đã dùng glucagon",
+     "at": 0,
+     "c": "teal"
+    },
+    {
+     "t": "KHÔNG bỏ mũi insulin kế tiếp",
+     "d": "không “tiêm ngay” cho một chỉ số tăng đơn lẻ",
+     "at": 1,
+     "c": "coral",
+     "hl": true
+    },
+    {
+     "t": "Đang truyền insulin: đo mỗi 15 phút",
+     "d": "truyền lại ở bậc thấp hơn, có thể kèm G10 100 mL/giờ",
+     "at": 2,
+     "c": "blue"
+    },
+    {
+     "t": "Xem lại phác đồ đã gây cơn",
+     "d": "ADA 16.13: ngay khi glucose dưới 3,9 · 6.19: sau mỗi cơn mức 2–3",
+     "at": 3,
+     "c": "violet"
+    },
+    {
+     "t": "Theo dõi glucose 24–48 giờ",
+     "d": "ghi hồ sơ, báo cáo sự cố, bổ sung hộp cấp cứu",
+     "at": 3,
+     "c": "amber"
+    }
+   ],
+   "lines": [
+    "Đáp ứng với glucose uống chỉ kéo dài dưới 2 giờ trong hạ đường huyết do insulin, nên người bệnh cần ăn ngay. Khi glucose trên 4,0 và đã tỉnh, cho bữa phụ khoảng 20 g carbohydrate tác dụng kéo dài, như 2 cái bánh quy hay 1 lát bánh mì; 40 g nếu đã tiêm glucagon.",
+    "Sai lầm hay gặp nhất là bỏ mũi insulin kế tiếp. JBDS nhấn mạnh: không bỏ mũi insulin nếu đến giờ tiêm, và không xử trí một chỉ số tăng đơn lẻ bằng insulin nhanh tiêm ngay. Bỏ insulin ở người típ 1 có thể dẫn tới toan ceton, còn chuỗi hạ, bỏ insulin, tăng, tiêm ngay tạo ra dao động glucose lớn.",
+    "Với người đang truyền insulin tĩnh mạch, đo glucose mỗi 15 phút tới khi trên 4,0, rồi truyền lại sau khi đã xem lại liều, có thể kèm G10 100 mi li lít mỗi giờ hoặc hạ một bậc phác đồ.",
+    "Phác đồ đã gây cơn phải được xem lại: ADA khuyến cáo xem lại ngay khi glucose dưới 3,9 trong bệnh viện, và đánh giá lại kế hoạch điều trị sau mỗi cơn mức 2 hoặc 3. Theo dõi glucose ít nhất 24 đến 48 giờ."
+   ],
+   "id": "s06"
+  },
+  {
+   "layout": "flow",
+   "rail": "kd",
+   "chapter": "Vòng xoắn sulfonylurea",
+   "title": "Vòng xoắn sulfonylurea và chỗ octreotide cắt",
+   "ref": "Hall 2024 · Antidotes 2023 · Irwin và Rippe 2024 · vẽ lại, không phải hình gốc",
+   "nodes": [
+    {
+     "id": "a",
+     "t": "Glucose tĩnh mạch",
+     "d": "glucose máu tăng",
+     "x": 200,
+     "y": 250,
+     "w": 320,
+     "h": 120,
+     "c": "teal",
+     "at": 0
+    },
+    {
+     "id": "b",
+     "t": "Tế bào β bị “mở khoá”",
+     "d": "do sulfonylurea",
+     "x": 610,
+     "y": 250,
+     "w": 360,
+     "h": 120,
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "id": "c",
+     "t": "Tiết thêm insulin",
+     "d": "",
+     "x": 1020,
+     "y": 250,
+     "w": 300,
+     "h": 120,
+     "c": "coral",
+     "at": 1
+    },
+    {
+     "id": "d",
+     "t": "Hạ tái phát",
+     "d": "càng cho glucose, insulin càng tăng",
+     "x": 560,
+     "y": 540,
+     "w": 420,
+     "h": 120,
+     "c": "coral",
+     "at": 2
+    },
+    {
+     "id": "e",
+     "t": "Octreotide",
+     "d": "thụ thể somatostatin típ 2 · chặn calci vào tế bào β",
+     "x": 1020,
+     "y": 540,
+     "w": 380,
+     "h": 150,
+     "c": "violet",
+     "at": 3
+    }
+   ],
+   "edges": [
+    {
+     "a": "a",
+     "b": "b",
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "a": "b",
+     "b": "c",
+     "c": "coral",
+     "at": 1
+    },
+    {
+     "a": "c",
+     "b": "d",
+     "c": "coral",
+     "at": 2
+    },
+    {
+     "a": "d",
+     "b": "a",
+     "c": "teal",
+     "at": 2
+    },
+    {
+     "a": "e",
+     "b": "c",
+     "c": "violet",
+     "at": 3,
+     "label": "ức chế"
+    }
+   ],
+   "note": {
+    "t": "Nguy cơ hạ kéo dài 24–36 giờ sau liều cuối, nhất là khi suy thận",
+    "at": 0,
+    "c": "coral",
+    "y": 40,
+    "w": 1400
+   },
+   "lines": [
+    "Phần lớn các cơn hạ hết sau một liều glucose. Nhóm còn lại nguy hiểm chính vì cơn đầu đã hết: người bệnh tỉnh, thầy thuốc yên tâm, rồi vài giờ sau người bệnh lại hôn mê. Với insulin tác dụng kéo dài và sulfonylurea, nguy cơ kéo dài 24 đến 36 giờ sau liều cuối, nhất là khi có suy thận.",
+    "Ngộ độc sulfonylurea còn có cơ chế riêng. Glucose tĩnh mạch nâng glucose máu, nhưng chính glucose lại kích thích tế bào bê ta, đang bị sulfonylurea mở khoá, tiết thêm insulin.",
+    "Thành một vòng xoắn: càng cho glucose, insulin càng tăng, và cơn hạ tiếp theo càng dễ xảy ra.",
+    "Octreotide, chất tương tự somatostatin tác dụng dài, gắn vào thụ thể somatostatin típ 2 trên tế bào bê ta, ngăn calci đi vào tế bào và ức chế tiết insulin do sulfonylurea. Nói cách khác, octreotide cắt đúng vòng xoắn mà glucose tĩnh mạch tạo ra."
+   ],
+   "id": "s07"
+  },
+  {
+   "layout": "cards",
+   "rail": "kd",
+   "chapter": "Octreotide",
+   "title": "Octreotide: bằng chứng và liều",
+   "ref": "Fasano 2008 (RCT mù đôi, 40 người) · Glatstein 2012 · Bảng 4.1 chuyên đề · Watson 2023 · Antidotes 2023",
+   "cards": [
+    {
+     "tag": "FASANO 2008",
+     "t": "Glucose cao hơn 127 mg/dL ở giờ 4–8",
+     "d": "75 μg dưới da một liều · tái phát 45% so với 33%, không báo p",
+     "at": 0,
+     "c": "blue"
+    },
+    {
+     "tag": "TRẺ EM · GLATSTEIN",
+     "t": "14 ca: 50% tái phát",
+     "d": "trong 6–17 giờ · một viên 5 mg đủ gây hạ ở trẻ nhỏ",
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "tag": "CHUYÊN ĐỀ CHỌN",
+     "t": "50 μg dưới da mỗi 6 giờ, ít nhất 24 giờ",
+     "d": "tối đa 50–100 μg mỗi liều · đo glucose mỗi 15–60 phút đến 8 giờ sau liều cuối",
+     "at": 2,
+     "c": "violet",
+     "hl": true
+    },
+    {
+     "tag": "KHÔNG THƯỜNG QUY",
+     "t": "Quá liều insulin",
+     "d": "ức chế cả glucagon và hormone tăng trưởng",
+     "at": 3,
+     "c": "coral"
+    }
+   ],
+   "lines": [
+    "Bằng chứng cho octreotide gồm một thử nghiệm nhỏ và các loạt ca. Thử nghiệm mù đôi của Fasano năm 2008 trên 40 người hạ đường huyết do sulfonylurea: thêm octreotide 75 mi cờ rô gam dưới da một liều làm glucose cao hơn trong 8 giờ đầu, khác biệt trung bình 127 mi li gam mỗi đề xi lít ở giờ 4 đến 8. Nhưng tái phát gặp ở 45% nhóm octreotide so với 33% nhóm chứng, và bài báo không báo giá trị p, nên chưa chứng minh được giảm tái phát.",
+    "Ở trẻ em, tổng quan của Glatstein gom 14 ca dùng octreotide sau khi dextrose thất bại; một nửa tái phát trong 6 đến 17 giờ. Cũng cần nhớ một viên glipizid hay glibenclamid 5 mi li gam đã đủ gây hạ có triệu chứng ở trẻ nhỏ.",
+    "Không hội chuyên ngành nào có khuyến cáo phân mức cho octreotide, và liều giữa các nguồn khác nhau đáng kể. Chuyên đề chọn 50 mi cờ rô gam tiêm dưới da mỗi 6 giờ, tối đa 50 đến 100 mi cờ rô gam mỗi liều, khi hạ do thuốc kích thích tiết insulin tái phát hoặc phải truyền glucose liên tục, kéo dài ít nhất 24 giờ. Sau liều cuối, đo glucose mỗi 15 đến 60 phút trong tới 8 giờ.",
+    "Với quá liều insulin, octreotide không dùng thường quy, vì thuốc ức chế cả glucagon và hormone tăng trưởng, hai hormone đối kháng mà người bệnh đang cần."
+   ],
+   "id": "s08"
+  },
+  {
+   "layout": "stats",
+   "rail": "kd",
+   "chapter": "Quá liều insulin",
+   "title": "Quá liều insulin: một kho insulin giải phóng dần",
+   "ref": "Johansen và Christensen 2018, tổng quan hệ thống 45 ca (1986–2017)",
+   "tiles": [
+    {
+     "tag": "LIỀU TRUNG VỊ",
+     "v": 900,
+     "suf": " đv",
+     "l": "Insulin",
+     "d": "dao động 26–4 800 đơn vị",
+     "c": "amber",
+     "at": 0
+    },
+    {
+     "tag": "TRUYỀN GLUCOSE",
+     "v": 72,
+     "suf": " giờ",
+     "l": "Trung vị, liên tục ở 93%",
+     "d": "glargine nằm viện 120 so với 54 giờ",
+     "c": "coral",
+     "at": 1
+    },
+    {
+     "tag": "HẠ KALI",
+     "v": 49,
+     "suf": "%",
+     "l": "Trung vị thấp nhất 3,2 mmol/L",
+     "d": "suy giảm ý thức 73%",
+     "c": "violet",
+     "at": 2
+    }
+   ],
+   "note": {
+    "t": "Theo dõi kali, phosphat, magie song song glucose · cân nhắc cắt bỏ mô tiêm khi insulin kéo dài trên 1 500 đơn vị",
+    "at": 3,
+    "c": "teal"
+   },
+   "lines": [
+    "Quá liều insulin khác ngộ độc sulfonylurea ở chỗ tế bào bê ta không tham gia; vấn đề chỉ là một kho insulin dưới da giải phóng dần. Tổng quan của Johansen và Christensen năm 2018 gom 45 ca, liều trung vị 900 đơn vị.",
+    "Glucose truyền liên tục ở 93% các ca, kéo dài trung vị 72 giờ. Thời gian nằm viện với glargine đơn độc là 120 giờ so với 54 giờ với insulin tác dụng ngắn.",
+    "Biến chứng thường gặp nhất là suy giảm ý thức, 73%, và hạ kali, 49%, với trung vị thấp nhất 3,2.",
+    "Vì vậy theo dõi kali, phosphat và magie phải đi song song với theo dõi glucose. Cắt bỏ mô tại chỗ tiêm có thể cân nhắc ở ca cực nặng, như insulin kéo dài trên 1 500 đơn vị, khi có khối thâm nhiễm và hạ tái phát khó kiểm soát. Ngoài ra, ở người nghiện rượu hay suy dinh dưỡng, cho thiamine cùng lúc hoặc ngay sau glucose, nhưng không để thiamine làm chậm điều chỉnh hạ đường huyết."
+   ],
+   "id": "s09"
+  },
+  {
+   "layout": "quiz",
+   "rail": "kd",
+   "chapter": "Tình huống",
+   "title": "Tình huống: glibenclamid và tổn thương thận cấp",
+   "ref": "Ca giả định (phụ lục 1, tình huống 1) · áp dụng JBDS 2023, Watson 2023",
+   "case": "Nữ 78 tuổi, ĐTĐ típ 2 dùng glibenclamid, tiêu chảy 3 ngày, ăn kém. GCS 9, glucose 1,8 mmol/L, tổn thương thận cấp. Sau 100 mL G20: glucose 6,5, GCS 15; truyền G10 100 mL/giờ. Sau 3 giờ: glucose 3,2 dù đang truyền G10.",
+   "case_at": 0,
+   "q": "Bước tiếp theo phù hợp nhất?",
+   "q_at": 1,
+   "options": [
+    "Glucagon 1 mg tiêm bắp, lặp lại",
+    "Lặp lại G20 và bắt đầu octreotide 50 μg dưới da mỗi 6 giờ",
+    "Cho về, hẹn tái khám",
+    "Chỉ tăng tốc độ G10, không thêm thuốc"
+   ],
+   "answer": 1,
+   "answer_at": 3,
+   "explain": "Vòng xoắn sulfonylurea → octreotide cắt đúng cơ chế · ngừng glibenclamid · theo dõi 36 giờ vì suy thận",
+   "countdown": {
+    "after": 2,
+    "s": 8
+   },
+   "lines": [
+    "Tình huống. Một phụ nữ 78 tuổi đái tháo đường típ 2 dùng glibenclamid, tiêu chảy ba ngày, ăn kém, vào viện với GCS 9, glucose 1,8 và tổn thương thận cấp trước thận. Sau 100 mi li lít G20, glucose 6,5 và người bệnh tỉnh hoàn toàn; được truyền G10 100 mi li lít mỗi giờ và bù dịch. Sau 3 giờ, glucose xuống 3,2 dù đang truyền G10.",
+    "Câu hỏi: bước tiếp theo phù hợp nhất là gì?",
+    "Quý vị có thể tạm dừng video để suy nghĩ.",
+    "Đáp án là phương án thứ hai: lặp lại G20 và bắt đầu octreotide 50 mi cờ rô gam dưới da mỗi 6 giờ. Glucose tĩnh mạch đang kích thích tế bào bê ta bị sulfonylurea mở khoá, nên octreotide là điều trị theo cơ chế; glucagon không phải lựa chọn chính. Ngừng glibenclamid, theo dõi 36 giờ vì có suy thận, và khi ra viện đổi sang thuốc ít gây hạ đường huyết, báo cho tuyến chăm sóc ban đầu."
+   ],
+   "id": "s10"
+  },
+  {
+   "layout": "summary",
+   "rail": "kd",
+   "chapter": "Tổng kết",
+   "title": "Ghi nhớ phần 3",
+   "dense": true,
+   "items": [
+    {
+     "t": "Glucose uống 15–20 g, đo lại sau 10–15 phút",
+     "d": "tối đa 3 lần · tránh điều trị quá tay",
+     "at": 0,
+     "c": "teal"
+    },
+    {
+     "t": "Tĩnh mạch: 100 mL G20 hoặc 200 mL G10 trong 15 phút",
+     "d": "hạn chế G50 · treo cả chai",
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "t": "Glucagon chỉ khi chưa có đường truyền, một lần",
+     "d": "tránh khi ngộ độc sulfonylurea, cạn glycogen",
+     "at": 2,
+     "c": "coral"
+    },
+    {
+     "t": "Không bỏ mũi insulin kế tiếp",
+     "d": "xem lại phác đồ, theo dõi 24–48 giờ",
+     "at": 3,
+     "c": "blue"
+    },
+    {
+     "t": "Sulfonylurea tái hạ: octreotide 50 μg dưới da mỗi 6 giờ",
+     "d": "quá liều insulin: theo dõi kali, phosphat, magie",
+     "at": 4,
+     "c": "violet"
+    }
+   ],
+   "lines": [
+    "Tóm lại phần ba. Người tỉnh dùng 15 đến 20 g glucose uống, đo lại sau 10 đến 15 phút, tối đa ba lần, và tránh điều trị quá tay.",
+    "Người không uống được dùng 100 mi li lít G20 hoặc 200 mi li lít G10 trong 15 phút, hạn chế G50 vì nguy cơ mạch máu.",
+    "Glucagon chỉ dùng khi chưa có đường truyền, một lần, và tránh khi ngộ độc sulfonylurea hay cạn glycogen.",
+    "Hết cơn rồi thì không bỏ mũi insulin kế tiếp, xem lại phác đồ và theo dõi 24 đến 48 giờ.",
+    "Với sulfonylurea tái hạ, octreotide cắt vòng xoắn; với quá liều insulin, theo dõi kali, phosphat và magie. Phần bốn sẽ bàn về hạ đường huyết trong hồi sức và áp dụng tại giường. Cảm ơn quý đồng nghiệp đã theo dõi Thư Viện Y Khoa Online."
+   ],
+   "id": "s11"
+  }
+ ]
+}

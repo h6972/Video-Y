@@ -1,0 +1,858 @@
+{
+ "title": "Hạ đường huyết cấp cứu – Phần 4: Hạ đường huyết trong hồi sức và tại giường",
+ "theme": "benh-hoc",
+ "tts": "vieneu",
+ "vieneu": {
+  "voice": "Adam"
+ },
+ "voice": "vi-VN-NamMinhNeural",
+ "rate": "-8%",
+ "series": "THƯ VIỆN Y KHOA ONLINE",
+ "subtitle": "Seri Rối loạn đường huyết cấp · Chuyên đề 2",
+ "part": "Hạ đường huyết cấp cứu · Phần 4/4",
+ "source_short": "Nguồn: ADA 2026 · JBDS 2023 · IHSG · Endocrine Society 2009, 2023 · BYT 2014 · NICE-SUGAR · RCT đến 2024",
+ "sign": "Thư Viện Y Khoa Online",
+ "lexicon": {
+  "Humalog Mix25": "hiu ma lóc mích hai lăm",
+  "glibenclamid": "gli ben cla mít",
+  "dasiglucagon": "đa xi glu ca gông",
+  "NICE-SUGAR": "nai su ga",
+  "octreotide": "óc trê ô tít",
+  "APACHE II": "a pa chi hai",
+  "Hurtubise": "hơ tu bít",
+  "Glatstein": "gờ lát xờ tai",
+  "C-peptid": "xê pép tít",
+  "Wernicke": "vơ ni kê",
+  "Woollard": "un lát",
+  "Johansen": "giô han xen",
+  "Krinsley": "krin xờ li",
+  "glipizid": "gli pi dít",
+  "glargine": "gờ la gin",
+  "diazoxid": "đi a dô xít",
+  "acarbose": "a các bô",
+  "ADVANCE": "át văn",
+  "Whipple": "uýp pồ",
+  "Somogyi": "sô mô gi",
+  "Rickels": "rích cồ",
+  "Zoungas": "dun gát",
+  "ACCORD": "a cót",
+  "Fasano": "pha xa nô",
+  "Watson": "oát xơn",
+  "Kittah": "ki ta",
+  "mmol/L": "mi li mol mỗi lít",
+  "mOsm/L": "mi li ốt mol mỗi lít",
+  "nmol/L": "na nô mol mỗi lít",
+  "pmol/L": "pi cô mol mỗi lít",
+  "mL/giờ": "mi li lít mỗi giờ",
+  "ISPAD": "ít pát",
+  "IGF-2": "i gờ ép hai",
+  "NICTH": "u ngoài tế bào tiểu đảo",
+  "β-OHB": "bê ta hy đrô xi bu ty rát",
+  "Moore": "mua",
+  "Verma": "vơ ma",
+  "Edlow": "ét lâu",
+  "Amiel": "a mi en",
+  "Cryer": "crai ơ",
+  "mg/dL": "mi li gam mỗi đề xi lít",
+  "μU/mL": "mi cờ rô đơn vị mỗi mi li lít",
+  "g/giờ": "gam mỗi giờ",
+  "μg/kg": "mi cờ rô gam mỗi ký",
+  "JBDS": "giây bê đê ét",
+  "IHSG": "i hát ét gờ",
+  "HAAF": "hát a a ép",
+  "Hall": "hon",
+  "ADA": "a đê a",
+  "ĐTĐ": "đái tháo đường",
+  "CGM": "xê gờ em",
+  "TPN": "tê pê en",
+  "IGF": "i gờ ép",
+  "GCS": "gờ xê ét",
+  "Egi": "e gi",
+  "G10": "glucose mười phần trăm",
+  "G20": "glucose hai mươi phần trăm",
+  "G30": "glucose ba mươi phần trăm",
+  "G50": "glucose năm mươi phần trăm",
+  "D10": "đê mười",
+  "D50": "đê năm mươi",
+  "KTC": "khoảng tin cậy",
+  "μg": "mi cờ rô gam",
+  "OR": "tỷ số chênh",
+  "RR": "nguy cơ tương đối",
+  "HR": "tỷ số nguy cơ"
+ },
+ "brand": {
+  "next": "Trọn bộ chuyên đề: thuvienykhoa.online"
+ },
+ "rail": [
+  {
+   "k": "dn",
+   "t": "Định nghĩa"
+  },
+  {
+   "k": "sl",
+   "t": "Sinh lý, hậu quả"
+  },
+  {
+   "k": "nn",
+   "t": "Nguyên nhân"
+  },
+  {
+   "k": "cd",
+   "t": "Chẩn đoán"
+  },
+  {
+   "k": "xt",
+   "t": "Xử trí cơn"
+  },
+  {
+   "k": "kd",
+   "t": "Kéo dài, ngộ độc"
+  },
+  {
+   "k": "hs",
+   "t": "Hồi sức, tại giường"
+  }
+ ],
+ "scenes": [
+  {
+   "layout": "title",
+   "chapter": "Mở đầu",
+   "kicker": "HẠ ĐƯỜNG HUYẾT CẤP CỨU · PHẦN 4/4",
+   "title": "Hạ đường huyết trong hồi sức<br>và áp dụng tại giường",
+   "subtitle": "Hai gương mặt · một lưu đồ · tám sai lầm",
+   "badges": [
+    {
+     "t": "NICE-SUGAR",
+     "c": "coral",
+     "at": 1
+    },
+    {
+     "t": "Gram → mL",
+     "c": "amber",
+     "at": 2
+    },
+    {
+     "t": "BYT 2014",
+     "c": "teal",
+     "at": 3
+    }
+   ],
+   "note": "NICE-SUGAR 2009, 2012 · Krinsley 2007 · JBDS 2023 · ADA 2026 · BYT 2014",
+   "note_at": 3,
+   "lines": [
+    "Thưa quý đồng nghiệp, chào mừng quý vị đến với phần cuối của loạt bài Hạ đường huyết cấp cứu.",
+    "Hạ đường huyết trong hồi sức có hai gương mặt. Gương mặt thứ nhất là do điều trị, khi insulin truyền không còn cân xứng với nguồn glucose, vì nuôi ăn bị ngắt, corticoid được giảm hay thận suy làm insulin tích luỹ. Gương mặt này phòng được. Gương mặt thứ hai là hạ tự phát của bệnh nặng, như nhiễm khuẩn huyết, suy gan, suy thận cấp, là tín hiệu buộc phải tìm bệnh nền.",
+    "Phần này trình bày tần suất, yếu tố nguy cơ, liên quan với tử vong và cách phòng; rồi ghép mọi thứ thành một lưu đồ tại giường, kèm bảng quy đổi gram sang mi li lít.",
+    "Cuối cùng là đối chiếu với phác đồ Bộ Y tế 2014, tám sai lầm thường gặp và một tình huống hồi sức."
+   ],
+   "id": "s01"
+  },
+  {
+   "layout": "bars",
+   "rail": "hs",
+   "chapter": "NICE-SUGAR 2009",
+   "title": "Mục tiêu chặt: nhiều hạ đường huyết hơn, tử vong cao hơn",
+   "ref": "NICE-SUGAR 2009, khoảng 6 000 người bệnh hồi sức · Oh's 2026",
+   "max": 32,
+   "h": 520,
+   "groups": [
+    {
+     "t": "Hạ đường huyết nặng ≤ 2,2 mmol/L",
+     "d": "OR 14,7 (KTC 95% 9,0–25,9)",
+     "at": 0,
+     "c": "coral",
+     "hl": true,
+     "bars": [
+      {
+       "k": "Mục tiêu 4,5–6,0",
+       "v": 6.8,
+       "lab": "6,8%"
+      },
+      {
+       "k": "Mục tiêu ≤ 10,0",
+       "v": 0.5,
+       "lab": "0,5%"
+      }
+     ]
+    },
+    {
+     "t": "Tử vong 90 ngày",
+     "d": "OR 1,14 (KTC 95% 1,02–1,28)",
+     "at": 1,
+     "c": "amber",
+     "bars": [
+      {
+       "k": "Mục tiêu 4,5–6,0",
+       "v": 27.5,
+       "lab": "27,5%"
+      },
+      {
+       "k": "Mục tiêu ≤ 10,0",
+       "v": 24.9,
+       "lab": "24,9%"
+      }
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "tag": "NGOÀI THỬ NGHIỆM",
+     "t": "Oh's: hơn 29% DKA dùng insulin truyền tốc độ cố định bị hạ đường huyết",
+     "at": 2,
+     "c": "violet"
+    },
+    {
+     "tag": "HỆ QUẢ",
+     "t": "Hồi sức chuyển trọng tâm sang tránh hạ đường huyết",
+     "at": 2,
+     "c": "teal"
+    }
+   ],
+   "lines": [
+    "Tần suất hạ đường huyết trong hồi sức phụ thuộc chủ yếu vào mục tiêu glucose. NICE-SUGAR năm 2009 so sánh mục tiêu 4,5 đến 6,0 với mục tiêu từ 10,0 trở xuống trên khoảng 6 000 người bệnh. Hạ đường huyết nặng, từ 2,2 trở xuống, gặp ở 6,8% nhóm kiểm soát chặt so với 0,5% nhóm quy ước, tỷ số chênh 14,7.",
+    "Tử vong 90 ngày cũng cao hơn ở nhóm kiểm soát chặt, 27,5% so với 24,9%.",
+    "Ngoài thử nghiệm, Oh's ghi nhận hơn 29% người bệnh toan ceton được điều trị bằng insulin truyền tốc độ cố định bị hạ đường huyết. Bài học này đã khiến hồi sức chuyển trọng tâm sang tránh hạ đường huyết; mục tiêu glucose cụ thể được bàn ở chuyên đề kế tiếp của seri."
+   ],
+   "id": "s02"
+  },
+  {
+   "layout": "compare",
+   "rail": "hs",
+   "chapter": "Yếu tố nguy cơ",
+   "title": "Ai dễ hạ đường huyết trong hồi sức",
+   "ref": "Bảng 5.1 chuyên đề · Krinsley 2007, Bảng 3 · NICE-SUGAR 2012, Bảng 3",
+   "head": [
+    "Nghiên cứu",
+    "Định nghĩa",
+    "Yếu tố độc lập (OR)"
+   ],
+   "widths": "1.1fr 0.9fr 2.2fr",
+   "rows": [
+    {
+     "cells": [
+      "Krinsley 2007 · 5 365 người",
+      "Nặng ≤ 2,2",
+      "ĐTĐ 3,07 · thở máy 2,11 · sốc nhiễm khuẩn 2,03 · giai đoạn kiểm soát chặt 1,59 · APACHE II 1,07 mỗi điểm"
+     ],
+     "at": 0
+    },
+    {
+     "cells": [
+      "NICE-SUGAR 2012 · vừa",
+      "2,3–3,9",
+      "<b>Kiểm soát chặt 24,19</b> · insulin trước đó 1,61 · nhiễm khuẩn huyết nặng 1,28 · chấn thương 1,28 · ĐTĐ 1,24 · suy tim mạch 1,24"
+     ],
+     "at": 1,
+     "hl": true,
+     "c": "coral"
+    },
+    {
+     "cells": [
+      "NICE-SUGAR 2012 · nặng",
+      "≤ 2,2",
+      "<b>Kiểm soát chặt 16,39</b> · glucocorticoid trước đó 1,51 · suy tim mạch 1,41 · BMI 0,96 mỗi điểm"
+     ],
+     "at": 2
+    }
+   ],
+   "lines": [
+    "Krinsley và Grover phân tích 5 365 người bệnh ở một đơn vị hồi sức hỗn hợp. Các yếu tố độc lập của hạ đường huyết nặng gồm đái tháo đường, thở máy, sốc nhiễm khuẩn, giai đoạn áp dụng kiểm soát chặt và điểm APACHE II. Krinsley cũng chỉ ra một nguyên nhân thực hành: tiêm insulin regular dưới da lặp lại gây chồng liều.",
+    "Phân tích của NICE-SUGAR năm 2012 cho thấy yếu tố mạnh nhất là chính mục tiêu kiểm soát chặt, với tỷ số chênh 24,19 cho hạ vừa. Các yếu tố khác gồm dùng insulin trước khi vào hồi sức, nhiễm khuẩn huyết nặng, chấn thương, đái tháo đường và suy tim mạch.",
+    "Với hạ nặng, kiểm soát chặt có tỷ số chênh 16,39, kèm dùng glucocorticoid trước đó và suy tim mạch; BMI cao lại là yếu tố bảo vệ."
+   ],
+   "id": "s03"
+  },
+  {
+   "layout": "bars",
+   "rail": "hs",
+   "chapter": "Liên quan tử vong",
+   "title": "NICE-SUGAR 2012: hạ đường huyết và tử vong",
+   "ref": "NICE-SUGAR 2012, 6 026 người bệnh, HR hiệu chỉnh · Egi 2010 · Krinsley 2007",
+   "max": 4.2,
+   "h": 520,
+   "groups": [
+    {
+     "t": "Hạ vừa 2,3–3,9",
+     "d": "KTC 95% 1,21–1,62",
+     "at": 0,
+     "c": "amber",
+     "bars": [
+      {
+       "k": "HR",
+       "v": 1.41,
+       "lab": "1,41"
+      },
+      {
+       "k": "Mốc",
+       "v": 1.0,
+       "lab": "1,0"
+      }
+     ]
+    },
+    {
+     "t": "Hạ nặng ≤ 2,2",
+     "d": "KTC 95% 1,59–2,77",
+     "at": 1,
+     "c": "coral",
+     "bars": [
+      {
+       "k": "HR",
+       "v": 2.1,
+       "lab": "2,10"
+      },
+      {
+       "k": "Mốc",
+       "v": 1.0,
+       "lab": "1,0"
+      }
+     ]
+    },
+    {
+     "t": "Hạ nặng khi không dùng insulin",
+     "d": "KTC 95% 2,37–6,23",
+     "at": 2,
+     "c": "violet",
+     "hl": true,
+     "bars": [
+      {
+       "k": "HR",
+       "v": 3.84,
+       "lab": "3,84"
+      },
+      {
+       "k": "Mốc",
+       "v": 1.0,
+       "lab": "1,0"
+      }
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "tag": "DẠNG LIỀU – ĐÁP ỨNG",
+     "t": "Cơn đầu tới tử vong: trung vị 7 ngày (vừa), 8 ngày (nặng)",
+     "at": 1,
+     "c": "blue"
+    },
+    {
+     "tag": "EGI 2010",
+     "t": "Đang dùng insulin, glucose &lt; 54 mg/dL: OR hiệu chỉnh 2,00",
+     "at": 3,
+     "c": "amber"
+    },
+    {
+     "tag": "TÁC GIẢ KẾT LUẬN",
+     "t": "Không chứng minh được quan hệ nhân quả",
+     "at": 3,
+     "c": "teal"
+    }
+   ],
+   "lines": [
+    "Trong 6 026 người bệnh của NICE-SUGAR, sau hiệu chỉnh đầy đủ, nguy cơ tử vong tăng với tỷ số nguy cơ 1,41 ở người hạ đường huyết vừa.",
+    "Và 2,10 ở người hạ nặng. Mối liên quan có dạng liều đáp ứng, tồn tại cả ở mức vừa; khoảng thời gian trung vị từ cơn hạ đầu tiên tới tử vong là 7 ngày với hạ vừa và 8 ngày với hạ nặng.",
+    "Liên quan mạnh nhất ở người hạ nặng khi không dùng insulin, tỷ số nguy cơ 3,84, tức là hạ đường huyết tự phát của bệnh nặng, và ở người tử vong do sốc giãn mạch.",
+    "Các nghiên cứu quan sát cho kết quả cùng chiều: theo Egi, ở người đang dùng insulin, glucose dưới 54 mi li gam mỗi đề xi lít liên quan tử vong với tỷ số chênh hiệu chỉnh 2,00. Tuy vậy, chính các tác giả NICE-SUGAR kết luận dữ liệu này không chứng minh được quan hệ nhân quả."
+   ],
+   "id": "s04"
+  },
+  {
+   "layout": "cards",
+   "rail": "hs",
+   "chapter": "Dấu chỉ điểm hay nguyên nhân",
+   "title": "Dấu chỉ điểm hay nguyên nhân: cùng một hành động",
+   "ref": "NICE-SUGAR 2012 · Amiel 2019 (IHSG) · Krinsley 2007 · nhận định của chuyên đề",
+   "cards": [
+    {
+     "tag": "HƯỚNG NHÂN QUẢ",
+     "t": "Liều – đáp ứng · có cơ chế",
+     "d": "giao cảm, hạ kali, kéo dài QT, viêm, tăng đông",
+     "at": 0,
+     "c": "coral"
+    },
+    {
+     "tag": "HƯỚNG DẤU CHỈ ĐIỂM",
+     "t": "Mạnh nhất khi không dùng insulin",
+     "d": "sốc, suy tim mạch, suy gan, suy thận vừa gây hạ vừa gây tử vong",
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "tag": "NẾU LÀ NGUYÊN NHÂN",
+     "t": "Phòng nó",
+     "d": "giao thức gắn insulin với nguồn glucose",
+     "at": 2,
+     "c": "teal"
+    },
+    {
+     "tag": "NẾU LÀ DẤU CHỈ ĐIỂM",
+     "t": "Tìm bệnh nền",
+     "d": "nhất là cơn hạ ở người không dùng insulin",
+     "at": 2,
+     "c": "violet"
+    }
+   ],
+   "lines": [
+    "Câu hỏi then chốt là hạ đường huyết trực tiếp gây tử vong, hay chỉ đánh dấu người bệnh nặng hơn. Theo hướng nhân quả, mối liên quan tăng theo mức độ hạ, tồn tại sau hiệu chỉnh, và có cơ chế sinh học hợp lý như đã nói ở phần một: kích hoạt giao cảm, hạ kali, kéo dài QT, viêm và tăng đông.",
+    "Theo hướng dấu chỉ điểm, liên quan mạnh nhất ở người hạ nặng mà không dùng insulin, và các yếu tố gây hạ như sốc nhiễm khuẩn, suy tim mạch, suy gan, suy thận cũng chính là yếu tố tử vong. IHSG kết luận không thể tách bạch hoàn toàn bằng nghiên cứu quan sát.",
+    "Với thực hành, hai cách hiểu dẫn tới cùng một hành động. Nếu là nguyên nhân, cần phòng nó. Nếu là dấu chỉ điểm, cần tìm bệnh nền mà nó báo hiệu, nhất là khi cơn hạ xảy ra ở người không dùng insulin."
+   ],
+   "id": "s05"
+  },
+  {
+   "layout": "stats",
+   "rail": "hs",
+   "chapter": "Phòng ngừa",
+   "title": "Phòng ngừa theo hệ thống",
+   "ref": "JBDS 2023 · ADA 2026, mục 16 (16.12, 16.13 mức C) · ES 2023 (khuyến cáo 6)",
+   "tiles": [
+    {
+     "tag": "HỘP CẤP CỨU",
+     "v": 82,
+     "suf": "%",
+     "l": "Cơn được xử trí đúng",
+     "d": "trước khi có hộp: 42%",
+     "c": "teal",
+     "at": 0
+    },
+    {
+     "tag": "ĐO LẠI",
+     "v": 23,
+     "suf": "%",
+     "l": "Được đo lại trong 20 phút",
+     "d": "kiểm toán ở Anh",
+     "c": "coral",
+     "at": 1
+    },
+    {
+     "tag": "BỆNH ÁN ĐIỆN TỬ",
+     "v": 0.11,
+     "dec": 2,
+     "pre": "OR ",
+     "l": "Hạ đường huyết nặng",
+     "d": "chương trình giám sát glucose · ES 2023",
+     "c": "violet",
+     "at": 2
+    }
+   ],
+   "note": {
+    "t": "Glucose lúc đói &lt; 5,6 báo trước cơn hạ trong 24 giờ: giảm insulin nền · ngắt nuôi ăn đường ruột: truyền dextrose suốt thời gian insulin còn tác dụng",
+    "at": 3,
+    "c": "amber"
+   },
+   "lines": [
+    "Phòng ngừa hiệu quả nhất là phòng theo hệ thống. Ở mức khoa phòng, hộp cấp cứu hạ đường huyết là can thiệp đơn giản mà hiệu quả: nâng tỉ lệ cơn được xử trí đúng từ 42% lên 82%. ADA khuyến cáo mọi hệ thống y tế có giao thức xử trí hạ đường huyết.",
+    "Khoảng cách giữa hướng dẫn và thực hành còn lớn: ở Anh, chỉ 23% người bệnh được đo lại glucose trong 20 phút sau điều trị.",
+    "Endocrine Society 2023 khuyến cáo chương trình giám sát glucose dựa trên bệnh án điện tử, giúp phát hiện người nguy cơ và cảnh báo sớm; các chương trình này làm giảm hạ đường huyết nặng với tỷ số chênh 0,11.",
+    "Hai tín hiệu tại giường: glucose lúc đói dưới 5,6 dự báo hạ đường huyết trong 24 giờ tới, là lúc giảm insulin nền; và khi nuôi ăn đường ruột bị ngắt, truyền dextrose tĩnh mạch trong suốt thời gian insulin còn tác dụng."
+   ],
+   "id": "s06"
+  },
+  {
+   "layout": "flow",
+   "rail": "hs",
+   "chapter": "Lưu đồ tại giường",
+   "title": "Lưu đồ tại giường: glucose dưới 4,0 mmol/L",
+   "ref": "Tổng hợp từ JBDS 2023 (5 nhánh) · ADA 2026 · không phải hình gốc",
+   "nodes": [
+    {
+     "id": "s",
+     "t": "Glucose &lt; 4,0",
+     "d": "ABC · ngừng insulin truyền · mẫu máu tới hạn nếu không ĐTĐ",
+     "x": 630,
+     "y": 190,
+     "w": 760,
+     "h": 120,
+     "c": "coral",
+     "at": 0
+    },
+    {
+     "id": "a",
+     "t": "A · Tỉnh, nuốt được",
+     "d": "15–20 g uống · đo lại 10–15 phút · tối đa 3 lần",
+     "x": 160,
+     "y": 430,
+     "w": 290,
+     "h": 160,
+     "c": "teal",
+     "at": 1
+    },
+    {
+     "id": "b",
+     "t": "B · Lú lẫn, còn nuốt",
+     "d": "2 tuýp gel 40% hoặc glucagon 1 mg",
+     "x": 470,
+     "y": 430,
+     "w": 290,
+     "h": 160,
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "id": "c",
+     "t": "C · Hôn mê, co giật",
+     "d": "100 mL G20 hoặc 200 mL G10 trong 15 phút",
+     "x": 780,
+     "y": 430,
+     "w": 290,
+     "h": 160,
+     "c": "coral",
+     "at": 2
+    },
+    {
+     "id": "d",
+     "t": "D · Nhịn · E · Qua ống",
+     "d": "D: như C rồi G10 100 mL/giờ · E: carbohydrate qua ống",
+     "x": 1090,
+     "y": 430,
+     "w": 290,
+     "h": 160,
+     "c": "violet",
+     "at": 2
+    },
+    {
+     "id": "z",
+     "t": "Glucose &gt; 4,0 và tỉnh",
+     "d": "bữa phụ 20 g (40 g sau glucagon) · không bỏ insulin · theo dõi 24–48 giờ",
+     "x": 630,
+     "y": 650,
+     "w": 1000,
+     "h": 110,
+     "c": "blue",
+     "at": 3
+    }
+   ],
+   "edges": [
+    {
+     "a": "s",
+     "b": "a",
+     "c": "teal",
+     "at": 1
+    },
+    {
+     "a": "s",
+     "b": "b",
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "a": "s",
+     "b": "c",
+     "c": "coral",
+     "at": 2
+    },
+    {
+     "a": "s",
+     "b": "d",
+     "c": "violet",
+     "at": 2
+    }
+   ],
+   "note": {
+    "t": "Sulfonylurea, insulin kéo dài, suy thận: tiếp tục G10, theo dõi ít nhất 24 giờ, cân nhắc octreotide",
+    "at": 4,
+    "c": "amber",
+    "y": 40,
+    "w": 1400
+   },
+   "lines": [
+    "Ghép tất cả thành một trình tự tại giường. Ngưỡng hành động là glucose dưới 4,0 theo JBDS, có hay không có triệu chứng. Việc đầu tiên luôn là đánh giá đường thở, hô hấp, tuần hoàn, ngừng insulin truyền nếu đang chạy, và với người không đái tháo đường chưa rõ nguyên nhân thì lấy mẫu máu tới hạn nếu không làm chậm điều trị.",
+    "Nhánh A, tỉnh và nuốt được: 15 đến 20 g glucose uống, đo lại sau 10 đến 15 phút, lặp lại tối đa ba lần; sau 30 đến 45 phút vẫn dưới 4,0 thì chuyển glucagon hoặc glucose tĩnh mạch. Nhánh B, lú lẫn còn nuốt: hợp tác thì như nhánh A, không hợp tác thì 2 tuýp gel glucose 40% hoặc glucagon 1 mi li gam.",
+    "Nhánh C, hôn mê, co giật hoặc rất kích động: gọi hỗ trợ, 100 mi li lít G20 hoặc 200 mi li lít G10 trong 15 phút; chưa có đường truyền thì glucagon tiêm bắp một lần. Nhánh D, nhịn ăn: như nhánh C, rồi G10 100 mi li lít mỗi giờ tới khi ăn lại. Nhánh E, nuôi ăn qua ống: carbohydrate qua ống, không bao giờ qua đường nuôi ăn tĩnh mạch.",
+    "Khi glucose trên 4,0 và đã tỉnh: bữa phụ 20 g, 40 g nếu đã dùng glucagon, không bỏ mũi insulin kế tiếp, theo dõi 24 đến 48 giờ.",
+    "Với sulfonylurea, insulin kéo dài hoặc suy thận: tiếp tục G10, theo dõi ít nhất 24 giờ, và cân nhắc octreotide khi do sulfonylurea."
+   ],
+   "id": "s07"
+  },
+  {
+   "layout": "compare",
+   "rail": "hs",
+   "chapter": "Quy đổi gram sang mL",
+   "title": "Quy đổi liều glucose tĩnh mạch ra mililit",
+   "ref": "Bảng 6.1 chuyên đề · tính theo nồng độ · JBDS 2023, tr. 45 · BYT 2014, tr. 205",
+   "head": [
+    "Nồng độ",
+    "15 g",
+    "20 g",
+    "25 g",
+    "Ghi chú"
+   ],
+   "widths": "0.8fr 0.8fr 0.9fr 0.9fr 2.2fr",
+   "rows": [
+    {
+     "cells": [
+      "G10",
+      "150 mL",
+      "200 mL",
+      "250 mL",
+      "Duy trì 100 mL/giờ = 10 g/giờ"
+     ],
+     "at": 0
+    },
+    {
+     "cells": [
+      "G20",
+      "75 mL",
+      "100 mL",
+      "125 mL",
+      "Chai 100 mL thực truyền khoảng 75 mL"
+     ],
+     "at": 1
+    },
+    {
+     "cells": [
+      "G30",
+      "50 mL",
+      "khoảng 67 mL",
+      "khoảng 83 mL",
+      "BYT 2014: 50–100 mL"
+     ],
+     "at": 2,
+     "hl": true,
+     "c": "amber"
+    },
+    {
+     "cells": [
+      "G50",
+      "30 mL",
+      "40 mL",
+      "50 mL",
+      "Chỉ khi không có nồng độ thấp hơn · tiêm chậm, tĩnh mạch lớn"
+     ],
+     "at": 3
+    }
+   ],
+   "lines": [
+    "Ở nhiều khoa tại Việt Nam, G20 không phải lúc nào cũng có, trong khi G30 và G50 phổ biến. Bảng quy đổi này giúp giữ đúng liều dù dùng loại dịch nào. Với G10, 15, 20 và 25 g tương ứng 150, 200 và 250 mi li lít; duy trì 100 mi li lít mỗi giờ là 10 g mỗi giờ.",
+    "Với G20, là 75, 100 và 125 mi li lít; nhớ rằng chai 100 mi li lít thực tế chỉ truyền được khoảng 75 mi li lít do khoảng chết của dây.",
+    "Với G30, là 50, khoảng 67 và khoảng 83 mi li lít; phác đồ Bộ Y tế dùng 50 đến 100 mi li lít.",
+    "Với G50, là 30, 40 và 50 mi li lít, chỉ dùng khi không có nồng độ thấp hơn, tiêm chậm qua tĩnh mạch lớn và theo dõi thoát mạch. Quý vị nên kiểm tra lại theo chế phẩm sẵn có tại đơn vị."
+   ],
+   "id": "s08"
+  },
+  {
+   "layout": "compare",
+   "rail": "hs",
+   "chapter": "Đối chiếu BYT 2014",
+   "title": "Phác đồ Bộ Y tế 2014 và hướng dẫn quốc tế",
+   "ref": "Bảng 6.3 chuyên đề (rút gọn) · BYT 2014, tr. 202–207 · ADA 2026 · JBDS 2023 · ES 2009",
+   "head": [
+    "Nội dung",
+    "BYT 2014",
+    "Quốc tế hiện hành"
+   ],
+   "widths": "0.9fr 1.6fr 1.8fr",
+   "rows": [
+    {
+     "cells": [
+      "Ngưỡng",
+      "Dưới 3,9 · nặng dưới 2,8",
+      "ADA 3 mức (3,9 · 3,0 · cần hỗ trợ) · JBDS dưới 4,0"
+     ],
+     "at": 0
+    },
+    {
+     "cells": [
+      "Glucose uống",
+      "10–15 g",
+      "15–20 g, đo lại 10–15 phút, tối đa 3 lần"
+     ],
+     "at": 0
+    },
+    {
+     "cells": [
+      "Glucose tĩnh mạch",
+      "G50 10–25 g hoặc G30 50–100 mL trong 1–3 phút",
+      "JBDS: G10 hoặc G20, 20 g trong 15 phút"
+     ],
+     "at": 1,
+     "hl": true,
+     "c": "coral"
+    },
+    {
+     "cells": [
+      "Glucagon",
+      "Phối hợp với glucose tĩnh mạch ở thể nặng",
+      "Chỉ khi chưa có đường truyền, không lặp lại"
+     ],
+     "at": 2
+    },
+    {
+     "cells": [
+      "Sulfonylurea · thiamine · không ĐTĐ",
+      "Không đề cập",
+      "Theo dõi 24–36 giờ, octreotide · thiamine · Whipple, mẫu máu tới hạn"
+     ],
+     "at": 3
+    },
+    {
+     "cells": [
+      "Hiệu ứng Somogyi",
+      "Có mục riêng",
+      "Không có trong hướng dẫn đang dùng"
+     ],
+     "at": 4
+    }
+   ],
+   "lines": [
+    "Phác đồ Bộ Y tế 2014 và hướng dẫn quốc tế thống nhất ở nguyên tắc nền: hạ đường huyết là cấp cứu, ngưỡng 3,9, ưu tiên đường uống khi tỉnh, glucose tĩnh mạch khi không uống được, truyền duy trì tới khi ăn được; lượng duy trì 5 đến 10 g mỗi giờ của Bộ Y tế cũng tương đương G10 100 mi li lít mỗi giờ. Khác biệt nhỏ là Bộ Y tế chưa có ngưỡng 3,0 và dùng glucose uống 10 đến 15 g.",
+    "Khác biệt lớn nhất là glucose tĩnh mạch: Bộ Y tế dùng G50 hoặc G30 tiêm trong 1 đến 3 phút, còn JBDS ưu tiên G10 hoặc G20 truyền trong 15 phút với liều cố định.",
+    "Khác biệt thứ hai là glucagon: Bộ Y tế coi phối hợp glucagon với glucose tĩnh mạch là tốt nhất ở thể nặng, còn quốc tế chỉ dùng glucagon khi chưa có đường truyền và không lặp lại.",
+    "Khác biệt thứ ba là những nội dung Bộ Y tế chưa có: hạ kéo dài do sulfonylurea và octreotide, thiamine ở người nghiện rượu, và cách đánh giá hạ đường huyết ở người không đái tháo đường.",
+    "Cuối cùng, hiệu ứng Somogyi có mục riêng trong phác đồ Bộ Y tế nhưng không xuất hiện trong các hướng dẫn quốc tế hiện hành, nên nên được xem như một khái niệm lịch sử và áp dụng thận trọng. Phần lớn khác biệt là do phác đồ ban hành năm 2014, trước phân độ ba mức, bản JBDS hiện hành và các dạng glucagon mới."
+   ],
+   "id": "s09"
+  },
+  {
+   "layout": "list",
+   "rail": "hs",
+   "chapter": "Sai lầm thường gặp",
+   "title": "Tám sai lầm thường gặp",
+   "dense": true,
+   "ref": "Phụ lục 2 chuyên đề · JBDS 2023 · Watson 2023 · ADA 2026 · ES 2009",
+   "items": [
+    {
+     "t": "Chờ triệu chứng mới xử trí",
+     "d": "không đo glucose khi lú lẫn, say rượu, nghi đột quỵ",
+     "at": 0,
+     "c": "coral",
+     "n": "1"
+    },
+    {
+     "t": "G50 thường quy qua tĩnh mạch nhỏ",
+     "d": "hoặc truyền hết túi G10 lớn vì không đặt bơm",
+     "at": 0,
+     "c": "amber",
+     "n": "2"
+    },
+    {
+     "t": "Glucagon lặp lại",
+     "d": "hoặc dùng khi ngộ độc sulfonylurea, nghiện rượu, suy gan",
+     "at": 1,
+     "c": "violet",
+     "n": "3"
+    },
+    {
+     "t": "Cho về sớm",
+     "d": "người hạ do sulfonylurea, insulin tác dụng kéo dài",
+     "at": 1,
+     "c": "coral",
+     "n": "4",
+     "hl": true
+    },
+    {
+     "t": "Bỏ mũi insulin kế tiếp",
+     "d": "rồi xử trí tăng dội ngược bằng “tiêm ngay”",
+     "at": 2,
+     "c": "blue",
+     "n": "5"
+    },
+    {
+     "t": "Ngừng nuôi ăn mà không chỉnh insulin",
+     "d": "",
+     "at": 2,
+     "c": "teal",
+     "n": "6"
+    },
+    {
+     "t": "Không lấy mẫu máu tới hạn",
+     "d": "ở người không ĐTĐ",
+     "at": 3,
+     "c": "violet",
+     "n": "7"
+    },
+    {
+     "t": "Không đo lại sau 10–15 phút",
+     "d": "ở Anh chỉ 23% được đo lại trong 20 phút",
+     "at": 3,
+     "c": "amber",
+     "n": "8"
+    }
+   ],
+   "lines": [
+    "Tám sai lầm thường gặp. Một, chờ triệu chứng mới xử trí, hoặc không đo glucose ở người rối loạn ý thức, say rượu hay nghi đột quỵ. Hai, dùng G50 thường quy qua tĩnh mạch nhỏ, hoặc truyền hết túi G10 lớn vì không đặt bơm.",
+    "Ba, tiêm glucagon lặp lại, hoặc dùng glucagon cho người ngộ độc sulfonylurea, nghiện rượu, suy gan. Bốn, cho về sớm người hạ do sulfonylurea hoặc insulin tác dụng kéo dài.",
+    "Năm, bỏ mũi insulin kế tiếp rồi xử trí tăng đường huyết dội ngược bằng insulin tiêm ngay. Sáu, ngừng nuôi ăn mà không chỉnh insulin.",
+    "Bảy, không lấy mẫu máu tới hạn ở người không đái tháo đường. Và tám, không đo lại glucose sau 10 đến 15 phút."
+   ],
+   "id": "s10"
+  },
+  {
+   "layout": "quiz",
+   "rail": "hs",
+   "chapter": "Tình huống",
+   "title": "Tình huống: ngừng nuôi ăn để mở khí quản",
+   "ref": "Ca giả định (phụ lục 1, tình huống 2) · áp dụng JBDS 2023, ADA 2026",
+   "case": "Nam 64 tuổi, sốc nhiễm khuẩn do viêm phổi, thở máy, noradrenalin, hydrocortisone, insulin truyền tĩnh mạch, nuôi ăn qua ống liên tục. Nuôi ăn ngừng 6 giờ để mở khí quản, tốc độ insulin giữ nguyên. Glucose 2,6 mmol/L.",
+   "case_at": 0,
+   "q": "Xử trí ngay và nguyên nhân gốc?",
+   "q_at": 1,
+   "options": [
+    "Glucagon 1 mg tiêm bắp, giữ insulin",
+    "Ngừng insulin, 100 mL G20 trong 15 phút, đo mỗi 15 phút · lỗi hệ thống",
+    "Chỉ giảm tốc độ insulin, chờ nuôi ăn lại",
+    "G50 50 mL rồi truyền lại insulin như cũ"
+   ],
+   "answer": 1,
+   "answer_at": 3,
+   "explain": "Mỗi khi ngừng nuôi ăn: hoặc giảm insulin, hoặc thêm dextrose · truyền lại insulin ở bậc thấp hơn kèm G10 100 mL/giờ",
+   "countdown": {
+    "after": 2,
+    "s": 8
+   },
+   "lines": [
+    "Tình huống cuối. Một nam giới 64 tuổi sốc nhiễm khuẩn do viêm phổi, đang thở máy, dùng noradrenalin, hydrocortisone và insulin truyền tĩnh mạch theo phác đồ, nuôi ăn qua ống liên tục. Nuôi ăn được ngừng 6 giờ để mở khí quản, nhưng tốc độ insulin giữ nguyên. Glucose đo được 2,6.",
+    "Câu hỏi: xử trí ngay là gì, và nguyên nhân gốc là gì?",
+    "Quý vị có thể tạm dừng video để suy nghĩ.",
+    "Đáp án là phương án thứ hai. Ngừng insulin, truyền 100 mi li lít G20 trong 15 phút, đo glucose mỗi 15 phút tới khi trên 4,0; rồi truyền lại insulin ở bậc thấp hơn, kèm G10 100 mi li lít mỗi giờ cho tới khi nuôi ăn lại. Nguyên nhân là lỗi hệ thống: ngừng nguồn glucose mà không chỉnh insulin, trên một người có sẵn nhiều yếu tố nguy cơ là thở máy, sốc nhiễm khuẩn và corticoid. Cách phòng hiệu quả nhất là giao thức gắn insulin với nguồn glucose: mỗi khi ngừng nuôi ăn, hoặc giảm insulin, hoặc thêm dextrose."
+   ],
+   "id": "s11"
+  },
+  {
+   "layout": "summary",
+   "rail": "hs",
+   "chapter": "Tổng kết",
+   "title": "Thông điệp toàn loạt",
+   "dense": true,
+   "items": [
+    {
+     "t": "Dưới 4,0 là cấp cứu · 4,0–6,0 lặp lại là báo trước",
+     "d": "đừng chờ triệu chứng",
+     "at": 0,
+     "c": "amber"
+    },
+    {
+     "t": "Không ĐTĐ: mẫu máu tới hạn trong cơn",
+     "d": "insulin, C-peptid, proinsulin, β-OHB, sàng lọc thuốc",
+     "at": 1,
+     "c": "violet"
+    },
+    {
+     "t": "15–20 g uống · 100 mL G20 hoặc 200 mL G10",
+     "d": "đo lại sau 10–15 phút · glucagon một lần khi chưa có đường truyền",
+     "at": 2,
+     "c": "teal"
+    },
+    {
+     "t": "Sulfonylurea: theo dõi ≥ 24 giờ, octreotide",
+     "d": "không cho về sớm · không bỏ mũi insulin kế tiếp",
+     "at": 3,
+     "c": "coral"
+    },
+    {
+     "t": "Hồi sức: gắn insulin với nguồn glucose",
+     "d": "hạ tự phát ở người bệnh nặng: tìm bệnh nền",
+     "at": 4,
+     "c": "blue"
+    }
+   ],
+   "lines": [
+    "Khép lại loạt bài với năm thông điệp. Một, trong bệnh viện, glucose dưới 4,0 là cấp cứu, và 4,0 đến 6,0 lặp lại ở người dùng insulin là tín hiệu báo trước; đừng chờ triệu chứng.",
+    "Hai, ở người không đái tháo đường, mẫu máu tới hạn lấy trong cơn quyết định chẩn đoán.",
+    "Ba, người tỉnh dùng 15 đến 20 g glucose uống; người không uống được dùng 100 mi li lít G20 hoặc 200 mi li lít G10; luôn đo lại sau 10 đến 15 phút, và glucagon chỉ một lần khi chưa có đường truyền.",
+    "Bốn, với sulfonylurea và insulin kéo dài, theo dõi ít nhất 24 giờ, cân nhắc octreotide, không cho về sớm và không bỏ mũi insulin kế tiếp.",
+    "Năm, trong hồi sức, gắn insulin với nguồn glucose, và coi hạ đường huyết tự phát ở người bệnh nặng là tín hiệu tìm bệnh nền. Chuyên đề kế tiếp của seri sẽ bàn về kiểm soát đường huyết ở người bệnh nặng. Cảm ơn quý đồng nghiệp đã theo dõi trọn loạt bài của Thư Viện Y Khoa Online."
+   ],
+   "id": "s12"
+  }
+ ]
+}

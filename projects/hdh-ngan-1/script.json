@@ -1,0 +1,171 @@
+{
+ "title": "Hạ đường huyết cấp cứu – video ngắn 1",
+ "theme": "benh-hoc",
+ "tts": "vieneu",
+ "vieneu": {
+  "voice": "Mỹ Duyên",
+  "tempo": 1.15
+ },
+ "voice": "vi-VN-NamMinhNeural",
+ "rate": "-8%",
+ "series": "THƯ VIỆN Y KHOA ONLINE",
+ "subtitle": "Seri Rối loạn đường huyết cấp · Chuyên đề 2",
+ "part": "Hạ đường huyết cấp cứu · Video ngắn",
+ "source_short": "Nguồn: ADA 2026 · JBDS 2023 · IHSG · Endocrine Society 2009, 2023 · BYT 2014 · NICE-SUGAR · RCT đến 2024",
+ "sign": "Thư Viện Y Khoa Online",
+ "lexicon": {
+  "Humalog Mix25": "hiu ma lóc mích hai lăm",
+  "glibenclamid": "gli ben cla mít",
+  "dasiglucagon": "đa xi glu ca gông",
+  "NICE-SUGAR": "nai su ga",
+  "octreotide": "óc trê ô tít",
+  "APACHE II": "a pa chi hai",
+  "Hurtubise": "hơ tu bít",
+  "Glatstein": "gờ lát xờ tai",
+  "C-peptid": "xê pép tít",
+  "Wernicke": "vơ ni kê",
+  "Woollard": "un lát",
+  "Johansen": "giô han xen",
+  "Krinsley": "krin xờ li",
+  "glipizid": "gli pi dít",
+  "glargine": "gờ la gin",
+  "diazoxid": "đi a dô xít",
+  "acarbose": "a các bô",
+  "ADVANCE": "át văn",
+  "Whipple": "uýp pồ",
+  "Somogyi": "sô mô gi",
+  "Rickels": "rích cồ",
+  "Zoungas": "dun gát",
+  "ACCORD": "a cót",
+  "Fasano": "pha xa nô",
+  "Watson": "oát xơn",
+  "Kittah": "ki ta",
+  "mmol/L": "mi li mol mỗi lít",
+  "mOsm/L": "mi li ốt mol mỗi lít",
+  "nmol/L": "na nô mol mỗi lít",
+  "pmol/L": "pi cô mol mỗi lít",
+  "mL/giờ": "mi li lít mỗi giờ",
+  "ISPAD": "ít pát",
+  "IGF-2": "i gờ ép hai",
+  "NICTH": "u ngoài tế bào tiểu đảo",
+  "β-OHB": "bê ta hy đrô xi bu ty rát",
+  "Moore": "mua",
+  "Verma": "vơ ma",
+  "Edlow": "ét lâu",
+  "Amiel": "a mi en",
+  "Cryer": "crai ơ",
+  "mg/dL": "mi li gam mỗi đề xi lít",
+  "μU/mL": "mi cờ rô đơn vị mỗi mi li lít",
+  "g/giờ": "gam mỗi giờ",
+  "μg/kg": "mi cờ rô gam mỗi ký",
+  "JBDS": "giây bê đê ét",
+  "IHSG": "i hát ét gờ",
+  "HAAF": "hát a a ép",
+  "Hall": "hon",
+  "ADA": "a đê a",
+  "ĐTĐ": "đái tháo đường",
+  "CGM": "xê gờ em",
+  "TPN": "tê pê en",
+  "IGF": "i gờ ép",
+  "GCS": "gờ xê ét",
+  "Egi": "e gi",
+  "G10": "glucose mười phần trăm",
+  "G20": "glucose hai mươi phần trăm",
+  "G30": "glucose ba mươi phần trăm",
+  "G50": "glucose năm mươi phần trăm",
+  "D10": "đê mười",
+  "D50": "đê năm mươi",
+  "KTC": "khoảng tin cậy",
+  "μg": "mi cờ rô gam",
+  "OR": "tỷ số chênh",
+  "RR": "nguy cơ tương đối",
+  "HR": "tỷ số nguy cơ"
+ },
+ "brand": {
+  "intro": false,
+  "outro_s": 3.5,
+  "next": "Trọn bài giảng: link ở bio · bình luận ghim"
+ },
+ "format": "vertical",
+ "scenes": [
+  {
+   "layout": "hook",
+   "kicker": "GLUCOSE TĨNH MẠCH",
+   "hook": "G50 hay G10?",
+   "sub": "Moore 2005 · JBDS 2023",
+   "c": "amber",
+   "lines": [
+    "Người bệnh hôn mê vì hạ đường huyết. Bạn chọn glucose 50% hay glucose 10%?"
+   ],
+   "id": "s01"
+  },
+  {
+   "layout": "bars",
+   "chapter": "Moore 2005",
+   "title": "Hồi phục như nhau, ít glucose hơn",
+   "ref": "Moore và Woollard 2005, RCT 51 người",
+   "max": 30,
+   "h": 760,
+   "groups": [
+    {
+     "t": "Hồi phục (phút)",
+     "at": 0,
+     "c": "teal",
+     "bars": [
+      {
+       "k": "G10",
+       "v": 8,
+       "lab": "8"
+      },
+      {
+       "k": "G50",
+       "v": 8,
+       "lab": "8"
+      }
+     ]
+    },
+    {
+     "t": "Tổng liều (g)",
+     "at": 1,
+     "c": "amber",
+     "hl": true,
+     "bars": [
+      {
+       "k": "G10",
+       "v": 10,
+       "lab": "10"
+      },
+      {
+       "k": "G50",
+       "v": 25,
+       "lab": "25"
+      }
+     ]
+    },
+    {
+     "t": "Glucose sau (mmol/L)",
+     "at": 2,
+     "c": "blue",
+     "bars": [
+      {
+       "k": "G10",
+       "v": 6.2,
+       "lab": "6,2"
+      },
+      {
+       "k": "G50",
+       "v": 9.4,
+       "lab": "9,4"
+      }
+     ]
+    }
+   ],
+   "lines": [
+    "Trong thử nghiệm của Moore, thời gian hồi phục như nhau, trung vị 8 phút.",
+    "Nhưng G10 chỉ cần trung vị 10 g, so với 25 g của G50.",
+    "Glucose sau điều trị thấp hơn, 6,2 so với 9,4, và G10 ít hại tĩnh mạch hơn. JBDS dùng 100 mi li lít G20 hoặc 200 mi li lít G10 trong 15 phút. Xem trọn bài giảng ở link trong bio nhé!"
+   ],
+   "id": "s02"
+  }
+ ]
+}
