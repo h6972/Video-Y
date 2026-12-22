@@ -1,0 +1,57 @@
+[
+ {
+  "out": "thumbs/vtc-phan-1.png",
+  "hook": "NHẸ HAY<br>NẶNG?",
+  "line2": "Chẩn đoán · phân độ",
+  "chips": [
+   "Suy tạng > 48 giờ",
+   "BISAP · Marshall"
+  ],
+  "badge": "PHẦN 1/4",
+  "tag": "Chẩn đoán",
+  "img": "media/vtc/raw/ct-exsudativ.jpg",
+  "c": "coral"
+ },
+ {
+  "out": "thumbs/vtc-phan-2.png",
+  "hook": "TRUYỀN<br>BAO NHIÊU?",
+  "line2": "72 giờ đầu",
+  "chips": [
+   "Quá tải 20,5% vs 6,3%",
+   "Ringer lactate 1,5 mL/kg/giờ"
+  ],
+  "badge": "PHẦN 2/4",
+  "tag": "Hồi sức dịch",
+  "img": null,
+  "c": "amber",
+  "art": "<svg width=\"620\" height=\"560\" viewBox=\"0 0 620 560\" xmlns=\"http://www.w3.org/2000/svg\"><g transform=\"translate(130,190) scale(.78)\"><path d=\"M90 330 C120 250 210 230 280 260 C340 285 380 250 430 220 C480 190 560 210 570 270 C580 330 520 360 460 350 C400 340 360 380 300 400 C220 430 120 420 90 330 Z\" fill=\"rgba(251,191,36,.12)\" stroke=\"#fcd34d\" stroke-width=\"8\" stroke-linejoin=\"round\"/><path d=\"M140 335 C220 320 300 330 380 300 C440 280 500 270 540 280\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"16\" stroke-linecap=\"round\" opacity=\".8\"/></g><circle cx=\"470\" cy=\"130\" r=\"92\" fill=\"#f59e0b\" stroke=\"#fff\" stroke-width=\"6\"/><text x=\"470\" y=\"155\" text-anchor=\"middle\" font-family=\"Arial\" font-weight=\"800\" font-size=\"72\" fill=\"#fff\">1,5</text></svg>"
+ },
+ {
+  "out": "thumbs/vtc-phan-3.png",
+  "hook": "KHÁNG SINH<br>DỰ PHÒNG?",
+  "line2": "Kháng sinh · ăn sớm · ERCP",
+  "chips": [
+   "Không dự phòng",
+   "Ăn sớm qua ruột"
+  ],
+  "badge": "PHẦN 3/4",
+  "tag": "Nhiễm trùng",
+  "img": null,
+  "c": "violet",
+  "art": "<svg width=\"620\" height=\"560\" viewBox=\"0 0 620 560\" xmlns=\"http://www.w3.org/2000/svg\"><g transform=\"translate(130,190) scale(.78)\"><path d=\"M90 330 C120 250 210 230 280 260 C340 285 380 250 430 220 C480 190 560 210 570 270 C580 330 520 360 460 350 C400 340 360 380 300 400 C220 430 120 420 90 330 Z\" fill=\"rgba(251,191,36,.12)\" stroke=\"#fcd34d\" stroke-width=\"8\" stroke-linejoin=\"round\"/><path d=\"M140 335 C220 320 300 330 380 300 C440 280 500 270 540 280\" fill=\"none\" stroke=\"#8b5cf6\" stroke-width=\"16\" stroke-linecap=\"round\" opacity=\".8\"/></g><circle cx=\"470\" cy=\"130\" r=\"92\" fill=\"#8b5cf6\" stroke=\"#fff\" stroke-width=\"6\"/><text x=\"470\" y=\"150\" text-anchor=\"middle\" font-family=\"Arial\" font-weight=\"800\" font-size=\"56\" fill=\"#fff\">ATB</text></svg>"
+ },
+ {
+  "out": "thumbs/vtc-phan-4.png",
+  "hook": "MỔ HAY<br>TỪNG BẬC?",
+  "line2": "Hoại tử nhiễm trùng",
+  "chips": [
+   "Biến chứng 40% vs 69%",
+   "Chờ khoảng 4 tuần"
+  ],
+  "badge": "PHẦN 4/4",
+  "tag": "Can thiệp",
+  "img": null,
+  "c": "teal",
+  "art": "<svg width=\"620\" height=\"560\" viewBox=\"0 0 620 560\" xmlns=\"http://www.w3.org/2000/svg\"><g transform=\"translate(130,190) scale(.78)\"><path d=\"M90 330 C120 250 210 230 280 260 C340 285 380 250 430 220 C480 190 560 210 570 270 C580 330 520 360 460 350 C400 340 360 380 300 400 C220 430 120 420 90 330 Z\" fill=\"rgba(251,191,36,.12)\" stroke=\"#fcd34d\" stroke-width=\"8\" stroke-linejoin=\"round\"/><path d=\"M140 335 C220 320 300 330 380 300 C440 280 500 270 540 280\" fill=\"none\" stroke=\"#14b8a6\" stroke-width=\"16\" stroke-linecap=\"round\" opacity=\".8\"/></g><circle cx=\"470\" cy=\"130\" r=\"92\" fill=\"#14b8a6\" stroke=\"#fff\" stroke-width=\"6\"/><text x=\"470\" y=\"146\" text-anchor=\"middle\" font-family=\"Arial\" font-weight=\"800\" font-size=\"46\" fill=\"#fff\">4 tuần</text></svg>"
+ }
+]

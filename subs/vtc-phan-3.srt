@@ -1,0 +1,595 @@
+1
+00:00:04,900 --> 00:00:06,161
+Thưa quý đồng nghiệp,
+
+2
+00:00:06,011 --> 00:00:10,763
+chào mừng quý vị đến với phần ba của loạt bài Viêm tụy cấp. Phần này gom bốn quyết định
+
+3
+00:00:10,613 --> 00:00:12,826
+mà từng có thời ta làm gần như phản xạ,
+
+4
+00:00:12,676 --> 00:00:14,730
+và bằng chứng đã đảo ngược phần lớn.
+
+5
+00:00:14,930 --> 00:00:18,440
+Thứ nhất, kháng sinh dự phòng trong viêm tụy hoại tử: đã bỏ.
+
+6
+00:00:18,640 --> 00:00:22,310
+Thứ hai, nhịn ăn để tụy nghỉ: đã bỏ; nay cho ăn sớm qua đường ruột.
+
+7
+00:00:22,510 --> 00:00:25,588
+Thứ ba, nội soi mật tụy ngược dòng sớm ở viêm tụy do sỏi:
+
+8
+00:00:25,438 --> 00:00:28,772
+chỉ khi có viêm đường mật. Và cuối cùng là tăng áp lực ổ bụng,
+
+9
+00:00:28,622 --> 00:00:31,700
+một biến chứng ở khoa hồi sức mà ta chỉ thấy khi chịu đo.
+
+10
+00:00:33,150 --> 00:00:34,136
+Thập niên 1990,
+
+11
+00:00:33,986 --> 00:00:38,261
+kháng sinh dự phòng bằng imipenem trở nên phổ biến sau các thử nghiệm nhỏ,
+
+12
+00:00:38,111 --> 00:00:41,940
+với lập luận rằng nhiễm trùng hoại tử là nguyên nhân tử vong muộn.
+
+13
+00:00:42,140 --> 00:00:47,521
+Nhưng thử nghiệm mù đôi meropenem 1 gam mỗi 8 giờ so với giả dược ở 100 bệnh nhân hoại
+
+14
+00:00:47,371 --> 00:00:51,170
+tử nặng không thấy khác biệt về nhiễm trùng tụy hay tử vong.
+
+15
+00:00:51,370 --> 00:00:56,400
+Phân tích gộp 14 thử nghiệm với 841 bệnh nhân cũng không thấy giảm tử vong.
+
+16
+00:00:56,600 --> 00:01:00,605
+Ngày nay, các hướng dẫn của Hội Tụy học Quốc tế, Hội Tiêu hoá Hoa Kỳ,
+
+17
+00:01:00,455 --> 00:01:05,522
+Hội Gây mê Hồi sức Pháp và Hội Nội soi châu Âu đều không khuyến cáo kháng sinh dự phòng;
+
+18
+00:01:05,372 --> 00:01:07,198
+hướng dẫn năm 2025 ở mức mạnh,
+
+19
+00:01:07,048 --> 00:01:11,948
+chứng cứ cao. Dự phòng không ngăn được nhiễm trùng mà còn tạo vi khuẩn kháng thuốc và
+
+20
+00:01:11,798 --> 00:01:14,015
+nhiễm nấm. Probiotic cũng không dùng:
+
+21
+00:01:13,865 --> 00:01:17,200
+thử nghiệm PROPATRIA cho thấy probiotic làm tăng tử vong.
+
+22
+00:01:18,650 --> 00:01:23,131
+Vậy khi nào dùng kháng sinh? Chỉ định chắc chắn là nhiễm trùng xác định: cấy máu, đờm,
+
+23
+00:01:22,981 --> 00:01:23,332
+mật,
+
+24
+00:01:23,182 --> 00:01:27,612
+nước tiểu hay dịch dẫn lưu dương tính. Viêm phổi bệnh viện hay nhiễm khuẩn catheter ở
+
+25
+00:01:27,462 --> 00:01:30,080
+bệnh nhân viêm tụy được điều trị như bình thường.
+
+26
+00:01:30,280 --> 00:01:31,010
+Với hoại tử,
+
+27
+00:01:30,860 --> 00:01:35,211
+khí trong ổ hoại tử trên chụp cắt lớp gợi ý mạnh nhiễm trùng. Nghi nhiễm khi người bệnh
+
+28
+00:01:35,061 --> 00:01:39,316
+không cải thiện hoặc xấu đi sau 7 đến 10 ngày nằm viện. Khi nghi hoại tử nhiễm trùng,
+
+29
+00:01:39,166 --> 00:01:40,910
+bắt đầu kháng sinh phổ rộng ngay.
+
+30
+00:01:41,110 --> 00:01:47,410
+Procalcitonin với ngưỡng 3,5 na nô gam mỗi mi li lít có độ nhạy 90%, đặc hiệu 89%,
+
+31
+00:01:47,260 --> 00:01:55,210
+và dùng procalcitonin giúp giảm sử dụng kháng sinh từ 63% xuống 45%. Nhưng hướng dẫn năm 2025 nhấn mạnh:
+
+32
+00:01:55,060 --> 00:01:55,510
+CRP,
+
+33
+00:01:55,360 --> 00:02:02,185
+bạch cầu hay procalcitonin đơn độc không đủ để bắt đầu kháng sinh. Phải kết hợp lâm sàng,
+
+34
+00:02:02,035 --> 00:02:03,760
+sinh hoá và hình ảnh.
+
+35
+00:02:03,960 --> 00:02:07,284
+Về thời gian, đỉnh nhiễm trùng hoại tử ở tuần thứ 3 đến 4,
+
+36
+00:02:07,134 --> 00:02:12,483
+nhưng khoảng một nửa số ca xảy ra ngay trong 2 tuần đầu. Chọc hút kim nhỏ không làm thường quy;
+
+37
+00:02:12,333 --> 00:02:18,010
+khuyến cáo của Pháp chỉ dành cho khi có dấu nhiễm khuẩn huyết hoặc chụp cắt lớp gợi ý mà còn chưa rõ.
+
+38
+00:02:19,460 --> 00:02:25,530
+Kháng sinh phải tới được mô tụy. Nhóm thấm tốt gồm carbapenem, quinolon, metronidazol,
+
+39
+00:02:25,380 --> 00:02:31,106
+piperacillin tazobactam và cephalosporin thế hệ ba, bốn liều cao. Aminoglycoside,
+
+40
+00:02:30,956 --> 00:02:34,410
+cephalosporin thế hệ một và ampicillin thấm kém.
+
+41
+00:02:34,610 --> 00:02:35,854
+Ở bệnh nhân hồi sức,
+
+42
+00:02:35,704 --> 00:02:40,831
+khuyến cáo của Pháp đề nghị phác đồ kinh nghiệm phủ được trực khuẩn đường ruột kháng thuốc,
+
+43
+00:02:40,681 --> 00:02:43,895
+Enterococcus faecium, Pseudomonas aeruginosa và nấm men,
+
+44
+00:02:43,745 --> 00:02:46,520
+rồi điều chỉnh theo cấy dịch dẫn lưu và cấy máu.
+
+45
+00:02:46,720 --> 00:02:51,299
+Ví dụ meropenem 1 gam tĩnh mạch mỗi 8 giờ, giảm khi suy thận:
+
+46
+00:02:51,149 --> 00:02:55,873
+độ thanh thải creatinin 26 đến 50, 1 gam mỗi 12 giờ; 10 đến 25,
+
+47
+00:02:55,723 --> 00:03:00,230
+500 mi li gam mỗi 12 giờ; dưới 10, 500 mi li gam mỗi 24 giờ.
+
+48
+00:03:00,430 --> 00:03:03,544
+Khi nghi nhiễm Candida, khởi đầu bằng echinocandin;
+
+49
+00:03:03,394 --> 00:03:08,484
+nhưng hướng dẫn Hoa Kỳ năm 2020 không khuyến cáo kháng nấm thường quy. Liều các thuốc
+
+50
+00:03:08,334 --> 00:03:11,099
+khác theo liều chuẩn nhiễm khuẩn ổ bụng nặng,
+
+51
+00:03:10,949 --> 00:03:13,540
+đối chiếu nhãn thuốc và phác đồ tại cơ sở.
+
+52
+00:03:14,990 --> 00:03:19,108
+Nuôi ăn đường ruột giữ hàng rào niêm mạc, giảm chuyển vị vi khuẩn,
+
+53
+00:03:18,958 --> 00:03:24,219
+đúng vào cơ chế gây nhiễm trùng hoại tử. Tổng quan Cochrane 8 nghiên cứu với 348 bệnh
+
+54
+00:03:24,069 --> 00:03:27,346
+nhân so sánh nuôi ruột với nuôi tĩnh mạch toàn phần:
+
+55
+00:03:27,196 --> 00:03:32,156
+tử vong giảm một nửa, nguy cơ tương đối 0,5; suy đa tạng nguy cơ tương đối 0,55,
+
+56
+00:03:32,006 --> 00:03:33,960
+và nhiễm khuẩn toàn thân 0,39.
+
+57
+00:03:34,160 --> 00:03:39,660
+Nhưng sớm đến đâu? Thử nghiệm PYTHON năm 2014 ở 208 bệnh nhân dự báo nặng so sánh nuôi
+
+58
+00:03:39,510 --> 00:03:43,393
+ống mũi hỗng tràng trong 24 giờ với chiến lược theo nhu cầu:
+
+59
+00:03:43,243 --> 00:03:45,073
+cho ăn qua miệng từ 72 giờ,
+
+60
+00:03:44,923 --> 00:03:50,361
+chỉ đặt ống nếu không dung nạp. Kết cục nhiễm trùng nặng hoặc tử vong 30% so với 27%,
+
+61
+00:03:50,211 --> 00:03:55,712
+không khác biệt. Vì vậy khuyến cáo của Pháp nói không cần bắt đầu nuôi ruột thường quy
+
+62
+00:03:55,562 --> 00:04:00,876
+trong 24 đến 48 giờ đầu với mục tiêu giảm tử vong. Sớm nghĩa là trong vài ngày đầu,
+
+63
+00:04:00,726 --> 00:04:02,680
+không phải trong vài giờ đầu.
+
+64
+00:04:04,130 --> 00:04:09,112
+Với thể dự báo nhẹ và vừa, cho ăn qua miệng ngay khi người bệnh muốn ăn và hết nôn,
+
+65
+00:04:08,962 --> 00:04:11,324
+và bắt đầu luôn bằng chế độ đặc ít mỡ,
+
+66
+00:04:11,174 --> 00:04:16,040
+không cần qua các bước dịch trong. Đây là khuyến cáo mạnh của hướng dẫn năm 2025.
+
+67
+00:04:16,240 --> 00:04:17,945
+Với thể nặng hoặc có hoại tử,
+
+68
+00:04:17,795 --> 00:04:22,075
+nếu ăn qua miệng không đủ trong 72 giờ đầu thì nuôi qua ống, khuyến cáo mạnh,
+
+69
+00:04:21,925 --> 00:04:25,239
+chứng cứ cao. Đường dạ dày và hỗng tràng hiệu quả như nhau;
+
+70
+00:04:25,089 --> 00:04:30,870
+khuyến cáo của Pháp còn nói không dùng ống mũi hỗng tràng làm lựa chọn đầu. Dùng công thức polymer chuẩn.
+
+71
+00:04:31,070 --> 00:04:33,630
+Nuôi tĩnh mạch chỉ khi đường ruột không đạt đích;
+
+72
+00:04:33,480 --> 00:04:38,500
+Hội Phẫu thuật Cấp cứu Thế giới khuyên bổ sung tĩnh mạch một phần thay vì nuôi tĩnh mạch toàn phần.
+
+73
+00:04:38,700 --> 00:04:39,373
+Về liều,
+
+74
+00:04:39,223 --> 00:04:44,995
+tăng dần tới 20 đến 25 ki lô ca lo mỗi ký mỗi ngày. Hướng dẫn dinh dưỡng châu Âu không
+
+75
+00:04:44,845 --> 00:04:46,825
+đặt đích riêng cho viêm tụy,
+
+76
+00:04:46,675 --> 00:04:52,512
+nên dùng theo hướng dẫn dinh dưỡng hồi sức năm 2023: pha sớm cung cấp dưới 70% nhu cầu,
+
+77
+00:04:52,362 --> 00:04:55,454
+protein tăng dần tới 1,3 gam mỗi ký mỗi ngày,
+
+78
+00:04:55,304 --> 00:04:58,591
+lipid tĩnh mạch không quá 1 gam mỗi ký mỗi ngày,
+
+79
+00:04:58,441 --> 00:05:02,709
+tính cả lipid trong propofol. Với viêm tụy do tăng triglycerid,
+
+80
+00:05:02,559 --> 00:05:06,370
+không cho nhũ dịch lipid khi triglycerid từ 400 trở lên.
+
+81
+00:05:07,820 --> 00:05:14,277
+Hai thử nghiệm ngẫu nhiên định hình xử trí đường mật. APEC năm 2020 chọn bệnh nhân viêm tụy do sỏi,
+
+82
+00:05:14,127 --> 00:05:15,042
+dự báo nặng,
+
+83
+00:05:14,892 --> 00:05:20,393
+nhưng không viêm đường mật. Nội soi mật tụy ngược dòng khẩn kèm cắt cơ vòng trong 24
+
+84
+00:05:20,243 --> 00:05:23,133
+giờ không giảm biến chứng nặng hay tử vong:
+
+85
+00:05:22,983 --> 00:05:25,044
+38% so với 44% ở nhóm bảo tồn,
+
+86
+00:05:24,894 --> 00:05:29,440
+không có ý nghĩa thống kê. Cả phân nhóm có ứ mật cũng không được lợi.
+
+87
+00:05:29,640 --> 00:05:32,840
+PONCHO năm 2015 ở viêm tụy do sỏi thể nhẹ:
+
+88
+00:05:32,690 --> 00:05:36,835
+cắt túi mật ngay trong đợt nằm viện so với hẹn cắt sau,
+
+89
+00:05:36,685 --> 00:05:43,226
+trung vị 27 ngày. Biến cố liên quan sỏi hoặc tử vong trong 6 tháng giảm từ 17% xuống 5%,
+
+90
+00:05:43,076 --> 00:05:48,600
+nguy cơ tương đối 0,28; và 91% biến cố ở nhóm hẹn xảy ra trong lúc chờ mổ.
+
+91
+00:05:50,050 --> 00:05:53,537
+Câu hỏi đầu tiên luôn là: có viêm đường mật không. Nếu có,
+
+92
+00:05:53,387 --> 00:05:58,024
+nội soi mật tụy ngược dòng trong 24 giờ giảm mạnh tử vong; hướng dẫn năm 2025,
+
+93
+00:05:57,874 --> 00:06:02,109
+Hội Phẫu thuật Cấp cứu Thế giới và khuyến cáo của Pháp, ở mức một cộng,
+
+94
+00:06:01,959 --> 00:06:03,490
+đều thống nhất điểm này.
+
+95
+00:06:03,690 --> 00:06:07,081
+Nếu không có viêm đường mật, không làm nội soi mật tụy sớm,
+
+96
+00:06:06,931 --> 00:06:11,859
+kể cả ở thể dự báo nặng. Chỉ làm có chọn lọc khi cộng hưởng từ mật tụy hoặc siêu âm nội
+
+97
+00:06:11,709 --> 00:06:13,232
+soi thấy sỏi ống mật chủ,
+
+98
+00:06:13,082 --> 00:06:14,880
+khuyến cáo mạnh, chứng cứ cao.
+
+99
+00:06:15,080 --> 00:06:19,390
+Sau đó là cắt túi mật. Ở thể nhẹ, cắt ngay trong đợt nằm viện như PONCHO.
+
+100
+00:06:19,590 --> 00:06:22,782
+Ở thể vừa nặng và nặng, nhất là có hoại tử và ổ tụ dịch,
+
+101
+00:06:22,632 --> 00:06:27,400
+hoãn cắt túi mật tới khi ổ dịch gần hết hoặc phối hợp với cuộc mổ dẫn lưu nếu cần. Và
+
+102
+00:06:27,250 --> 00:06:31,420
+đã cắt cơ vòng qua nội soi vẫn cần cắt túi mật nếu người bệnh đủ sức khoẻ.
+
+103
+00:06:32,870 --> 00:06:36,185
+Tăng áp lực ổ bụng là một vòng xoắn. Phù tạng, dịch ổ bụng,
+
+104
+00:06:36,035 --> 00:06:39,779
+ổ tụ dịch sau phúc mạc và liệt ruột làm thể tích trong ổ bụng tăng,
+
+105
+00:06:39,629 --> 00:06:42,300
+và dịch truyền dư làm vòng xoắn chạy nhanh hơn.
+
+106
+00:06:42,500 --> 00:06:47,370
+Khi áp lực ổ bụng vượt 12 mi li mét thuỷ ngân, ta có tăng áp lực ổ bụng.
+
+107
+00:06:47,570 --> 00:06:52,435
+Áp lực cao làm giảm tưới máu thận và ruột, tăng áp lực đường thở, suy tạng nặng thêm,
+
+108
+00:06:52,285 --> 00:06:55,375
+và người bệnh tụt huyết áp lại được truyền thêm dịch,
+
+109
+00:06:55,225 --> 00:07:00,089
+khép kín vòng xoắn. Hơn một nửa bệnh nhân viêm tụy nằm hồi sức có tăng áp lực ổ bụng,
+
+110
+00:06:59,939 --> 00:07:03,140
+và hội chứng khoang bụng trong viêm tụy có tử vong 49%.
+
+111
+00:07:04,590 --> 00:07:06,753
+Định nghĩa theo hướng dẫn năm 2025:
+
+112
+00:07:06,603 --> 00:07:11,241
+tăng áp lực ổ bụng là áp lực kéo dài hoặc lặp lại trên 12 mi li mét thuỷ ngân;
+
+113
+00:07:11,091 --> 00:07:14,980
+hội chứng khoang bụng là áp lực trên 20 kéo dài kèm suy tạng mới.
+
+114
+00:07:15,180 --> 00:07:18,120
+Hướng dẫn năm 2025 khuyên đo ở viêm tụy nặng;
+
+115
+00:07:17,970 --> 00:07:23,637
+khuyến cáo của Pháp ở mức một cộng đo ở mọi bệnh nhân thở máy xâm lấn. Đo qua bàng quang,
+
+116
+00:07:23,487 --> 00:07:27,604
+bơm tối đa 25 mi li lít nước muối vô khuẩn, đọc cuối thì thở ra,
+
+117
+00:07:27,454 --> 00:07:30,580
+người bệnh nằm ngửa. Nếu trên 12 thì đo định kỳ.
+
+118
+00:07:30,780 --> 00:07:34,429
+Xử trí không mổ trước: dẫn lưu qua da dịch ổ bụng và ổ tụ dịch,
+
+119
+00:07:34,279 --> 00:07:37,707
+giải áp ống tiêu hoá bằng ống thông dạ dày hoặc trực tràng,
+
+120
+00:07:37,557 --> 00:07:39,651
+tránh cân bằng dịch dương tích luỹ,
+
+121
+00:07:39,501 --> 00:07:43,650
+giảm đau đủ. An thần sâu và giãn cơ chỉ khi các biện pháp khác không đủ.
+
+122
+00:07:43,850 --> 00:07:48,454
+Giải áp phẫu thuật chỉ cân nhắc khi suy tạng nặng dần và các biện pháp không mổ thất bại,
+
+123
+00:07:48,304 --> 00:07:51,457
+chứng cứ rất thấp. Nếu phải mổ sớm vì hội chứng khoang bụng,
+
+124
+00:07:51,307 --> 00:07:54,160
+không thường quy cắt lọc hay dẫn lưu hoại tử cùng lúc.
+
+125
+00:07:55,610 --> 00:08:00,820
+Tình huống. Quay lại bệnh nhân ở phần một, nay là ngày thứ 5, viêm tụy nặng,
+
+126
+00:08:00,670 --> 00:08:05,613
+đang nuôi ống dạ dày. Người bệnh sốt 38,5 độ, CRP 220 mi li gam mỗi lít,
+
+127
+00:08:05,463 --> 00:08:10,873
+procalcitonin 0,8. Chụp cắt lớp ngày thứ 4 thấy hoại tử trên 50% thân đuôi tụy,
+
+128
+00:08:10,723 --> 00:08:12,870
+chưa có khí. Cấy máu đang chờ.
+
+129
+00:08:13,070 --> 00:08:15,780
+Câu hỏi: có bắt đầu carbapenem ngay không?
+
+130
+00:08:15,980 --> 00:08:18,850
+Quý vị có thể tạm dừng video để suy nghĩ.
+
+131
+00:08:27,450 --> 00:08:29,976
+Đáp án: không dùng thường quy. Ngày thứ 5,
+
+132
+00:08:29,826 --> 00:08:35,915
+sốt và CRP cao thường là đáp ứng viêm vô khuẩn của pha sớm. Kháng sinh dự phòng vì hoại tử rộng đã bị bỏ,
+
+133
+00:08:35,765 --> 00:08:39,479
+khuyến cáo mạnh, chứng cứ cao; CRP đơn độc không đủ để bắt đầu,
+
+134
+00:08:39,329 --> 00:08:45,022
+và chọc hút kim nhỏ không làm thường quy. Việc cần làm là tìm nguồn nhiễm ngoài tụy như viêm phổi,
+
+135
+00:08:44,872 --> 00:08:46,493
+catheter, đường tiểu, cấy,
+
+136
+00:08:46,343 --> 00:08:50,566
+theo dõi procalcitonin và lâm sàng. Nếu cấy dương thì điều trị nguồn đó;
+
+137
+00:08:50,416 --> 00:08:55,487
+nếu người bệnh xấu đi hoặc chụp lại thấy khí trong ổ hoại tử thì bắt đầu kháng sinh phổ
+
+138
+00:08:55,337 --> 00:08:59,390
+rộng thấm tụy. Ta sẽ gặp lại người bệnh này ở ngày 18 trong phần bốn.
+
+139
+00:09:00,840 --> 00:09:04,284
+Tóm lại phần ba. Không kháng sinh dự phòng và không probiotic;
+
+140
+00:09:04,134 --> 00:09:07,950
+kháng sinh khi có nhiễm trùng xác định hoặc nghi hoại tử nhiễm trùng.
+
+141
+00:09:08,150 --> 00:09:11,640
+Procalcitonin hỗ trợ chẩn đoán nhưng không đơn độc quyết định;
+
+142
+00:09:11,490 --> 00:09:16,380
+tín hiệu là khí trong ổ hoại tử và xấu đi sau 7 đến 10 ngày, và chọn thuốc thấm tụy tốt.
+
+143
+00:09:16,580 --> 00:09:19,509
+Cho ăn sớm qua đường ruột: thể nhẹ ăn khi muốn,
+
+144
+00:09:19,359 --> 00:09:22,170
+thể nặng nuôi ống nếu không ăn đủ sau 72 giờ.
+
+145
+00:09:22,370 --> 00:09:27,009
+Nội soi mật tụy ngược dòng chỉ khi viêm đường mật hoặc thấy sỏi ống mật chủ;
+
+146
+00:09:26,859 --> 00:09:28,840
+cắt túi mật cùng đợt ở thể nhẹ.
+
+147
+00:09:29,040 --> 00:09:33,034
+Đo áp lực ổ bụng ở bệnh nhân nặng và xử trí không mổ trước. Ở phần bốn,
+
+148
+00:09:32,884 --> 00:09:36,228
+chúng ta bàn về hoại tử nhiễm trùng và chiến lược từng bậc,
+
+149
+00:09:36,078 --> 00:09:41,750
+các thể đặc biệt và theo dõi sau xuất viện. Cảm ơn quý đồng nghiệp đã theo dõi Thư Viện Y Khoa Online.

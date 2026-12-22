@@ -1,0 +1,543 @@
+1
+00:00:04,900 --> 00:00:06,154
+Thưa quý đồng nghiệp,
+
+2
+00:00:06,004 --> 00:00:11,251
+chào mừng quý vị trở lại với phần hai của loạt bài Viêm tụy cấp. Viêm tụy chưa có thuốc đặc hiệu;
+
+3
+00:00:11,101 --> 00:00:15,770
+điều trị là hỗ trợ đúng lúc và tránh gây hại, và 72 giờ đầu là lúc ta dễ gây hại nhất.
+
+4
+00:00:15,970 --> 00:00:20,549
+Câu hỏi lớn nhất của giai đoạn này là truyền bao nhiêu dịch. Trong nhiều năm,
+
+5
+00:00:20,399 --> 00:00:24,920
+ta được dạy truyền thật nhiều; thử nghiệm WATERFALL năm 2022 đã đổi điều đó.
+
+6
+00:00:25,120 --> 00:00:30,630
+Câu hỏi thứ hai là giảm đau: opioid có an toàn không, có làm co thắt cơ vòng Oddi không.
+
+7
+00:00:30,830 --> 00:00:32,917
+Câu hỏi thứ ba là ai cần vào hồi sức,
+
+8
+00:00:32,767 --> 00:00:38,100
+và hỗ trợ cơ quan ra sao. Cuối bài là một tình huống huyết động mà người làm hồi sức gặp hằng ngày.
+
+9
+00:00:39,550 --> 00:00:42,188
+Cơ sở sinh lý của truyền dịch vẫn đúng:
+
+10
+00:00:42,038 --> 00:00:47,611
+thoát dịch vào khoang thứ ba làm giảm thể tích và giảm tưới máu tụy. Vì vậy hướng dẫn
+
+11
+00:00:47,461 --> 00:00:52,907
+năm 2013 và hướng dẫn nội soi châu Âu năm 2018 đề nghị hồi sức theo đích với tốc độ
+
+12
+00:00:52,757 --> 00:00:55,650
+khởi đầu 5 đến 10 mi li lít mỗi ký mỗi giờ.
+
+13
+00:00:55,850 --> 00:00:57,888
+Nhưng đã có cảnh báo sớm:
+
+14
+00:00:57,738 --> 00:01:04,230
+một thử nghiệm so sánh 10 đến 15 với 5 đến 10 mi li lít mỗi ký mỗi giờ cho thấy nhóm
+
+15
+00:01:04,080 --> 00:01:07,326
+truyền nhiều phải thở máy 94% so với 65%,
+
+16
+00:01:07,176 --> 00:01:09,440
+và tử vong 30,6% so với 10%.
+
+17
+00:01:09,640 --> 00:01:10,377
+Năm 2022,
+
+18
+00:01:10,227 --> 00:01:15,855
+thử nghiệm WATERFALL so sánh trực tiếp hồi sức tích cực với hồi sức vừa phải và phải
+
+19
+00:01:15,705 --> 00:01:17,550
+dừng sớm vì lý do an toàn.
+
+20
+00:01:17,750 --> 00:01:18,281
+Từ đó,
+
+21
+00:01:18,131 --> 00:01:24,567
+hướng dẫn năm 2025 khuyến cáo mạnh Ringer lactate với tốc độ vừa phải 1,5 mi li lít mỗi ký mỗi giờ,
+
+22
+00:01:24,417 --> 00:01:29,900
+chỉ bolus khi có giảm thể tích hoặc tụt huyết áp. Cơ chế không sai; cái sai là liều.
+
+23
+00:01:31,350 --> 00:01:35,075
+WATERFALL tuyển 249 bệnh nhân viêm tụy chưa nặng lúc vào,
+
+24
+00:01:34,925 --> 00:01:40,343
+trong vòng 24 giờ sau khởi đau. Nhóm tích cực nhận Ringer lactate bolus 20 mi li lít
+
+25
+00:01:40,193 --> 00:01:46,552
+mỗi ký trong 2 giờ rồi 3 mi li lít mỗi ký mỗi giờ. Nhóm vừa phải nhận 1,5 mi li lít mỗi ký mỗi giờ,
+
+26
+00:01:46,402 --> 00:01:49,750
+chỉ bolus 10 mi li lít mỗi ký khi có giảm thể tích.
+
+27
+00:01:49,950 --> 00:01:56,025
+Kết quả an toàn rất rõ: quá tải dịch 20,5% ở nhóm tích cực so với 6,3% ở nhóm vừa phải,
+
+28
+00:01:55,875 --> 00:01:58,340
+nguy cơ tương đối hiệu chỉnh 2,85.
+
+29
+00:01:58,540 --> 00:02:03,818
+Còn kết cục hiệu quả, viêm tụy vừa nặng hoặc nặng, không giảm mà có xu hướng cao hơn:
+
+30
+00:02:03,668 --> 00:02:04,964
+22,1% so với 17,3%,
+
+31
+00:02:04,814 --> 00:02:10,092
+không có ý nghĩa thống kê. Thử nghiệm dừng sớm ở lần phân tích giữa kỳ đầu tiên vì có
+
+32
+00:02:09,942 --> 00:02:13,712
+hại mà không có lợi. Khuyến cáo của Pháp cũng đi cùng hướng:
+
+33
+00:02:13,562 --> 00:02:19,865
+phân tích gộp cho thấy truyền lượng lớn 3 đến 5 mi li lít mỗi ký mỗi giờ làm tăng tổn thương thận cấp,
+
+34
+00:02:19,715 --> 00:02:22,640
+nguy cơ tương đối 2,17, mà tử vong không khác.
+
+35
+00:02:24,090 --> 00:02:28,183
+Về loại dịch, hướng dẫn năm 2025 khuyến cáo Ringer lactate, mức mạnh,
+
+36
+00:02:28,033 --> 00:02:31,097
+chứng cứ trung bình; Hội Tiêu hoá Hoa Kỳ chỉ gợi ý,
+
+37
+00:02:30,947 --> 00:02:35,896
+chứng cứ thấp. Thử nghiệm thí điểm của Wu cho thấy Ringer lactate giảm hội chứng đáp
+
+38
+00:02:35,746 --> 00:02:38,468
+ứng viêm toàn thân ở 24 giờ so với nước muối,
+
+39
+00:02:38,318 --> 00:02:44,410
+và phân tích gộp bốn thử nghiệm ghi nhận giảm thể nặng và nhập hồi sức. Tránh dung dịch cao phân tử HES.
+
+40
+00:02:44,610 --> 00:02:50,760
+Tốc độ nền là 1,5 mi li lít mỗi ký mỗi giờ; người 70 ký khoảng 105 mi li lít mỗi giờ.
+
+41
+00:02:50,960 --> 00:02:55,379
+Bolus 10 mi li lít mỗi ký trong 2 giờ chỉ khi có giảm thể tích,
+
+42
+00:02:55,229 --> 00:02:59,039
+theo tiêu chí của nhóm WATERLAND: hematocrit trên 44%,
+
+43
+00:02:58,889 --> 00:03:02,698
+bê u en trên 20 hoặc creatinin trên 1,1 mới xuất hiện,
+
+44
+00:03:02,548 --> 00:03:07,510
+nước tiểu dưới 0,75 mi li lít mỗi ký mỗi giờ, huyết áp tâm thu dưới 90.
+
+45
+00:03:07,710 --> 00:03:12,839
+Một ngoại lệ: viêm tụy do tăng canxi máu, cường cận giáp, thì dùng nước muối 0,9%,
+
+46
+00:03:12,689 --> 00:03:18,303
+không dùng Ringer lactate. Và nhớ rằng Ringer lactate có kali 4 mi li đương lượng mỗi lít,
+
+47
+00:03:18,153 --> 00:03:19,700
+cần tính vào tổng kali.
+
+48
+00:03:21,150 --> 00:03:27,367
+Đích dịch theo hướng dẫn năm 2025, ở mức thực hành tốt: huyết áp trung bình 65 đến 85,
+
+49
+00:03:27,217 --> 00:03:33,011
+nước tiểu 0,5 mi li lít mỗi ký mỗi giờ, bê u en dưới 20 mi li gam mỗi đề xi lít,
+
+50
+00:03:32,861 --> 00:03:38,020
+hematocrit dưới 44%. Thêm nhịp tim, lactate và tình trạng đáp ứng viêm.
+
+51
+00:03:38,220 --> 00:03:41,925
+Nhịp đánh giá theo WATERFALL: khám dấu quá tải ở giờ thứ 3,
+
+52
+00:03:41,775 --> 00:03:46,504
+rồi đánh giá lâm sàng và sinh hoá ở giờ 12, 24, 48 và 72. Đạt đích thì giảm,
+
+53
+00:03:46,354 --> 00:03:47,890
+nghi quá tải thì ngừng.
+
+54
+00:03:48,090 --> 00:03:52,591
+Ở bệnh nhân sốc, hồi sức như sốc giảm thể tích, đánh giá đáp ứng từng bolus,
+
+55
+00:03:52,441 --> 00:03:57,571
+và khi tụt huyết áp không đáp ứng dịch vừa phải thì dùng vận mạch sớm để tránh quá tải.
+
+56
+00:03:57,421 --> 00:04:00,262
+Chưa có khuyến cáo chính thức về chọn vận mạch;
+
+57
+00:04:00,112 --> 00:04:05,300
+norepinephrine phù hợp. Sách của Marino lưu ý phenylephrine có thể thúc đẩy hoại tử tụy.
+
+58
+00:04:05,500 --> 00:04:08,023
+Ở bệnh nhân nặng, theo dõi áp lực ổ bụng,
+
+59
+00:04:07,873 --> 00:04:12,653
+vì cân bằng dịch dương tích luỹ là một nguyên nhân chính của tăng áp lực ổ bụng,
+
+60
+00:04:12,503 --> 00:04:13,810
+ta sẽ bàn ở phần ba.
+
+61
+00:04:15,260 --> 00:04:19,771
+Cần đọc đúng giới hạn của WATERFALL. Thử nghiệm đã loại người suy tim độ hai đến bốn,
+
+62
+00:04:19,621 --> 00:04:24,132
+người đã có suy tạng lúc vào và người rối loạn điện giải nặng. Tức là đúng những bệnh
+
+63
+00:04:23,982 --> 00:04:27,570
+nhân hay gặp nhất ở khoa hồi sức thì lại không có trong thử nghiệm.
+
+64
+00:04:27,770 --> 00:04:31,953
+Cách hiểu thực hành: ở bệnh nhân không sốc, truyền ít mà đều theo đích,
+
+65
+00:04:31,803 --> 00:04:33,600
+1,5 mi li lít mỗi ký mỗi giờ.
+
+66
+00:04:33,800 --> 00:04:37,917
+Ở bệnh nhân sốc, hồi sức như sốc giảm thể tích: đánh giá đáp ứng từng bolus,
+
+67
+00:04:37,767 --> 00:04:40,110
+và dùng vận mạch sớm thay vì đổ thêm dịch.
+
+68
+00:04:40,310 --> 00:04:42,548
+Câu hỏi về loại dịch cũng chưa khép lại:
+
+69
+00:04:42,398 --> 00:04:46,620
+thử nghiệm WATERLAND so sánh Ringer lactate với nước muối đang được tiến hành.
+
+70
+00:04:48,070 --> 00:04:52,602
+Giảm đau là điều trị chứ không phải chi tiết phụ: đau không kiểm soát làm thở nông,
+
+71
+00:04:52,452 --> 00:04:57,248
+tăng chuyển hoá, nặng thêm tăng áp lực ổ bụng. Với đau nhẹ đến vừa, paracetamol làm nền,
+
+72
+00:04:57,098 --> 00:05:00,257
+thêm thuốc kháng viêm không steroid nếu thận bình thường,
+
+73
+00:05:00,107 --> 00:05:03,900
+tránh khi có tổn thương thận cấp, chảy máu hay giảm thể tích chưa bù.
+
+74
+00:05:04,100 --> 00:05:09,109
+Với đau nặng, hướng dẫn năm 2025 khuyến cáo mạnh opioid hơn thuốc không opioid;
+
+75
+00:05:08,959 --> 00:05:14,153
+hướng dẫn liên chuyên ngành châu Âu năm 2026 về giảm đau gợi ý opioid mạnh. Nỗi lo
+
+76
+00:05:14,003 --> 00:05:17,905
+morphin gây co thắt cơ vòng Oddi chưa có bằng chứng lâm sàng,
+
+77
+00:05:17,755 --> 00:05:23,071
+và hướng dẫn châu Âu nói rõ lo ngại an toàn không được làm chậm opioid khi đau nặng.
+
+78
+00:05:22,921 --> 00:05:25,470
+Fentanyl là thuốc cứu hộ tác dụng ngắn.
+
+79
+00:05:25,670 --> 00:05:28,146
+Gây tê ngoài màng cứng giảm nhu cầu opioid,
+
+80
+00:05:27,996 --> 00:05:30,959
+15 so với 52 mi li gam morphin tương đương mỗi ngày,
+
+81
+00:05:30,809 --> 00:05:35,125
+nhưng gây hạ huyết áp thoáng qua tới 18%. Dùng để giảm đau khi có chuyên môn,
+
+82
+00:05:34,975 --> 00:05:39,182
+nhưng không dùng với mục tiêu giảm biến chứng; tránh khi rối loạn đông máu,
+
+83
+00:05:39,032 --> 00:05:41,400
+sốc hay nhiễm khuẩn huyết chưa kiểm soát.
+
+84
+00:05:41,600 --> 00:05:46,804
+Đánh giá lại bằng thang số: khi đau nặng, điểm trên 6, mỗi 5 đến 15 phút; khi đau vừa,
+
+85
+00:05:46,654 --> 00:05:48,450
+mỗi 30 đến 60 phút. Ketamin,
+
+86
+00:05:48,300 --> 00:05:53,446
+gabapentin và các thuốc giảm đau không quy ước không dùng thường quy. Liều cụ thể của
+
+87
+00:05:53,296 --> 00:05:55,150
+từng thuốc là liều tham khảo,
+
+88
+00:05:55,000 --> 00:05:58,030
+quý vị đối chiếu nhãn thuốc và phác đồ tại cơ sở.
+
+89
+00:05:59,480 --> 00:06:03,733
+Chỉ định nhập hồi sức theo hướng dẫn năm 2025 là suy tạng Marshall từ 2 điểm,
+
+90
+00:06:03,583 --> 00:06:06,238
+hoặc hoại tử nhiễm trùng kèm nhiễm khuẩn huyết,
+
+91
+00:06:06,088 --> 00:06:11,406
+chảy máu trong ổ bụng hay rò đại tràng. Khuyến cáo của Pháp thêm bệnh nhân có nguy cơ thành nặng,
+
+92
+00:06:11,256 --> 00:06:15,883
+quyết định sau đánh giá đa chuyên khoa. Nơi không có chuyên môn thì chuyển bệnh nhân
+
+93
+00:06:15,733 --> 00:06:18,920
+suy tạng hoặc hoại tử nhiễm trùng tới trung tâm nhiều ca.
+
+94
+00:06:19,120 --> 00:06:24,269
+Nguyên tắc chung là suy tạng nào thì hỗ trợ tạng đó như mọi bệnh nhân nặng khác. Hô hấp:
+
+95
+00:06:24,119 --> 00:06:29,837
+hội chứng suy hô hấp cấp tiến triển gặp 10 đến 25% nhưng chiếm tới 60% tử vong liên quan viêm tụy,
+
+96
+00:06:29,687 --> 00:06:32,450
+do shunt, tràn dịch màng phổi thường bên trái,
+
+97
+00:06:32,300 --> 00:06:35,234
+tăng áp lực ổ bụng và đau. Thông khí bảo vệ phổi;
+
+98
+00:06:35,084 --> 00:06:39,040
+thận trọng thở máy không xâm lấn khi người bệnh nôn và bụng chướng.
+
+99
+00:06:39,240 --> 00:06:43,392
+Thận: tổn thương thận cấp do giảm thể tích, tăng áp lực ổ bụng và nhiễm khuẩn;
+
+100
+00:06:43,242 --> 00:06:45,291
+tránh thuốc kháng viêm không steroid;
+
+101
+00:06:45,141 --> 00:06:50,576
+chỉ định lọc máu như tổn thương thận cấp nói chung. Hội Phẫu thuật Cấp cứu Thế giới khuyên giữ an thần,
+
+102
+00:06:50,426 --> 00:06:54,630
+dịch và vận mạch ở mức đích thấp của bình thường để hạn chế tăng áp lực ổ bụng.
+
+103
+00:06:54,830 --> 00:06:58,341
+Và đừng quên dự phòng huyết khối tĩnh mạch: phân tầng theo Padua,
+
+104
+00:06:58,191 --> 00:07:03,460
+dùng heparin trọng lượng phân tử thấp hoặc heparin không phân đoạn liều thấp khi không có chảy máu.
+
+105
+00:07:04,910 --> 00:07:05,567
+Ghép lại,
+
+106
+00:07:05,417 --> 00:07:10,755
+24 giờ đầu có thể gói trên một trang. Khẳng định chẩn đoán hai trong ba và ghi giờ khởi đau;
+
+107
+00:07:10,605 --> 00:07:14,420
+ngay lập tức bắt đầu Ringer lactate theo cân nặng và giảm đau đủ.
+
+108
+00:07:14,620 --> 00:07:19,393
+Song song, tìm nguyên nhân: men gan, bilirubin, triglycerid, canxi, siêu âm bụng,
+
+109
+00:07:19,243 --> 00:07:23,730
+và hỏi ngay câu quan trọng nhất cho bước tiếp theo: có viêm đường mật không.
+
+110
+00:07:23,930 --> 00:07:28,480
+Phân tầng bằng hội chứng đáp ứng viêm toàn thân, BISAP và Marshall cải tiến.
+
+111
+00:07:28,680 --> 00:07:32,166
+Marshall từ 2 điểm thì chuyển hồi sức và đo áp lực ổ bụng;
+
+112
+00:07:32,016 --> 00:07:35,502
+không suy tạng thì điều trị tại khoa và đánh giá lại ở 24,
+
+113
+00:07:35,352 --> 00:07:39,126
+48 giờ. Hai điều không làm trong ngày đầu: kháng sinh dự phòng,
+
+114
+00:07:38,976 --> 00:07:43,670
+và nội soi mật tụy ngược dòng khi không có viêm đường mật; ta sẽ bàn ở phần ba.
+
+115
+00:07:45,120 --> 00:07:48,684
+Tình huống. Một phụ nữ 62 tuổi, viêm tụy do sỏi,
+
+116
+00:07:48,534 --> 00:07:54,800
+giờ thứ 10. Đã nhận hai bolus Ringer lactate 10 mi li lít mỗi ký. Huyết áp 85 trên 50,
+
+117
+00:07:54,650 --> 00:07:56,578
+mạch 115, hematocrit 47%,
+
+118
+00:07:56,428 --> 00:08:01,414
+nước tiểu 0,3 mi li lít mỗi ký mỗi giờ. Nghe phổi có ran ẩm hai đáy,
+
+119
+00:08:01,264 --> 00:08:04,330
+áp lực bàng quang 16 mi li mét thuỷ ngân.
+
+120
+00:08:04,530 --> 00:08:07,240
+Câu hỏi: bước tiếp theo hợp lý nhất là gì?
+
+121
+00:08:07,440 --> 00:08:10,070
+Quý vị có thể tạm dừng video để suy nghĩ.
+
+122
+00:08:18,670 --> 00:08:21,418
+Đáp án: bắt đầu norepinephrine, giữ dịch nền,
+
+123
+00:08:21,268 --> 00:08:26,326
+và chỉ bolus thêm khi đánh giá còn đáp ứng dịch. Hematocrit còn cao gợi ý cô đặc máu,
+
+124
+00:08:26,176 --> 00:08:29,617
+nhưng người bệnh đã tụt huyết áp không đáp ứng hai bolus,
+
+125
+00:08:29,467 --> 00:08:34,352
+đã có ran ẩm và tăng áp lực ổ bụng trên 12. Đổ thêm 20 mi li lít mỗi ký là lặp lại
+
+126
+00:08:34,202 --> 00:08:39,779
+nhánh tích cực của WATERFALL ở đúng người dễ quá tải nhất. Furosemid không xử trí nguyên nhân,
+
+127
+00:08:39,629 --> 00:08:45,784
+còn chụp cắt lớp không thay đổi xử trí huyết động lúc này. Bệnh nhân có suy tim mạch Marshall từ 2 điểm,
+
+128
+00:08:45,634 --> 00:08:46,650
+chuyển hồi sức.
+
+129
+00:08:48,100 --> 00:08:52,614
+Tóm lại phần hai. Dịch nền là Ringer lactate 1,5 mi li lít mỗi ký mỗi giờ,
+
+130
+00:08:52,464 --> 00:08:57,450
+bolus 10 mi li lít mỗi ký chỉ khi giảm thể tích, và dùng nước muối khi tăng canxi.
+
+131
+00:08:57,650 --> 00:09:02,360
+WATERFALL cho thấy hồi sức tích cực tăng quá tải dịch gấp ba mà không giảm thể nặng.
+
+132
+00:09:02,560 --> 00:09:04,509
+Đặt đích, đánh giá lại nhiều lần,
+
+133
+00:09:04,359 --> 00:09:07,670
+và ở bệnh nhân sốc dùng vận mạch sớm thay vì đổ thêm dịch.
+
+134
+00:09:07,870 --> 00:09:11,700
+Giảm đau đủ, opioid khi đau nặng, và đánh giá lại bằng thang số.
+
+135
+00:09:11,900 --> 00:09:16,920
+Suy tạng từ 2 điểm thì vào hồi sức. Ở phần ba, chúng ta bàn về kháng sinh, dinh dưỡng,
+
+136
+00:09:16,770 --> 00:09:22,130
+nội soi mật tụy và áp lực ổ bụng. Cảm ơn quý đồng nghiệp đã theo dõi Thư Viện Y Khoa Online.

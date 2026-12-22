@@ -1,0 +1,695 @@
+1
+00:00:04,900 --> 00:00:10,501
+Thưa quý đồng nghiệp, chào mừng quý vị đến với loạt bài Viêm tụy cấp gồm bốn phần,
+
+2
+00:00:10,351 --> 00:00:17,547
+dựa trên hướng dẫn sửa đổi của Hội Tụy học Quốc tế và Hội Tụy học Hoa Kỳ năm 2025 với 96 câu hỏi lâm sàng,
+
+3
+00:00:17,397 --> 00:00:20,406
+hướng dẫn của Hội Tiêu hoá Hoa Kỳ năm 2024,
+
+4
+00:00:20,256 --> 00:00:25,724
+khuyến cáo của Hội Gây mê Hồi sức Pháp năm 2022 cho viêm tụy nặng trong hồi sức,
+
+5
+00:00:25,574 --> 00:00:28,250
+và phân loại Atlanta sửa đổi năm 2012.
+
+6
+00:00:28,450 --> 00:00:33,865
+Viêm tụy cấp có hai đỉnh tử vong. Đỉnh sớm trong một đến hai tuần đầu do suy tạng trong viêm vô khuẩn;
+
+7
+00:00:33,715 --> 00:00:38,200
+đỉnh muộn do hoại tử nhiễm trùng và nhiễm khuẩn huyết. Người làm hồi sức gặp cả hai.
+
+8
+00:00:38,400 --> 00:00:41,655
+Mức nặng không được quyết định bởi men tụy cao hay thấp,
+
+9
+00:00:41,505 --> 00:00:44,870
+mà bởi suy tạng kéo dài quá 48 giờ và hoại tử nhiễm trùng.
+
+10
+00:00:45,070 --> 00:00:49,831
+Phần một trình bày bệnh sinh, chẩn đoán, phân độ và tiên lượng. Phần hai là 72 giờ đầu:
+
+11
+00:00:49,681 --> 00:00:53,541
+dịch, giảm đau và nhập hồi sức. Phần ba bàn về kháng sinh, dinh dưỡng,
+
+12
+00:00:53,391 --> 00:00:56,721
+đường mật và áp lực ổ bụng. Phần bốn là hoại tử nhiễm trùng,
+
+13
+00:00:56,571 --> 00:00:59,000
+các thể đặc biệt và theo dõi sau xuất viện.
+
+14
+00:01:00,450 --> 00:01:05,733
+Tỷ lệ mới mắc viêm tụy cấp khoảng 34 ca mỗi 100 nghìn người mỗi năm ở các nước thu nhập cao;
+
+15
+00:01:05,583 --> 00:01:09,080
+đây là bệnh tiêu hoá phải nhập viện cấp cứu thường gặp nhất.
+
+16
+00:01:09,280 --> 00:01:15,454
+Khoảng 80% là thể nhẹ hoặc vừa, tự giới hạn. Khoảng 20% thành thể vừa nặng hoặc nặng,
+
+17
+00:01:15,304 --> 00:01:20,060
+có hoại tử và hoặc suy tạng, và tử vong ở nhóm này từ 20 đến 40%;
+
+18
+00:01:19,910 --> 00:01:22,540
+khuyến cáo của Pháp ghi 13 đến 35%.
+
+19
+00:01:22,740 --> 00:01:25,888
+Khi có cả suy tạng và hoại tử nhiễm trùng,
+
+20
+00:01:25,738 --> 00:01:30,170
+tử vong lên tới 43% trong phân tích gộp của Petrov năm 2010.
+
+21
+00:01:30,370 --> 00:01:33,419
+Suy tạng thoáng qua có tử vong từ 1,4 đến 10%,
+
+22
+00:01:33,269 --> 00:01:38,903
+còn suy tạng kéo dài trên 40%. Vì vậy nhiệm vụ của ta ngay từ ngày đầu là nhận ra ai sẽ
+
+23
+00:01:38,753 --> 00:01:40,920
+vào nhóm hai mươi phần trăm này.
+
+24
+00:01:42,370 --> 00:01:47,762
+Sự kiện trung tâm là canxi nội bào tăng kéo dài trong tế bào nang tụy. Acid mật và rượu
+
+25
+00:01:47,612 --> 00:01:49,751
+làm phóng thích canxi bất thường,
+
+26
+00:01:49,601 --> 00:01:53,005
+dẫn tới trypsinogen bị hoạt hoá sớm ngay trong tế bào,
+
+27
+00:01:52,855 --> 00:01:55,355
+hoạt hoá NF kappa B và rối loạn ty thể,
+
+28
+00:01:55,205 --> 00:01:58,850
+cạn ATP. Sỏi kẹt ở bóng Vater còn làm tăng áp lực ống tụy.
+
+29
+00:01:59,050 --> 00:02:03,032
+Tế bào tổn thương giải phóng các phân tử báo động DAMPs và cytokin,
+
+30
+00:02:02,882 --> 00:02:07,952
+chiêu mộ bạch cầu trung tính. Lipase thoát ra thuỷ phân triglycerid trong mỡ quanh tụy
+
+31
+00:02:07,802 --> 00:02:09,610
+thành acid béo không bão hoà,
+
+32
+00:02:09,460 --> 00:02:14,930
+độc với ty thể. Đây là cầu nối giải thích vì sao béo phì và tăng triglycerid đi kèm thể nặng.
+
+33
+00:02:15,130 --> 00:02:19,489
+Tăng tính thấm mao mạch gây thoát dịch vào khoang thứ ba: sau phúc mạc, ổ bụng,
+
+34
+00:02:19,339 --> 00:02:23,699
+màng phổi. Hậu quả là giảm thể tích, cô đặc máu với hematocrit và bê u en tăng,
+
+35
+00:02:23,549 --> 00:02:27,641
+giảm tưới máu tụy. Ruột liệt và thiếu máu niêm mạc làm hỏng hàng rào ruột,
+
+36
+00:02:27,491 --> 00:02:28,654
+vi khuẩn chuyển vị,
+
+37
+00:02:28,504 --> 00:02:32,650
+là nguồn gốc nhiễm trùng hoại tử về sau và là lý do của nuôi ăn đường ruột.
+
+38
+00:02:32,850 --> 00:02:37,337
+Garg mô tả suy tạng theo hai pha. Pha nguyên phát xảy ra sớm, do viêm vô khuẩn,
+
+39
+00:02:37,187 --> 00:02:41,071
+cửa sổ điều trị hẹp, ta chỉ có thể hỗ trợ. Pha thứ phát xảy ra muộn,
+
+40
+00:02:40,921 --> 00:02:43,486
+do nhiễm khuẩn huyết từ hoại tử nhiễm trùng,
+
+41
+00:02:43,336 --> 00:02:47,714
+và kiểm soát được nếu xử trí ổ nhiễm đúng lúc. Hô hấp là hệ suy hay gặp nhất,
+
+42
+00:02:47,564 --> 00:02:49,910
+còn suy tuần hoàn có tiên lượng tệ nhất.
+
+43
+00:02:51,360 --> 00:02:54,594
+Chẩn đoán viêm tụy cấp cần hai trong ba tiêu chuẩn,
+
+44
+00:02:54,444 --> 00:02:59,431
+giữ nguyên từ Atlanta 2012 tới hướng dẫn năm 2025. Thứ nhất là đau bụng phù hợp:
+
+45
+00:02:59,281 --> 00:03:02,212
+khởi phát cấp, đau thượng vị dữ dội, liên tục,
+
+46
+00:03:02,062 --> 00:03:05,356
+thường lan ra sau lưng. Và hãy ghi lại giờ khởi đau,
+
+47
+00:03:05,206 --> 00:03:10,496
+vì thời điểm khởi phát được tính từ lúc đau, không phải lúc vào viện; mọi mốc 48 giờ,
+
+48
+00:03:10,346 --> 00:03:12,370
+72 giờ, 4 tuần đều tính từ đây.
+
+49
+00:03:12,570 --> 00:03:14,460
+Thứ hai là lipase, hoặc amylase,
+
+50
+00:03:14,310 --> 00:03:18,212
+tăng trên 3 lần giới hạn trên. Mức men không tương quan với mức nặng,
+
+51
+00:03:18,062 --> 00:03:21,040
+và không cần đo lại hằng ngày để theo dõi diễn tiến.
+
+52
+00:03:21,240 --> 00:03:24,451
+Thứ ba là hình ảnh điển hình trên chụp cắt lớp có cản quang,
+
+53
+00:03:24,301 --> 00:03:28,838
+ít hơn là cộng hưởng từ hay siêu âm. Hình ảnh chỉ cần khi một trong hai tiêu chuẩn kia
+
+54
+00:03:28,688 --> 00:03:32,052
+không điển hình. Ở bệnh nhân hồi sức mà chẩn đoán còn nghi ngờ,
+
+55
+00:03:31,902 --> 00:03:33,939
+khuyến cáo của Pháp đề nghị chụp sớm,
+
+56
+00:03:33,789 --> 00:03:38,020
+vì chụp còn phát hiện các bệnh cần mổ như thủng tạng rỗng hay nhồi máu mạc treo.
+
+57
+00:03:38,220 --> 00:03:39,527
+Một bẫy quan trọng:
+
+58
+00:03:39,377 --> 00:03:44,884
+hơn 32% bệnh nhân viêm tụy không tăng lipase tới 3 lần. Đến muộn thì men có thể đã giảm,
+
+59
+00:03:44,734 --> 00:03:47,989
+còn trong viêm tụy do tăng triglycerid hay do rượu,
+
+60
+00:03:47,839 --> 00:03:52,920
+amylase có thể giả bình thường. Lipase không tăng gấp ba không loại trừ viêm tụy.
+
+61
+00:03:54,370 --> 00:03:57,711
+Tìm nguyên nhân phải làm ngay trong đợt nằm viện,
+
+62
+00:03:57,561 --> 00:04:02,335
+vì nó quyết định điều trị. Ở nước phương Tây, sỏi mật chiếm 40 đến 50%,
+
+63
+00:04:02,185 --> 00:04:08,651
+rượu 20 đến 30%. ALT tăng gấp đôi lúc nhập viện có giá trị tiên đoán dương 88% cho sỏi di chuyển,
+
+64
+00:04:08,501 --> 00:04:10,540
+nhưng mất giá trị sau 48 giờ.
+
+65
+00:04:10,740 --> 00:04:12,120
+Triglycerid cần đo sớm,
+
+66
+00:04:11,970 --> 00:04:17,845
+vì giảm rất nhanh khi người bệnh nhịn ăn. Trên 1000 mi li gam mỗi đề xi lít được coi là ngưỡng nguyên nhân;
+
+67
+00:04:17,695 --> 00:04:20,787
+khuyến cáo của Pháp chặt hơn, trên 2000 mới gợi ý mạnh,
+
+68
+00:04:20,637 --> 00:04:23,730
+dưới 1000 thường là hậu quả chứ không phải nguyên nhân.
+
+69
+00:04:23,930 --> 00:04:27,502
+Các nguyên nhân khác gồm tăng canxi do cường cận giáp, thuốc,
+
+70
+00:04:27,352 --> 00:04:30,307
+sau nội soi mật tụy ngược dòng, khối u, di truyền,
+
+71
+00:04:30,157 --> 00:04:35,019
+tự miễn. Khuyến cáo của Pháp ở mức một cộng: bệnh nhân hồi sức cần làm ngay men gan,
+
+72
+00:04:34,869 --> 00:04:37,600
+bilirubin, triglycerid, canxi và siêu âm bụng.
+
+73
+00:04:37,800 --> 00:04:41,719
+Chỉ kết luận vô căn khi đã làm đủ. Sau đợt đầu không rõ nguyên nhân:
+
+74
+00:04:41,569 --> 00:04:46,542
+siêu âm bụng lại sau xuất viện, không rõ thì siêu âm nội soi để tìm sỏi nhỏ và bùn mật,
+
+75
+00:04:46,392 --> 00:04:47,983
+rồi cộng hưởng từ mật tụy,
+
+76
+00:04:47,833 --> 00:04:53,028
+và cân nhắc xét nghiệm gen. Ở người lớn tuổi có đợt viêm tụy đầu tiên không rõ nguyên nhân,
+
+77
+00:04:52,878 --> 00:04:53,970
+đừng quên khối u.
+
+78
+00:04:55,420 --> 00:04:59,298
+Suy tạng trong viêm tụy được chấm bằng thang Marshall cải tiến,
+
+79
+00:04:59,148 --> 00:05:04,210
+chỉ ba hệ. Hô hấp chấm theo tỷ số pê a ô hai trên phi ô hai: 201 đến 300 là 2 điểm.
+
+80
+00:05:04,410 --> 00:05:06,214
+Thận chấm theo creatinin:
+
+81
+00:05:06,064 --> 00:05:13,360
+từ 1,9 đến 3,6 mi li gam mỗi đề xi lít là 2 điểm. Người có suy thận mạn thì chấm theo mức xấu đi so với nền.
+
+82
+00:05:13,560 --> 00:05:17,778
+Tim mạch chấm theo huyết áp tâm thu dưới 90: đáp ứng dịch là 1 điểm,
+
+83
+00:05:17,628 --> 00:05:22,803
+không đáp ứng dịch là 2 điểm. Từ 2 điểm trở lên ở bất kỳ hệ nào là suy tạng. Atlanta
+
+84
+00:05:22,653 --> 00:05:25,196
+chọn thang này thay vì SOFA vì đơn giản,
+
+85
+00:05:25,046 --> 00:05:27,230
+khách quan, dùng được ở mọi tuyến.
+
+86
+00:05:27,430 --> 00:05:33,398
+Ở người không thở máy, phi ô hai được ước theo lưu lượng oxy: khí trời 21%,
+
+87
+00:05:33,248 --> 00:05:37,045
+2 lít mỗi phút 25%, 4 lít 30%, 6 đến 8 lít 40%,
+
+88
+00:05:36,895 --> 00:05:42,320
+9 đến 10 lít 50%. Ta sẽ dùng cách ước này trong tình huống cuối bài.
+
+89
+00:05:43,770 --> 00:05:50,880
+Phân loại Atlanta 2012 có ba mức. Thể nhẹ không có suy tạng và không có biến chứng tại chỗ hay toàn thân.
+
+90
+00:05:51,080 --> 00:05:54,583
+Thể vừa nặng có suy tạng thoáng qua, hồi phục trong vòng 48 giờ,
+
+91
+00:05:54,433 --> 00:05:58,303
+và hoặc có biến chứng tại chỗ như ổ tụ dịch, hoặc biến chứng toàn thân,
+
+92
+00:05:58,153 --> 00:06:03,070
+tức là đợt nặng lên của bệnh nền như bệnh mạch vành hay bệnh phổi mạn do viêm tụy thúc đẩy.
+
+93
+00:06:03,270 --> 00:06:07,795
+Thể nặng là suy tạng kéo dài trên 48 giờ. Phân loại dựa trên yếu tố quyết định,
+
+94
+00:06:07,645 --> 00:06:10,731
+gọi tắt đê bê xê, ra cùng năm, thêm trục nhiễm trùng:
+
+95
+00:06:10,581 --> 00:06:13,500
+nặng là hoại tử nhiễm trùng hoặc suy tạng kéo dài,
+
+96
+00:06:13,350 --> 00:06:15,660
+và có thêm mức nguy kịch khi có cả hai.
+
+97
+00:06:15,860 --> 00:06:17,527
+Điểm thực hành then chốt:
+
+98
+00:06:17,377 --> 00:06:22,685
+trong 48 giờ đầu ta chưa thể biết suy tạng sẽ thoáng qua hay kéo dài. Atlanta ghi rõ,
+
+99
+00:06:22,535 --> 00:06:27,903
+bệnh nhân có suy tạng trong 24 giờ đầu phải được xử trí ban đầu như thể có thể là viêm
+
+100
+00:06:27,753 --> 00:06:30,816
+tụy nặng. Mốc đánh giá lại thuận tiện là 24 giờ,
+
+101
+00:06:30,666 --> 00:06:32,090
+48 giờ và ngày thứ 7.
+
+102
+00:06:33,540 --> 00:06:39,964
+Vì sao phân độ dựa trên hai yếu tố này? Phân tích gộp của Petrov năm 2010 cho thấy khi
+
+103
+00:06:39,814 --> 00:06:42,737
+có cả suy tạng và hoại tử nhiễm trùng,
+
+104
+00:06:42,587 --> 00:06:45,290
+tử vong 43%, 92 trên 213 bệnh nhân.
+
+105
+00:06:45,490 --> 00:06:51,560
+Suy tạng không nhiễm trùng có tử vong 22%. Khác biệt có ý nghĩa, nguy cơ tương đối 1,94.
+
+106
+00:06:51,760 --> 00:06:54,392
+Còn hoại tử nhiễm trùng mà không suy tạng,
+
+107
+00:06:54,242 --> 00:06:59,653
+tử vong chỉ 11%. Atlanta còn ghi suy tạng kéo dài sớm có tử vong tới 36 đến 50%. Tuy vậy,
+
+108
+00:06:59,503 --> 00:07:04,795
+Garg lưu ý dữ liệu chưa thống nhất về việc mức nguy kịch có thực sự tử vong cao hơn suy
+
+109
+00:07:04,645 --> 00:07:08,815
+tạng kéo dài sớm không nhiễm trùng hay không. Với người làm hồi sức,
+
+110
+00:07:08,665 --> 00:07:11,829
+thông điệp là: suy tạng là thứ ta phải hỗ trợ ngay,
+
+111
+00:07:11,679 --> 00:07:15,080
+còn nhiễm trùng là thứ ta phải tìm và kiểm soát về sau.
+
+112
+00:07:16,530 --> 00:07:20,458
+Có nhiều thang tiên lượng: Ranson, Glasgow, APACHE II,
+
+113
+00:07:20,308 --> 00:07:26,615
+nhưng chúng phức tạp và nhiều thang cần 48 giờ. BISAP gồm năm yếu tố, mỗi yếu tố 1 điểm,
+
+114
+00:07:26,465 --> 00:07:32,142
+tính trong 24 giờ đầu. Lấy một ví dụ: nam 58 tuổi, bê u en 32, trên 25, cộng 1;
+
+115
+00:07:31,992 --> 00:07:36,480
+tỉnh táo, 0 điểm; có hội chứng đáp ứng viêm toàn thân, cộng 1.
+
+116
+00:07:36,680 --> 00:07:41,230
+Tuổi 58, chưa quá 60, 0 điểm; tràn dịch màng phổi trái, cộng 1.
+
+117
+00:07:41,430 --> 00:07:44,268
+Tổng 3 điểm. Theo tổng quan của Mederos,
+
+118
+00:07:44,118 --> 00:07:49,912
+BISAP từ 3 điểm trở lên dự báo thể nặng với độ đặc hiệu 91% nhưng độ nhạy chỉ 51%. Ở
+
+119
+00:07:49,762 --> 00:07:51,995
+nhóm kiểm định hơn 17 nghìn ca,
+
+120
+00:07:51,845 --> 00:07:56,430
+diện tích dưới đường cong dự báo tử vong là 0,82, ngang APACHE II.
+
+121
+00:07:56,630 --> 00:07:58,582
+Thông điệp ở dòng kết luận:
+
+122
+00:07:58,432 --> 00:08:04,390
+không có thang nào đủ tốt. Hướng dẫn năm 2025 dùng hội chứng đáp ứng viêm toàn thân lúc
+
+123
+00:08:04,240 --> 00:08:06,660
+nhập viện và còn kéo dài ở 48 giờ,
+
+124
+00:08:06,510 --> 00:08:09,931
+kèm CRP hay in tơ lơ kin sáu, để dự báo thể nặng;
+
+125
+00:08:09,781 --> 00:08:15,738
+khuyến cáo của Pháp nói rõ quyết định nhập hồi sức dựa trên đánh giá đa chuyên khoa chứ
+
+126
+00:08:15,588 --> 00:08:20,878
+không dựa một thang điểm. Các chỉ dấu đơn lẻ hữu ích gồm hematocrit trên 44%,
+
+127
+00:08:20,728 --> 00:08:24,550
+bê u en trên 20, CRP từ 150 mi li gam mỗi lít ở 72 giờ.
+
+128
+00:08:26,000 --> 00:08:31,420
+Đây là hình chụp cắt lớp có cản quang của một ca viêm tụy cấp. Chụp cắt lớp không cần làm thường quy;
+
+129
+00:08:31,270 --> 00:08:35,750
+chỉ định khi chẩn đoán không chắc, khi không đáp ứng điều trị hoặc lâm sàng xấu đi.
+
+130
+00:08:35,950 --> 00:08:39,766
+Trên lát cắt ngang, tụy phù to và ngấm thuốc kém hơn bình thường,
+
+131
+00:08:39,616 --> 00:08:42,078
+kèm các vệt dịch thâm nhiễm mỡ quanh tụy,
+
+132
+00:08:41,928 --> 00:08:45,011
+đặc biệt ở phía đuôi tụy. Khi cần đánh giá mức nặng,
+
+133
+00:08:44,861 --> 00:08:47,380
+chụp sớm nhất 72 đến 96 giờ sau khởi phát.
+
+134
+00:08:47,580 --> 00:08:52,354
+Bên phải là dấu Cullen, vết bầm quanh rốn, cùng với dấu Grey Turner, vết bầm ở hông,
+
+135
+00:08:52,204 --> 00:08:56,538
+gợi ý chảy máu sau phúc mạc. Hai dấu này ít gặp và thường báo hiệu thể nặng;
+
+136
+00:08:56,388 --> 00:08:58,850
+không có chúng không có nghĩa là bệnh nhẹ.
+
+137
+00:09:00,300 --> 00:09:05,059
+Atlanta 2012 phân biệt bốn loại ổ tụ dịch theo hai trục: có hoại tử hay không,
+
+138
+00:09:04,909 --> 00:09:08,013
+và trước hay sau mốc 4 tuần. Ở viêm tụy phù nề kẽ,
+
+139
+00:09:07,863 --> 00:09:13,154
+trong 4 tuần đầu là ổ tụ dịch quanh tụy cấp, dịch đồng nhất, không vỏ, phần lớn tự hết;
+
+140
+00:09:13,004 --> 00:09:16,640
+sau 4 tuần, nếu còn và có thành rõ thì gọi là nang giả tụy.
+
+141
+00:09:16,840 --> 00:09:21,316
+Ở viêm tụy hoại tử, trong 4 tuần đầu là ổ tụ dịch hoại tử cấp, không đồng nhất,
+
+142
+00:09:21,166 --> 00:09:24,765
+có thành phần đặc, chưa có vỏ; sau khoảng 4 tuần hình thành vỏ,
+
+143
+00:09:24,615 --> 00:09:28,872
+gọi là hoại tử có vỏ bọc. Atlanta nhấn mạnh: khi có mô hoại tử đặc trong ổ,
+
+144
+00:09:28,722 --> 00:09:30,350
+không được gọi là nang giả.
+
+145
+00:09:30,550 --> 00:09:35,500
+Mỗi loại có thể vô khuẩn hoặc nhiễm trùng, và thuật ngữ áp xe tụy không còn được dùng.
+
+146
+00:09:35,700 --> 00:09:40,906
+Về thời điểm chụp: chụp cắt lớp không cần làm thường quy. Khi cần đánh giá mức nặng,
+
+147
+00:09:40,756 --> 00:09:46,203
+chụp sớm nhất 72 đến 96 giờ sau khởi phát, vì hoại tử hình thành dần trong vài ngày đầu,
+
+148
+00:09:46,053 --> 00:09:48,490
+chụp sớm hơn sẽ đánh giá thấp hoại tử.
+
+149
+00:09:49,940 --> 00:09:54,481
+Tình huống. Một người đàn ông 58 tuổi, béo phì, viêm tụy do sỏi,
+
+150
+00:09:54,331 --> 00:09:57,088
+BISAP 3 điểm. Giờ thứ 30 sau khởi đau,
+
+151
+00:09:56,938 --> 00:10:01,273
+pê a ô hai 75 mi li mét thuỷ ngân khi thở oxy 6 lít mỗi phút;
+
+152
+00:10:01,123 --> 00:10:05,390
+creatinin 2,1 mi li gam mỗi đề xi lít; huyết áp tâm thu 100.
+
+153
+00:10:05,590 --> 00:10:07,900
+Câu hỏi: phân độ lúc này thế nào?
+
+154
+00:10:08,100 --> 00:10:10,810
+Quý vị có thể tạm dừng video để suy nghĩ.
+
+155
+00:10:19,410 --> 00:10:21,197
+Đáp án: chưa phân độ được,
+
+156
+00:10:21,047 --> 00:10:25,792
+nhưng xử trí như thể nặng và chuyển hồi sức. Oxy 6 lít ước phi ô hai 40%,
+
+157
+00:10:25,642 --> 00:10:30,388
+tỷ số pê trên ép khoảng 188, hô hấp 3 điểm; creatinin 2,1 là thận 2 điểm;
+
+158
+00:10:30,238 --> 00:10:33,158
+tim mạch 0 điểm. Người bệnh đã suy hai tạng,
+
+159
+00:10:33,008 --> 00:10:38,257
+nhưng mới ở giờ 30 nên chưa biết thoáng qua hay kéo dài. Theo hướng dẫn năm 2025,
+
+160
+00:10:38,107 --> 00:10:43,734
+suy tạng Marshall từ 2 điểm là chỉ định nhập hồi sức. Nếu ở giờ 72 tỷ số pê trên ép còn
+
+161
+00:10:43,584 --> 00:10:46,441
+dưới 300 hoặc creatinin còn từ 1,9 trở lên,
+
+162
+00:10:46,291 --> 00:10:52,610
+đó là viêm tụy cấp nặng. Chụp cắt lớp không giúp phân độ lúc này. Ta sẽ theo ca này suốt loạt bài.
+
+163
+00:10:54,060 --> 00:10:59,675
+Tóm lại phần một. Viêm tụy cấp có hai đỉnh tử vong: sớm do suy tạng trong viêm vô khuẩn,
+
+164
+00:10:59,525 --> 00:11:03,090
+muộn do hoại tử nhiễm trùng; có cả hai thì tử vong 43%.
+
+165
+00:11:03,290 --> 00:11:06,980
+Chẩn đoán cần hai trong ba tiêu chuẩn, mốc thời gian tính từ lúc đau;
+
+166
+00:11:06,830 --> 00:11:10,880
+lipase không tăng gấp ba không loại trừ, và mức men không phản ánh mức nặng.
+
+167
+00:11:11,080 --> 00:11:14,910
+Tìm nguyên nhân ngay trong đợt nằm viện, nhớ đo triglycerid sớm.
+
+168
+00:11:15,110 --> 00:11:19,951
+Marshall cải tiến từ 2 điểm là suy tạng; kéo dài trên 48 giờ là viêm tụy nặng,
+
+169
+00:11:19,801 --> 00:11:23,500
+và suy tạng trong 24 giờ đầu phải được xử trí như thể nặng.
+
+170
+00:11:23,700 --> 00:11:25,862
+Không thang tiên lượng nào đủ tốt,
+
+171
+00:11:25,712 --> 00:11:30,183
+và chụp cắt lớp đánh giá mức nặng làm sớm nhất 72 đến 96 giờ. Ở phần hai,
+
+172
+00:11:30,033 --> 00:11:34,623
+chúng ta bàn về 72 giờ đầu: truyền dịch bao nhiêu sau thử nghiệm WATERFALL,
+
+173
+00:11:34,473 --> 00:11:35,629
+giảm đau thế nào,
+
+174
+00:11:35,479 --> 00:11:40,660
+và khi nào chuyển hồi sức. Cảm ơn quý đồng nghiệp đã theo dõi Thư Viện Y Khoa Online.

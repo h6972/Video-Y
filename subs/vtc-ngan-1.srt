@@ -1,0 +1,23 @@
+1
+00:00:00,700 --> 00:00:04,753
+Viêm tụy cấp: truyền dịch thật nhiều ngay từ đầu có giúp người bệnh không?
+
+2
+00:00:06,203 --> 00:00:12,408
+Không. Thử nghiệm WATERFALL: truyền tích cực làm quá tải dịch 20,5%,
+
+3
+00:00:12,258 --> 00:00:15,258
+so với 6,3% khi truyền vừa phải.
+
+4
+00:00:15,458 --> 00:00:17,575
+Mà thể nặng không giảm,
+
+5
+00:00:17,425 --> 00:00:24,329
+22,1% so với 17,3%. Nay khuyến cáo Ringer lactate 1,5 mi li lít mỗi ký mỗi giờ,
+
+6
+00:00:24,179 --> 00:00:30,229
+chỉ bolus khi giảm thể tích. Xem trọn bài giảng ở link trong bio nhé!
