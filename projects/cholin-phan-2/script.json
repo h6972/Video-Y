@@ -1,0 +1,781 @@
+{
+ "title": "Ngộ độc thuốc ức chế cholinesterase – Phần 2: Atropine: nhân đôi liều tới đích tim phổi",
+ "theme": "benh-hoc",
+ "tts": "vieneu",
+ "vieneu": {
+  "voice": "Adam"
+ },
+ "voice": "vi-VN-NamMinhNeural",
+ "rate": "-8%",
+ "series": "THƯ VIỆN Y KHOA ONLINE",
+ "subtitle": "Bệnh học Hồi sức cấp cứu",
+ "part": "Ngộ độc thuốc ức chế cholinesterase · Phần 2/4",
+ "source_short": "Nguồn: AHA 2025 · Eddleston 2004, 2008 · Goldfrank 11e · Bộ Y tế 2015 · RCT Abedin, Eddleston, Pawar · umbrella 2026",
+ "sign": "Thư Viện Y Khoa Online",
+ "lexicon": {
+  "butyrylcholinesterase": "bu ti rin cô lin e xtê rát",
+  "succinylcholine": "xúc xi nin cô lin",
+  "cholinesterase": "cô lin e xtê rát",
+  "glycopyrrolate": "gly cô pi rô lát",
+  "pyridostigmine": "pi ri đô xtích min",
+  "norepinephrine": "no a đrê na lin",
+  "acetylcholine": "a xê tin cô lin",
+  "chlorpyrifos": "clo pi ri phốt",
+  "rivastigmine": "ri va xtích min",
+  "cholinergic": "cô li néc gích",
+  "pralidoxime": "pra li đốc xim",
+  "Jayawardane": "gia ia oa đa nê",
+  "neostigmine": "nê ô xtích min",
+  "muscarinic": "mút ca ri ních",
+  "rocuronium": "rô cu rô ni um",
+  "mivacurium": "mi va cu ri um",
+  "dimethoate": "đi mê thô át",
+  "fenobucarb": "phê nô bu cáp",
+  "carbofuran": "cáp bô phu ran",
+  "profenofos": "prô phê nô phốt",
+  "Senanayake": "xê na na gia kê",
+  "Pichamuthu": "pi cha mu thu",
+  "Bangladesh": "băng la đét",
+  "dobutamine": "đô bu ta min",
+  "nicotinic": "ni cô ti ních",
+  "carbamate": "các ba mát",
+  "obidoxime": "ô bi đốc xim",
+  "midazolam": "mi đa dô lam",
+  "dimethoxy": "đi mê tô xi",
+  "Salisbury": "xôn x bơ ri",
+  "Eddleston": "ét đồ xtơn",
+  "Goldfrank": "gôn phreng",
+  "Dhanarisi": "đa na ri xi",
+  "Sri Lanka": "xri lan ca",
+  "donepezil": "đô nê pê din",
+  "mg/kg/giờ": "mi li gam mỗi ký mỗi giờ",
+  "carbamat": "các ba mát",
+  "atropine": "a trô pin",
+  "diazepam": "đi a dê pam",
+  "fenthion": "phen thi ông",
+  "carbaryl": "cáp ba rin",
+  "diethoxy": "đi ê tô xi",
+  "dimethyl": "đi mê thin",
+  "Novichok": "nô vi chốc",
+  "Cochrane": "cốc rên",
+  "de Santi": "đơ xan ti",
+  "dopamine": "đô pa min",
+  "phospho": "phốt pho",
+  "atropin": "a trô pin",
+  "diethyl": "đi ê thin",
+  "ORCHIDS": "oóc kít",
+  "Abedin": "a bê đin",
+  "Basher": "ba sơ",
+  "mg/giờ": "mi li gam mỗi giờ",
+  "oxime": "ốc xim",
+  "sarin": "xa rin",
+  "soman": "xô man",
+  "tabun": "ta bun",
+  "Pawar": "pa oa",
+  "Irwin": "ơ uyn",
+  "Namba": "nam ba",
+  "Tokyo": "tô ki ô",
+  "GRADE": "grết",
+  "mg/kg": "mi li gam mỗi ký",
+  "SpO₂": "ét pê ô hai",
+  "mmHg": "mi li mét thủy ngân",
+  "AHA": "a hát a",
+  "WHO": "tổ chức y tế thế giới",
+  "QTc": "khoảng QT hiệu chỉnh",
+  "aHR": "tỷ số nguy cơ hiệu chỉnh",
+  "aOR": "tỷ số chênh hiệu chỉnh",
+  "AUC": "diện tích dưới đường cong",
+  "OR": "tỷ số chênh",
+  "RR": "nguy cơ tương đối",
+  "VX": "vê ích",
+  "mL": "mi li lít"
+ },
+ "brand": {
+  "next": "Phần 3: Oxime, đường thở và những gì không nên làm"
+ },
+ "rail": [
+  {
+   "k": "cc",
+   "t": "Cơ chế"
+  },
+  {
+   "k": "ls",
+   "t": "Lâm sàng, chẩn đoán"
+  },
+  {
+   "k": "at",
+   "t": "Atropine"
+  },
+  {
+   "k": "ox",
+   "t": "Oxime, đường thở"
+  },
+  {
+   "k": "bt",
+   "t": "Khử độc, bổ trợ"
+  },
+  {
+   "k": "sc",
+   "t": "Sau cơn cấp"
+  }
+ ],
+ "scenes": [
+  {
+   "layout": "title",
+   "chapter": "Mở đầu",
+   "kicker": "NGỘ ĐỘC THUỐC ỨC CHẾ CHOLINESTERASE · PHẦN 2/4",
+   "title": "Atropine:<br>nhân đôi liều tới đích tim phổi",
+   "subtitle": "AHA 2025 · phác đồ Eddleston · RCT Abedin · Bộ Y tế 2015",
+   "badges": [
+    {
+     "t": "Mức 1, chứng cứ A",
+     "c": "teal",
+     "at": 1
+    },
+    {
+     "t": "Nhân đôi mỗi 5 phút",
+     "c": "coral",
+     "at": 2
+    },
+    {
+     "t": "Phổi trong là đích chính",
+     "c": "amber",
+     "at": 3
+    }
+   ],
+   "note": "AHA 2025 Part 10 · Eddleston 2004 · Abedin 2012<br>Goldfrank 11e, A35 · Bộ Y tế 2015",
+   "note_at": 3,
+   "lines": [
+    "Thưa quý đồng nghiệp, chào mừng quý vị trở lại với phần hai của loạt bài Ngộ độc thuốc ức chế cholinesterase. Phần này dành trọn cho atropine, thuốc giải độc nền tảng.",
+    "Hội Tim mạch Hoa Kỳ năm 2025 khuyến cáo dùng atropine ngay cho người lớn và trẻ em ngộ độc phospho hữu cơ hoặc carbamate đe doạ tính mạng, mức khuyến cáo 1, mức chứng cứ A.",
+    "Câu hỏi thực hành không còn là có dùng hay không, mà là dùng bao nhiêu, tăng nhanh tới đâu. Câu trả lời hiện nay là nhân đôi liều mỗi 5 phút.",
+    "Và dừng lại khi nào: khi đạt các đích tim phổi, trong đó phổi trong là đích quan trọng nhất, chứ không phải đồng tử giãn hay mạch nhanh."
+   ],
+   "id": "s01"
+  },
+  {
+   "layout": "stats",
+   "rail": "at",
+   "chapter": "Bằng chứng",
+   "title": "RCT Abedin 2012: nhân đôi liều so với tiêm nhắc quy ước",
+   "ref": "Abedin 2012, J Med Toxicol 8:108–117, Bảng 3–4, tr. 113–114 · nhãn mở, một trung tâm, 156 bệnh nhân",
+   "tiles": [
+    {
+     "tag": "QUY ƯỚC",
+     "v": 152,
+     "suf": " phút",
+     "l": "Thời gian tới atropin hoá",
+     "d": "tiêm 2–5 mg, lặp lại",
+     "c": "amber",
+     "at": 0
+    },
+    {
+     "tag": "NHÂN ĐÔI",
+     "v": 24,
+     "suf": " phút",
+     "l": "Thời gian tới atropin hoá",
+     "d": "1,8–3 mg, nhân đôi mỗi 5 phút, rồi truyền",
+     "c": "teal",
+     "at": 1
+    },
+    {
+     "tag": "TỬ VONG · QUY ƯỚC",
+     "v": 22.5,
+     "dec": 1,
+     "suf": "%",
+     "l": "18/80",
+     "d": "",
+     "c": "coral",
+     "at": 2
+    },
+    {
+     "tag": "TỬ VONG · NHÂN ĐÔI",
+     "v": 8,
+     "suf": "%",
+     "l": "6/75",
+     "d": "p &lt; 0,05",
+     "c": "green",
+     "at": 2
+    }
+   ],
+   "cols": 4,
+   "lines": [
+    "Bằng chứng then chốt là thử nghiệm ngẫu nhiên của Abedin năm 2012 tại Bangladesh, 156 bệnh nhân, tất cả đều được dùng pralidoxime. Nhóm quy ước được tiêm 2 đến 5 mi li gam atropine, lặp lại; thời gian trung bình tới atropin hoá là 152 phút.",
+    "Nhóm còn lại dùng phác đồ nhân đôi: khởi đầu 1,8 đến 3 mi li gam, chưa đạt đích thì nhân đôi mỗi 5 phút, rồi truyền duy trì. Thời gian tới atropin hoá chỉ còn 24 phút.",
+    "Tử vong là 22,5% ở nhóm quy ước so với 8% ở nhóm nhân đôi liều. Lưu ý, tổng liều atropine ở các ca hồi phục lại hơi cao hơn ở nhóm nhân đôi, 136 so với 109 mi li gam.",
+    "Cần đọc kết quả này một cách thận trọng: thử nghiệm nhãn mở, một trung tâm, và thiếu máy thở, tám người bệnh hội chứng trung gian phải bóp bóng tay đều tử vong. Dù vậy, đây là thử nghiệm so sánh trực tiếp hai cách dùng atropine mà ta đang bàn."
+   ],
+   "id": "s02"
+  },
+  {
+   "layout": "bars",
+   "rail": "at",
+   "chapter": "Bằng chứng",
+   "title": "Đạt đích nhanh hơn, ít quá liều hơn",
+   "ref": "Abedin 2012, Bảng 4, tr. 114",
+   "groups": [
+    {
+     "t": "Tử vong",
+     "d": "",
+     "at": 0,
+     "c": "teal",
+     "hl": true,
+     "bars": [
+      {
+       "k": "Nhân đôi",
+       "v": 8.0,
+       "lab": "8,0%"
+      },
+      {
+       "k": "Quy ước",
+       "v": 22.5,
+       "lab": "22,5%"
+      }
+     ]
+    },
+    {
+     "t": "Ngộ độc atropine",
+     "d": "",
+     "at": 1,
+     "c": "coral",
+     "bars": [
+      {
+       "k": "Nhân đôi",
+       "v": 12.0,
+       "lab": "12,0%"
+      },
+      {
+       "k": "Quy ước",
+       "v": 28.4,
+       "lab": "28,4%"
+      }
+     ]
+    },
+    {
+     "t": "Hội chứng trung gian",
+     "d": "",
+     "at": 1,
+     "c": "violet",
+     "bars": [
+      {
+       "k": "Nhân đôi",
+       "v": 4.0,
+       "lab": "4,0%"
+      },
+      {
+       "k": "Quy ước",
+       "v": 13.6,
+       "lab": "13,6%"
+      }
+     ]
+    },
+    {
+     "t": "Cần hỗ trợ hô hấp",
+     "d": "",
+     "at": 2,
+     "c": "amber",
+     "bars": [
+      {
+       "k": "Nhân đôi",
+       "v": 8.0,
+       "lab": "8%"
+      },
+      {
+       "k": "Quy ước",
+       "v": 24.7,
+       "lab": "24,7%"
+      }
+     ]
+    }
+   ],
+   "max": 32,
+   "notes": [
+    {
+     "t": "Cột màu: nhân đôi liều + truyền · cột xám: tiêm nhắc quy ước",
+     "c": "teal",
+     "at": 0
+    },
+    {
+     "t": "Nhãn mở · một trung tâm · thiếu máy thở",
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "t": "Tổng liều ca hồi phục: 136 so với 109 mg",
+     "c": "violet",
+     "at": 2
+    }
+   ],
+   "notes_w": 360,
+   "lines": [
+    "Nhìn rộng hơn các kết cục phụ. Tử vong giảm từ 22,5% xuống 8%.",
+    "Đáng chú ý, nhóm nhân đôi liều, dù tổng liều hơi cao hơn, lại ít bị ngộ độc atropine hơn, 12% so với 28,4%, và ít hội chứng trung gian hơn, 4% so với 13,6%.",
+    "Tỷ lệ cần hỗ trợ hô hấp cũng thấp hơn, 8% so với 24,7%. Một cách giải thích là chuẩn độ nhanh tới đích rồi truyền duy trì giúp kiểm soát liều tốt hơn tiêm bolus lặp lại; đây là nhận định, chưa được thử nghiệm chứng minh riêng."
+   ],
+   "id": "s03"
+  },
+  {
+   "layout": "compare",
+   "rail": "at",
+   "chapter": "Trước và nay",
+   "title": "Từ tiêm nhắc liều cố định tới nhân đôi liều",
+   "ref": "Bộ Y tế 2015, tr. 32–33 · AHA 2025, tr. S633, S658 · Eddleston 2004, pdf 2–4",
+   "head": [
+    "",
+    "Bộ Y tế 2015 (phospho hữu cơ)",
+    "AHA 2025 · Eddleston 2004"
+   ],
+   "widths": "0.9fr 1.7fr 1.9fr",
+   "rows": [
+    {
+     "cells": [
+      "Liều đầu",
+      "2–5 mg tĩnh mạch",
+      "1–2 mg · hôn mê 1,8–3 mg · trẻ em 0,02 mg/kg"
+     ],
+     "at": 0,
+     "c": "teal"
+    },
+    {
+     "cells": [
+      "Tăng liều",
+      "Nhắc lại sau 5–10 phút",
+      "<b>Nhân đôi</b> mỗi 5 phút, không lặp lại liều đầu"
+     ],
+     "at": 1,
+     "c": "coral",
+     "hl": true
+    },
+    {
+     "cells": [
+      "Đích",
+      "Bảng điểm ngấm: da hồng ấm, đồng tử 3–5 mm, mạch 70–100",
+      "Phổi trong, mạch &gt; 80, huyết áp tâm thu &gt; 80 mmHg"
+     ],
+     "at": 2,
+     "c": "amber"
+    },
+    {
+     "cells": [
+      "Duy trì",
+      "Tạm ngừng rồi tính liều theo thời gian và liều đã dùng",
+      "Truyền 10–20% tổng liều nạp mỗi giờ (AHA tối đa 2 mg/giờ)"
+     ],
+     "at": 3,
+     "c": "blue"
+    },
+    {
+     "cells": [
+      "Ngừng",
+      "Khi giảm tới 2 mg/24 giờ",
+      "Theo lâm sàng, sau khi hết cần atropine"
+     ],
+     "at": 3,
+     "c": "violet"
+    }
+   ],
+   "lines": [
+    "Hãy so sánh phác đồ của Bộ Y tế năm 2015 với khuyến cáo hiện nay. Bộ Y tế cho atropin 2 đến 5 mi li gam tĩnh mạch. Hội Tim mạch Hoa Kỳ cho người lớn 1 đến 2 mi li gam; Eddleston dùng 1,8 đến 3 mi li gam khi hôn mê; trẻ em 0,02 mi li gam mỗi ký.",
+    "Điểm khác cốt lõi là cách tăng liều. Bộ Y tế nhắc lại sau 5 đến 10 phút. Khuyến cáo hiện nay nhân đôi liều mỗi 5 phút, không lặp lại liều đầu.",
+    "Đích cũng khác. Bộ Y tế dùng bảng điểm ngấm atropin với da hồng ấm, đồng tử 3 đến 5 mi li mét, mạch 70 đến 100. Hội Tim mạch Hoa Kỳ và Eddleston dùng đích tim phổi: phổi trong, mạch trên 80, huyết áp tâm thu trên 80.",
+    "Sau khi đạt đích, Bộ Y tế tạm ngừng rồi tính liều duy trì; khuyến cáo hiện nay truyền liên tục 10 đến 20% tổng liều nạp mỗi giờ, Hội Tim mạch Hoa Kỳ ghi tối đa 2 mi li gam mỗi giờ ở người lớn. Bộ Y tế ngừng atropin khi liều giảm tới 2 mi li gam mỗi 24 giờ."
+   ],
+   "id": "s04"
+  },
+  {
+   "layout": "list",
+   "rail": "at",
+   "chapter": "Đích atropin hoá",
+   "title": "Năm đích atropin hoá",
+   "dense": true,
+   "ref": "Eddleston 2004, Bảng 2, pdf 3 · AHA 2025, tr. S658 · Goldfrank 11e, tr. 1496",
+   "items": [
+    {
+     "t": "Phổi trong, không ran rít",
+     "d": "đích quan trọng nhất · nghe phổi cả hai bên",
+     "at": 0,
+     "c": "teal",
+     "hl": true
+    },
+    {
+     "t": "Mạch &gt; 80 lần/phút",
+     "d": "không nhắm 120–140",
+     "at": 1,
+     "c": "coral"
+    },
+    {
+     "t": "Huyết áp tâm thu &gt; 80 mmHg",
+     "d": "Goldfrank: &gt; 90 mmHg",
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "t": "Nách khô",
+     "d": "tiêu chí phụ",
+     "at": 2,
+     "c": "blue"
+    },
+    {
+     "t": "Đồng tử không còn co nhỏ",
+     "d": "tiêu chí phụ · thuốc dính vào mắt có thể làm co đồng tử kéo dài",
+     "at": 2,
+     "c": "violet"
+    }
+   ],
+   "lines": [
+    "Theo bảng hai của Eddleston, có năm đích. Quan trọng nhất là phổi trong, không còn ran rít, vì tăng tiết và co thắt phế quản là thứ giết người bệnh trong cơn cấp.",
+    "Tiếp theo là mạch trên 80 lần mỗi phút và huyết áp tâm thu trên 80 mi li mét thủy ngân; Goldfrank đặt ngưỡng huyết áp cao hơn, trên 90. Eddleston nhấn mạnh không cần nhắm mạch 120 đến 140, vì nhịp nhanh như vậy có thể gây hại ở người có bệnh tim.",
+    "Nách khô và đồng tử không còn co nhỏ là tiêu chí phụ. Đồng tử là dấu thay đổi muộn, và nếu thuốc trừ sâu bắn vào mắt, đồng tử có thể co kéo dài dù đã đủ atropine. Vì vậy không chờ đồng tử giãn mới coi là đủ atropine."
+   ],
+   "id": "s05"
+  },
+  {
+   "layout": "flow",
+   "rail": "at",
+   "chapter": "Phác đồ nhân đôi",
+   "title": "Phác đồ nhân đôi liều",
+   "ref": "Vẽ lại theo AHA 2025, Bảng 4, tr. S633 và Eddleston 2004, pdf 2–4 · tổng hợp, không phải hình gốc",
+   "nodes": [
+    {
+     "id": "a",
+     "t": "Liều đầu",
+     "d": "1–2 mg tĩnh mạch · hôn mê 1,8–3 mg",
+     "x": 240,
+     "y": 330,
+     "w": 360,
+     "h": 140,
+     "c": "coral",
+     "at": 0
+    },
+    {
+     "id": "e",
+     "t": "Đánh giá sau 3–5 phút",
+     "d": "đủ năm đích?",
+     "x": 720,
+     "y": 330,
+     "w": 360,
+     "h": 140,
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "id": "d",
+     "t": "Chưa đạt",
+     "d": "<b>nhân đôi</b> liều trước, đánh giá lại",
+     "x": 720,
+     "y": 590,
+     "w": 320,
+     "h": 120,
+     "c": "violet",
+     "at": 1
+    },
+    {
+     "id": "i",
+     "t": "Đạt đích",
+     "d": "truyền 10–20% tổng liều nạp mỗi giờ",
+     "x": 1230,
+     "y": 330,
+     "w": 380,
+     "h": 140,
+     "c": "teal",
+     "at": 2
+    },
+    {
+     "id": "m",
+     "t": "Theo dõi",
+     "d": "mỗi 15 phút, rồi mỗi giờ trong 6 giờ",
+     "x": 1230,
+     "y": 590,
+     "w": 380,
+     "h": 120,
+     "c": "blue",
+     "at": 3
+    }
+   ],
+   "edges": [
+    {
+     "a": "a",
+     "b": "e",
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "a": "e",
+     "b": "d",
+     "c": "violet",
+     "at": 1
+    },
+    {
+     "a": "e",
+     "b": "i",
+     "c": "teal",
+     "at": 2,
+     "label": "có"
+    },
+    {
+     "a": "i",
+     "b": "m",
+     "c": "blue",
+     "at": 3
+    }
+   ],
+   "note": {
+    "t": "Không chờ oxy mới tiêm atropine · không chờ xét nghiệm men",
+    "at": 0,
+    "c": "coral",
+    "y": 40
+   },
+   "lines": [
+    "Phác đồ bắt đầu bằng liều đầu 1 đến 2 mi li gam tĩnh mạch, hôn mê thì 1,8 đến 3 mi li gam. Không chờ có oxy mới tiêm: trong đoàn hệ gần hai nghìn ca ở Sri Lanka, tiêm atropine khi chưa có oxy không gây loạn nhịp nhanh thất.",
+    "Sau 3 đến 5 phút, đánh giá năm đích. Nếu chưa đạt, nhân đôi liều trước đó, rồi đánh giá lại. Vòng lặp này tiếp tục cho tới khi đạt đích.",
+    "Khi đạt đích, bắt đầu truyền liên tục 10 đến 20% tổng liều nạp mỗi giờ. Eddleston ghi hiếm khi cần trên 3 đến 5 mi li gam mỗi giờ; Hội Tim mạch Hoa Kỳ ghi tối đa 2 mi li gam mỗi giờ ở người lớn. Hãy chuẩn độ theo lâm sàng.",
+    "Theo dõi mỗi 15 phút ngay sau khi atropin hoá, sau đó ít nhất mỗi giờ trong 6 giờ đầu. Nếu mất dấu atropin hoá, tiêm bolus thêm và tăng tốc độ truyền."
+   ],
+   "id": "s06"
+  },
+  {
+   "layout": "compare",
+   "rail": "at",
+   "chapter": "Bảng nhân đôi",
+   "title": "Nhân đôi liều: con số tăng nhanh thế nào",
+   "ref": "Minh hoạ số học từ phác đồ AHA 2025, tr. S633 và Eddleston 2004, pdf 4 · ví dụ Abedin 2012, tr. 112",
+   "head": [
+    "Lần (phút)",
+    "Khởi đầu 2 mg",
+    "Tổng cộng dồn",
+    "Khởi đầu 3 mg",
+    "Tổng cộng dồn"
+   ],
+   "widths": "1fr 1fr 1fr 1fr 1fr",
+   "rows": [
+    {
+     "cells": [
+      "1 (0)",
+      "2 mg",
+      "2 mg",
+      "3 mg",
+      "3 mg"
+     ],
+     "at": 0,
+     "c": "teal"
+    },
+    {
+     "cells": [
+      "2 (5)",
+      "4 mg",
+      "6 mg",
+      "6 mg",
+      "9 mg"
+     ],
+     "at": 0,
+     "c": "teal"
+    },
+    {
+     "cells": [
+      "3 (10)",
+      "8 mg",
+      "14 mg",
+      "12 mg",
+      "21 mg"
+     ],
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "cells": [
+      "4 (15)",
+      "16 mg",
+      "30 mg",
+      "24 mg",
+      "45 mg"
+     ],
+     "at": 1,
+     "c": "coral",
+     "hl": true
+    },
+    {
+     "cells": [
+      "5 (20)",
+      "32 mg",
+      "62 mg",
+      "48 mg",
+      "93 mg"
+     ],
+     "at": 2,
+     "c": "violet"
+    }
+   ],
+   "lines": [
+    "Bảng này cho thấy sức mạnh của nhân đôi liều. Khởi đầu 2 mi li gam, lần thứ hai 4, tổng 6 mi li gam sau 5 phút.",
+    "Lần thứ ba 8, tổng 14; lần thứ tư 16, tổng 30 mi li gam chỉ sau 15 phút. Nếu khởi đầu 3 mi li gam thì sau 15 phút tổng đã là 45 mi li gam.",
+    "Lần thứ năm, tổng lên tới 62 hoặc 93 mi li gam sau 20 phút. Với kiểu tiêm nhắc 2 mi li gam mỗi 5 phút, cần hơn hai giờ mới đạt được 62 mi li gam.",
+    "Quy đổi sang duy trì: tổng nạp 30 mi li gam thì 10 đến 20% là 3 đến 6 mi li gam mỗi giờ theo Eddleston, trong khi Hội Tim mạch Hoa Kỳ ghi tối đa 2 mi li gam mỗi giờ. Ví dụ trong thử nghiệm Abedin: nạp 18 mi li gam, truyền 1,8 mi li gam mỗi giờ. Lưu ý kiểm tra hàm lượng ống atropine của đơn vị mình."
+   ],
+   "id": "s07"
+  },
+  {
+   "layout": "cards",
+   "rail": "at",
+   "chapter": "Ngộ độc atropine",
+   "title": "Ngộ độc atropine: nhận ra và xử trí",
+   "ref": "Eddleston 2004, Bảng 3, pdf 4 · Irwin 9e, pdf 3762–3763 · Goldfrank 11e, tr. 1496–1497",
+   "cards": [
+    {
+     "tag": "DẤU HIỆU",
+     "t": "Lú lẫn · sốt · mất nhu động ruột",
+     "d": "± bí tiểu · Irwin chờ đủ 3 dấu, Goldfrank không đòi đủ",
+     "c": "coral",
+     "at": 0,
+     "hl": true
+    },
+    {
+     "tag": "XỬ TRÍ",
+     "t": "Ngừng truyền",
+     "d": "đánh giá lại sau 30 phút, mỗi 30 phút tới khi hết dấu",
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "tag": "KHỞI LẠI",
+     "t": "70–80% tốc độ cũ",
+     "d": "khi hết dấu ngộ độc atropine",
+     "c": "teal",
+     "at": 2
+    },
+    {
+     "tag": "KÍCH ĐỘNG",
+     "t": "Diazepam, không trói",
+     "d": "diazepam ưu tiên hơn haloperidol",
+     "c": "violet",
+     "at": 3
+    }
+   ],
+   "lines": [
+    "Mặt trái của atropine liều cao là ngộ độc atropine. Theo Eddleston, ba dấu cần theo dõi là lú lẫn, sốt và mất nhu động ruột, có thể kèm bí tiểu. Irwin ngừng truyền khi có đủ ba dấu; Goldfrank giảm hoặc ngừng khi có các dấu này mà không đòi đủ ba.",
+    "Xử trí là ngừng truyền, đánh giá lại sau 30 phút và mỗi 30 phút cho tới khi hết dấu.",
+    "Khi hết, khởi lại truyền ở 70 đến 80% tốc độ cũ. Đây là cách điều chỉnh từng bước, tránh dao động giữa thiếu và thừa atropine.",
+    "Người bệnh kích động do atropine cần được an thần bằng diazepam, không trói khi chưa an thần; Eddleston ưu tiên diazepam hơn haloperidol."
+   ],
+   "id": "s08"
+  },
+  {
+   "layout": "list",
+   "rail": "at",
+   "chapter": "Bẫy thực hành",
+   "title": "Bốn bẫy khi dùng atropine",
+   "ref": "Goldfrank 11e, tr. 1491, 1496–1497 · Eddleston 2004, pdf 3–4 · Abedin 2012 · Peter 2014, tr. 739",
+   "items": [
+    {
+     "t": "Ngừng vì mạch nhanh khi phổi còn ran",
+     "d": "nhịp nhanh không phải chống chỉ định atropine",
+     "at": 0,
+     "c": "coral",
+     "hl": true
+    },
+    {
+     "t": "Ran một bên là sặc, không phải thiếu atropine",
+     "d": "ran rít lan toả mới là dấu thiếu atropine",
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "t": "Tiêm liều nhỏ rải rác",
+     "d": "chậm đạt đích hàng giờ",
+     "at": 2,
+     "c": "violet"
+    },
+    {
+     "t": "Cắt atropine đột ngột",
+     "d": "Bộ Y tế: thiếu atropin ngày 3–5 ở carbamat có thể tử vong",
+     "at": 3,
+     "c": "blue"
+    }
+   ],
+   "lines": [
+    "Bẫy thứ nhất, cũng là sai lầm thường gặp nhất: ngừng atropine vì mạch nhanh trong khi phổi còn ran. Nhịp nhanh có thể do kích thích nicotinic, thiếu oxy, giảm thể tích hay hít sặc, và không phải chống chỉ định atropine.",
+    "Bẫy thứ hai: ran khu trú một bên thường do hít sặc, không phải thiếu atropine. Ran rít lan toả là dấu tốt hơn để nhận biết thiếu atropine ở người đã hít sặc.",
+    "Bẫy thứ ba: tiêm liều nhỏ rải rác thay vì nhân đôi, làm chậm atropin hoá hàng giờ như ta đã thấy ở thử nghiệm Abedin.",
+    "Bẫy thứ tư: cắt atropine đột ngột. Bộ Y tế cảnh báo ở ngộ độc carbamat có thể thiếu atropin vào ngày thứ ba đến thứ năm gây tử vong; hãy giảm liều dần và theo dõi tái phát."
+   ],
+   "id": "s09"
+  },
+  {
+   "layout": "quiz",
+   "rail": "at",
+   "chapter": "Tình huống",
+   "title": "Tình huống: liều thứ tư",
+   "ref": "Ca giả định · áp dụng AHA 2025, tr. S633, S658 và Eddleston 2004, pdf 2–4",
+   "case": "Nam 45 tuổi, uống thuốc trừ sâu phospho hữu cơ 1 giờ. Đã tiêm atropine 2 mg, rồi 4 mg, rồi 8 mg cách nhau 5 phút (tổng 14 mg). Hiện phổi còn ran ẩm, ran rít lan toả hai bên, mạch 88, HA 96/60, đồng tử 2 mm.",
+   "case_at": 0,
+   "q": "Bước tiếp theo?",
+   "q_at": 1,
+   "options": [
+    "Lặp lại 8 mg",
+    "Tiêm 16 mg, đánh giá lại sau 3–5 phút",
+    "Mạch đã &gt; 80: chuyển sang truyền duy trì",
+    "Chờ đồng tử giãn tới 3–5 mm rồi mới truyền"
+   ],
+   "answer": 1,
+   "answer_at": 3,
+   "explain": "Phổi chưa trong: nhân đôi lên 16 mg. Đạt đích mới truyền 10–20% tổng liều nạp mỗi giờ.",
+   "countdown": {
+    "after": 2,
+    "s": 8
+   },
+   "lines": [
+    "Tình huống. Một người đàn ông 45 tuổi uống thuốc trừ sâu phospho hữu cơ một giờ trước. Anh đã được tiêm atropine 2, rồi 4, rồi 8 mi li gam, cách nhau 5 phút, tổng 14 mi li gam. Hiện phổi còn ran ẩm và ran rít lan toả hai bên, mạch 88, huyết áp 96 trên 60, đồng tử 2 mi li mét.",
+    "Câu hỏi: bước tiếp theo là gì?",
+    "Quý vị có thể tạm dừng video để suy nghĩ.",
+    "Đáp án: tiêm 16 mi li gam, đánh giá lại sau 3 đến 5 phút. Mạch và huyết áp đã đạt, nhưng phổi chưa trong, và ran rít lan toả hai bên là dấu thiếu atropine. Không lặp lại liều cũ, không chờ đồng tử giãn. Khi phổi trong, tổng nạp khoảng 30 mi li gam, bắt đầu truyền 10 đến 20% tổng liều nạp mỗi giờ, chuẩn độ theo lâm sàng."
+   ],
+   "id": "s10"
+  },
+  {
+   "layout": "summary",
+   "rail": "at",
+   "chapter": "Tổng kết",
+   "title": "Ghi nhớ phần 2",
+   "dense": true,
+   "items": [
+    {
+     "t": "Atropine ngay, mức 1, chứng cứ A",
+     "d": "không chờ oxy, không chờ xét nghiệm men",
+     "at": 0,
+     "c": "coral"
+    },
+    {
+     "t": "Nhân đôi mỗi 5 phút",
+     "d": "1–2 mg · hôn mê 1,8–3 mg · trẻ em 0,02 mg/kg",
+     "at": 1,
+     "c": "teal"
+    },
+    {
+     "t": "Đích tim phổi",
+     "d": "phổi trong · mạch &gt; 80 · huyết áp tâm thu &gt; 80 · không nhắm 120–140",
+     "at": 2,
+     "c": "amber"
+    },
+    {
+     "t": "Truyền 10–20% tổng liều nạp mỗi giờ",
+     "d": "theo dõi mỗi 15 phút · AHA tối đa 2 mg/giờ",
+     "at": 3,
+     "c": "blue"
+    },
+    {
+     "t": "Ngộ độc atropine",
+     "d": "lú lẫn, sốt, mất nhu động ruột → ngừng 30 phút, khởi lại 70–80%",
+     "at": 4,
+     "c": "violet"
+    }
+   ],
+   "lines": [
+    "Tóm lại phần hai. Atropine dùng ngay khi ngộ độc đe doạ tính mạng, mức khuyến cáo 1, chứng cứ A, không chờ oxy, không chờ xét nghiệm men.",
+    "Khởi đầu 1 đến 2 mi li gam, hôn mê 1,8 đến 3 mi li gam, trẻ em 0,02 mi li gam mỗi ký, và nhân đôi mỗi 5 phút.",
+    "Đích là tim phổi: phổi trong, mạch trên 80, huyết áp tâm thu trên 80; không nhắm mạch 120 đến 140.",
+    "Sau khi đạt đích, truyền 10 đến 20% tổng liều nạp mỗi giờ và theo dõi sát.",
+    "Nhận ra ngộ độc atropine qua lú lẫn, sốt, mất nhu động ruột: ngừng truyền, đánh giá lại sau 30 phút, khởi lại ở 70 đến 80%. Ở phần ba, chúng ta bàn về oxime, đường thở và những biện pháp không nên làm. Cảm ơn quý đồng nghiệp đã theo dõi Thư Viện Y Khoa Online."
+   ],
+   "id": "s11"
+  }
+ ]
+}
