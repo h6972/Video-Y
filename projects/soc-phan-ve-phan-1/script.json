@@ -1,0 +1,888 @@
+{
+ "title": "Sốc phản vệ – Phần 1: Cơ chế và nhận diện khi không có ban da",
+ "theme": "sinh-ly",
+ "tts": "vieneu",
+ "vieneu": {
+  "voice": "Adam"
+ },
+ "voice": "vi-VN-NamMinhNeural",
+ "rate": "-8%",
+ "series": "THƯ VIỆN Y KHOA ONLINE",
+ "subtitle": "Sốc phản vệ · seri Sốc (6)",
+ "part": "Sốc phản vệ · Phần 1/4",
+ "source_short": "Nguồn: GA²LEN 2024 · WAO 2020 · RCUK 2021 và RCUK chu phẫu 2024 · ERC 2025 · AAAAI/ACAAI 2023 · JTFPP 2020 · EAACI 2021 · ISPAR 2019 · NAP6 · Thông tư 51/2017/TT-BYT · Pumphrey 2000 · Francuzik 2019 · Lee 2015 · Oh's 2026",
+ "sign": "Thư Viện Y Khoa Online",
+ "lexicon": {
+  "Bezold–Jarisch": "bê dôn gia rít",
+  "Ring–Messmer": "rinh mét mơ",
+  "AAAAI/ACAAI": "bốn a i và a xê a a i",
+  "Plasma-Lyte": "plát ma lai",
+  "NIAID/FAAN": "ni ai đi và phan",
+  "µg/kg/phút": "mi crô gam mỗi ký mỗi phút",
+  "Francuzik": "phran xu dích",
+  "Takotsubo": "ta cô xu bô",
+  "mL/kg/giờ": "mi li lít mỗi ký mỗi giờ",
+  "Pumphrey": "pâm phri",
+  "Hartmann": "hát man",
+  "Cochrane": "cốc ren",
+  "MRGPRX2": "em rờ gờ pê rờ ích hai",
+  "ECMO VA": "ếch mô vê a",
+  "ECMO VV": "ếch mô vê vê",
+  "Messmer": "mét mơ",
+  "Sampson": "xam xơn",
+  "GA²LEN": "ga hai len",
+  "C-CARE": "xi ke",
+  "Garvey": "ga vi",
+  "Dribin": "đri bin",
+  "Valent": "va len",
+  "Fisher": "phi sơ",
+  "Golden": "gôn đần",
+  "Shaker": "sây cơ",
+  "Turner": "tơ nơ",
+  "Kounis": "cu nít",
+  "Ringer": "rinh gơ",
+  "mL/giờ": "mi li lít mỗi giờ",
+  "NIAID": "ni ai đi",
+  "EAACI": "e a a xê i",
+  "JTFPP": "di tê ép pê pê",
+  "ISPAR": "ít pa",
+  "FcεRI": "ép xê ép xi lon rờ một",
+  "Brown": "brao",
+  "Evora": "e vô ra",
+  "µg/mL": "mi crô gam mỗi mi li lít",
+  "ng/mL": "na nô gam mỗi mi li lít",
+  "mg/kg": "mi li gam mỗi ký",
+  "mL/kg": "mi li lít mỗi ký",
+  "cmH₂O": "xăng ti mét nước",
+  "EtCO₂": "e tê CO hai",
+  "RCUK": "rờ xê u ka",
+  "NAP6": "náp sáu",
+  "NAP7": "náp bảy",
+  "ECMO": "ếch mô",
+  "ECPR": "e xê pê rờ",
+  "Ring": "rinh",
+  "Dodd": "đót",
+  "Oh's": "ô",
+  "µg/L": "mi crô gam mỗi lít",
+  "mmHg": "mi li mét thuỷ ngân",
+  "SpO₂": "SpO hai",
+  "PGD2": "pê gờ đê hai",
+  "LTC4": "eo tê xê bốn",
+  "ERC": "e rờ xê",
+  "WAO": "vê kép a ô",
+  "IgE": "i gờ e",
+  "IgG": "i gờ gờ",
+  "PEA": "pê e a",
+  "FDA": "ép đê a",
+  "EMA": "e em a",
+  "ALS": "a eo ét",
+  "Lee": "li",
+  "PAF": "pê a ép",
+  "µg": "mi crô gam",
+  "β2": "bê ta hai",
+  "β1": "bê ta một",
+  "α1": "an pha một",
+  "H1": "hát một",
+  "H2": "hát hai"
+ },
+ "brand": {
+  "next": "Phần 2: Giờ đầu: adrenaline, tư thế, dịch, truyền adrenaline"
+ },
+ "scenes": [
+  {
+   "layout": "title",
+   "chapter": "Mở đầu",
+   "kicker": "SỐC PHẢN VỆ · PHẦN 1/4",
+   "title": "Cơ chế và nhận diện<br>khi không có ban da",
+   "subtitle": "Định nghĩa · chất trung gian · huyết động · tiêu chuẩn · phân độ",
+   "badges": [
+    {
+     "t": "Không có da vẫn là phản vệ",
+     "c": "coral",
+     "at": 1
+    },
+    {
+     "t": "GA²LEN 2024",
+     "c": "amber",
+     "at": 2
+    },
+    {
+     "t": "Adrenaline trước chẩn đoán",
+     "c": "teal",
+     "at": 3
+    }
+   ],
+   "note": "Tổng hợp: GA²LEN 2024 · WAO 2020 · RCUK 2021 · NAP6 · Pumphrey 2000 · Oh's 2026 · không có RCT cho điều trị phản vệ",
+   "note_at": 3,
+   "lines": [
+    "Thưa quý đồng nghiệp, chào mừng quý vị đến với loạt bài Sốc phản vệ, chuyên đề thứ sáu của seri Sốc trên Thư Viện Y Khoa Online.",
+    "Một người bệnh đang truyền kháng sinh bỗng tụt huyết áp và khò khè, nhưng không hề có mề đay, không ngứa. Câu hỏi đầu tiên: đây có phải phản vệ không?",
+    "Phần một sẽ trả lời câu hỏi đó bằng định nghĩa mới của đồng thuận GA²LEN 2024, cơ chế bệnh sinh và sinh lý huyết động của sốc phản vệ.",
+    "Sau đó chúng ta đi qua ba bộ tiêu chuẩn chẩn đoán, các bẫy chẩn đoán và các thang phân độ. Điểm xuyên suốt: adrenaline không cần chờ đủ tiêu chuẩn."
+   ],
+   "id": "s01"
+  },
+  {
+   "layout": "stats",
+   "chapter": "Dịch tễ",
+   "title": "Phản vệ hiếm, nhưng thuốc là tác nhân gây chết nhiều nhất",
+   "ref": "WAO 2026, tr. 2 · RCUK 2021, Bảng 1, tr. 16 · NAP6, tr. 3, 7",
+   "tiles": [
+    {
+     "tag": "TẦN SUẤT",
+     "v": 46,
+     "suf": "/100.000",
+     "l": "Đợt phản vệ mỗi năm",
+     "d": "Tăng khoảng 7,4% mỗi năm",
+     "c": "teal",
+     "at": 0
+    },
+    {
+     "tag": "THUỐC",
+     "v": 39,
+     "suf": "%",
+     "l": "Số tử vong do phản vệ ở Anh",
+     "d": "Nhưng chỉ 17% số nhập viện",
+     "c": "coral",
+     "at": 1
+    },
+    {
+     "tag": "CHU PHẪU",
+     "v": 11752,
+     "pre": "1/",
+     "l": "Ca gây mê (NAP6)",
+     "d": "Tử vong theo ca 1/26,6",
+     "c": "amber",
+     "at": 2
+    }
+   ],
+   "cols": 3,
+   "lines": [
+    "Theo phân tích gộp mới trong Sách trắng WAO 2026, tần suất phản vệ khoảng 46 đợt trên 100.000 người mỗi năm và đang tăng khoảng 7,4% mỗi năm.",
+    "Ở Anh, thuốc chỉ chiếm 17% số nhập viện vì phản vệ, nhưng chiếm tới 39% số tử vong. Thức ăn ngược lại: 35% số nhập viện, 19% số tử vong.",
+    "Trong phòng mổ, kiểm toán quốc gia NAP6 ghi nhận khoảng 1 ca phản vệ trên 11.752 ca gây mê, và cứ khoảng 27 ca thì có 1 ca tử vong. Người hồi sức gặp phản vệ chủ yếu do thuốc, ở người lớn tuổi, có bệnh tim mạch."
+   ],
+   "id": "s02"
+  },
+  {
+   "layout": "timeline",
+   "chapter": "Lịch sử",
+   "title": "Từ Ring–Messmer tới GA²LEN 2024",
+   "ref": "Oh's, pdf 3916 · Sampson 2006 · WAO 2020 · RCUK 2021, tr. 9 · GA²LEN 2024 · ERC 2025, tr. 2",
+   "events": [
+    {
+     "year": "1977",
+     "t": "Ring–Messmer",
+     "d": "Thang 4 độ, nay vẫn dùng ở chu phẫu",
+     "at": 0,
+     "c": "blue"
+    },
+    {
+     "year": "2000",
+     "t": "Pumphrey",
+     "d": "164 ca tử vong ở Anh",
+     "at": 1,
+     "c": "coral"
+    },
+    {
+     "year": "2006",
+     "t": "NIAID/FAAN",
+     "d": "Ba tiêu chuẩn lâm sàng",
+     "at": 1,
+     "c": "teal"
+    },
+    {
+     "year": "2017",
+     "t": "Thông tư 51",
+     "d": "Bộ Y tế Việt Nam",
+     "at": 2,
+     "c": "amber"
+    },
+    {
+     "year": "2020–21",
+     "t": "WAO · RCUK",
+     "d": "Hai tiêu chuẩn · hai lưu đồ",
+     "at": 2,
+     "c": "violet"
+    },
+    {
+     "year": "2024–25",
+     "t": "GA²LEN · ERC",
+     "d": "Theo mức phơi nhiễm · bỏ corticoid thường quy",
+     "at": 3,
+     "c": "green"
+    }
+   ],
+   "lines": [
+    "Năm 1977, Ring và Messmer đề xuất thang bốn độ, tới nay vẫn là thang dùng nhiều nhất trong chu phẫu.",
+    "Năm 2000, Pumphrey phân tích 164 ca tử vong ở Anh và đưa ra những bài học vẫn còn giá trị. Năm 2006, hội nghị NIAID và FAAN thống nhất định nghĩa và ba tiêu chuẩn lâm sàng.",
+    "Năm 2017, Bộ Y tế ban hành Thông tư 51 về phòng, chẩn đoán và xử trí phản vệ, văn bản đang hiệu lực. WAO 2020 rút còn hai tiêu chuẩn; RCUK 2021 thay bản 2008 bằng hai lưu đồ, bỏ corticoid thường quy.",
+    "Năm 2024, đồng thuận GA²LEN đưa ra ba tiêu chuẩn theo mức phơi nhiễm; năm 2025, Hội đồng Hồi sức châu Âu khuyến cáo không dùng corticoid thường quy. Cần nhớ: chưa có thử nghiệm ngẫu nhiên nào cho các điều trị phản vệ."
+   ],
+   "id": "s03"
+  },
+  {
+   "layout": "box",
+   "chapter": "Định nghĩa",
+   "title": "Định nghĩa GA²LEN 2024",
+   "ref": "GA²LEN 2024, Box 1–2, tr. 410–411 · WAO 2020, tr. 7",
+   "box": {
+    "tag": "ĐỒNG THUẬN 46 CHUYÊN GIA · 14 NƯỚC · 93,5% ĐỒNG Ý",
+    "t": "Phản ứng dị ứng (quá mẫn) nặng, có thể tiến triển nhanh và gây tử vong.<br><b>Thể đe doạ tính mạng: tổn thương hô hấp và/hoặc tim mạch, có thể không có da – niêm.</b>",
+    "at": 0,
+    "c": "coral"
+   },
+   "notes": [
+    {
+     "tag": "SỐC PHẢN VỆ",
+     "t": "Một dạng sốc phân bố gây giảm tưới máu cơ quan đích",
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "tag": "BỎ THUẬT NGỮ",
+     "t": "\"Dạng phản vệ\", \"giả dị ứng\": biểu hiện không phân biệt được",
+     "at": 2,
+     "c": "teal"
+    },
+    {
+     "tag": "KHÔNG CÓ",
+     "t": "Xét nghiệm chuẩn vàng · thử nghiệm ngẫu nhiên",
+     "at": 3,
+     "c": "blue"
+    }
+   ],
+   "lines": [
+    "Đồng thuận GA²LEN 2024, với 46 chuyên gia từ 14 nước và 93,5% đồng ý, định nghĩa phản vệ là phản ứng dị ứng nặng, có thể tiến triển nhanh và gây tử vong. Câu quan trọng nhất: thể đe doạ tính mạng là tổn thương hô hấp và, hoặc tim mạch, và có thể không có biểu hiện da niêm.",
+    "Sốc phản vệ được định nghĩa là một dạng sốc phân bố gây giảm tưới máu cơ quan đích.",
+    "WAO đề nghị bỏ thuật ngữ phản ứng dạng phản vệ hay giả dị ứng: phản vệ gồm cả cơ chế miễn dịch và không miễn dịch, và lâm sàng không phân biệt được.",
+    "Không có xét nghiệm chuẩn vàng, và chưa có thử nghiệm ngẫu nhiên nào về điều trị. Mọi khuyến cáo dựa trên quan sát, nghiên cứu động vật, dược động học và đồng thuận."
+   ],
+   "id": "s04"
+  },
+  {
+   "layout": "flow",
+   "chapter": "Cơ chế",
+   "title": "Ba con đường dẫn tới phóng thích chất trung gian",
+   "ref": "Tổng hợp từ WAO 2020, tr. 9–11 · Oh's, pdf 3902, 3905 · Valent 2012, Bảng 1 · không phải hình gốc",
+   "nodes": [
+    {
+     "id": "a",
+     "t": "Qua IgE",
+     "d": "Bắc cầu IgE trên FcεRI · kinh điển, hay gặp nhất",
+     "x": 330,
+     "y": 190,
+     "w": 520,
+     "h": 110,
+     "c": "teal",
+     "at": 0
+    },
+    {
+     "id": "b",
+     "t": "Miễn dịch, không qua IgE",
+     "d": "Bổ thể C3a, C5a · hệ tiếp xúc · IgG",
+     "x": 888,
+     "y": 190,
+     "w": 520,
+     "h": 110,
+     "c": "violet",
+     "at": 1
+    },
+    {
+     "id": "c",
+     "t": "Không miễn dịch",
+     "d": "MRGPRX2: giãn cơ, fluoroquinolone, opioid",
+     "x": 1446,
+     "y": 190,
+     "w": 520,
+     "h": 110,
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "id": "m",
+     "t": "Tế bào mast · bạch cầu ái kiềm",
+     "d": "Phóng hạt",
+     "x": 888,
+     "y": 400,
+     "w": 640,
+     "h": 100,
+     "c": "blue",
+     "at": 2
+    },
+    {
+     "id": "x",
+     "t": "Histamin · tryptase · PGD2 · LTC4 · PAF · cytokine",
+     "d": "Giãn mạch · tăng tính thấm · co thắt phế quản · ức chế cơ tim",
+     "x": 888,
+     "y": 590,
+     "w": 1080,
+     "h": 110,
+     "c": "coral",
+     "at": 3
+    }
+   ],
+   "edges": [
+    {
+     "a": "a",
+     "b": "m",
+     "at": 2
+    },
+    {
+     "a": "b",
+     "b": "m",
+     "at": 2
+    },
+    {
+     "a": "c",
+     "b": "m",
+     "at": 2
+    },
+    {
+     "a": "m",
+     "b": "x",
+     "at": 3
+    }
+   ],
+   "lines": [
+    "Cơ chế kinh điển và hay gặp nhất là qua IgE: dị nguyên bắc cầu các phân tử IgE gắn trên thụ thể FcεRI của tế bào mast và bạch cầu ái kiềm.",
+    "Con đường thứ hai là miễn dịch nhưng không qua IgE: bổ thể C3a, C5a, hệ tiếp xúc hoặc IgG. Con đường thứ ba không miễn dịch: thuốc hoạt hoá trực tiếp tế bào mast qua thụ thể MRGPRX2, như thuốc giãn cơ, fluoroquinolone, opioid.",
+    "Ba con đường hội tụ ở tế bào mast và bạch cầu ái kiềm. Trong chu phẫu, cơ chế qua IgE chiếm 50 đến 60% số phản ứng.",
+    "Kết quả là phóng thích đồng thời nhiều chất trung gian: histamin, tryptase, prostaglandin D2, leukotriene, yếu tố hoạt hoá tiểu cầu, cytokine. Vì nhiều chất cùng lúc, thuốc đối kháng một chất như kháng histamin hát một không thể đảo ngược phản ứng toàn thân."
+   ],
+   "id": "s05"
+  },
+  {
+   "layout": "cycle",
+   "chapter": "Huyết động",
+   "title": "Sốc phân bố cộng giảm thể tích",
+   "ref": "RCUK 2021, tr. 18–21 · Oh's, pdf 3907–3908 · Brown EMJ 2004, tr. 150 · tổng hợp",
+   "cx": 520,
+   "cy": 350,
+   "r": 270,
+   "center": "",
+   "center_at": 0,
+   "nodes": [
+    {
+     "t": "Giãn mạch",
+     "d": "Giảm sức cản · giảm trương lực tĩnh mạch",
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "t": "Thoát dịch",
+     "d": "Tới 35% thể tích máu trong 10 phút",
+     "c": "coral",
+     "at": 1
+    },
+    {
+     "t": "Giảm hồi lưu",
+     "d": "Áp lực đổ đầy thấp",
+     "c": "blue",
+     "at": 2
+    },
+    {
+     "t": "Tim",
+     "d": "Nhịp chậm tương đối · Kounis · ức chế cơ tim",
+     "c": "violet",
+     "at": 3
+    }
+   ],
+   "side": [
+    {
+     "tag": "FISHER",
+     "t": "205 phản vệ chu phẫu: áp lực đổ đầy thấp, hematocrit tăng",
+     "at": 1,
+     "c": "coral"
+    },
+    {
+     "tag": "HỆ QUẢ",
+     "t": "Vận mạch đơn độc kém hiệu quả nếu không bù dịch",
+     "at": 2,
+     "c": "amber"
+    },
+    {
+     "tag": "NHỊP CHẬM",
+     "t": "Giảm 15–65 lần/phút khi bắt đầu tụt áp (Brown 2004)",
+     "at": 3,
+     "c": "violet"
+    },
+    {
+     "tag": "ĐÍCH",
+     "t": "Adrenaline + dịch tinh thể lớn, lặp lại",
+     "at": 4,
+     "c": "teal"
+    }
+   ],
+   "lines": [
+    "Sốc phản vệ không chỉ là sốc phân bố. RCUK mô tả đây là sốc hỗn hợp giảm thể tích và phân bố.",
+    "Giãn mạch làm giảm sức cản và trương lực tĩnh mạch. Cùng lúc, tăng tính thấm gây thoát dịch: nghiên cứu của Fisher trên 205 phản vệ chu phẫu cho thấy có thể mất tới 35% thể tích máu tuần hoàn trong 10 phút.",
+    "Hồi lưu tĩnh mạch giảm, siêu âm thấy tim tăng động nhưng rỗng. Sách Oh's nhấn mạnh: thuốc vận mạch đơn độc sẽ kém hiệu quả nếu cung lượng tim không được giữ bằng bù thể tích.",
+    "Tim cũng bị ảnh hưởng: Brown ghi nhận nhịp tim giảm 15 đến 65 lần mỗi phút đúng lúc bắt đầu tụt áp, có thể do phản xạ Bezold–Jarisch; ngoài ra có thiếu máu cơ tim, hội chứng Kounis.",
+    "Đích điều trị vì vậy rất rõ: adrenaline để co mạch, tăng co bóp, và dịch tinh thể lượng lớn, lặp lại."
+   ],
+   "id": "s06"
+  },
+  {
+   "layout": "bars",
+   "chapter": "Thời gian",
+   "title": "Thời gian trung vị tới ngừng tim",
+   "ref": "Pumphrey, Clin Exp Allergy 2000, tr. 1146 · 164 ca tử vong ở Anh 1992–1998",
+   "groups": [
+    {
+     "t": "Thuốc",
+     "d": "Phần lớn đường tĩnh mạch",
+     "at": 0,
+     "c": "coral",
+     "bars": [
+      {
+       "k": "Phút",
+       "v": 5,
+       "lab": "5 phút"
+      }
+     ]
+    },
+    {
+     "t": "Nọc côn trùng",
+     "d": "",
+     "at": 1,
+     "c": "amber",
+     "bars": [
+      {
+       "k": "Phút",
+       "v": 15,
+       "lab": "15 phút"
+      }
+     ]
+    },
+    {
+     "t": "Thức ăn",
+     "d": "Ngừng thở trước",
+     "at": 1,
+     "c": "teal",
+     "bars": [
+      {
+       "k": "Phút",
+       "v": 30,
+       "lab": "30 phút"
+      }
+     ]
+    }
+   ],
+   "max": 36,
+   "notes": [
+    {
+     "tag": "CHỈ 14%",
+     "t": "Được adrenaline trước khi ngừng tim",
+     "at": 2,
+     "c": "coral"
+    },
+    {
+     "tag": "QUÁ LIỀU",
+     "t": "Adrenaline gây ít nhất 3 ca tử vong",
+     "at": 2,
+     "c": "amber"
+    },
+    {
+     "tag": "> 4 GIỜ",
+     "t": "Ngừng tim hiếm khi xảy ra sau 4 giờ (RCUK)",
+     "at": 3,
+     "c": "blue"
+    }
+   ],
+   "notes_w": 470,
+   "lines": [
+    "Pumphrey phân tích 164 ca tử vong do phản vệ ở Anh. Với thuốc, thời gian trung vị từ phơi nhiễm tới ngừng tim chỉ 5 phút.",
+    "Với nọc côn trùng là 15 phút, với thức ăn là 30 phút, và ở nhóm thức ăn ngừng thở thường xảy ra trước.",
+    "Chỉ 14% được tiêm adrenaline trước khi ngừng tim, trong khi quá liều adrenaline lại gây ít nhất 3 ca tử vong. Hai bài học trái chiều này sẽ theo chúng ta suốt phần hai.",
+    "RCUK ghi nhận ngừng tim hiếm khi xảy ra sau 4 giờ kể từ phơi nhiễm. Với phản vệ do thuốc trong bệnh viện, cửa sổ hành động tính bằng phút."
+   ],
+   "id": "s07"
+  },
+  {
+   "layout": "box",
+   "chapter": "Tư thế",
+   "title": "Không cho người bệnh đứng hay ngồi dậy",
+   "ref": "Pumphrey 2003, theo Oh's, pdf 3907 · Turner 2017, tr. 1174, 1176 · RCUK 2021, tr. 19, 26",
+   "box": {
+    "tag": "PUMPHREY 2003",
+    "t": "10/38 ca tử vong ngoài viện đột tử sau khi chuyển sang tư thế đứng",
+    "at": 0,
+    "c": "coral",
+    "size": 38
+   },
+   "notes": [
+    {
+     "tag": "CƠ CHẾ",
+     "t": "Thất đã rỗng · đứng dậy làm hồi lưu sụp hẳn",
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "tag": "TỬ VONG",
+     "t": "Tư thế đứng là đặc điểm của tử vong do thức ăn và nọc",
+     "at": 1,
+     "c": "violet"
+    },
+    {
+     "tag": "LÀM GÌ",
+     "t": "Nằm phẳng ± kê chân · khó thở: nửa nằm · thai: nghiêng trái",
+     "at": 2,
+     "c": "teal"
+    }
+   ],
+   "lines": [
+    "Một chi tiết sinh lý có ý nghĩa sống còn: trong loạt của Pumphrey năm 2003, 10 trên 38 ca tử vong ngoài viện đột tử ngay sau khi chuyển sang tư thế đứng.",
+    "Khi thất đã rỗng do thoát dịch và giãn tĩnh mạch, việc đứng dậy làm hồi lưu sụp hẳn. Tư thế đứng hoặc ngồi là đặc điểm chung của tử vong do thức ăn và nọc côn trùng.",
+    "Vì vậy: không cho người bệnh đứng, đi hay ngồi dậy đột ngột. Tụt huyết áp thì nằm phẳng, có thể kê chân; khó thở thì nửa nằm; thai phụ nằm nghiêng trái."
+   ],
+   "id": "s08"
+  },
+  {
+   "layout": "compare",
+   "chapter": "Tiêu chuẩn",
+   "title": "Ba bộ tiêu chuẩn: NIAID 2006 – WAO 2020 – GA²LEN 2024",
+   "ref": "Sampson 2006, Bảng I · WAO 2020, Bảng 2, tr. 5 · GA²LEN 2024, tr. 409–410 · vẽ lại theo chữ",
+   "head": [
+    "",
+    "NIAID/FAAN 2006",
+    "WAO 2020",
+    "GA²LEN 2024"
+   ],
+   "widths": "0.9fr 1.4fr 1.4fr 1.6fr",
+   "rows": [
+    {
+     "cells": [
+      "Số tiêu chuẩn",
+      "3",
+      "2",
+      "3, theo mức phơi nhiễm"
+     ],
+     "at": 0,
+     "c": "blue"
+    },
+    {
+     "cells": [
+      "Không rõ dị nguyên",
+      "Da/niêm + hô hấp hoặc tụt HA",
+      "Da/niêm + hô hấp, tụt HA hoặc tiêu hoá nặng",
+      "Da/niêm <b>và</b> ≥ 1 hệ khác"
+     ],
+     "at": 1,
+     "c": "teal"
+    },
+    {
+     "cells": [
+      "Dị nguyên có khả năng",
+      "≥ 2/4: da, hô hấp, tụt HA, tiêu hoá kéo dài",
+      "(gộp vào tiêu chuẩn 1)",
+      "≥ 2 hệ bất kỳ, kể cả tiêu hoá <b>nặng</b>"
+     ],
+     "at": 2,
+     "c": "amber"
+    },
+    {
+     "cells": [
+      "Dị nguyên đã biết",
+      "Tụt HA đơn độc",
+      "Tụt HA, co thắt phế quản hoặc thanh quản, <b>không cần da</b>",
+      "Hô hấp <b>hoặc</b> tim mạch đơn độc"
+     ],
+     "at": 3,
+     "c": "coral"
+    }
+   ],
+   "lines": [
+    "Năm 2006, NIAID và FAAN đưa ra ba tiêu chuẩn, thẩm định tiến cứu có độ nhạy 95%, độ đặc hiệu 71%. WAO 2020 rút còn hai; GA²LEN 2024 trở lại ba tiêu chuẩn nhưng xếp theo mức phơi nhiễm với dị nguyên.",
+    "Khi chưa rõ dị nguyên: cả ba đều yêu cầu có da niêm kèm ít nhất một hệ cơ quan khác.",
+    "Khi tiếp xúc dị nguyên có khả năng: ít nhất hai hệ cơ quan bất kỳ. Chữ tiêu hoá kéo dài của năm 2006 đã được đổi thành tiêu hoá nặng.",
+    "Quan trọng nhất với người hồi sức: sau dị nguyên đã biết, chỉ cần tổn thương hô hấp hoặc tim mạch đơn độc, không cần da. Thông tư 51 của Việt Nam dùng khung ba bệnh cảnh theo NIAID."
+   ],
+   "id": "s09"
+  },
+  {
+   "layout": "box",
+   "chapter": "Adrenaline trước",
+   "title": "Không cần đủ tiêu chuẩn mới tiêm adrenaline",
+   "ref": "GA²LEN 2024, tr. 410 · Golden 2023 (AAAAI/ACAAI), KC 6–7",
+   "box": {
+    "tag": "AAAAI/ACAAI 2023 · KHUYẾN CÁO 6 (CONDITIONAL, VERY LOW)",
+    "t": "Không cần đáp ứng tiêu chuẩn chẩn đoán phản vệ trước khi dùng epinephrine",
+    "at": 0,
+    "c": "teal",
+    "size": 38
+   },
+   "notes": [
+    {
+     "tag": "GA²LEN",
+     "t": "Tiêm ngay khi nghi ngờ · được tiêm khi chưa đủ tiêu chuẩn",
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "tag": "KC 7",
+     "t": "Không dùng việc đã tiêm hay đáp ứng với adrenaline để chẩn đoán",
+     "at": 2,
+     "c": "violet"
+    },
+    {
+     "tag": "VÌ SAO",
+     "t": "Tiêu chuẩn là công cụ ước khả năng, ưu tiên độ nhạy",
+     "at": 3,
+     "c": "blue"
+    }
+   ],
+   "lines": [
+    "Thông điệp then chốt của cả hai văn bản mới: tiêu chuẩn chẩn đoán không phải là điều kiện để tiêm adrenaline. Khuyến cáo 6 của AAAAI và ACAAI 2023 ghi rõ không cần đáp ứng tiêu chuẩn chẩn đoán trước khi dùng epinephrine.",
+    "GA²LEN viết: adrenaline nên tiêm ngay khi nghi ngờ phản vệ, và được tiêm cho người chưa đủ tiêu chuẩn.",
+    "Ngược lại, khuyến cáo 7 nhắc rằng việc đã tiêm hay đáp ứng với adrenaline không được dùng để chẩn đoán phản vệ.",
+    "Lý do là các tiêu chuẩn chỉ là công cụ ước khả năng, chấp nhận độ đặc hiệu thấp để không bỏ sót."
+   ],
+   "id": "s10"
+  },
+  {
+   "layout": "compare",
+   "chapter": "Phân biệt",
+   "title": "Chẩn đoán phân biệt hay gặp",
+   "ref": "RCUK 2021, Bảng 3, tr. 22–23 · WAO 2020, Bảng 3 · Valent 2012",
+   "head": [
+    "Bệnh",
+    "Giống",
+    "Điểm phân biệt"
+   ],
+   "widths": "1.1fr 1fr 2fr",
+   "rows": [
+    {
+     "cells": [
+      "Ngất phế vị",
+      "Tụt HA, choáng",
+      "Vài giây, nhịp chậm, da tái, đỡ khi nằm · không mề đay, không khò khè"
+     ],
+     "at": 0,
+     "c": "blue"
+    },
+    {
+     "cells": [
+      "Hen cấp",
+      "Khò khè, khó thở",
+      "Không tụt HA, không da · nhưng phản vệ do thức ăn hay bị nhầm là hen"
+     ],
+     "at": 1,
+     "c": "teal"
+    },
+    {
+     "cells": [
+      "Phù mạch bradykinin",
+      "Phù môi, lưỡi",
+      "Không mề đay · adrenaline, kháng histamin, corticoid kém hiệu quả · icatibant, C1-INH"
+     ],
+     "at": 2,
+     "c": "violet"
+    },
+    {
+     "cells": [
+      "Hội chứng người đỏ, scombroid",
+      "Đỏ da, tụt HA",
+      "Bối cảnh vancomycin, cá · histamin tăng, tryptase bình thường"
+     ],
+     "at": 2,
+     "c": "amber"
+    },
+    {
+     "cells": [
+      "Sốc khác, nhồi máu, thuyên tắc phổi",
+      "Tụt HA",
+      "Bối cảnh · siêu âm tim · ECG"
+     ],
+     "at": 3,
+     "c": "coral"
+    }
+   ],
+   "lines": [
+    "Ngất phế vị là chẩn đoán phân biệt kinh điển: khởi phát vài giây, nhịp chậm, da tái và cải thiện ngay khi nằm, không có mề đay hay khò khè.",
+    "Hen cấp không có tụt huyết áp và biểu hiện da, nhưng chú ý chiều ngược lại: phản vệ do thức ăn hay bị chẩn đoán nhầm thành hen, và adrenaline bị chậm.",
+    "Phù mạch do bradykinin, ví dụ do thuốc ức chế men chuyển, không có mề đay và gần như không đáp ứng adrenaline, kháng histamin hay corticoid. Hội chứng người đỏ do vancomycin và ngộ độc cá scombroid gây đỏ da, tụt áp, với histamin tăng nhưng tryptase bình thường.",
+    "Cuối cùng, các thể sốc khác, nhồi máu cơ tim, thuyên tắc phổi: bối cảnh, siêu âm tim và điện tim giúp phân biệt."
+   ],
+   "id": "s11"
+  },
+  {
+   "layout": "list",
+   "dense": true,
+   "chapter": "Bẫy",
+   "title": "Bốn bẫy chẩn đoán",
+   "ref": "WAO 2020, tr. 7 · NAP6, tr. 5–6 · Pumphrey 2000, tr. 1147 · RCUK 2021, tr. 29 · Garvey 2019, tr. e9",
+   "items": [
+    {
+     "t": "Chờ ban da",
+     "d": "Vắng ở 10–20% chung · NAP6: ban da chỉ 56,4%, thường xuất hiện muộn",
+     "c": "coral",
+     "at": 0
+    },
+    {
+     "t": "Nhầm với hen nặng",
+     "d": "Dùng phác đồ hen, chậm adrenaline",
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "t": "Trong gây mê",
+     "d": "Tụt HA ở mọi ca · áp lực đường thở tăng đột ngột · co thắt hay là dấu đầu ở người hen, béo phì",
+     "c": "violet",
+     "at": 2
+    },
+    {
+     "t": "Đoán tác nhân theo thời điểm",
+     "d": "Không chính xác · ghi mọi chất đã dùng 1–2 giờ trước",
+     "c": "blue",
+     "at": 3
+    }
+   ],
+   "lines": [
+    "Bẫy thứ nhất là chờ ban da. Da vắng ở 10 đến 20% ca nói chung; trong kiểm toán NAP6, ban da chỉ gặp ở 56,4% phản vệ chu phẫu, và thường chỉ xuất hiện sau khi huyết động đã ổn định.",
+    "Bẫy thứ hai: nhầm phản vệ do thức ăn với hen nặng, dùng phác đồ hen và chậm adrenaline.",
+    "Bẫy thứ ba, trong gây mê: tụt huyết áp gặp ở mọi ca, áp lực đường thở tăng đột ngột; co thắt phế quản là dấu đầu tiên thường gặp hơn ở người hen và béo phì, 34% so với 15%.",
+    "Bẫy thứ tư: đoán tác nhân theo thời điểm là không chính xác. Phải ghi đủ mọi chất đã dùng trong 1 đến 2 giờ trước khởi phát, kể cả sát khuẩn chlorhexidine và dịch keo."
+   ],
+   "id": "s12"
+  },
+  {
+   "layout": "compare",
+   "chapter": "Phân độ",
+   "title": "Bốn thang phân độ",
+   "ref": "Garvey 2019, Bảng 1 · Brown 2004, Bảng V · Dribin 2021, Hình 1–2 · TT51/2017 (theo bản in lại 2023)",
+   "head": [
+    "Thang",
+    "Dùng ở đâu",
+    "Mức nặng nhất",
+    "Ghi chú"
+   ],
+   "widths": "1fr 1fr 1.7fr 1.5fr",
+   "rows": [
+    {
+     "cells": [
+      "Ring–Messmer sửa đổi",
+      "Chu phẫu",
+      "III: tụt HA nặng, co thắt nặng · IV: ngừng tim",
+      "III–IV có thể không có da"
+     ],
+     "at": 0,
+     "c": "amber"
+    },
+    {
+     "cells": [
+      "Brown 2004 (3 mức)",
+      "Cấp cứu",
+      "Nặng: SpO₂ ≤ 92%, HA tâm thu < 90, lú lẫn, trụy",
+      "Trung bình + nặng = phản vệ"
+     ],
+     "at": 1,
+     "c": "teal"
+    },
+    {
+     "cells": [
+      "Dribin 2021 (5 bậc)",
+      "Nghiên cứu",
+      "5: sốc, ngừng tim, GCS < 13, suy hô hấp",
+      "Không quyết định xử trí"
+     ],
+     "at": 2,
+     "c": "violet"
+    },
+    {
+     "cells": [
+      "Thông tư 51 (4 độ)",
+      "Việt Nam",
+      "III nguy kịch · IV ngừng tuần hoàn",
+      "Tiêm bắp adrenaline từ độ II"
+     ],
+     "at": 3,
+     "c": "coral"
+    }
+   ],
+   "lines": [
+    "Ring–Messmer sửa đổi vẫn là thang của chu phẫu: độ ba là tụt huyết áp nặng, co thắt phế quản nặng; độ bốn là ngừng tim hoặc ngừng thở; ở độ ba và bốn có thể không có da.",
+    "Thang Brown 2004 dùng ở cấp cứu: mức nặng gồm tím hoặc SpO₂ từ 92% trở xuống, huyết áp tâm thu dưới 90, lú lẫn, trụy. Mức trung bình và nặng đều là phản vệ.",
+    "Thang năm bậc của Dribin 2021 chủ yếu cho nghiên cứu, và tác giả ghi rõ: hệ phân độ không quyết định xử trí.",
+    "Thông tư 51 dùng bốn độ, độ hai là biểu hiện từ hai cơ quan trở lên, tương ứng mức trung bình của Brown, và đã chỉ định tiêm bắp adrenaline từ độ hai. Điều này phù hợp với nguyên tắc tiêm sớm của các hướng dẫn quốc tế."
+   ],
+   "id": "s13"
+  },
+  {
+   "layout": "quiz",
+   "chapter": "Tình huống",
+   "title": "Tình huống: không có ban da",
+   "ref": "Ca minh hoạ · GA²LEN 2024, tr. 409–410 · Brown EMJ 2004, tr. 150",
+   "case": "Nam 68 tuổi, tăng HA, bệnh mạch vành, dùng bisoprolol và perindopril. Viêm phổi, 4 phút sau truyền ceftriaxone: choáng váng, khó thở, khò khè. HA 70/40, mạch 62, SpO₂ 89%. Không mề đay, không ngứa.",
+   "case_at": 0,
+   "q": "Nhận định nào đúng?",
+   "q_at": 1,
+   "options": [
+    "Chưa phải phản vệ vì không có biểu hiện da",
+    "Phản vệ: tiêu chuẩn 2 GA²LEN · mạch 62 không loại trừ · tiêm adrenaline ngay",
+    "Ngất phế vị vì nhịp chậm",
+    "Chờ tryptase để chẩn đoán"
+   ],
+   "answer": 1,
+   "answer_at": 3,
+   "countdown": {
+    "after": 2,
+    "s": 8
+   },
+   "explain": "Dị nguyên có khả năng + 2 hệ (hô hấp, tim mạch) · nhịp chậm: chẹn beta và/hoặc nhịp chậm tương đối · tryptase không làm chậm điều trị",
+   "lines": [
+    "Tình huống. Nam 68 tuổi, tăng huyết áp, bệnh mạch vành, đang dùng bisoprolol và perindopril. Vào viện vì viêm phổi; 4 phút sau khi truyền ceftriaxone thì choáng váng, khó thở, khò khè. Huyết áp 70 trên 40, mạch 62, SpO₂ 89%. Không mề đay, không ngứa.",
+    "Nhận định nào đúng?",
+    "Quý vị có thể tạm dừng video để suy nghĩ.",
+    "Đáp án là B. Sau tiếp xúc một dị nguyên có khả năng, có tổn thương hai hệ hô hấp và tim mạch: đủ tiêu chuẩn hai của GA²LEN, không cần da. Mạch 62 khi tụt áp có thể do chẹn beta hoặc nhịp chậm tương đối của phản vệ, không phải lý do để nghĩ ngất phế vị. Lấy tryptase, nhưng không được để việc đó làm chậm adrenaline. Ca này sẽ tiếp tục ở phần hai."
+   ],
+   "id": "s14"
+  },
+  {
+   "layout": "summary",
+   "chapter": "Tổng kết",
+   "title": "Năm thông điệp mang về",
+   "dense": true,
+   "items": [
+    {
+     "t": "Không có da vẫn là phản vệ",
+     "d": "Thể đe doạ tính mạng: hô hấp và/hoặc tim mạch",
+     "c": "coral",
+     "at": 0
+    },
+    {
+     "t": "Thuốc giết nhanh nhất",
+     "d": "Trung vị 5 phút tới ngừng tim",
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "t": "Phân bố + giảm thể tích",
+     "d": "Thoát tới 35% thể tích trong 10 phút · không cho đứng dậy",
+     "c": "teal",
+     "at": 2
+    },
+    {
+     "t": "GA²LEN 2024",
+     "d": "Ba tiêu chuẩn theo mức phơi nhiễm, ưu tiên độ nhạy",
+     "c": "blue",
+     "at": 3
+    },
+    {
+     "t": "Adrenaline trước chẩn đoán",
+     "d": "Không chờ đủ tiêu chuẩn, không chờ tryptase",
+     "c": "violet",
+     "at": 4
+    }
+   ],
+   "lines": [
+    "Tóm lại, thứ nhất: không có ban da vẫn có thể là phản vệ; thể đe doạ tính mạng là tổn thương hô hấp hoặc tim mạch.",
+    "Thứ hai: thuốc là tác nhân gây tử vong nhiều nhất, thời gian trung vị tới ngừng tim chỉ 5 phút.",
+    "Thứ ba: sốc phản vệ là sốc phân bố cộng giảm thể tích; không cho người bệnh đứng hay ngồi dậy.",
+    "Thứ tư: GA²LEN 2024 dùng ba tiêu chuẩn theo mức phơi nhiễm, ưu tiên độ nhạy.",
+    "Thứ năm: tiêm adrenaline khi nghi ngờ, không chờ đủ tiêu chuẩn. Phần hai: giờ đầu với adrenaline tiêm bắp, tư thế, dịch và truyền adrenaline tĩnh mạch. Cảm ơn quý đồng nghiệp đã theo dõi Thư Viện Y Khoa Online."
+   ],
+   "id": "s15"
+  }
+ ]
+}

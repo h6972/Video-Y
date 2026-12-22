@@ -1,0 +1,142 @@
+{
+ "title": "Sốc phản vệ – video ngắn 1",
+ "tts": "vieneu",
+ "vieneu": {
+  "voice": "Mỹ Duyên",
+  "tempo": 1.15
+ },
+ "voice": "vi-VN-NamMinhNeural",
+ "rate": "-8%",
+ "series": "THƯ VIỆN Y KHOA ONLINE",
+ "subtitle": "Sốc phản vệ · seri Sốc (6)",
+ "part": "Sốc phản vệ · Video ngắn",
+ "source_short": "Nguồn: GA²LEN 2024 · WAO 2020 · RCUK 2021 và RCUK chu phẫu 2024 · ERC 2025 · AAAAI/ACAAI 2023 · JTFPP 2020 · EAACI 2021 · ISPAR 2019 · NAP6 · Thông tư 51/2017/TT-BYT · Pumphrey 2000 · Francuzik 2019 · Lee 2015 · Oh's 2026",
+ "sign": "Thư Viện Y Khoa Online",
+ "lexicon": {
+  "Bezold–Jarisch": "bê dôn gia rít",
+  "Ring–Messmer": "rinh mét mơ",
+  "AAAAI/ACAAI": "bốn a i và a xê a a i",
+  "Plasma-Lyte": "plát ma lai",
+  "NIAID/FAAN": "ni ai đi và phan",
+  "µg/kg/phút": "mi crô gam mỗi ký mỗi phút",
+  "Francuzik": "phran xu dích",
+  "Takotsubo": "ta cô xu bô",
+  "mL/kg/giờ": "mi li lít mỗi ký mỗi giờ",
+  "Pumphrey": "pâm phri",
+  "Hartmann": "hát man",
+  "Cochrane": "cốc ren",
+  "MRGPRX2": "em rờ gờ pê rờ ích hai",
+  "ECMO VA": "ếch mô vê a",
+  "ECMO VV": "ếch mô vê vê",
+  "Messmer": "mét mơ",
+  "Sampson": "xam xơn",
+  "GA²LEN": "ga hai len",
+  "C-CARE": "xi ke",
+  "Garvey": "ga vi",
+  "Dribin": "đri bin",
+  "Valent": "va len",
+  "Fisher": "phi sơ",
+  "Golden": "gôn đần",
+  "Shaker": "sây cơ",
+  "Turner": "tơ nơ",
+  "Kounis": "cu nít",
+  "Ringer": "rinh gơ",
+  "mL/giờ": "mi li lít mỗi giờ",
+  "NIAID": "ni ai đi",
+  "EAACI": "e a a xê i",
+  "JTFPP": "di tê ép pê pê",
+  "ISPAR": "ít pa",
+  "FcεRI": "ép xê ép xi lon rờ một",
+  "Brown": "brao",
+  "Evora": "e vô ra",
+  "µg/mL": "mi crô gam mỗi mi li lít",
+  "ng/mL": "na nô gam mỗi mi li lít",
+  "mg/kg": "mi li gam mỗi ký",
+  "mL/kg": "mi li lít mỗi ký",
+  "cmH₂O": "xăng ti mét nước",
+  "EtCO₂": "e tê CO hai",
+  "RCUK": "rờ xê u ka",
+  "NAP6": "náp sáu",
+  "NAP7": "náp bảy",
+  "ECMO": "ếch mô",
+  "ECPR": "e xê pê rờ",
+  "Ring": "rinh",
+  "Dodd": "đót",
+  "Oh's": "ô",
+  "µg/L": "mi crô gam mỗi lít",
+  "mmHg": "mi li mét thuỷ ngân",
+  "SpO₂": "SpO hai",
+  "PGD2": "pê gờ đê hai",
+  "LTC4": "eo tê xê bốn",
+  "ERC": "e rờ xê",
+  "WAO": "vê kép a ô",
+  "IgE": "i gờ e",
+  "IgG": "i gờ gờ",
+  "PEA": "pê e a",
+  "FDA": "ép đê a",
+  "EMA": "e em a",
+  "ALS": "a eo ét",
+  "Lee": "li",
+  "PAF": "pê a ép",
+  "µg": "mi crô gam",
+  "β2": "bê ta hai",
+  "β1": "bê ta một",
+  "α1": "an pha một",
+  "H1": "hát một",
+  "H2": "hát hai"
+ },
+ "brand": {
+  "intro": false,
+  "outro_s": 3.5,
+  "next": "Trọn bài giảng: link ở bio · bình luận ghim"
+ },
+ "format": "vertical",
+ "scenes": [
+  {
+   "layout": "hook",
+   "kicker": "SỐC PHẢN VỆ",
+   "hook": "Không mề đay<br>thì không phải<br>phản vệ?",
+   "sub": "GA²LEN 2024 · NAP6",
+   "c": "coral",
+   "lines": [
+    "Tụt huyết áp, khò khè ngay sau truyền kháng sinh, nhưng không có mề đay. Bạn có nghĩ tới phản vệ không?"
+   ],
+   "id": "s01"
+  },
+  {
+   "layout": "list",
+   "chapter": "Không có da",
+   "title": "Không có ban da vẫn là phản vệ",
+   "ref": "GA²LEN 2024, tr. 409–410 · WAO 2020, tr. 7 · NAP6, tr. 6",
+   "items": [
+    {
+     "t": "Da vắng ở 10–20% ca",
+     "d": "Chu phẫu: ban da chỉ 56,4%",
+     "at": 0,
+     "c": "coral",
+     "n": "1"
+    },
+    {
+     "t": "Dị nguyên đã biết + hô hấp hoặc tim mạch",
+     "d": "Đủ tiêu chuẩn, không cần da",
+     "at": 1,
+     "c": "amber",
+     "n": "2"
+    },
+    {
+     "t": "Adrenaline không chờ đủ tiêu chuẩn",
+     "d": "Tiêm bắp 0,5 mg ngay khi nghi ngờ",
+     "at": 2,
+     "c": "teal",
+     "n": "3"
+    }
+   ],
+   "lines": [
+    "Có. Biểu hiện da vắng ở 10 đến 20% ca, và trong phòng mổ ban da chỉ gặp ở khoảng một nửa.",
+    "Theo GA²LEN 2024, sau tiếp xúc dị nguyên đã biết, chỉ cần tổn thương hô hấp hoặc tim mạch là đủ.",
+    "Và adrenaline không cần chờ đủ tiêu chuẩn: tiêm bắp 0,5 mi li gam ngay khi nghi ngờ. Xem trọn bài giảng ở link trong bio nhé!"
+   ],
+   "id": "s02"
+  }
+ ]
+}

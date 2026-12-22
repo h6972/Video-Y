@@ -1,0 +1,695 @@
+{
+ "title": "Sốc phản vệ – Phần 2: Giờ đầu: adrenaline, tư thế, dịch, truyền adrenaline",
+ "tts": "vieneu",
+ "vieneu": {
+  "voice": "Adam"
+ },
+ "voice": "vi-VN-NamMinhNeural",
+ "rate": "-8%",
+ "series": "THƯ VIỆN Y KHOA ONLINE",
+ "subtitle": "Sốc phản vệ · seri Sốc (6)",
+ "part": "Sốc phản vệ · Phần 2/4",
+ "source_short": "Nguồn: GA²LEN 2024 · WAO 2020 · RCUK 2021 và RCUK chu phẫu 2024 · ERC 2025 · AAAAI/ACAAI 2023 · JTFPP 2020 · EAACI 2021 · ISPAR 2019 · NAP6 · Thông tư 51/2017/TT-BYT · Pumphrey 2000 · Francuzik 2019 · Lee 2015 · Oh's 2026",
+ "sign": "Thư Viện Y Khoa Online",
+ "lexicon": {
+  "Bezold–Jarisch": "bê dôn gia rít",
+  "Ring–Messmer": "rinh mét mơ",
+  "AAAAI/ACAAI": "bốn a i và a xê a a i",
+  "Plasma-Lyte": "plát ma lai",
+  "NIAID/FAAN": "ni ai đi và phan",
+  "µg/kg/phút": "mi crô gam mỗi ký mỗi phút",
+  "Francuzik": "phran xu dích",
+  "Takotsubo": "ta cô xu bô",
+  "mL/kg/giờ": "mi li lít mỗi ký mỗi giờ",
+  "Pumphrey": "pâm phri",
+  "Hartmann": "hát man",
+  "Cochrane": "cốc ren",
+  "MRGPRX2": "em rờ gờ pê rờ ích hai",
+  "ECMO VA": "ếch mô vê a",
+  "ECMO VV": "ếch mô vê vê",
+  "Messmer": "mét mơ",
+  "Sampson": "xam xơn",
+  "GA²LEN": "ga hai len",
+  "C-CARE": "xi ke",
+  "Garvey": "ga vi",
+  "Dribin": "đri bin",
+  "Valent": "va len",
+  "Fisher": "phi sơ",
+  "Golden": "gôn đần",
+  "Shaker": "sây cơ",
+  "Turner": "tơ nơ",
+  "Kounis": "cu nít",
+  "Ringer": "rinh gơ",
+  "mL/giờ": "mi li lít mỗi giờ",
+  "NIAID": "ni ai đi",
+  "EAACI": "e a a xê i",
+  "JTFPP": "di tê ép pê pê",
+  "ISPAR": "ít pa",
+  "FcεRI": "ép xê ép xi lon rờ một",
+  "Brown": "brao",
+  "Evora": "e vô ra",
+  "µg/mL": "mi crô gam mỗi mi li lít",
+  "ng/mL": "na nô gam mỗi mi li lít",
+  "mg/kg": "mi li gam mỗi ký",
+  "mL/kg": "mi li lít mỗi ký",
+  "cmH₂O": "xăng ti mét nước",
+  "EtCO₂": "e tê CO hai",
+  "RCUK": "rờ xê u ka",
+  "NAP6": "náp sáu",
+  "NAP7": "náp bảy",
+  "ECMO": "ếch mô",
+  "ECPR": "e xê pê rờ",
+  "Ring": "rinh",
+  "Dodd": "đót",
+  "Oh's": "ô",
+  "µg/L": "mi crô gam mỗi lít",
+  "mmHg": "mi li mét thuỷ ngân",
+  "SpO₂": "SpO hai",
+  "PGD2": "pê gờ đê hai",
+  "LTC4": "eo tê xê bốn",
+  "ERC": "e rờ xê",
+  "WAO": "vê kép a ô",
+  "IgE": "i gờ e",
+  "IgG": "i gờ gờ",
+  "PEA": "pê e a",
+  "FDA": "ép đê a",
+  "EMA": "e em a",
+  "ALS": "a eo ét",
+  "Lee": "li",
+  "PAF": "pê a ép",
+  "µg": "mi crô gam",
+  "β2": "bê ta hai",
+  "β1": "bê ta một",
+  "α1": "an pha một",
+  "H1": "hát một",
+  "H2": "hát hai"
+ },
+ "brand": {
+  "next": "Phần 3: Phản vệ kháng trị, chu phẫu và ngừng tim"
+ },
+ "scenes": [
+  {
+   "layout": "title",
+   "chapter": "Mở đầu",
+   "kicker": "SỐC PHẢN VỆ · PHẦN 2/4",
+   "title": "Giờ đầu: adrenaline,<br>tư thế, dịch",
+   "subtitle": "Tiêm bắp 0,5 mg · bolus tinh thể · truyền adrenaline liều thấp",
+   "badges": [
+    {
+     "t": "Tiêm bắp ngay",
+     "c": "teal",
+     "at": 1
+    },
+    {
+     "t": "Dịch nhiều, sớm",
+     "c": "amber",
+     "at": 2
+    },
+    {
+     "t": "Truyền, đừng bolus",
+     "c": "coral",
+     "at": 3
+    }
+   ],
+   "note": "RCUK 2021 · Dodd 2021 · ERC 2025 · EAACI 2021 · Pumphrey 2000 · Brown EMJ 2004 · Thông tư 51/2017 · liều đã kiểm",
+   "note_at": 3,
+   "lines": [
+    "Thưa quý đồng nghiệp, chào mừng quý vị trở lại với loạt bài Sốc phản vệ. Phần hai bàn về những gì phải làm trong giờ đầu.",
+    "Thuốc hàng đầu duy nhất là adrenaline, tiêm bắp, ngay khi nghi ngờ.",
+    "Song song là tư thế nằm và dịch tinh thể lượng lớn, vì như phần một đã thấy, đây là sốc phân bố cộng giảm thể tích.",
+    "Và khi hai liều tiêm bắp không đỡ, chúng ta chuyển sang truyền adrenaline tĩnh mạch liều thấp, chứ không tiêm bolus. Phần này có bảng pha bơm tiêm điện theo cân nặng."
+   ],
+   "id": "s01"
+  },
+  {
+   "layout": "flow",
+   "chapter": "Lưu đồ",
+   "title": "Lưu đồ ban đầu",
+   "ref": "Vẽ lại theo chữ RCUK 2021, tr. 24–33 · ERC 2025, tr. 15–16 · không phải hình gốc",
+   "nodes": [
+    {
+     "id": "a",
+     "t": "Nhận diện",
+     "d": "Vấn đề đường thở, thở, tuần hoàn · có hoặc không có da",
+     "x": 300,
+     "y": 250,
+     "w": 470,
+     "h": 110,
+     "c": "blue",
+     "at": 0
+    },
+    {
+     "id": "b",
+     "t": "Gọi hỗ trợ · loại bỏ tác nhân",
+     "d": "Ngừng thuốc đang truyền, kể cả máu, dịch keo",
+     "x": 888,
+     "y": 250,
+     "w": 520,
+     "h": 110,
+     "c": "violet",
+     "at": 1
+    },
+    {
+     "id": "c",
+     "t": "Adrenaline tiêm bắp",
+     "d": "0,5 mg · mặt trước ngoài đùi",
+     "x": 1476,
+     "y": 250,
+     "w": 470,
+     "h": 110,
+     "c": "coral",
+     "at": 1
+    },
+    {
+     "id": "d",
+     "t": "Nằm · oxy liều cao",
+     "d": "Khó thở: nửa nằm · SpO₂ 94–98%",
+     "x": 300,
+     "y": 530,
+     "w": 470,
+     "h": 110,
+     "c": "teal",
+     "at": 2
+    },
+    {
+     "id": "e",
+     "t": "Đường truyền · dịch",
+     "d": "Tinh thể 500–1.000 mL",
+     "x": 888,
+     "y": 530,
+     "w": 520,
+     "h": 110,
+     "c": "amber",
+     "at": 2
+    },
+    {
+     "id": "f",
+     "t": "Sau 5 phút",
+     "d": "Không cải thiện: tiêm bắp liều 2 · sau 2 liều: kháng trị",
+     "x": 1476,
+     "y": 530,
+     "w": 470,
+     "h": 110,
+     "c": "coral",
+     "at": 3
+    }
+   ],
+   "edges": [
+    {
+     "a": "a",
+     "b": "b",
+     "at": 1
+    },
+    {
+     "a": "b",
+     "b": "c",
+     "at": 1
+    },
+    {
+     "a": "c",
+     "b": "f",
+     "at": 3
+    },
+    {
+     "a": "d",
+     "b": "e",
+     "at": 2
+    },
+    {
+     "a": "e",
+     "b": "f",
+     "at": 3
+    }
+   ],
+   "note": {
+    "t": "Làm đồng thời khi đủ người · theo dõi SpO₂, HA, ECG không được làm chậm adrenaline",
+    "at": 2,
+    "c": "amber",
+    "y": 90
+   },
+   "lines": [
+    "Lưu đồ ban đầu của RCUK 2021 bắt đầu bằng nhận diện: khởi phát nhanh vấn đề đường thở, thở hoặc tuần hoàn, có hoặc không có da niêm.",
+    "Ngay lập tức: gọi hỗ trợ, loại bỏ tác nhân nếu làm được, ví dụ ngừng thuốc đang truyền, kể cả máu và dịch keo; và tiêm bắp adrenaline 0,5 mi li gam.",
+    "Đặt người bệnh nằm, cho oxy nồng độ cao rồi chỉnh SpO₂ 94 đến 98%, mở đường truyền và bolus tinh thể 500 đến 1.000 mi li lít. Khi có đủ người, các bước này làm đồng thời; gắn máy theo dõi không được làm chậm adrenaline.",
+    "Sau 5 phút không cải thiện: tiêm bắp liều thứ hai. Nếu sau hai liều tiêm bắp vẫn còn vấn đề hô hấp hoặc tuần hoàn, đó là phản vệ kháng trị theo RCUK, và chúng ta chuyển sang lưu đồ thứ hai."
+   ],
+   "id": "s02"
+  },
+  {
+   "layout": "cards",
+   "chapter": "Adrenaline",
+   "title": "Adrenaline tác động ở đâu",
+   "ref": "RCUK chu phẫu 2024, tr. 537 · ERC 2025, tr. 15 · EAACI 2021, Box 3 · Dodd 2021, tr. 87–88",
+   "cards": [
+    {
+     "tag": "α1",
+     "t": "Co mạch",
+     "d": "Tăng sức cản · giảm phù niêm mạc",
+     "c": "coral",
+     "at": 0
+    },
+    {
+     "tag": "β1",
+     "t": "Tăng co bóp",
+     "d": "Tăng cung lượng tim",
+     "c": "amber",
+     "at": 0
+    },
+    {
+     "tag": "β2",
+     "t": "Giãn phế quản",
+     "d": "Giảm co thắt",
+     "c": "teal",
+     "at": 1
+    },
+    {
+     "tag": "TẾ BÀO MAST",
+     "t": "Ổn định",
+     "d": "Giảm phóng thích chất trung gian",
+     "c": "violet",
+     "at": 1
+    }
+   ],
+   "lines": [
+    "Adrenaline là thuốc duy nhất tác động lên cả bốn mắt xích: co mạch qua thụ thể an pha một, tăng co bóp qua bê ta một,",
+    "giãn phế quản qua bê ta hai, và ổn định tế bào mast, giảm phóng thích chất trung gian. EAACI viết: adrenaline hiệu quả với mọi triệu chứng.",
+    "Bằng chứng chỉ là quan sát, động vật và dược động học; không thể có nghiên cứu so adrenaline với không adrenaline về tử vong. Dù vậy RCUK vẫn khuyến cáo mạnh adrenaline là điều trị hàng đầu, mức chắc chắn trung bình."
+   ],
+   "id": "s03"
+  },
+  {
+   "layout": "list",
+   "dense": true,
+   "chapter": "Tiêm bắp",
+   "title": "Adrenaline tiêm bắp: cách làm",
+   "ref": "RCUK 2021, tr. 28–29 · WAO 2020, tr. 19 · Dodd 2021, tr. 90 · TT51/2017, tr. 81 (theo bản in lại 2023)",
+   "items": [
+    {
+     "t": "Liều người lớn",
+     "d": "<b>0,5 mg = 0,5 mL dung dịch 1 mg/mL</b> · nhắc lại sau 5 phút nếu không cải thiện",
+     "c": "coral",
+     "at": 0
+    },
+    {
+     "t": "Vị trí",
+     "d": "Mặt trước ngoài 1/3 giữa đùi · kim 21–23G",
+     "c": "teal",
+     "at": 1
+    },
+    {
+     "t": "Tiêm bắp cả khi đã có đường tĩnh mạch",
+     "d": "Hấp thu đỉnh 5–10 phút",
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "t": "Không có chống chỉ định tuyệt đối",
+     "d": "Kể cả người già, bệnh tim mạch",
+     "c": "violet",
+     "at": 2
+    },
+    {
+     "t": "Thông tư 51",
+     "d": "0,5–1 mg, nhắc mỗi 3–5 phút · khác trần 0,5 mg của RCUK",
+     "c": "blue",
+     "at": 3
+    }
+   ],
+   "lines": [
+    "Liều người lớn là 0,5 mi li gam, tức 0,5 mi li lít dung dịch 1 mi li gam mỗi mi li lít, nhắc lại sau 5 phút nếu không cải thiện.",
+    "Tiêm vào mặt trước ngoài một phần ba giữa đùi. RCUK nhấn mạnh tiêm bắp là đường hàng đầu kể cả khi người bệnh đã có đường tĩnh mạch; nồng độ đỉnh đạt sau 5 đến 10 phút.",
+    "Không có chống chỉ định tuyệt đối. Ở người già và người bệnh tim mạch cần thận trọng, nhưng lợi ích vượt nguy cơ.",
+    "Thông tư 51 của Việt Nam dùng liều 0,5 đến 1 mi li gam, nhắc lại mỗi 3 đến 5 phút, cao hơn trần 0,5 mi li gam của RCUK và WAO. Đây là hai chuẩn khác nhau, quý vị cần biết rõ mình đang theo chuẩn nào."
+   ],
+   "id": "s04"
+  },
+  {
+   "layout": "box",
+   "chapter": "Thiết bị",
+   "title": "Bút tiêm, hộp phản vệ và adrenaline xịt mũi",
+   "ref": "Dodd 2021, tr. 90 · RCUK 2021, tr. 24, 30 · GA²LEN 2024, tr. 412 · WAO 2026, tr. 5–6",
+   "box": {
+    "tag": "HỘP PHẢN VỆ",
+    "t": "Để riêng ống <b>1 mg/1 mL</b> cho phản vệ, tách khỏi ống 1 mg/10 mL của hộp ngừng tim",
+    "at": 0,
+    "c": "coral"
+   },
+   "notes": [
+    {
+     "tag": "BÚT TIÊM",
+     "t": "Đa số tối đa 300 µg · liều sau dùng bơm kim tiêm",
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "tag": "XỊT MŨI 2024",
+     "t": "2 mg, người ≥ 30 kg · FDA và EMA duyệt",
+     "at": 2,
+     "c": "teal"
+    },
+    {
+     "tag": "KHÍ DUNG",
+     "t": "5 mL dung dịch 1 mg/mL · chỉ bổ sung cho phù đường thở trên",
+     "at": 3,
+     "c": "blue"
+    }
+   ],
+   "lines": [
+    "Một lỗi hệ thống dẫn tới tai biến là nhầm ống. RCUK khuyên để riêng ống 1 mi li gam trong 1 mi li lít cho phản vệ, tách khỏi ống 1 mi li gam trong 10 mi li lít của hộp ngừng tim.",
+    "Bút tiêm tự động đa số chỉ có tối đa 300 mi crô gam, có thể thiếu liều ở người lớn; trong bệnh viện, liều tiếp theo dùng bơm kim tiêm.",
+    "Từ năm 2024, adrenaline xịt mũi 2 mi li gam cho người từ 30 ký đã được FDA và EMA duyệt, chủ yếu cho người bệnh tự dùng ngoài viện.",
+    "Adrenaline khí dung, 5 mi li lít dung dịch 1 mi li gam mỗi mi li lít, chỉ là bổ sung cho tắc nghẽn đường thở trên, không thay đường tiêm."
+   ],
+   "id": "s05"
+  },
+  {
+   "layout": "list",
+   "dense": true,
+   "chapter": "Dịch",
+   "title": "Dịch: sớm, nhiều, tinh thể",
+   "ref": "RCUK 2021, tr. 19, 31 · Dodd 2021, tr. 91 · RCUK chu phẫu 2024, tr. 538 · Brown EMJ 2004",
+   "items": [
+    {
+     "t": "Bolus 500–1.000 mL tinh thể",
+     "d": "Lặp lại theo đáp ứng · người lớn có thể cần 3–5 lít",
+     "c": "amber",
+     "at": 0
+    },
+    {
+     "t": "Truyền nhiều: ưu tiên dịch cân bằng",
+     "d": "Hartmann, Plasma-Lyte thay NaCl 0,9%",
+     "c": "teal",
+     "at": 1
+    },
+    {
+     "t": "Không dùng dịch keo",
+     "d": "Ngừng ngay keo đang truyền · gelatin tự gây phản vệ",
+     "c": "coral",
+     "at": 2
+    },
+    {
+     "t": "Một bolus khó gây quá tải",
+     "d": "Trong bối cảnh sốc phản vệ (Dodd 2021)",
+     "c": "blue",
+     "at": 3
+    }
+   ],
+   "lines": [
+    "Người lớn bolus nhanh 500 đến 1.000 mi li lít tinh thể, lặp lại theo đáp ứng. RCUK ghi rõ có thể cần tới 3 đến 5 lít; trên thực tế dịch thường bị dùng thiếu.",
+    "Khi truyền nhiều, ưu tiên dịch cân bằng như Hartmann hoặc Plasma-Lyte thay vì NaCl 0,9%.",
+    "Không dùng dịch keo, và ngừng ngay keo đang truyền, vì gelatin tự nó có thể là tác nhân gây phản vệ.",
+    "Dodd nhận xét một bolus tinh thể khó gây quá tải trong bối cảnh sốc phản vệ. Ở người dị ứng đậu phộng, 500 đến 1.000 mi li lít phục hồi hồi lưu tĩnh mạch tốt hơn một liều adrenaline tiêm bắp."
+   ],
+   "id": "s06"
+  },
+  {
+   "layout": "bars",
+   "chapter": "Bolus nguy hiểm",
+   "title": "Bolus tĩnh mạch so với tiêm bắp",
+   "ref": "Dodd 2021, tr. 89, 91 · Pumphrey 2000, tr. 1147–1148",
+   "groups": [
+    {
+     "t": "Quá liều",
+     "d": "Tăng tuyệt đối khi bolus TM",
+     "at": 0,
+     "c": "coral",
+     "bars": [
+      {
+       "k": "Tăng",
+       "v": 13,
+       "lab": "+13%"
+      }
+     ]
+    },
+    {
+     "t": "Biến cố tim mạch",
+     "d": "Tăng tuyệt đối khi bolus TM",
+     "at": 0,
+     "c": "amber",
+     "bars": [
+      {
+       "k": "Tăng",
+       "v": 8,
+       "lab": "+8%"
+      }
+     ]
+    }
+   ],
+   "max": 16,
+   "notes": [
+    {
+     "tag": "NGUYÊN NHÂN",
+     "t": "Tiêm quá nhanh · bolus · nhầm dung dịch 1 mg/mL với 0,1 mg/mL",
+     "at": 1,
+     "c": "coral"
+    },
+    {
+     "tag": "PUMPHREY",
+     "t": "3,5 mg TM ở trẻ 13 tuổi triệu chứng nhẹ → phù phổi tử vong",
+     "at": 2,
+     "c": "amber"
+    },
+    {
+     "tag": "BÀI HỌC",
+     "t": "Pha loãng · tiêm chậm · chuẩn độ · theo dõi đầy đủ",
+     "at": 3,
+     "c": "teal"
+    }
+   ],
+   "notes_w": 520,
+   "lines": [
+    "Vì sao không tiêm bolus tĩnh mạch? Tổng hợp của Dodd cho thấy so với tiêm bắp, bolus tĩnh mạch làm tăng 13% quá liều và 8% biến cố tim mạch.",
+    "Biến chứng thường do truyền quá nhanh, tiêm bolus, và nhầm liều, đặc biệt nhầm dung dịch 1 mi li gam mỗi mi li lít với 0,1 mi li gam mỗi mi li lít.",
+    "Loạt tử vong của Pumphrey có những ca như 3,5 mi li gam tiêm tĩnh mạch ở một trẻ 13 tuổi chỉ có triệu chứng nhẹ, tử vong do phù phổi.",
+    "Kết luận của Pumphrey: adrenaline tĩnh mạch phải được pha loãng, tiêm chậm và chuẩn độ theo đáp ứng ở người bệnh được theo dõi đầy đủ. RCUK chỉ cho phép người có kinh nghiệm dùng vận mạch làm việc này."
+   ],
+   "id": "s07"
+  },
+  {
+   "layout": "list",
+   "dense": true,
+   "chapter": "Truyền adrenaline",
+   "title": "Truyền adrenaline liều thấp (RCUK 2021)",
+   "ref": "RCUK 2021, tr. 37, 57 · ERC 2025, tr. 15",
+   "items": [
+    {
+     "t": "Chỉ định",
+     "d": "Không cải thiện sau 2 liều tiêm bắp · tiếp tục tiêm bắp mỗi 5 phút tới khi truyền chạy",
+     "c": "coral",
+     "at": 0
+    },
+    {
+     "t": "Pha",
+     "d": "<b>1 mg trong 100 mL NaCl 0,9% = 10 µg/mL</b> · bơm tiêm điện, đường riêng",
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "t": "Khởi đầu",
+     "d": "<b>0,5 mL/kg/giờ</b> (≈ 0,08 µg/kg/phút) · nặng: <b>1 mL/kg/giờ</b>",
+     "c": "teal",
+     "at": 2
+    },
+    {
+     "t": "Theo dõi",
+     "d": "ECG, SpO₂, HA ít nhất mỗi 5 phút · không đo HA cùng tay truyền",
+     "c": "blue",
+     "at": 3
+    },
+    {
+     "t": "Cai",
+     "d": "Cải thiện: giảm 50% · hết triệu chứng 1 giờ: giảm dần trong 30 phút",
+     "c": "violet",
+     "at": 4
+    }
+   ],
+   "lines": [
+    "Chỉ định truyền: không cải thiện sau hai liều tiêm bắp. Trong lúc chuẩn bị, tiếp tục tiêm bắp mỗi 5 phút đến khi bơm truyền chạy. Truyền qua tĩnh mạch ngoại vi hoặc tuỷ xương được, đến khi có tĩnh mạch trung tâm.",
+    "Pha 1 mi li gam adrenaline trong 100 mi li lít NaCl 0,9%, được nồng độ 10 mi crô gam mỗi mi li lít, chạy bằng bơm tiêm điện trên đường riêng.",
+    "Khởi đầu 0,5 mi li lít mỗi ký mỗi giờ, tương đương khoảng 0,08 mi crô gam mỗi ký mỗi phút; RCUK làm tròn thành khoảng 0,1. Nặng, có tụt huyết áp hoặc thiếu oxy, khởi đầu 1 mi li lít mỗi ký mỗi giờ.",
+    "Theo dõi bắt buộc điện tim, SpO₂ và huyết áp ít nhất mỗi 5 phút. Nhịp nhanh, run, tái nhợt với huyết áp bình thường hoặc cao là dấu hiệu phải giảm liều.",
+    "Khi cải thiện, giảm còn 50% tốc độ đầu; 1 giờ sau khi hết mọi triệu chứng, giảm dần trong 30 phút rồi ngừng, và theo dõi tái phát."
+   ],
+   "id": "s08"
+  },
+  {
+   "layout": "compare",
+   "chapter": "Bảng pha",
+   "title": "Tốc độ bơm theo cân nặng (mL/giờ)",
+   "ref": "Tự tính: mL/giờ = µg/kg/phút × kg × 60 ÷ nồng độ · RCUK 2021, tr. 37 · TT51/2017, tr. 82 · đã kiểm liều",
+   "head": [
+    "Cân nặng",
+    "RCUK 1 mg/100 mL · 0,5 mL/kg/giờ",
+    "RCUK 1 mg/100 mL · 1 mL/kg/giờ",
+    "TT51 1 mg/250 mL · 0,1 mcg/kg/phút"
+   ],
+   "widths": "0.8fr 1.4fr 1.4fr 1.5fr",
+   "rows": [
+    {
+     "cells": [
+      "50 kg",
+      "25",
+      "50",
+      "75"
+     ],
+     "at": 0,
+     "c": "teal"
+    },
+    {
+     "cells": [
+      "60 kg",
+      "30",
+      "60",
+      "90"
+     ],
+     "at": 1,
+     "c": "teal"
+    },
+    {
+     "cells": [
+      "70 kg",
+      "35",
+      "70",
+      "105"
+     ],
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "cells": [
+      "80 kg",
+      "40",
+      "80",
+      "120"
+     ],
+     "at": 2,
+     "c": "amber"
+    }
+   ],
+   "lines": [
+    "Với nồng độ của RCUK, 10 mi crô gam mỗi mi li lít, con số rất dễ nhớ: tốc độ khởi đầu bằng nửa cân nặng, người 50 ký chạy 25 mi li lít mỗi giờ.",
+    "Ca nặng chạy bằng đúng cân nặng: 60 ký là 60 mi li lít mỗi giờ, 70 ký là 70.",
+    "Thông tư 51 pha 1 mi li gam trong 250 mi li lít, tức 4 mi crô gam mỗi mi li lít, khởi đầu 0,1 mi crô gam mỗi ký mỗi phút: người 50 ký chạy 75 mi li lít mỗi giờ. Cùng một người bệnh, hai nồng độ cho hai tốc độ rất khác nhau, nên luôn ghi nồng độ ngay cạnh tốc độ.",
+    "Một lưu ý thực hành: với nồng độ 1 mi li gam trong 100 mi li lít, bơm 50 mi li lít chỉ đủ khoảng 1 giờ ở tốc độ 1 mi li lít mỗi ký mỗi giờ cho người 50 ký. Chuẩn bị bơm thứ hai trước. Quý vị nhớ kiểm tra theo chế phẩm và quy trình của đơn vị."
+   ],
+   "id": "s09"
+  },
+  {
+   "layout": "stats",
+   "chapter": "Bằng chứng",
+   "title": "Truyền liều thấp: nghiên cứu Brown 2004",
+   "ref": "Brown, Emerg Med J 2004, tr. 150–151 · WAO 2020, tr. 15 · Dodd 2021, tr. 91",
+   "tiles": [
+    {
+     "tag": "TỔNG LIỀU",
+     "v": 590,
+     "suf": " µg",
+     "l": "Trung vị",
+     "d": "Truyền chuẩn độ kèm bolus dịch",
+     "c": "teal",
+     "at": 0
+    },
+    {
+     "tag": "THỜI GIAN",
+     "v": 115,
+     "suf": " phút",
+     "l": "Truyền trung vị",
+     "d": "Không tác dụng phụ đáng kể",
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "tag": "TÁI PHÁT",
+     "v": 9,
+     "l": "Người tái phát khi ngừng lần đầu",
+     "d": "Hết khi truyền lại",
+     "c": "coral",
+     "at": 2
+    }
+   ],
+   "cols": 3,
+   "lines": [
+    "Nghiên cứu tiến cứu của Brown năm 2004 trên 21 phản ứng do nọc kiến cho thấy truyền adrenaline chuẩn độ kèm bolus dịch đạt hiệu quả với tổng liều trung vị 590 mi crô gam.",
+    "Thời gian truyền trung vị 115 phút, không có tác dụng phụ đáng kể; WAO đánh giá phác đồ này có hồ sơ an toàn và hiệu quả rất tốt.",
+    "Điều đáng chú ý: 9 người tái phát khi ngừng truyền lần đầu và hết khi truyền lại. Vì vậy cai adrenaline phải từ từ, và theo dõi sau ngừng."
+   ],
+   "id": "s10"
+  },
+  {
+   "layout": "quiz",
+   "chapter": "Tình huống",
+   "title": "Tình huống: phút thứ 10",
+   "ref": "Ca minh hoạ (tiếp ca phần 1) · RCUK 2021, tr. 34, 37",
+   "case": "Nam 68 tuổi, 75 kg, phản vệ do ceftriaxone. Phút 0: adrenaline 0,5 mg tiêm bắp, 1.000 mL dịch. Phút 5: HA 76/42, liều tiêm bắp 2, thêm 1.000 mL. Phút 10: vẫn tụt HA, thiếu oxy, còn ran rít.",
+   "case_at": 0,
+   "q": "Bước tiếp theo?",
+   "q_at": 1,
+   "options": [
+    "Bolus adrenaline 1 mg tĩnh mạch",
+    "Gọi hồi sức · truyền adrenaline 1 mg/100 mL, 75 mL/giờ · tiếp tục bolus dịch",
+    "Tiêm bắp liều 3 rồi chờ thêm 15 phút",
+    "Methylprednisolon và diphenhydramin tĩnh mạch"
+   ],
+   "answer": 1,
+   "answer_at": 3,
+   "countdown": {
+    "after": 2,
+    "s": 8
+   },
+   "explain": "2 liều tiêm bắp không đỡ = kháng trị (RCUK) · nặng: 1 mL/kg/giờ × 75 kg = 75 mL/giờ (10 µg/mL) · tiêm bắp tiếp mỗi 5 phút tới khi bơm chạy",
+   "lines": [
+    "Tình huống, tiếp ca bệnh phần một. Người bệnh 75 ký. Phút 0 đã tiêm bắp 0,5 mi li gam và truyền 1.000 mi li lít. Phút 5, huyết áp 76 trên 42, tiêm bắp liều hai, thêm 1.000 mi li lít. Phút 10, vẫn tụt huyết áp, thiếu oxy, phổi còn ran rít.",
+    "Bước tiếp theo là gì?",
+    "Quý vị có thể tạm dừng video để suy nghĩ.",
+    "Đáp án là B. Hai liều tiêm bắp không đỡ là phản vệ kháng trị theo RCUK: gọi hồi sức và truyền adrenaline. Có tụt huyết áp và thiếu oxy nên khởi đầu 1 mi li lít mỗi ký mỗi giờ của dung dịch 10 mi crô gam mỗi mi li lít, tức 75 mi li lít mỗi giờ, tiếp tục bolus dịch, và tiêm bắp mỗi 5 phút cho tới khi bơm chạy. Bolus 1 mi li gam tĩnh mạch chỉ dành cho ngừng tim; corticoid và kháng histamin không phải thuốc cấp cứu."
+   ],
+   "id": "s11"
+  },
+  {
+   "layout": "summary",
+   "chapter": "Tổng kết",
+   "title": "Năm thông điệp mang về",
+   "dense": true,
+   "items": [
+    {
+     "t": "Adrenaline tiêm bắp ngay",
+     "d": "0,5 mg · đùi · nhắc sau 5 phút",
+     "c": "coral",
+     "at": 0
+    },
+    {
+     "t": "Nằm · oxy",
+     "d": "Không cho đứng dậy · SpO₂ 94–98%",
+     "c": "teal",
+     "at": 1
+    },
+    {
+     "t": "Dịch tinh thể nhiều",
+     "d": "500–1.000 mL mỗi lần · có thể 3–5 lít · không keo",
+     "c": "amber",
+     "at": 2
+    },
+    {
+     "t": "Hai liều không đỡ → truyền",
+     "d": "1 mg/100 mL · 0,5–1 mL/kg/giờ",
+     "c": "blue",
+     "at": 3
+    },
+    {
+     "t": "Đừng bolus",
+     "d": "Trừ ngừng tim hoặc người có kinh nghiệm chờ truyền",
+     "c": "violet",
+     "at": 4
+    }
+   ],
+   "lines": [
+    "Tóm lại, thứ nhất: adrenaline tiêm bắp 0,5 mi li gam ngay khi nghi ngờ, nhắc lại sau 5 phút.",
+    "Thứ hai: đặt nằm, không cho đứng dậy, cho oxy.",
+    "Thứ ba: dịch tinh thể sớm và nhiều, 500 đến 1.000 mi li lít mỗi lần, có thể tới 3 đến 5 lít, không dùng keo.",
+    "Thứ tư: hai liều tiêm bắp không đỡ thì truyền adrenaline 1 mi li gam trong 100 mi li lít, 0,5 đến 1 mi li lít mỗi ký mỗi giờ.",
+    "Thứ năm: không bolus adrenaline tĩnh mạch, trừ khi ngừng tim. Phần ba: phản vệ kháng trị, phản vệ chu phẫu và ngừng tim. Cảm ơn quý đồng nghiệp đã theo dõi Thư Viện Y Khoa Online."
+   ],
+   "id": "s12"
+  }
+ ]
+}

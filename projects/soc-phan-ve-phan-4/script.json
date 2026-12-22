@@ -1,0 +1,724 @@
+{
+ "title": "Sốc phản vệ – Phần 4: Thuốc hỗ trợ, hai pha, theo dõi và Thông tư 51",
+ "tts": "vieneu",
+ "vieneu": {
+  "voice": "Adam"
+ },
+ "voice": "vi-VN-NamMinhNeural",
+ "rate": "-8%",
+ "series": "THƯ VIỆN Y KHOA ONLINE",
+ "subtitle": "Sốc phản vệ · seri Sốc (6)",
+ "part": "Sốc phản vệ · Phần 4/4",
+ "source_short": "Nguồn: GA²LEN 2024 · WAO 2020 · RCUK 2021 và RCUK chu phẫu 2024 · ERC 2025 · AAAAI/ACAAI 2023 · JTFPP 2020 · EAACI 2021 · ISPAR 2019 · NAP6 · Thông tư 51/2017/TT-BYT · Pumphrey 2000 · Francuzik 2019 · Lee 2015 · Oh's 2026",
+ "sign": "Thư Viện Y Khoa Online",
+ "lexicon": {
+  "Bezold–Jarisch": "bê dôn gia rít",
+  "Ring–Messmer": "rinh mét mơ",
+  "AAAAI/ACAAI": "bốn a i và a xê a a i",
+  "Plasma-Lyte": "plát ma lai",
+  "NIAID/FAAN": "ni ai đi và phan",
+  "µg/kg/phút": "mi crô gam mỗi ký mỗi phút",
+  "Francuzik": "phran xu dích",
+  "Takotsubo": "ta cô xu bô",
+  "mL/kg/giờ": "mi li lít mỗi ký mỗi giờ",
+  "Pumphrey": "pâm phri",
+  "Hartmann": "hát man",
+  "Cochrane": "cốc ren",
+  "MRGPRX2": "em rờ gờ pê rờ ích hai",
+  "ECMO VA": "ếch mô vê a",
+  "ECMO VV": "ếch mô vê vê",
+  "Messmer": "mét mơ",
+  "Sampson": "xam xơn",
+  "GA²LEN": "ga hai len",
+  "C-CARE": "xi ke",
+  "Garvey": "ga vi",
+  "Dribin": "đri bin",
+  "Valent": "va len",
+  "Fisher": "phi sơ",
+  "Golden": "gôn đần",
+  "Shaker": "sây cơ",
+  "Turner": "tơ nơ",
+  "Kounis": "cu nít",
+  "Ringer": "rinh gơ",
+  "mL/giờ": "mi li lít mỗi giờ",
+  "NIAID": "ni ai đi",
+  "EAACI": "e a a xê i",
+  "JTFPP": "di tê ép pê pê",
+  "ISPAR": "ít pa",
+  "FcεRI": "ép xê ép xi lon rờ một",
+  "Brown": "brao",
+  "Evora": "e vô ra",
+  "µg/mL": "mi crô gam mỗi mi li lít",
+  "ng/mL": "na nô gam mỗi mi li lít",
+  "mg/kg": "mi li gam mỗi ký",
+  "mL/kg": "mi li lít mỗi ký",
+  "cmH₂O": "xăng ti mét nước",
+  "EtCO₂": "e tê CO hai",
+  "RCUK": "rờ xê u ka",
+  "NAP6": "náp sáu",
+  "NAP7": "náp bảy",
+  "ECMO": "ếch mô",
+  "ECPR": "e xê pê rờ",
+  "Ring": "rinh",
+  "Dodd": "đót",
+  "Oh's": "ô",
+  "µg/L": "mi crô gam mỗi lít",
+  "mmHg": "mi li mét thuỷ ngân",
+  "SpO₂": "SpO hai",
+  "PGD2": "pê gờ đê hai",
+  "LTC4": "eo tê xê bốn",
+  "ERC": "e rờ xê",
+  "WAO": "vê kép a ô",
+  "IgE": "i gờ e",
+  "IgG": "i gờ gờ",
+  "PEA": "pê e a",
+  "FDA": "ép đê a",
+  "EMA": "e em a",
+  "ALS": "a eo ét",
+  "Lee": "li",
+  "PAF": "pê a ép",
+  "µg": "mi crô gam",
+  "β2": "bê ta hai",
+  "β1": "bê ta một",
+  "α1": "an pha một",
+  "H1": "hát một",
+  "H2": "hát hai"
+ },
+ "brand": {
+  "next": "Trọn bộ chuyên đề: thuvienykhoa.online"
+ },
+ "scenes": [
+  {
+   "layout": "title",
+   "chapter": "Mở đầu",
+   "kicker": "SỐC PHẢN VỆ · PHẦN 4/4",
+   "title": "Thuốc hỗ trợ, hai pha,<br>theo dõi và Thông tư 51",
+   "subtitle": "Corticoid · kháng histamin · phản ứng hai pha · tryptase · đối chiếu Thông tư 51/2017",
+   "badges": [
+    {
+     "t": "Corticoid không cứu sốc",
+     "c": "coral",
+     "at": 1
+    },
+    {
+     "t": "Theo dõi phân tầng",
+     "c": "amber",
+     "at": 2
+    },
+    {
+     "t": "TT51 và quốc tế",
+     "c": "teal",
+     "at": 3
+    }
+   ],
+   "note": "RCUK 2021 · ERC 2025 · JTFPP 2020 · AAAAI/ACAAI 2023 · EAACI 2021 · Cochrane (Choo, Sheikh) · Lee 2015 · Valent 2012 · Thông tư 51/2017",
+   "note_at": 3,
+   "lines": [
+    "Thưa quý đồng nghiệp, đây là phần cuối của loạt bài Sốc phản vệ.",
+    "Chúng ta sẽ xem lại vị trí của corticoid và kháng histamin, hai thuốc vẫn được dùng nhiều nhất ngoài thực tế nhưng không phải thuốc cấp cứu.",
+    "Sau đó là phản ứng hai pha, thời gian theo dõi và cách lấy, đọc tryptase.",
+    "Cuối cùng là bảng đối chiếu khách quan giữa Thông tư 51 năm 2017 của Bộ Y tế và các hướng dẫn quốc tế hiện hành."
+   ],
+   "id": "s01"
+  },
+  {
+   "layout": "compare",
+   "chapter": "Trước – nay",
+   "title": "Những gì đã thay đổi",
+   "ref": "Dodd 2021, tr. 91–92 · RCUK 2021, tr. 9, 32, 42–43 · ERC 2025, tr. 2 · GA²LEN 2024, tr. 412",
+   "head": [
+    "Trước",
+    "Nay"
+   ],
+   "widths": "1.5fr 2fr",
+   "rows": [
+    {
+     "cells": [
+      "Hydrocortisone 200 mg sau hồi sức ban đầu (RCUK 2008)",
+      "Không dùng thường quy (RCUK 2021) · khuyến cáo không dùng thường quy (ERC 2025)"
+     ],
+     "at": 0,
+     "c": "coral"
+    },
+    {
+     "cells": [
+      "Chlorphenamine tĩnh mạch",
+      "Không dùng trong cấp cứu ban đầu · cetirizine uống sau ổn định"
+     ],
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "cells": [
+      "Một lưu đồ",
+      "Hai lưu đồ: ban đầu và kháng trị"
+     ],
+     "at": 2,
+     "c": "teal"
+    },
+    {
+     "cells": [
+      "Theo dõi 6–12 giờ cho mọi ca",
+      "Phân tầng: 2 giờ / ≥ 6 giờ / ≥ 12 giờ"
+     ],
+     "at": 2,
+     "c": "blue"
+    },
+    {
+     "cells": [
+      "Bút tiêm là dạng tự dùng duy nhất",
+      "Adrenaline xịt mũi 2 mg (2024)"
+     ],
+     "at": 3,
+     "c": "violet"
+    }
+   ],
+   "lines": [
+    "Thay đổi lớn nhất: hydrocortisone 200 mi li gam từng là bước thường quy sau hồi sức ban đầu trong RCUK 2008. RCUK 2021 bỏ dùng thường quy, và năm 2025 Hội đồng Hồi sức châu Âu khuyến cáo không dùng thường quy.",
+    "Chlorphenamine tĩnh mạch bị đưa ra khỏi cấp cứu ban đầu; nếu còn triệu chứng da sau khi ổn định thì dùng cetirizine uống.",
+    "Từ một lưu đồ thành hai lưu đồ, ban đầu và kháng trị. Theo dõi không còn 6 đến 12 giờ cho mọi ca mà phân tầng theo nguy cơ.",
+    "Và từ năm 2024 có thêm adrenaline xịt mũi cho người bệnh tự dùng."
+   ],
+   "id": "s02"
+  },
+  {
+   "layout": "box",
+   "chapter": "Corticoid",
+   "title": "Corticoid và kháng histamin không phải thuốc cấp cứu",
+   "ref": "ERC 2025, tr. 16 · RCUK 2021, tr. 32–33 · Choo (Cochrane) · Sheikh (Cochrane) · Dodd 2021, tr. 92",
+   "box": {
+    "tag": "ERC 2025 · Ý KIẾN CHUYÊN GIA",
+    "t": "Không khuyến cáo dùng corticoid thường quy trong xử trí phản vệ",
+    "at": 0,
+    "c": "coral",
+    "size": 38
+   },
+   "notes": [
+    {
+     "tag": "COCHRANE",
+     "t": "Không có RCT đạt tiêu chuẩn cho corticoid lẫn kháng H1",
+     "at": 1,
+     "c": "blue"
+    },
+    {
+     "tag": "KHÁNG H1",
+     "t": "Giảm ngứa, mề đay · không giảm tắc đường thở hay sốc · TM nhanh gây tụt HA",
+     "at": 2,
+     "c": "amber"
+    },
+    {
+     "tag": "CÓ THỂ HẠI",
+     "t": "Corticoid trước viện: nhập viện, ICU OR 2,84 · làm chậm adrenaline",
+     "at": 3,
+     "c": "violet"
+    },
+    {
+     "tag": "NGOẠI LỆ",
+     "t": "Hydrocortisone 200 mg sau hồi sức ban đầu: kháng trị, hen, sốc",
+     "at": 4,
+     "c": "teal"
+    }
+   ],
+   "lines": [
+    "Hội đồng Hồi sức châu Âu 2025, dựa trên ý kiến chuyên gia, không khuyến cáo dùng corticoid thường quy trong xử trí phản vệ.",
+    "Hai tổng quan Cochrane không tìm được thử nghiệm ngẫu nhiên nào đạt tiêu chuẩn cho cả corticoid lẫn kháng histamin hát một.",
+    "Kháng histamin giảm ngứa và mề đay, nhưng không giảm tắc nghẽn đường thở hay sốc; kháng hát một tiêm tĩnh mạch nhanh còn gây tụt áp. RCUK không khuyến cáo kháng hát hai.",
+    "Có thể còn có hại: trong nghiên cứu C-CARE, corticoid trước viện liên quan nhập viện hoặc vào hồi sức với tỉ số chênh 2,84; và dùng các thuốc này trước adrenaline làm chậm điều trị hàng đầu.",
+    "Ngoại lệ hợp lý: cân nhắc hydrocortisone 200 mi li gam tĩnh mạch sau hồi sức ban đầu ở phản vệ kháng trị, người có hen đang hoạt động hoặc sốc."
+   ],
+   "id": "s03"
+  },
+  {
+   "layout": "stats",
+   "chapter": "Hai pha",
+   "title": "Phản ứng hai pha",
+   "ref": "Lee 2015, tr. 4 · Golden 2023, Bảng 8, tr. 12, 14 · RCUK 2021, tr. 42",
+   "tiles": [
+    {
+     "tag": "TẦN SUẤT",
+     "v": 4.6,
+     "dec": 1,
+     "suf": "%",
+     "l": "Phân tích gộp Lee 2015",
+     "d": "Khoảng tin cậy 95%: 4,0–5,3%",
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "tag": "THỜI ĐIỂM",
+     "v": 11,
+     "suf": " giờ",
+     "l": "Trung vị",
+     "d": "Khoảng 0,2–72 giờ",
+     "c": "coral",
+     "at": 2
+    },
+    {
+     "tag": "SỔ BỘ CHÂU ÂU",
+     "v": 435,
+     "l": "Ca hai pha 2011–2019",
+     "d": "Không ca nào tử vong",
+     "c": "teal",
+     "at": 3
+    }
+   ],
+   "cols": 3,
+   "lines": [
+    "Phản ứng hai pha theo định nghĩa của Dribin 2022 cần đủ bốn điều kiện: triệu chứng mới đủ tiêu chuẩn phản vệ, triệu chứng đầu đã hết hoàn toàn, không tái phơi nhiễm, và xuất hiện trong 1 đến 48 giờ. Phản vệ kéo dài là triệu chứng kéo dài từ 4 giờ trở lên.",
+    "Phân tích gộp của Lee năm 2015 cho tần suất 4,6%, tức khoảng một trên hai mươi ca.",
+    "Thời điểm trung vị 11 giờ, nhưng dao động từ 0,2 tới 72 giờ.",
+    "Tin tốt: trong sổ bộ châu Âu 2011 đến 2019 có 435 ca hai pha và không ca nào tử vong; hai pha thường nhẹ hơn pha đầu, dù đã có ca tử vong được báo cáo."
+   ],
+   "id": "s04"
+  },
+  {
+   "layout": "bars",
+   "chapter": "Nguy cơ hai pha",
+   "title": "Ai dễ bị phản ứng hai pha",
+   "ref": "Golden 2023, tr. 12 · Lee 2015, Bảng II, tr. 7 · Dodd 2021, tr. 89 · tỉ số chênh",
+   "groups": [
+    {
+     "t": "> 1 liều adrenaline",
+     "d": "OR 4,82 (2,70–8,58)",
+     "at": 0,
+     "c": "coral",
+     "bars": [
+      {
+       "k": "OR",
+       "v": 4.82,
+       "lab": "4,82"
+      },
+      {
+       "k": "Mốc",
+       "v": 1,
+       "lab": "1,0"
+      }
+     ]
+    },
+    {
+     "t": "Tụt HA lúc đầu",
+     "d": "OR 2,18 (1,14–4,15)",
+     "at": 1,
+     "c": "amber",
+     "bars": [
+      {
+       "k": "OR",
+       "v": 2.18,
+       "lab": "2,18"
+      },
+      {
+       "k": "Mốc",
+       "v": 1,
+       "lab": "1,0"
+      }
+     ]
+    },
+    {
+     "t": "Phản vệ nặng",
+     "d": "OR 2,11 (1,23–3,61)",
+     "at": 1,
+     "c": "violet",
+     "bars": [
+      {
+       "k": "OR",
+       "v": 2.11,
+       "lab": "2,11"
+      },
+      {
+       "k": "Mốc",
+       "v": 1,
+       "lab": "1,0"
+      }
+     ]
+    },
+    {
+     "t": "Adrenaline (bảo vệ?)",
+     "d": "OR 0,91 (0,6–1,4)",
+     "at": 2,
+     "c": "teal",
+     "bars": [
+      {
+       "k": "OR",
+       "v": 0.91,
+       "lab": "0,91"
+      },
+      {
+       "k": "Mốc",
+       "v": 1,
+       "lab": "1,0"
+      }
+     ]
+    }
+   ],
+   "max": 5.5,
+   "notes": [
+    {
+     "tag": "CHẬM",
+     "t": "Adrenaline chậm > 30 phút: OR 3,39",
+     "at": 2,
+     "c": "coral"
+    },
+    {
+     "tag": "KHÔNG PHÒNG ĐƯỢC",
+     "t": "Corticoid OR 0,87 · kháng H1 OR 0,71 · đều không có ý nghĩa",
+     "at": 3,
+     "c": "blue"
+    }
+   ],
+   "notes_w": 470,
+   "lines": [
+    "Yếu tố nguy cơ mạnh nhất là cần hơn một liều adrenaline, tỉ số chênh 4,82.",
+    "Tụt huyết áp lúc đầu tăng nguy cơ khoảng 2,2 lần, phản vệ nặng khoảng 2,1 lần.",
+    "Bản thân adrenaline không thay đổi tỉ lệ hai pha, tỉ số chênh 0,91; nhưng tiêm chậm quá 30 phút thì tăng nguy cơ, tỉ số chênh 3,39.",
+    "Corticoid và kháng histamin không phòng được hai pha; tổng quan GRADE của JTFPP 2020 đề nghị không dùng chúng với mục đích này."
+   ],
+   "id": "s05"
+  },
+  {
+   "layout": "compare",
+   "chapter": "Theo dõi",
+   "title": "Theo dõi bao lâu",
+   "ref": "RCUK 2021, tr. 42–43 · EAACI 2021, tr. 11 · Garvey 2019, tr. e7 · TT51/2017, tr. 80, 83",
+   "head": [
+    "Nguồn",
+    "Thời gian theo dõi"
+   ],
+   "widths": "1fr 3fr",
+   "rows": [
+    {
+     "cells": [
+      "RCUK · 2 giờ",
+      "Đáp ứng tốt với <b>1 liều</b> trong 30 phút từ khởi phát · hết triệu chứng · có bút tiêm, có người giám sát"
+     ],
+     "at": 0,
+     "c": "green"
+    },
+    {
+     "cells": [
+      "RCUK · ≥ 6 giờ",
+      "Cần <b>2 liều</b> tiêm bắp · tiền sử phản ứng hai pha"
+     ],
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "cells": [
+      "RCUK · ≥ 12 giờ",
+      "Cần <b>> 2 liều</b> · hen, tổn thương hô hấp nặng · đến muộn ban đêm · khó tiếp cận cấp cứu"
+     ],
+     "at": 1,
+     "c": "coral"
+    },
+    {
+     "cells": [
+      "EAACI · Garvey",
+      "Hô hấp 6–8 giờ, tụt HA 12–24 giờ · chu phẫu tối thiểu 6 giờ có monitor"
+     ],
+     "at": 2,
+     "c": "violet"
+    },
+    {
+     "cells": [
+      "Thông tư 51",
+      "<b>Mọi người bệnh ít nhất 24 giờ</b> sau khi HA ổn định"
+     ],
+     "at": 3,
+     "c": "blue"
+    }
+   ],
+   "lines": [
+    "RCUK phân tầng. Ra viện sau 2 giờ kể từ khi hết phản vệ nếu đáp ứng tốt với một liều adrenaline cho trong 30 phút từ khởi phát, hết hoàn toàn triệu chứng, có bút tiêm và có người giám sát.",
+    "Ít nhất 6 giờ nếu cần hai liều tiêm bắp hoặc có tiền sử hai pha. Ít nhất 12 giờ nếu cần trên hai liều, có hen hoặc tổn thương hô hấp nặng, đến muộn ban đêm hoặc khó tiếp cận cấp cứu.",
+    "EAACI đề nghị 6 đến 8 giờ khi có tổn thương hô hấp và 12 đến 24 giờ khi có tụt huyết áp; ISPAR đề nghị tối thiểu 6 giờ có monitor sau phản vệ chu phẫu.",
+    "Thông tư 51 yêu cầu theo dõi mọi người bệnh ít nhất 24 giờ sau khi huyết áp ổn định. Với người bệnh hồi sức, đã sốc hay phải truyền adrenaline, mọi nguồn đều thống nhất theo dõi kéo dài; khác biệt chủ yếu ở phản vệ nhẹ."
+   ],
+   "id": "s06"
+  },
+  {
+   "layout": "list",
+   "dense": true,
+   "chapter": "Tryptase",
+   "title": "Tryptase: lấy khi nào, đọc thế nào",
+   "ref": "RCUK 2021, tr. 40–41 · Golden 2023, KC 1–3 · Valent 2012, tr. 218",
+   "items": [
+    {
+     "t": "Lấy 3 mẫu",
+     "d": "Càng sớm càng tốt (lý tưởng trong 2 giờ) · 1–2 giờ · ≥ 24 giờ hoặc lúc tái khám · không làm chậm điều trị",
+     "c": "teal",
+     "at": 0
+    },
+    {
+     "t": "Tăng có ý nghĩa",
+     "d": "<b>Đỉnh > 1,2 × nền + 2 µg/L</b> · ví dụ nền 10 thì đỉnh cần ≥ 14",
+     "c": "coral",
+     "at": 1
+    },
+    {
+     "t": "Bình thường không loại trừ",
+     "d": "Thức ăn: 36–40% vẫn < 11,4 · chu phẫu không qua IgE chỉ tăng 4%",
+     "c": "amber",
+     "at": 2
+    },
+    {
+     "t": "Tryptase nền",
+     "d": "≥ 8: nghĩ tăng alpha-tryptase di truyền · > 20: gợi ý mastocytosis hệ thống",
+     "c": "violet",
+     "at": 3
+    }
+   ],
+   "lines": [
+    "Tryptase tăng rõ sau 30 phút, đạt đỉnh sau 1 đến 2 giờ và có thể về bình thường sau 6 đến 8 giờ. RCUK khuyên lấy ba mẫu: càng sớm càng tốt, lý tưởng trong 2 giờ; mẫu thứ hai sau 1 đến 2 giờ; mẫu nền từ 24 giờ hoặc lúc tái khám. Lấy mẫu không được làm chậm điều trị.",
+    "Tăng có ý nghĩa khi đỉnh lớn hơn 1,2 lần mức nền cộng 2 mi crô gam mỗi lít. Ví dụ nền 10 thì mẫu cấp cần từ 14 trở lên.",
+    "Tryptase bình thường không loại trừ phản vệ: với thức ăn, 36 đến 40% vẫn dưới 11,4; trong chu phẫu, tryptase tăng ở 68% phản vệ qua IgE nhưng chỉ 4% không qua IgE.",
+    "Tryptase nền từ 8 trở lên gợi ý tăng alpha-tryptase máu di truyền; trên 20 rất gợi ý mastocytosis hệ thống, cần gửi chuyên khoa."
+   ],
+   "id": "s07"
+  },
+  {
+   "layout": "compare",
+   "chapter": "Thông tư 51",
+   "title": "Thông tư 51/2017 và hướng dẫn quốc tế",
+   "ref": "TT51/2017 (theo bản in lại 2023, tr. 80–84; cần đối chiếu văn bản gốc) · RCUK 2021 · ERC 2025",
+   "head": [
+    "Nội dung",
+    "Thông tư 51/2017",
+    "Quốc tế hiện hành"
+   ],
+   "widths": "0.9fr 1.8fr 1.8fr",
+   "rows": [
+    {
+     "cells": [
+      "Adrenaline tiêm bắp",
+      "0,5–1 mg, nhắc mỗi 3–5 phút",
+      "0,5 mg, nhắc sau 5 phút"
+     ],
+     "at": 0,
+     "c": "teal"
+    },
+    {
+     "cells": [
+      "Adrenaline TM",
+      "TM chậm 50–100 µg (pha 1/10.000), có thể lặp · truyền 0,1 µg/kg/phút",
+      "Truyền liều thấp sau 2 liều tiêm bắp · bolus 50 µg chỉ chuyên gia"
+     ],
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "cells": [
+      "Dịch",
+      "NaCl 0,9% 1–2 lít · thêm keo nếu HA không lên",
+      "Tinh thể, ưu tiên cân bằng · không dùng keo"
+     ],
+     "at": 2,
+     "c": "violet"
+    },
+    {
+     "cells": [
+      "Corticoid · kháng H1, H2",
+      "Methylprednisolon hoặc hydrocortison · diphenhydramin · ranitidin",
+      "Không thường quy · cetirizine uống sau ổn định"
+     ],
+     "at": 3,
+     "c": "coral"
+    },
+    {
+     "cells": [
+      "Theo dõi",
+      "Ít nhất 24 giờ cho mọi ca",
+      "Phân tầng 2 / ≥ 6 / ≥ 12 giờ"
+     ],
+     "at": 4,
+     "c": "blue"
+    }
+   ],
+   "lines": [
+    "Thông tư 51 là văn bản pháp quy đang hiệu lực. Về adrenaline tiêm bắp, Thông tư dùng 0,5 đến 1 mi li gam, nhắc mỗi 3 đến 5 phút; RCUK dùng 0,5 mi li gam, nhắc sau 5 phút.",
+    "Adrenaline tĩnh mạch: Thông tư cho tiêm tĩnh mạch chậm 50 đến 100 mi crô gam dung dịch pha 1 phần 10.000, có thể lặp lại, và truyền khởi đầu 0,1 mi crô gam mỗi ký mỗi phút; RCUK ưu tiên truyền liều thấp, bolus 50 mi crô gam chỉ dành cho người có kinh nghiệm khi chờ truyền.",
+    "Dịch: Thông tư dùng NaCl 0,9% 1 đến 2 lít, thêm dịch keo nếu huyết áp không lên; quốc tế dùng tinh thể, ưu tiên cân bằng, không dùng keo.",
+    "Corticoid và kháng histamin có trong phác đồ của Thông tư, kể cả kháng hát hai ranitidin, thuốc đã bị rút khỏi thị trường ở nhiều nước; hướng dẫn quốc tế không dùng thường quy.",
+    "Theo dõi: Thông tư yêu cầu ít nhất 24 giờ cho mọi ca; quốc tế phân tầng theo nguy cơ."
+   ],
+   "id": "s08"
+  },
+  {
+   "layout": "box",
+   "chapter": "Đọc thế nào",
+   "title": "Giống nhiều hơn khác",
+   "ref": "Mục 9.5 chuyên đề · TT51/2017 ban hành 29/12/2017, kiểm 06/12/2026 chưa có văn bản thay thế",
+   "box": {
+    "tag": "ĐIỂM GIỐNG",
+    "t": "Adrenaline tiêm bắp là hàng đầu · truyền khởi đầu 0,1 µg/kg/phút · dịch nhanh, nhiều · glucagon khi không đáp ứng",
+    "at": 0,
+    "c": "teal"
+   },
+   "notes": [
+    {
+     "tag": "ĐIỂM KHÁC",
+     "t": "Corticoid, kháng histamin · dịch keo · thời gian theo dõi · liều tiêm bắp tối đa 1 mg",
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "tag": "VÌ SAO",
+     "t": "Thông tư ban hành cuối 2017, trước RCUK 2021 và ERC 2025",
+     "at": 2,
+     "c": "blue"
+    },
+    {
+     "tag": "THỰC HÀNH",
+     "t": "Tuân thủ văn bản pháp quy và quy định của cơ sở",
+     "at": 3,
+     "c": "coral"
+    }
+   ],
+   "lines": [
+    "Đặt cạnh nhau, hai bên giống nhau ở những điểm cốt lõi: adrenaline tiêm bắp là hàng đầu, truyền adrenaline khởi đầu 0,1 mi crô gam mỗi ký mỗi phút, truyền dịch nhanh lượng lớn, và glucagon khi không đáp ứng.",
+    "Khác biệt chủ yếu ở vị trí của corticoid và kháng histamin, dịch keo, thời gian theo dõi, và liều tiêm bắp tối đa 1 mi li gam cùng tiêm tĩnh mạch chậm.",
+    "Phần lớn khác biệt tương ứng với thời điểm: Thông tư ban hành cuối năm 2017, trước khi RCUK 2021 và Hội đồng Hồi sức châu Âu 2025 thay đổi khuyến cáo dựa trên bằng chứng mới.",
+    "Người làm việc tại Việt Nam phải tuân thủ văn bản pháp quy hiện hành và quy định của cơ sở. Chuyên đề này trình bày bằng chứng để quý vị tham khảo và thảo luận."
+   ],
+   "id": "s09"
+  },
+  {
+   "layout": "list",
+   "dense": true,
+   "chapter": "Sau hồi sức",
+   "title": "Trước khi rời hồi sức",
+   "ref": "Oh's, pdf 3924 · Garvey 2019 · NAP6, tr. 13–14 · RCUK 2021, tr. 42–45",
+   "items": [
+    {
+     "t": "Rút ống",
+     "d": "Thở máy sau phản vệ trong mổ: 30% rút trong 6 giờ, 70% trong 24 giờ · kiểm tra rò quanh bóng chèn",
+     "c": "teal",
+     "at": 0
+    },
+    {
+     "t": "Ghi chép đủ",
+     "d": "Mọi thuốc, chất và thời điểm · giờ lấy tryptase",
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "t": "Gửi khám dị ứng",
+     "d": "Mọi độ II–IV chu phẫu · test với mọi tác nhân nghi ngờ",
+     "c": "coral",
+     "at": 1
+    },
+    {
+     "t": "Gỡ nhãn dị ứng penicillin giả",
+     "d": "> 90% người khai dị ứng không dị ứng thật",
+     "c": "violet",
+     "at": 2
+    },
+    {
+     "t": "Ra viện",
+     "d": "Kiểm tra hạ HA tư thế · bút tiêm · hướng dẫn tránh tác nhân",
+     "c": "blue",
+     "at": 3
+    }
+   ],
+   "lines": [
+    "Sau phản vệ trong mổ phải thở máy, khoảng 30% rút ống trong 6 giờ và 70% trong 24 giờ; kiểm tra rò quanh bóng chèn trước khi rút.",
+    "Ghi đủ mọi thuốc, chất đã dùng và thời điểm, kèm giờ lấy tryptase, rồi gửi khám dị ứng mọi phản vệ độ hai đến bốn chu phẫu, test với mọi tác nhân nghi ngờ.",
+    "NAP6 nhắc thêm một việc: hơn 90% người khai dị ứng penicillin thực ra không dị ứng; gỡ nhãn giả giúp tránh dùng kháng sinh hàng hai.",
+    "Trước khi ra viện, cho ăn nhẹ, kiểm tra hạ huyết áp tư thế, kê bút tiêm và hướng dẫn tránh tác nhân."
+   ],
+   "id": "s10"
+  },
+  {
+   "layout": "quiz",
+   "chapter": "Tình huống",
+   "title": "Tình huống: ra viện lúc nào?",
+   "ref": "Ca minh hoạ · RCUK 2021, tr. 43 · TT51/2017, tr. 80, 83",
+   "case": "Nữ 35 tuổi, phản vệ sau ăn tôm: mề đay, khó thở, khò khè, không tụt HA. Liều tiêm bắp 1 lúc 10 phút, liều 2 lúc 15 phút; hết triệu chứng sau 30 phút. Không hen.",
+   "case_at": 0,
+   "q": "Theo RCUK 2021, theo dõi tối thiểu bao lâu sau khi hết triệu chứng?",
+   "q_at": 1,
+   "options": [
+    "2 giờ",
+    "Ít nhất 6 giờ",
+    "Ít nhất 12 giờ",
+    "72 giờ"
+   ],
+   "answer": 1,
+   "answer_at": 3,
+   "countdown": {
+    "after": 2,
+    "s": 8
+   },
+   "explain": "Cần 2 liều tiêm bắp → ≥ 6 giờ (RCUK) · 2 giờ chỉ khi đáp ứng với 1 liều · Thông tư 51: ít nhất 24 giờ",
+   "lines": [
+    "Tình huống cuối. Nữ 35 tuổi, phản vệ sau ăn tôm: mề đay, khó thở, khò khè, không tụt huyết áp. Tiêm bắp liều một lúc 10 phút, liều hai lúc 15 phút, hết triệu chứng sau 30 phút. Không có hen.",
+    "Theo RCUK 2021, cần theo dõi tối thiểu bao lâu sau khi hết triệu chứng?",
+    "Quý vị có thể tạm dừng video để suy nghĩ.",
+    "Đáp án là B, ít nhất 6 giờ, vì người bệnh cần hai liều tiêm bắp. Mốc 2 giờ chỉ dành cho người đáp ứng tốt với một liều. Nếu làm việc theo Thông tư 51, mốc là ít nhất 24 giờ."
+   ],
+   "id": "s11"
+  },
+  {
+   "layout": "summary",
+   "chapter": "Tổng kết loạt",
+   "title": "Tám thông điệp của loạt bài",
+   "dense": true,
+   "items": [
+    {
+     "t": "Không có da vẫn là phản vệ",
+     "d": "Hô hấp và/hoặc tim mạch",
+     "c": "coral",
+     "at": 0
+    },
+    {
+     "t": "Tiêm bắp 0,5 mg ngay",
+     "d": "Không chờ đủ tiêu chuẩn",
+     "c": "teal",
+     "at": 0
+    },
+    {
+     "t": "Nằm, không đứng dậy",
+     "d": "",
+     "c": "blue",
+     "at": 1
+    },
+    {
+     "t": "Dịch tinh thể nhiều",
+     "d": "Có thể 3–5 lít · không keo",
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "t": "2 liều không đỡ → truyền",
+     "d": "Không bolus ngoài ngừng tim",
+     "c": "violet",
+     "at": 2
+    },
+    {
+     "t": "Corticoid, kháng H1 không cứu sốc",
+     "d": "Không phòng hai pha",
+     "c": "coral",
+     "at": 2
+    },
+    {
+     "t": "Gây mê: tụt HA, áp lực tăng",
+     "d": "HA tâm thu < 50 → ép tim",
+     "c": "amber",
+     "at": 3
+    },
+    {
+     "t": "Tryptase sớm + mẫu nền",
+     "d": "> 1,2 × nền + 2",
+     "c": "teal",
+     "at": 3
+    }
+   ],
+   "lines": [
+    "Khép lại loạt bài, tám thông điệp. Một: không có ban da vẫn có thể là phản vệ. Hai: adrenaline tiêm bắp 0,5 mi li gam ngay khi nghi ngờ.",
+    "Ba: đặt nằm, không cho đứng dậy. Bốn: dịch tinh thể sớm và nhiều, không dùng keo.",
+    "Năm: hai liều tiêm bắp không đỡ thì truyền adrenaline, không bolus ngoài ngừng tim. Sáu: corticoid và kháng histamin không phải thuốc cấp cứu và không phòng được hai pha.",
+    "Bảy: trong gây mê, phản vệ là tụt huyết áp và áp lực đường thở tăng đột ngột; huyết áp tâm thu dưới 50 dù đã điều trị thì ép tim. Tám: lấy tryptase sớm và mẫu nền.",
+    "Cảm ơn quý đồng nghiệp đã theo dõi trọn loạt bài Sốc phản vệ. Trọn bộ chuyên đề có trên thuvienykhoa.online. Hẹn gặp lại quý vị trong chuyên đề tiếp theo của seri Sốc trên Thư Viện Y Khoa Online."
+   ],
+   "id": "s12"
+  }
+ ]
+}

@@ -1,0 +1,142 @@
+{
+ "title": "Sốc phản vệ – video ngắn 7",
+ "tts": "vieneu",
+ "vieneu": {
+  "voice": "Mỹ Duyên",
+  "tempo": 1.15
+ },
+ "voice": "vi-VN-NamMinhNeural",
+ "rate": "-8%",
+ "series": "THƯ VIỆN Y KHOA ONLINE",
+ "subtitle": "Sốc phản vệ · seri Sốc (6)",
+ "part": "Sốc phản vệ · Video ngắn",
+ "source_short": "Nguồn: GA²LEN 2024 · WAO 2020 · RCUK 2021 và RCUK chu phẫu 2024 · ERC 2025 · AAAAI/ACAAI 2023 · JTFPP 2020 · EAACI 2021 · ISPAR 2019 · NAP6 · Thông tư 51/2017/TT-BYT · Pumphrey 2000 · Francuzik 2019 · Lee 2015 · Oh's 2026",
+ "sign": "Thư Viện Y Khoa Online",
+ "lexicon": {
+  "Bezold–Jarisch": "bê dôn gia rít",
+  "Ring–Messmer": "rinh mét mơ",
+  "AAAAI/ACAAI": "bốn a i và a xê a a i",
+  "Plasma-Lyte": "plát ma lai",
+  "NIAID/FAAN": "ni ai đi và phan",
+  "µg/kg/phút": "mi crô gam mỗi ký mỗi phút",
+  "Francuzik": "phran xu dích",
+  "Takotsubo": "ta cô xu bô",
+  "mL/kg/giờ": "mi li lít mỗi ký mỗi giờ",
+  "Pumphrey": "pâm phri",
+  "Hartmann": "hát man",
+  "Cochrane": "cốc ren",
+  "MRGPRX2": "em rờ gờ pê rờ ích hai",
+  "ECMO VA": "ếch mô vê a",
+  "ECMO VV": "ếch mô vê vê",
+  "Messmer": "mét mơ",
+  "Sampson": "xam xơn",
+  "GA²LEN": "ga hai len",
+  "C-CARE": "xi ke",
+  "Garvey": "ga vi",
+  "Dribin": "đri bin",
+  "Valent": "va len",
+  "Fisher": "phi sơ",
+  "Golden": "gôn đần",
+  "Shaker": "sây cơ",
+  "Turner": "tơ nơ",
+  "Kounis": "cu nít",
+  "Ringer": "rinh gơ",
+  "mL/giờ": "mi li lít mỗi giờ",
+  "NIAID": "ni ai đi",
+  "EAACI": "e a a xê i",
+  "JTFPP": "di tê ép pê pê",
+  "ISPAR": "ít pa",
+  "FcεRI": "ép xê ép xi lon rờ một",
+  "Brown": "brao",
+  "Evora": "e vô ra",
+  "µg/mL": "mi crô gam mỗi mi li lít",
+  "ng/mL": "na nô gam mỗi mi li lít",
+  "mg/kg": "mi li gam mỗi ký",
+  "mL/kg": "mi li lít mỗi ký",
+  "cmH₂O": "xăng ti mét nước",
+  "EtCO₂": "e tê CO hai",
+  "RCUK": "rờ xê u ka",
+  "NAP6": "náp sáu",
+  "NAP7": "náp bảy",
+  "ECMO": "ếch mô",
+  "ECPR": "e xê pê rờ",
+  "Ring": "rinh",
+  "Dodd": "đót",
+  "Oh's": "ô",
+  "µg/L": "mi crô gam mỗi lít",
+  "mmHg": "mi li mét thuỷ ngân",
+  "SpO₂": "SpO hai",
+  "PGD2": "pê gờ đê hai",
+  "LTC4": "eo tê xê bốn",
+  "ERC": "e rờ xê",
+  "WAO": "vê kép a ô",
+  "IgE": "i gờ e",
+  "IgG": "i gờ gờ",
+  "PEA": "pê e a",
+  "FDA": "ép đê a",
+  "EMA": "e em a",
+  "ALS": "a eo ét",
+  "Lee": "li",
+  "PAF": "pê a ép",
+  "µg": "mi crô gam",
+  "β2": "bê ta hai",
+  "β1": "bê ta một",
+  "α1": "an pha một",
+  "H1": "hát một",
+  "H2": "hát hai"
+ },
+ "brand": {
+  "intro": false,
+  "outro_s": 3.5,
+  "next": "Trọn bài giảng: link ở bio · bình luận ghim"
+ },
+ "format": "vertical",
+ "scenes": [
+  {
+   "layout": "hook",
+   "kicker": "CORTICOID",
+   "hook": "Corticoid<br>cứu được<br>sốc phản vệ?",
+   "sub": "ERC 2025 · Cochrane",
+   "c": "coral",
+   "lines": [
+    "Sốc phản vệ: methylprednisolon và kháng histamin tiêm tĩnh mạch đầu tiên. Đúng không?"
+   ],
+   "id": "s01"
+  },
+  {
+   "layout": "list",
+   "chapter": "Corticoid",
+   "title": "Không phải thuốc cấp cứu",
+   "ref": "ERC 2025, tr. 16 · RCUK 2021, tr. 32–33 · JTFPP 2020",
+   "items": [
+    {
+     "t": "ERC 2025: không dùng corticoid thường quy",
+     "d": "Không đảo ngược sốc hay tắc đường thở",
+     "at": 0,
+     "c": "coral",
+     "n": "1"
+    },
+    {
+     "t": "Kháng H1 TM nhanh gây tụt HA",
+     "d": "Cetirizine uống sau khi ổn định",
+     "at": 1,
+     "c": "amber",
+     "n": "2"
+    },
+    {
+     "t": "Không phòng được phản ứng hai pha",
+     "d": "Dùng trước có thể làm chậm adrenaline",
+     "at": 2,
+     "c": "teal",
+     "n": "3"
+    }
+   ],
+   "lines": [
+    "Sai. Hội đồng Hồi sức châu Âu 2025 khuyến cáo không dùng corticoid thường quy: thuốc không đảo ngược sốc hay tắc nghẽn đường thở.",
+    "Kháng histamin tiêm tĩnh mạch nhanh còn gây tụt áp; nếu còn ngứa sau khi ổn định, dùng cetirizine uống.",
+    "Cả hai không phòng được phản ứng hai pha. Thuốc cấp cứu duy nhất là adrenaline. Xem trọn bài giảng ở link trong bio nhé!"
+   ],
+   "id": "s02"
+  }
+ ]
+}
