@@ -1,0 +1,62 @@
+[
+ {
+  "out": "thumbs/soc-chan-thuong-phan-1.png",
+  "hook": "VÌ SAO<br>CHẾT SỚM?",
+  "line2": "Kim cương chết người",
+  "chips": [
+   "60% trong 3 giờ",
+   "55% hạ calci",
+   "Tuần hoàn trước"
+  ],
+  "badge": "PHẦN 1/4",
+  "tag": "PROMMTT · Brohi",
+  "img": null,
+  "c": "coral",
+  "art": "<svg width=\"560\" height=\"560\" viewBox=\"0 0 560 560\"><defs><linearGradient id=\"d\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#fb7185\"/><stop offset=\"1\" stop-color=\"#9f1239\"/></linearGradient></defs><path d=\"M280 40 C 330 130 420 220 420 320 A 140 140 0 0 1 140 320 C 140 220 230 130 280 40 Z\" fill=\"url(#d)\" opacity=\".9\" stroke=\"#fecdd3\" stroke-width=\"6\"/><circle cx=\"280\" cy=\"320\" r=\"82\" fill=\"#0f172a\" stroke=\"#fde68a\" stroke-width=\"8\"/><line x1=\"280\" y1=\"320\" x2=\"280\" y2=\"262\" stroke=\"#fde68a\" stroke-width=\"9\" stroke-linecap=\"round\"/><line x1=\"280\" y1=\"320\" x2=\"322\" y2=\"342\" stroke=\"#fde68a\" stroke-width=\"9\" stroke-linecap=\"round\"/><circle cx=\"280\" cy=\"320\" r=\"9\" fill=\"#fde68a\"/><polyline points=\"20,510 150,510 180,460 210,550 240,510 330,510 360,480 390,510 540,510\" fill=\"none\" stroke=\"#5eead4\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>"
+ },
+ {
+  "out": "thumbs/soc-chan-thuong-phan-2.png",
+  "hook": "90 HAY<br>110?",
+  "line2": "60 phút đầu",
+  "chips": [
+   "Máu toàn phần",
+   "Acid tranexamic 2 g",
+   "Calci mỗi 2 đơn vị"
+  ],
+  "badge": "PHẦN 2/4",
+  "tag": "ACS TQIP 2026",
+  "img": null,
+  "c": "teal",
+  "art": "<svg width=\"560\" height=\"560\" viewBox=\"0 0 560 560\"><defs><linearGradient id=\"d\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#fb7185\"/><stop offset=\"1\" stop-color=\"#9f1239\"/></linearGradient></defs><path d=\"M280 40 C 330 130 420 220 420 320 A 140 140 0 0 1 140 320 C 140 220 230 130 280 40 Z\" fill=\"url(#d)\" opacity=\".9\" stroke=\"#fecdd3\" stroke-width=\"6\"/><circle cx=\"280\" cy=\"320\" r=\"82\" fill=\"#0f172a\" stroke=\"#fde68a\" stroke-width=\"8\"/><line x1=\"280\" y1=\"320\" x2=\"280\" y2=\"262\" stroke=\"#fde68a\" stroke-width=\"9\" stroke-linecap=\"round\"/><line x1=\"280\" y1=\"320\" x2=\"322\" y2=\"342\" stroke=\"#fde68a\" stroke-width=\"9\" stroke-linecap=\"round\"/><circle cx=\"280\" cy=\"320\" r=\"9\" fill=\"#fde68a\"/><polyline points=\"20,510 150,510 180,460 210,550 240,510 330,510 360,480 390,510 540,510\" fill=\"none\" stroke=\"#5eead4\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>"
+ },
+ {
+  "out": "thumbs/soc-chan-thuong-phan-3.png",
+  "hook": "MỞ NGỰC<br>CỨU AI?",
+  "line2": "Khung chậu · REBOA",
+  "chips": [
+   "21,3% vs 0,7%",
+   "WSES độ IV",
+   "Quy tắc 4E"
+  ],
+  "badge": "PHẦN 3/4",
+  "tag": "EAST · ERC 2025",
+  "img": null,
+  "c": "amber",
+  "art": "<svg width=\"560\" height=\"560\" viewBox=\"0 0 560 560\"><defs><linearGradient id=\"d\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#fb7185\"/><stop offset=\"1\" stop-color=\"#9f1239\"/></linearGradient></defs><path d=\"M280 40 C 330 130 420 220 420 320 A 140 140 0 0 1 140 320 C 140 220 230 130 280 40 Z\" fill=\"url(#d)\" opacity=\".9\" stroke=\"#fecdd3\" stroke-width=\"6\"/><circle cx=\"280\" cy=\"320\" r=\"82\" fill=\"#0f172a\" stroke=\"#fde68a\" stroke-width=\"8\"/><line x1=\"280\" y1=\"320\" x2=\"280\" y2=\"262\" stroke=\"#fde68a\" stroke-width=\"9\" stroke-linecap=\"round\"/><line x1=\"280\" y1=\"320\" x2=\"322\" y2=\"342\" stroke=\"#fde68a\" stroke-width=\"9\" stroke-linecap=\"round\"/><circle cx=\"280\" cy=\"320\" r=\"9\" fill=\"#fde68a\"/><polyline points=\"20,510 150,510 180,460 210,550 240,510 330,510 360,480 390,510 540,510\" fill=\"none\" stroke=\"#5eead4\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>"
+ },
+ {
+  "out": "thumbs/soc-chan-thuong-phan-4.png",
+  "hook": "MÁU HAY<br>NÃO TRƯỚC?",
+  "line2": "Não · tuỷ · tại giường",
+  "chips": [
+   "CPP ≥ 60",
+   "MAP > 85",
+   "Không corticoid"
+  ],
+  "badge": "PHẦN 4/4",
+  "tag": "WSES · BTF 4",
+  "img": null,
+  "c": "violet",
+  "art": "<svg width=\"560\" height=\"560\" viewBox=\"0 0 560 560\"><defs><linearGradient id=\"d\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#fb7185\"/><stop offset=\"1\" stop-color=\"#9f1239\"/></linearGradient></defs><path d=\"M280 40 C 330 130 420 220 420 320 A 140 140 0 0 1 140 320 C 140 220 230 130 280 40 Z\" fill=\"url(#d)\" opacity=\".9\" stroke=\"#fecdd3\" stroke-width=\"6\"/><circle cx=\"280\" cy=\"320\" r=\"82\" fill=\"#0f172a\" stroke=\"#fde68a\" stroke-width=\"8\"/><line x1=\"280\" y1=\"320\" x2=\"280\" y2=\"262\" stroke=\"#fde68a\" stroke-width=\"9\" stroke-linecap=\"round\"/><line x1=\"280\" y1=\"320\" x2=\"322\" y2=\"342\" stroke=\"#fde68a\" stroke-width=\"9\" stroke-linecap=\"round\"/><circle cx=\"280\" cy=\"320\" r=\"9\" fill=\"#fde68a\"/><polyline points=\"20,510 150,510 180,460 210,550 240,510 330,510 360,480 390,510 540,510\" fill=\"none\" stroke=\"#5eead4\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>"
+ }
+]

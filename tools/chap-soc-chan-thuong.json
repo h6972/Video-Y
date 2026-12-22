@@ -1,0 +1,79 @@
+{
+ "phan-1": {
+  "phut": 10,
+  "ch": [
+   "00:00 Mở đầu",
+   "00:45 Sốc chấn thương là một cụm lâm sàng",
+   "01:23 Chết vì chảy máu xảy ra rất sớm",
+   "02:06 Rối loạn đông máu có ngay lúc nhập viện",
+   "03:01 Từ tam chứng tới kim cương chết người",
+   "03:59 Vì sao đặt ống sớm có thể làm ngừng tim",
+   "05:00 Chấn thương sọ não: không có huyết áp an toàn",
+   "05:45 Sốc thần kinh không phải sốc tuỷ",
+   "06:26 Phân biệt các loại sốc trong chấn thương",
+   "07:05 Năm cái bẫy khi nhận diện",
+   "07:48 Tình huống: ngã cao 4 mét",
+   "08:34 Năm thông điệp mang về"
+  ]
+ },
+ "phan-2": {
+  "phut": 11,
+  "ch": [
+   "00:00 Mở đầu",
+   "00:45 Từ tam chứng tới ACS TQIP 2026",
+   "01:37 xABCDE: chặn chảy máu trước",
+   "02:33 Khi nào kích hoạt quy trình chảy máu khối lượng lớn",
+   "03:20 Đích huyết áp theo kiểu tổn thương (trước khi cầm máu xong)",
+   "04:32 Ngừng dịch tinh thể khi bắt đầu truyền máu",
+   "05:07 Máu toàn phần hay 1:1:1",
+   "05:56 Máu toàn phần: phân tích gộp Ibrahim 2026",
+   "06:46 Nữ tuổi sinh đẻ: truyền RhD dương, đừng chờ",
+   "07:23 Acid tranexamic, calci và tạm dừng đánh giá (ACS 2026)",
+   "08:42 Những thứ đã bỏ",
+   "09:27 Tình huống: người cao tuổi dùng chẹn beta",
+   "10:15 Năm thông điệp mang về"
+  ]
+ },
+ "phan-3": {
+  "phut": 9,
+  "ch": [
+   "00:00 Mở đầu",
+   "00:37 Phẫu thuật kiểm soát tổn thương: khi nào và ICU làm gì",
+   "01:32 Gãy khung chậu mất ổn định huyết động: WSES độ IV",
+   "02:18 REBOA: các hội không thống nhất",
+   "03:24 Mở ngực cấp cứu: ai được lợi",
+   "04:06 Dấu hiệu sống và quy tắc 4E",
+   "04:48 Ngừng tim do chấn thương: nguyên nhân hồi phục được",
+   "05:21 Ngừng tim do chấn thương: xử trí song song",
+   "06:19 Ngừng tim do chấn thương khác ngừng tim nội khoa",
+   "07:05 Tình huống: vết đâm ngực trái",
+   "07:53 Năm thông điệp mang về"
+  ]
+ },
+ "phan-4": {
+  "phut": 10,
+  "ch": [
+   "00:00 Mở đầu",
+   "00:34 Đa chấn thương có chấn thương sọ não: ai mổ trước",
+   "01:21 Chấn thương sọ não kèm sốc: các đích",
+   "02:20 Tổn thương tuỷ: WSES/EANS và AO Spine 2024",
+   "03:17 Sốc thần kinh: chọn vận mạch",
+   "04:03 Người cao tuổi, trẻ em, thai phụ",
+   "04:55 Hoá giải thuốc chống đông (ACS 2026)",
+   "05:53 Checklist 60 phút đầu",
+   "06:48 Sáu sai lầm thường gặp",
+   "07:28 Tình huống: khung chậu mất vững kèm GCS 8",
+   "08:35 Tổng kết loạt bài Sốc chấn thương"
+  ]
+ },
+ "ngan": {
+  "1": 39,
+  "2": 33,
+  "3": 41,
+  "4": 42,
+  "5": 36,
+  "6": 40,
+  "7": 30,
+  "8": 33
+ }
+}

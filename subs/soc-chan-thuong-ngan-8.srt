@@ -1,0 +1,19 @@
+1
+00:00:00,700 --> 00:00:05,379
+Tổn thương tuỷ cấp, có nên truyền methylprednisolone liều cao như ngày xưa?
+
+2
+00:00:06,829 --> 00:00:15,957
+Không. WSES và EANS 2024 khuyến cáo mạnh chống methylprednisolone liều cao trong tổn thương tuỷ.
+
+3
+00:00:16,157 --> 00:00:20,912
+Thuốc làm tăng nhiễm khuẩn, xuất huyết tiêu hoá, ARDS và tử vong.
+
+4
+00:00:21,112 --> 00:00:24,811
+Với chấn thương sọ não, BTF 4 xếp là chống chỉ định,
+
+5
+00:00:24,661 --> 00:00:28,769
+chứng cứ Level I. Xem trọn bài giảng ở link trong bio nhé!

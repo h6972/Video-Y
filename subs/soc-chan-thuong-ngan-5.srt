@@ -1,0 +1,19 @@
+1
+00:00:00,700 --> 00:00:06,540
+Mở ngực cấp cứu cứu được bao nhiêu người? Câu trả lời là 21%, hoặc gần như không ai.
+
+2
+00:00:07,990 --> 00:00:14,478
+Vết thương thấu ngực, mất mạch nhưng còn dấu hiệu sống: 21,3% sống, khuyến cáo mạnh.
+
+3
+00:00:14,678 --> 00:00:19,845
+Chấn thương kín không còn dấu hiệu sống: chỉ 0,7%, khuyến cáo chống.
+
+4
+00:00:20,045 --> 00:00:24,837
+ERC 2025 thêm quy tắc 4E: người có năng lực, dụng cụ, môi trường,
+
+5
+00:00:24,687 --> 00:00:31,337
+và không quá 15 phút từ khi mất dấu hiệu sinh tồn. Xem trọn bài giảng ở link trong bio nhé!

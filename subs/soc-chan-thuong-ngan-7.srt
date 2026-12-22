@@ -1,0 +1,19 @@
+1
+00:00:00,700 --> 00:00:06,428
+Liệt tứ chi, huyết áp 72, mạch 58. Sốc thần kinh, xong. Đúng không?
+
+2
+00:00:07,878 --> 00:00:13,068
+Chưa chắc. Tổn thương trên T6 làm mất bù trừ giao cảm: người bệnh không tăng nhịp,
+
+3
+00:00:12,918 --> 00:00:14,236
+không co mạch được.
+
+4
+00:00:14,436 --> 00:00:19,470
+Nên dù đang chảy máu, mạch vẫn chậm. Sốc thần kinh có thể che sốc mất máu.
+
+5
+00:00:19,670 --> 00:00:26,159
+Luôn tìm nguồn chảy máu trước khi quy tụt huyết áp cho tuỷ. Xem trọn bài giảng ở link trong bio nhé!

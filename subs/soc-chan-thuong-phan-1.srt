@@ -1,0 +1,555 @@
+1
+00:00:04,900 --> 00:00:09,099
+Thưa quý đồng nghiệp, chào mừng quý vị đến với chuyên đề thứ tám của seri Sốc:
+
+2
+00:00:08,949 --> 00:00:09,930
+sốc chấn thương.
+
+3
+00:00:10,130 --> 00:00:15,852
+Hãy bắt đầu bằng một người bệnh: nam 45 tuổi, tai nạn xe máy, huyết áp 78 trên 50,
+
+4
+00:00:15,702 --> 00:00:21,560
+mạch 128, khung chậu mất vững, tri giác lơ mơ. Câu hỏi đầu tiên: đây chỉ là mất máu?
+
+5
+00:00:21,760 --> 00:00:25,643
+Phần một trả lời bằng sinh lý bệnh: vì sao người chấn thương chết sớm,
+
+6
+00:00:25,493 --> 00:00:27,937
+vì sao đông máu hỏng ngay từ lúc nhập viện,
+
+7
+00:00:27,787 --> 00:00:31,510
+và vì sao calci được xếp ngang hàng với nhiệt độ, toan và đông máu.
+
+8
+00:00:31,710 --> 00:00:36,016
+Chúng ta cũng sẽ thấy vì sao đặt ống nội khí quản sớm có thể làm ngừng tim,
+
+9
+00:00:35,866 --> 00:00:40,837
+và vì sao chấn thương sọ não và tuỷ đảo ngược nhiều nguyên tắc quen thuộc. Phần sinh lý
+
+10
+00:00:40,687 --> 00:00:43,164
+chung của sốc mất máu đã có ở chuyên đề 4,
+
+11
+00:00:43,014 --> 00:00:44,660
+ở đây chỉ nhắc lại khi cần.
+
+12
+00:00:46,110 --> 00:00:51,593
+ATLS bản 11 không xem sốc chấn thương là một loại sốc riêng. Mất máu là nguyên nhân thường gặp nhất,
+
+13
+00:00:51,443 --> 00:00:52,980
+nhưng không phải duy nhất.
+
+14
+00:00:53,180 --> 00:00:57,689
+Có thể chồng sốc tắc nghẽn: tràn khí màng phổi áp lực, tràn máu màng phổi áp lực,
+
+15
+00:00:57,539 --> 00:01:02,210
+chèn ép tim. Những trường hợp này không đáp ứng truyền máu cho tới khi được giải áp.
+
+16
+00:01:02,410 --> 00:01:06,954
+Có thể có sốc tim do chấn thương tim kín: từ loạn nhịp nhẹ tới suy tim. Ở người già,
+
+17
+00:01:06,804 --> 00:01:10,720
+nhồi máu cơ tim có khi xảy ra trước và chính là nguyên nhân gây tai nạn.
+
+18
+00:01:10,920 --> 00:01:11,846
+Và sốc phân bố,
+
+19
+00:01:11,696 --> 00:01:16,344
+mà cơ chế thường gặp nhất ở người chấn thương là tổn thương tuỷ sống gây sốc thần kinh.
+
+20
+00:01:16,194 --> 00:01:18,050
+Mỗi loại cần một can thiệp riêng,
+
+21
+00:01:17,900 --> 00:01:20,170
+nên khi người bệnh không đáp ứng hồi sức,
+
+22
+00:01:20,020 --> 00:01:22,910
+việc đầu tiên là đi tìm nguyên nhân không do mất máu.
+
+23
+00:01:24,360 --> 00:01:29,134
+Nghiên cứu PROMMTT ở 10 trung tâm chấn thương cấp một của Mỹ theo dõi những người bệnh
+
+24
+00:01:28,984 --> 00:01:31,070
+truyền từ 3 đơn vị máu trong 24 giờ.
+
+25
+00:01:31,270 --> 00:01:36,980
+60% số tử vong do xuất huyết xảy ra trong 3 giờ đầu, 81% trong 6 giờ,
+
+26
+00:01:36,830 --> 00:01:42,460
+94% trong 24 giờ. Trung vị từ lúc nhập viện tới tử vong chỉ 2,6 giờ.
+
+27
+00:01:42,660 --> 00:01:44,333
+ERC 2025 tổng hợp:
+
+28
+00:01:44,183 --> 00:01:51,776
+tử vong chấn thương có thể phòng được trước viện là 15,1% ở đô thị Đức, 29% ở đô thị Mỹ,
+
+29
+00:01:51,626 --> 00:01:56,090
+20% ở Úc, và chảy máu ồ ạt là nguyên nhân hàng đầu.
+
+30
+00:01:56,290 --> 00:02:01,081
+Hệ quả thực hành rất rõ: mọi quyết định trong giờ đầu phải được đo bằng phút. Cầm máu,
+
+31
+00:02:00,931 --> 00:02:05,560
+truyền máu và đưa người bệnh tới nơi cầm máu dứt điểm là cuộc chạy đua với đồng hồ.
+
+32
+00:02:07,010 --> 00:02:07,700
+Năm 2003,
+
+33
+00:02:07,550 --> 00:02:12,740
+Brohi lấy mẫu máu động mạch ngay khi người bệnh tới khoa cấp cứu và thấy 24,4% người
+
+34
+00:02:12,590 --> 00:02:16,460
+chấn thương nặng đã có rối loạn đông máu cấp. Điều quan trọng:
+
+35
+00:02:16,310 --> 00:02:20,360
+tình trạng này không tương quan với lượng dịch truyền trước viện,
+
+36
+00:02:20,210 --> 00:02:21,980
+trung vị chỉ 800 mi li lít.
+
+37
+00:02:22,180 --> 00:02:30,104
+Tỉ lệ tăng theo độ nặng: 10,8% khi điểm ISS từ 15 trở xuống, 33,1% khi trên 15,
+
+38
+00:02:29,954 --> 00:02:32,170
+và 61,7% khi trên 45.
+
+39
+00:02:32,370 --> 00:02:36,129
+Tử vong ở nhóm có rối loạn đông máu là 46%, so với 10,9%,
+
+40
+00:02:35,979 --> 00:02:40,878
+và yếu tố này dự báo tử vong độc lập với độ nặng tổn thương. Nói cách khác,
+
+41
+00:02:40,728 --> 00:02:45,880
+đông máu hỏng là hậu quả của chính chấn thương và sốc, không chỉ của pha loãng.
+
+42
+00:02:46,080 --> 00:02:49,251
+Nhưng dịch tinh thể làm tình hình nặng thêm:
+
+43
+00:02:49,101 --> 00:02:54,538
+trên 1,5 đến 2 lít liên quan tăng tử vong. Ngay cả hỗn hợp 1:1:1 cũng chỉ đạt
+
+44
+00:02:54,388 --> 00:03:01,060
+hematocrit 29% và 65% yếu tố đông máu. Đây là nền cho lập luận ủng hộ máu toàn phần ở phần hai.
+
+45
+00:03:02,510 --> 00:03:06,180
+Tam chứng tử vong kinh điển gồm hạ thân nhiệt dưới 35 độ,
+
+46
+00:03:06,030 --> 00:03:11,553
+toan máu và rối loạn đông máu. Năm 2020, Ditzel đề xuất thêm đỉnh thứ tư: hạ calci máu,
+
+47
+00:03:11,403 --> 00:03:13,220
+thành kim cương chết người.
+
+48
+00:03:13,420 --> 00:03:19,409
+Điều bất ngờ là khoảng 55 đến 56% người chấn thương đã hạ calci ngay khi vào cấp cứu,
+
+49
+00:03:19,259 --> 00:03:24,493
+trước khi nhận bất kỳ chế phẩm máu nào. Ở người truyền máu khối lượng lớn,
+
+50
+00:03:24,343 --> 00:03:26,210
+tỉ lệ lên tới 85 đến 97%.
+
+51
+00:03:26,410 --> 00:03:30,710
+Truyền máu làm nặng thêm vì citrat: một đơn vị hồng cầu chứa 3 gam citrat,
+
+52
+00:03:30,560 --> 00:03:35,028
+gần gấp đôi một đơn vị máu toàn phần. Truyền nhanh hơn một đơn vị mỗi 5 phút,
+
+53
+00:03:34,878 --> 00:03:37,440
+hoặc chức năng gan giảm, citrat sẽ tích tụ.
+
+54
+00:03:37,640 --> 00:03:39,774
+Hạ calci liên quan tăng tử vong;
+
+55
+00:03:39,624 --> 00:03:45,168
+ngưỡng calci ion hoá dưới 0,88 mi li mol mỗi lít làm tử vong tăng gấp 3 lần. Calci thấp
+
+56
+00:03:45,018 --> 00:03:47,710
+còn làm giảm co bóp cơ tim và kéo dài QT.
+
+57
+00:03:47,910 --> 00:03:52,604
+Một bẫy xét nghiệm cần nhớ: mẫu ROTEM và TEG được tái calci hoá trước khi chạy,
+
+58
+00:03:52,454 --> 00:03:58,700
+nên kết quả có thể bình thường trong khi người bệnh đang hạ calci. Phải đo calci ion hoá trên máy khí máu.
+
+59
+00:04:00,150 --> 00:04:05,334
+Người mất máu ồ ạt còn giữ được huyết áp là nhờ co mạch do catecholamine. Thuốc khởi mê
+
+60
+00:04:05,184 --> 00:04:06,780
+cắt đứt cơ chế bù trừ đó.
+
+61
+00:04:06,980 --> 00:04:13,005
+Thông khí áp lực dương làm giảm thêm hồi lưu tĩnh mạch vốn đã cạn. Kết quả là tụt huyết áp ngay sau đặt ống,
+
+62
+00:04:12,855 --> 00:04:13,930
+có khi ngừng tim.
+
+63
+00:04:14,130 --> 00:04:20,097
+Ferrada và cộng sự trên Lancet 2025 tổng hợp rằng trì hoãn đặt ống để cầm máu và truyền
+
+64
+00:04:19,947 --> 00:04:25,848
+máu trước liên quan giảm tử vong 24 giờ và 30 ngày. ERC 2025 dẫn nghiên cứu quan sát ở
+
+65
+00:04:25,698 --> 00:04:29,057
+người chảy máu ồ ạt có huyết áp tâm thu dưới 90:
+
+66
+00:04:28,907 --> 00:04:33,270
+ưu tiên tuần hoàn trước đường thở cho tử vong 30 ngày thấp hơn.
+
+67
+00:04:33,470 --> 00:04:37,676
+Khi buộc phải đặt ống, dùng ketamin hoặc etomidat thay propofol, giảm liều,
+
+68
+00:04:37,526 --> 00:04:39,514
+cân nhắc truyền máu trước khởi mê,
+
+69
+00:04:39,364 --> 00:04:45,300
+cho oxy thụ động hoặc dụng cụ trên thanh môn trong lúc chờ. Can thiệp mạch cầm máu có thể làm dưới an thần.
+
+70
+00:04:45,500 --> 00:04:50,630
+Một điểm rất hay gặp: người sốc mất máu nặng lơ mơ thường do giảm tưới máu não,
+
+71
+00:04:50,480 --> 00:04:56,052
+không phải chấn thương sọ não. Hồi sức tuần hoàn có thể phục hồi tri giác mà không cần
+
+72
+00:04:55,902 --> 00:04:57,502
+đặt ống ngay. Dĩ nhiên,
+
+73
+00:04:57,352 --> 00:04:59,330
+vẫn phải tránh SpO₂ dưới 90%.
+
+74
+00:05:00,780 --> 00:05:07,890
+Bây giờ đến não. Nghiên cứu EPIC của Spaite năm 2017 trên 3.844 người chấn thương sọ não vừa và nặng.
+
+75
+00:05:08,090 --> 00:05:12,583
+Quan hệ giữa huyết áp tâm thu thấp nhất trước viện, trong khoảng 40 đến 119,
+
+76
+00:05:12,433 --> 00:05:15,840
+và nguy cơ tử vong là một đường thẳng, không có điểm uốn.
+
+77
+00:05:16,040 --> 00:05:20,830
+Mỗi 10 mi li mét thuỷ ngân tăng thêm giảm 18,8% odds tử vong.
+
+78
+00:05:21,030 --> 00:05:26,326
+Nghĩa là tụt từ 110 xuống 100 nguy hiểm ngang tụt từ 90 xuống 80. Ngưỡng 90 quen thuộc
+
+79
+00:05:26,176 --> 00:05:28,540
+không phải là ngưỡng an toàn với não.
+
+80
+00:05:28,740 --> 00:05:33,450
+Thiếu oxy trước viện làm odds tử vong tăng gần gấp đôi, độc lập với huyết áp.
+
+81
+00:05:33,650 --> 00:05:35,278
+Đây là nghiên cứu quan sát,
+
+82
+00:05:35,128 --> 00:05:39,985
+chưa chứng minh nâng huyết áp lên đích cao hơn cải thiện sống còn. Nhưng nó giải thích
+
+83
+00:05:39,835 --> 00:05:43,817
+vì sao các hội bỏ hạ huyết áp cho phép khi có chấn thương sọ não nặng,
+
+84
+00:05:43,667 --> 00:05:45,240
+như ta sẽ thấy ở phần hai.
+
+85
+00:05:46,690 --> 00:05:51,255
+Hai thuật ngữ hay bị dùng lẫn. Sốc thần kinh là sốc phân bố do suy tự chủ cấp;
+
+86
+00:05:51,105 --> 00:05:54,256
+sốc tuỷ là mất phản xạ thoáng qua sau tổn thương tuỷ,
+
+87
+00:05:54,106 --> 00:05:56,520
+không phải một tình trạng sốc tuần hoàn.
+
+88
+00:05:56,720 --> 00:05:59,956
+Sốc thần kinh xảy ra khi tổn thương tại hoặc trên T6,
+
+89
+00:05:59,806 --> 00:06:05,021
+vì đường ra giao cảm tới tim và giường mạch tạng nằm ở cột trung gian bên từ T1 tới L2.
+
+90
+00:06:04,871 --> 00:06:06,710
+Sốc tuỷ gặp ở bất kỳ mức nào.
+
+91
+00:06:06,910 --> 00:06:09,591
+Sốc thần kinh biểu hiện tụt huyết áp, nhịp chậm,
+
+92
+00:06:09,441 --> 00:06:14,020
+da ấm và rối loạn điều nhiệt. Sốc tuỷ là mất phản xạ hành – hang, bí tiểu, liệt mềm.
+
+93
+00:06:14,220 --> 00:06:19,113
+Điểm nguy hiểm nhất của sốc thần kinh: mất phản xạ áp lực và giảm tiết norepinephrine,
+
+94
+00:06:18,963 --> 00:06:24,627
+nên người bệnh không thể tăng nhịp hay co mạch bù trừ. Dây X chiếm ưu thế có thể gây nhịp chậm nặng,
+
+95
+00:06:24,477 --> 00:06:25,730
+thậm chí vô tâm thu.
+
+96
+00:06:27,180 --> 00:06:31,275
+Bảng này giúp phân biệt nhanh tại giường. Sốc mất máu có mạch nhanh và da lạnh,
+
+97
+00:06:31,125 --> 00:06:35,570
+nhưng mạch có thể không nhanh ở người già, người dùng chẹn beta hay mang máy tạo nhịp.
+
+98
+00:06:35,770 --> 00:06:40,640
+Sốc thần kinh ngược lại: mạch chậm, da ấm. Sốc tắc nghẽn và sốc tim đều lạnh.
+
+99
+00:06:40,840 --> 00:06:45,719
+Dấu riêng: nguồn chảy máu trên khám và eFAST; tĩnh mạch cổ nổi, mất rì rào phế nang,
+
+100
+00:06:45,569 --> 00:06:50,223
+dịch màng tim với tắc nghẽn; liệt, tê, mất trương lực hậu môn với sốc thần kinh;
+
+101
+00:06:50,073 --> 00:06:53,150
+ST chênh lên hay block nhĩ thất với chấn thương tim.
+
+102
+00:06:53,350 --> 00:06:56,791
+Và đáp ứng: sốc tắc nghẽn không đỡ cho tới khi được giải áp,
+
+103
+00:06:56,641 --> 00:07:01,125
+sốc thần kinh chỉ đáp ứng một phần và cần vận mạch. Lưu ý ATLS: ở người hôn mê,
+
+104
+00:07:00,975 --> 00:07:05,020
+rất khó chẩn đoán sốc thần kinh vì không khám được thiếu hụt thần kinh.
+
+105
+00:07:06,470 --> 00:07:08,478
+Cái bẫy thứ nhất và nguy hiểm nhất:
+
+106
+00:07:08,328 --> 00:07:12,778
+thấy liệt và nhịp chậm rồi quy hết tụt huyết áp cho sốc thần kinh. Người bệnh tổn
+
+107
+00:07:12,628 --> 00:07:14,689
+thương tuỷ có thể đồng thời mất máu,
+
+108
+00:07:14,539 --> 00:07:15,964
+và vì không bù trừ được,
+
+109
+00:07:15,814 --> 00:07:20,370
+họ không có nhịp nhanh dù đang chảy máu. Luôn tìm và loại trừ nguồn chảy máu trước.
+
+110
+00:07:20,570 --> 00:07:23,644
+Thứ hai: lơ mơ ở người sốc nặng thường do giảm tưới máu,
+
+111
+00:07:23,494 --> 00:07:25,680
+không nhất thiết là chấn thương sọ não.
+
+112
+00:07:25,880 --> 00:07:30,794
+Thứ ba: người già có sinh hiệu đánh lừa vì chẹn beta, chẹn kênh calci, máy tạo nhịp;
+
+113
+00:07:30,644 --> 00:07:33,630
+chảy máu khung chậu ở người già rất hay bị bỏ sót.
+
+114
+00:07:33,830 --> 00:07:34,410
+Thứ tư:
+
+115
+00:07:34,260 --> 00:07:40,309
+thai phụ khoẻ mạnh có thể mất 1.200 đến 1.500 mi li lít máu trước khi có dấu hiệu giảm thể tích,
+
+116
+00:07:40,159 --> 00:07:42,460
+trong khi tưới máu tử cung đã giảm.
+
+117
+00:07:42,660 --> 00:07:43,223
+Thứ năm:
+
+118
+00:07:43,073 --> 00:07:47,770
+rượu và chất gây nghiện làm tri giác không còn là thước đo đáng tin của đáp ứng hồi sức.
+
+119
+00:07:49,220 --> 00:07:55,359
+Tình huống. Nữ 30 tuổi ngã cao 4 mét, liệt tứ chi mức C5. Huyết áp 72 trên 40, mạch 58,
+
+120
+00:07:55,209 --> 00:07:58,250
+chi ấm. FAST có dịch quanh lách lượng vừa.
+
+121
+00:07:58,450 --> 00:07:59,960
+Nhận định nào đúng nhất?
+
+122
+00:08:00,160 --> 00:08:02,950
+Quý vị có thể tạm dừng video để suy nghĩ.
+
+123
+00:08:11,550 --> 00:08:15,030
+Đáp án là C. Tổn thương C5 nằm trên T6 nên có sốc thần kinh,
+
+124
+00:08:14,880 --> 00:08:18,749
+giải thích mạch chậm và chi ấm. Nhưng chính vì mất bù trừ giao cảm,
+
+125
+00:08:18,599 --> 00:08:21,414
+người bệnh không thể tăng nhịp dù đang chảy máu,
+
+126
+00:08:21,264 --> 00:08:24,855
+và FAST đã cho thấy nguồn chảy máu ở lách. Đây là sốc hỗn hợp:
+
+127
+00:08:24,705 --> 00:08:29,129
+cầm máu và truyền máu trước, vận mạch chỉ là cầu nối. Sốc tuỷ là mất phản xạ,
+
+128
+00:08:28,979 --> 00:08:34,180
+không giải thích tụt huyết áp. Chúng ta sẽ quay lại ca này ở phần bốn để bàn đích huyết áp.
+
+129
+00:08:35,630 --> 00:08:39,849
+Tóm lại, thứ nhất: sốc chấn thương là một cụm lâm sàng. Mất máu thường gặp nhất,
+
+130
+00:08:39,699 --> 00:08:42,900
+nhưng luôn phải tìm sốc tắc nghẽn, sốc tim và sốc thần kinh.
+
+131
+00:08:43,100 --> 00:08:47,330
+Thứ hai: 60% tử vong do chảy máu xảy ra trong 3 giờ đầu.
+
+132
+00:08:47,530 --> 00:08:51,924
+Thứ ba: một phần tư người chấn thương nặng đã có rối loạn đông máu ngay lúc nhập viện,
+
+133
+00:08:51,774 --> 00:08:52,960
+không do dịch truyền.
+
+134
+00:08:53,160 --> 00:08:55,762
+Thứ tư: kim cương chết người thêm hạ calci,
+
+135
+00:08:55,612 --> 00:08:58,670
+và khoảng một nửa đã hạ calci trước khi truyền máu.
+
+136
+00:08:58,870 --> 00:09:02,388
+Thứ năm: tuần hoàn trước đường thở ở người chảy máu ồ ạt,
+
+137
+00:09:02,238 --> 00:09:06,525
+và với não và tuỷ thì không có huyết áp thấp nào là an toàn. Phần hai:
+
+138
+00:09:06,375 --> 00:09:11,489
+60 phút đầu và hồi sức kiểm soát tổn thương theo ACS 2026. Cảm ơn quý đồng nghiệp đã
+
+139
+00:09:11,339 --> 00:09:13,380
+theo dõi Thư Viện Y Khoa Online.

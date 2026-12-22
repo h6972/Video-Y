@@ -1,0 +1,511 @@
+1
+00:00:04,900 --> 00:00:09,290
+Thưa quý đồng nghiệp, chào mừng quý vị đến với phần cuối của loạt bài Sốc chấn thương.
+
+2
+00:00:09,490 --> 00:00:14,224
+Phần hai đã cho thấy chấn thương sọ não và tổn thương tuỷ đảo ngược logic hạ huyết áp
+
+3
+00:00:14,074 --> 00:00:15,680
+cho phép. Phần này đi tiếp:
+
+4
+00:00:15,530 --> 00:00:19,240
+trình tự mổ, đích thần kinh, và chọn vận mạch trong sốc thần kinh.
+
+5
+00:00:19,440 --> 00:00:23,503
+Sau đó là ba nhóm đặc biệt, người cao tuổi, trẻ em, thai phụ,
+
+6
+00:00:23,353 --> 00:00:26,390
+cùng hoá giải thuốc chống đông theo ACS 2026.
+
+7
+00:00:26,590 --> 00:00:29,975
+Cuối cùng, chúng ta gom tất cả thành một checklist 60 phút đầu,
+
+8
+00:00:29,825 --> 00:00:33,620
+điểm lại những sai lầm thường gặp, và giải ca bệnh mở đầu của phần một.
+
+9
+00:00:35,070 --> 00:00:39,569
+WSES 2019 trả lời câu hỏi ai mổ trước bằng đồng thuận 100%:
+
+10
+00:00:39,419 --> 00:00:45,540
+người có chảy máu đe doạ tính mạng phải được mổ hoặc can thiệp mạch cầm máu ngay.
+
+11
+00:00:45,740 --> 00:00:49,058
+Sau đó đánh giá GCS vận động, đồng tử, chụp CT sọ,
+
+12
+00:00:48,908 --> 00:00:52,290
+và mổ thần kinh khẩn sau khi đã kiểm soát chảy máu.
+
+13
+00:00:52,490 --> 00:00:56,880
+Nếu cơ sở có quy trình và phòng mổ lai, có thể mổ đa hệ thống đồng thời.
+
+14
+00:00:57,080 --> 00:01:02,192
+Với tổn thương tuỷ, WSES và EANS 2024 cũng đặt cầm máu lên trước,
+
+15
+00:01:02,042 --> 00:01:07,536
+luôn giữ thẳng trục cột sống khi đặt tư thế mổ cấp cứu, và mổ giải ép,
+
+16
+00:01:07,386 --> 00:01:15,094
+cố định tốt nhất trong 24 giờ sau khi đã kiểm soát tình trạng đe doạ tính mạng. Thử nghiệm STASCIS:
+
+17
+00:01:14,944 --> 00:01:20,590
+mổ trong 24 giờ cho 19,8% cải thiện từ hai bậc AIS trở lên, so với 8,8%.
+
+18
+00:01:22,040 --> 00:01:27,521
+Đích tưới máu não: CPP từ 60 trở lên theo WSES, 60 đến 70 theo BTF 4,
+
+19
+00:01:27,371 --> 00:01:34,244
+và điều trị khi ICP trên 22. BTF 4 cảnh báo không đẩy CPP trên 70 bằng dịch và vận mạch
+
+20
+00:01:34,094 --> 00:01:36,330
+vì tăng nguy cơ suy hô hấp.
+
+21
+00:01:36,530 --> 00:01:41,104
+Khí máu: PaO₂ 60 đến 100, PaCO₂ 35 đến 40. Không tăng thông khí dự phòng,
+
+22
+00:01:40,954 --> 00:01:44,619
+vì co mạch não và giảm hồi lưu ở người đang giảm thể tích;
+
+23
+00:01:44,469 --> 00:01:48,680
+chỉ giảm PaCO₂ tạm thời kèm liệu pháp thẩm thấu khi có dấu tụt kẹt.
+
+24
+00:01:48,880 --> 00:01:53,687
+Hemoglobin: truyền khi dưới 7 trong lúc đang cầm máu. Sau cầm máu,
+
+25
+00:01:53,537 --> 00:01:59,826
+ACS 2026 dựa trên thử nghiệm TRAIN khuyên cân nhắc truyền khi hemoglobin từ 9 trở xuống
+
+26
+00:01:59,676 --> 00:02:02,790
+ở chấn thương sọ não và xuất huyết nội sọ.
+
+27
+00:02:02,990 --> 00:02:08,260
+Tiểu cầu trên 50 nghìn khi cầm máu, cao hơn nếu mổ thần kinh, kể cả đặt đầu dò ICP.
+
+28
+00:02:08,460 --> 00:02:09,232
+Thẩm thấu:
+
+29
+00:02:09,082 --> 00:02:14,392
+BTF 4 giữ mannitol 0,25 đến 1 gam mỗi ký và tránh tụt huyết áp. Và không corticoid:
+
+30
+00:02:14,242 --> 00:02:19,490
+methylprednisolone liều cao làm tăng tử vong, chống chỉ định với chứng cứ Level I.
+
+31
+00:02:20,940 --> 00:02:26,753
+Hai hướng dẫn năm 2024 nhìn tổn thương tuỷ từ hai góc. WSES và EANS viết cho bối cảnh
+
+32
+00:02:26,603 --> 00:02:28,685
+đa chấn thương đang chảy máu:
+
+33
+00:02:28,535 --> 00:02:33,682
+huyết áp trung bình trên 85, kể cả khi đang cầm máu và mổ cột sống cấp cứu;
+
+34
+00:02:33,532 --> 00:02:36,280
+thấp hơn chỉ trong thời gian ngắn nhất.
+
+35
+00:02:36,480 --> 00:02:41,607
+AO Spine 2024 viết cho tổn thương tuỷ nói chung: tối thiểu 75 đến 80,
+
+36
+00:02:41,457 --> 00:02:45,213
+không chủ động vượt 90 đến 95, trong 3 đến 7 ngày,
+
+37
+00:02:45,063 --> 00:02:52,930
+nhưng không dùng thuốc hạ áp khi huyết áp tự nhiên trên 95. 24 đến 72 giờ đầu có lẽ là giai đoạn nhạy nhất.
+
+38
+00:02:53,130 --> 00:02:59,474
+WSES và EANS còn đặt đích máu: hemoglobin dưới 7 thì truyền, tiểu cầu trên 50 nghìn,
+
+39
+00:02:59,324 --> 00:03:01,908
+75 đến 100 nghìn khi mổ cột sống,
+
+40
+00:03:01,758 --> 00:03:06,480
+PT và aPTT dưới 1,5 lần chứng. AO Spine không đề cập phần này.
+
+41
+00:03:06,680 --> 00:03:12,840
+Và methylprednisolone liều cao theo NASCIS: WSES và EANS khuyến cáo mạnh chống dùng,
+
+42
+00:03:12,690 --> 00:03:16,990
+vì tăng nhiễm khuẩn, xuất huyết tiêu hoá, ARDS và tử vong.
+
+43
+00:03:18,440 --> 00:03:23,908
+Izzy 2024 khuyên phối hợp dịch với vận mạch có tác dụng an pha một và bê ta một để xử
+
+44
+00:03:23,758 --> 00:03:28,599
+trí đồng thời tụt huyết áp và nhịp chậm. Theo nhận định của người soạn bài,
+
+45
+00:03:28,449 --> 00:03:31,790
+norepinephrin là lựa chọn hợp lý vì đáp ứng cả hai.
+
+46
+00:03:31,990 --> 00:03:34,426
+Phenylephrin chỉ có tác dụng an pha một,
+
+47
+00:03:34,276 --> 00:03:38,311
+nên dùng thận trọng khi tổn thương trên T6 vì gây nhịp chậm phản xạ;
+
+48
+00:03:38,161 --> 00:03:41,340
+chỉ cân nhắc ở tổn thương ngực thấp chỉ có giãn mạch.
+
+49
+00:03:41,540 --> 00:03:44,690
+AO Spine để bác sĩ điều trị tự chọn vận mạch,
+
+50
+00:03:44,540 --> 00:03:50,690
+nhưng phần bàn luận ghi nhận dopamin liên quan biến chứng tim mạch nhiều hơn phenylephrin,
+
+51
+00:03:50,540 --> 00:03:54,890
+ví dụ nghiên cứu Inoue 69,2% so với 46,5%, nhất là ở người già.
+
+52
+00:03:55,090 --> 00:03:59,487
+Một điểm thường bị bỏ qua: bất động cột sống cổ bảo vệ tuỷ ở chấn thương kín,
+
+53
+00:03:59,337 --> 00:04:02,520
+nhưng làm tăng tử vong ở vết thương xuyên thấu vùng cổ.
+
+54
+00:04:03,970 --> 00:04:09,390
+Người trên 65 tuổi: sinh hiệu có thể bình thường dù đang sốc, vì chẹn beta, thuốc hạ áp,
+
+55
+00:04:09,240 --> 00:04:14,540
+máy tạo nhịp. Dùng ngưỡng chỉ số sốc 0,9, hỏi ngay thuốc chống đông và kháng tiểu cầu,
+
+56
+00:04:14,390 --> 00:04:19,690
+có thể cần huyết áp cao hơn, và sau cầm máu có thể lợi khi truyền ở hemoglobin dưới 8.
+
+57
+00:04:19,890 --> 00:04:22,320
+Trẻ em: không hạ huyết áp cho phép,
+
+58
+00:04:22,170 --> 00:04:27,986
+vì tụt huyết áp chỉ xuất hiện khi đã mất trên 40% thể tích máu. Mỗi đợt 15 đến 20 mi li
+
+59
+00:04:27,836 --> 00:04:30,331
+lít mỗi ký máu toàn phần hoặc 1:1:1,
+
+60
+00:04:30,181 --> 00:04:35,997
+acid tranexamic 25 mi li gam mỗi ký, tối đa 2 gam, và theo dõi calci ion hoá cùng kali,
+
+61
+00:04:35,847 --> 00:04:37,560
+vì máu dự trữ giàu kali.
+
+62
+00:04:37,760 --> 00:04:38,455
+Thai phụ:
+
+63
+00:04:38,305 --> 00:04:43,718
+điều trị mẹ là cách tốt nhất điều trị thai. Thai phụ khoẻ có thể mất 1.200 đến 1.500 mi
+
+64
+00:04:43,568 --> 00:04:45,714
+li lít máu trước khi có dấu hiệu,
+
+65
+00:04:45,564 --> 00:04:49,405
+trong khi thai đã có thể suy. Đẩy tử cung sang trái bằng tay,
+
+66
+00:04:49,255 --> 00:04:52,611
+kể cả khi phải giữ cột sống nằm ngửa, truyền máu sớm,
+
+67
+00:04:52,461 --> 00:04:54,850
+và làm Kleihauer-Betke ở người Rh âm.
+
+68
+00:04:56,300 --> 00:04:59,368
+Hoá giải chống đông đã có ở chuyên đề 4;
+
+69
+00:04:59,218 --> 00:05:03,088
+đây là bản cập nhật theo ACS 2026. Kháng vitamin K:
+
+70
+00:05:02,938 --> 00:05:08,923
+PCC bốn yếu tố 25 đến 50 đơn vị mỗi ký theo INR, hoặc liều cố định 1.500 đơn vị,
+
+71
+00:05:08,773 --> 00:05:11,039
+kèm vitamin K tĩnh mạch chậm;
+
+72
+00:05:10,889 --> 00:05:15,780
+ATLS 11 ghi liều 5 đến 10 mi li gam. Huyết tương chỉ là hàng hai.
+
+73
+00:05:15,980 --> 00:05:21,894
+Thuốc ức chế Xa: PCC bốn yếu tố 25 đơn vị mỗi ký cho chảy máu nhỏ, 50 cho chảy máu lớn,
+
+74
+00:05:21,744 --> 00:05:28,850
+hoặc cố định 3.000 đơn vị. Không dùng huyết tương. Andexanet đã rút khỏi thị trường Mỹ tháng 12 năm 2025.
+
+75
+00:05:29,050 --> 00:05:33,427
+Dabigatran: idarucizumab 5 gam tĩnh mạch; PCC hàng hai;
+
+76
+00:05:33,277 --> 00:05:37,040
+lọc máu loại được khoảng 60% trong 2 đến 3 giờ.
+
+77
+00:05:37,240 --> 00:05:41,074
+Kháng tiểu cầu kèm xuất huyết nội sọ cần mổ: truyền tiểu cầu;
+
+78
+00:05:40,924 --> 00:05:45,725
+aspirin thường một liều là đủ, ticagrelor trong 24 giờ sau liều khó hoá giải,
+
+79
+00:05:45,575 --> 00:05:48,201
+và có thể cân nhắc một liều DDAVP. Lưu ý:
+
+80
+00:05:48,051 --> 00:05:52,610
+xét nghiệm đông máu thường quy không dùng đơn độc để quyết định hoá giải.
+
+81
+00:05:54,060 --> 00:05:58,264
+Gom lại thành checklist 60 phút đầu. Một: cầm máu ngoài và đai chậu. Hai:
+
+82
+00:05:58,114 --> 00:06:03,650
+gọi đội chấn thương và kích hoạt quy trình chảy máu khối lượng lớn theo chỉ số sốc hoặc điểm ABC.
+
+83
+00:06:03,850 --> 00:06:09,163
+Ba: hai đường truyền lớn trên cơ hoành, lấy hai mẫu định nhóm, đông máu, fibrinogen,
+
+84
+00:06:09,013 --> 00:06:14,264
+khí máu có lactate, calci ion hoá, kali. Bốn: acid tranexamic 2 gam nếu dưới 3 giờ,
+
+85
+00:06:14,114 --> 00:06:19,120
+ngừng tinh thể, truyền máu toàn phần hoặc 1:1:1 qua máy truyền nhanh có làm ấm.
+
+86
+00:06:19,320 --> 00:06:25,206
+Năm: calci sau mỗi từ 2 đơn vị qua đường riêng. Sáu: đích huyết áp theo kiểu tổn thương,
+
+87
+00:06:25,056 --> 00:06:28,270
+tránh SpO₂ dưới 90%, trì hoãn đặt ống nếu được.
+
+88
+00:06:28,470 --> 00:06:31,455
+Bảy: eFAST tìm tràn khí, chèn ép tim, máu ổ bụng;
+
+89
+00:06:31,305 --> 00:06:35,448
+CT chỉ khi huyết áp tâm thu trên 60 và không cần can thiệp ngay. Tám:
+
+90
+00:06:35,298 --> 00:06:40,540
+không đáp ứng thì đi mổ, nút mạch hoặc chuyển viện, và tìm nguyên nhân không do mất máu.
+
+91
+00:06:40,740 --> 00:06:43,921
+Chín: hoá giải thuốc chống đông theo loại thuốc. Mười:
+
+92
+00:06:43,771 --> 00:06:47,850
+tạm dừng đánh giá sau 20 đến 40 đơn vị, dừng quy trình khi đã cầm máu.
+
+93
+00:06:49,300 --> 00:06:53,798
+Sáu sai lầm thường gặp nhất. Một: truyền dịch tinh thể lít nối lít để đạt huyết áp,
+
+94
+00:06:53,648 --> 00:06:55,370
+thay vì cầm máu và truyền máu.
+
+95
+00:06:55,570 --> 00:07:00,360
+Hai: áp dụng hạ huyết áp cho phép cho người có chấn thương sọ não nặng, tổn thương tuỷ,
+
+96
+00:07:00,210 --> 00:07:01,160
+hay cho trẻ em.
+
+97
+00:07:01,360 --> 00:07:05,350
+Ba: quy tụt huyết áp cho tổn thương tuỷ mà không đi tìm nguồn chảy máu.
+
+98
+00:07:05,550 --> 00:07:09,460
+Bốn: đặt ống ngay ở người sốc mất máu nặng với liều khởi mê đầy đủ.
+
+99
+00:07:09,660 --> 00:07:13,410
+Năm: quên calci, hoặc truyền calci chung đường với máu.
+
+100
+00:07:13,610 --> 00:07:16,297
+Sáu: methylprednisolone cho tổn thương tuỷ,
+
+101
+00:07:16,147 --> 00:07:21,076
+hoặc tăng thông khí dự phòng ở chấn thương sọ não. Ngoài ra còn những lỗi đã bàn:
+
+102
+00:07:20,926 --> 00:07:25,206
+acid tranexamic sau 3 giờ, nút mạch đơn thuần cho khung chậu đang sốc,
+
+103
+00:07:25,056 --> 00:07:27,920
+và ép tim kéo dài khi chưa xử trí nguyên nhân.
+
+104
+00:07:29,370 --> 00:07:34,459
+Quay lại ca bệnh mở đầu. Nam 45 tuổi, tai nạn xe máy 50 phút. GCS 8,
+
+105
+00:07:34,309 --> 00:07:37,365
+huyết áp 78 trên 50, mạch 128, SpO₂ 93%,
+
+106
+00:07:37,215 --> 00:07:42,377
+khung chậu mất vững. eFAST có ít dịch khoang Morison, không tràn khí,
+
+107
+00:07:42,227 --> 00:07:43,830
+không dịch màng tim.
+
+108
+00:07:44,030 --> 00:07:45,540
+Kế hoạch nào đúng nhất?
+
+109
+00:07:45,740 --> 00:07:48,450
+Quý vị có thể tạm dừng video để suy nghĩ.
+
+110
+00:07:57,050 --> 00:08:01,755
+Đáp án là C. Có chấn thương sọ não nặng nên bỏ hạ huyết áp cho phép,
+
+111
+00:08:01,605 --> 00:08:04,568
+nhắm huyết áp tâm thu khoảng 110 theo ACS,
+
+112
+00:08:04,418 --> 00:08:09,592
+hoặc tối thiểu trên 100 và huyết áp trung bình trên 80 theo WSES. Đai chậu,
+
+113
+00:08:09,442 --> 00:08:14,549
+truyền máu toàn phần hoặc 1:1:1, acid tranexamic 2 gam vì còn trong 3 giờ,
+
+114
+00:08:14,399 --> 00:08:20,310
+calci sau mỗi 2 đơn vị. Đây là WSES độ bốn: chèn gạc trước phúc mạc kèm cố định ngoài,
+
+115
+00:08:20,160 --> 00:08:26,205
+nút mạch nếu còn chảy; không REBOA theo EAST 2025. GCS 8 và thiếu oxy khiến cần đặt ống,
+
+116
+00:08:26,055 --> 00:08:31,296
+nhưng sau khi đã truyền máu và với liều khởi mê giảm. CT sọ sau khi cầm máu,
+
+117
+00:08:31,146 --> 00:08:34,310
+và nếu mổ thần kinh thì cần tiểu cầu cao hơn.
+
+118
+00:08:35,760 --> 00:08:39,304
+Khép lại loạt bài: sốc chấn thương là một cụm lâm sàng,
+
+119
+00:08:39,154 --> 00:08:42,390
+và 60% tử vong do chảy máu xảy ra trong 3 giờ đầu.
+
+120
+00:08:42,590 --> 00:08:46,048
+Kim cương chết người thêm hạ calci, và ở người chảy máu ồ ạt,
+
+121
+00:08:45,898 --> 00:08:47,620
+tuần hoàn đi trước đường thở.
+
+122
+00:08:47,820 --> 00:08:53,555
+Đích huyết áp thay đổi theo kiểu tổn thương: 90, khoảng 110 khi có chấn thương sọ não,
+
+123
+00:08:53,405 --> 00:08:59,010
+huyết áp trung bình trên 85 với tuỷ theo WSES, và trẻ em không hạ huyết áp cho phép.
+
+124
+00:08:59,210 --> 00:09:03,577
+Truyền máu toàn phần hoặc 1:1:1, acid tranexamic 2 gam trong 3 giờ,
+
+125
+00:09:03,427 --> 00:09:08,800
+calci sau mỗi 2 đơn vị; không dùng theo kinh nghiệm yếu tố bảy, fibrinogen hay PCC.
+
+126
+00:09:09,000 --> 00:09:12,012
+Và cuối cùng, kiểm soát nguồn chảy máu là đích thật sự;
+
+127
+00:09:11,862 --> 00:09:16,539
+ngừng tim do chấn thương cần phục hồi thể tích và giải áp trước ép tim. Cảm ơn quý đồng
+
+128
+00:09:16,389 --> 00:09:20,910
+nghiệp đã đồng hành cùng chuyên đề thứ tám của seri Sốc trên Thư Viện Y Khoa Online.

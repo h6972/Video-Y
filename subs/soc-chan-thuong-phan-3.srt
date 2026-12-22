@@ -1,0 +1,495 @@
+1
+00:00:04,900 --> 00:00:09,210
+Thưa quý đồng nghiệp, chào mừng quý vị đến với phần ba của loạt bài Sốc chấn thương.
+
+2
+00:00:09,410 --> 00:00:13,655
+Truyền máu chỉ mua thời gian. Người bệnh sống được khi nguồn chảy máu được kiểm soát.
+
+3
+00:00:13,505 --> 00:00:15,148
+Phần này không dạy kỹ thuật mổ,
+
+4
+00:00:14,998 --> 00:00:18,520
+mà tập trung vào chỉ định, thời điểm và vai trò của người làm hồi sức.
+
+5
+00:00:18,720 --> 00:00:21,763
+Chúng ta sẽ đi qua phẫu thuật kiểm soát tổn thương,
+
+6
+00:00:21,613 --> 00:00:26,470
+gãy khung chậu mất ổn định huyết động, và REBOA, nơi các hội đang bất đồng sâu sắc.
+
+7
+00:00:26,670 --> 00:00:31,045
+Phần cuối là mở ngực cấp cứu và ngừng tim do chấn thương theo ERC 2025,
+
+8
+00:00:30,895 --> 00:00:36,580
+một tình huống mà nhiều phản xạ quen thuộc của hồi sinh tim phổi nội khoa lại có thể làm hại.
+
+9
+00:00:38,030 --> 00:00:42,545
+Phẫu thuật kiểm soát tổn thương chỉ định ở khoảng 10% chấn thương nặng,
+
+10
+00:00:42,395 --> 00:00:47,525
+khi sinh lý đã cạn: theo Lamb, pH dưới 7,30, nhiệt độ dưới 35 độ, lactate trên 5,
+
+11
+00:00:47,375 --> 00:00:51,460
+đã truyền trên 10 đơn vị hồng cầu, hoặc dự kiến mổ trên 90 phút.
+
+12
+00:00:51,660 --> 00:00:56,339
+Có bốn pha: DC không ở hiện trường và khoa cấp cứu, song hành với hồi sức;
+
+13
+00:00:56,189 --> 00:00:58,542
+DC một ở phòng mổ; DC hai ở hồi sức;
+
+14
+00:00:58,392 --> 00:01:04,050
+DC ba là mổ dứt điểm. Một phần người bệnh ở ranh giới hồi phục sớm đủ để mổ dứt điểm ngay.
+
+15
+00:01:04,250 --> 00:01:08,507
+Việc của ICU ở pha hai là phục hồi sinh lý: sưởi ấm, sửa toan,
+
+16
+00:01:08,357 --> 00:01:13,608
+và đông máu theo đích. Nhóm Nottingham dùng hemoglobin 70 đến 90 gam mỗi lít,
+
+17
+00:01:13,458 --> 00:01:17,583
+tiểu cầu trên 75 nghìn, PT và aPTT dưới 1,5 lần bình thường,
+
+18
+00:01:17,433 --> 00:01:20,100
+fibrinogen trên 1,5 đến 2 gam mỗi lít.
+
+19
+00:01:20,300 --> 00:01:24,549
+Đóng bụng thì hai thường sau 24 đến 36 giờ, khi lactate đã thanh thải,
+
+20
+00:01:24,399 --> 00:01:27,711
+hết hạ thân nhiệt và toan. Theo dõi áp lực bàng quang:
+
+21
+00:01:27,561 --> 00:01:31,810
+hội chứng khoang bụng gặp ở khoảng 6% ca mở bụng kiểm soát tổn thương.
+
+22
+00:01:33,260 --> 00:01:38,194
+Theo WSES, mọi gãy khung chậu kèm mất ổn định huyết động theo ATLS,
+
+23
+00:01:38,044 --> 00:01:44,050
+tức huyết áp tâm thu dưới 90 và mạch trên 120, là độ bốn: bỏ qua CT, cầm máu khẩn.
+
+24
+00:01:44,250 --> 00:01:50,464
+Vì sao không đi thẳng nút mạch? Vì 80 đến 90% chảy máu khung chậu là từ tĩnh mạch và xương xốp,
+
+25
+00:01:50,314 --> 00:01:56,720
+chỉ 10 đến 20% từ động mạch. Nút mạch đơn thuần mà không chèn ép cơ học trước có tử vong trên 40%.
+
+26
+00:01:56,920 --> 00:02:01,546
+Trình tự: đai chậu và truyền máu, rồi chèn gạc trước phúc mạc kèm cố định ngoài,
+
+27
+00:02:01,396 --> 00:02:05,630
+hoặc C-clamp ở tổn thương giật dọc, rút hay thay gạc trong 48 đến 72 giờ.
+
+28
+00:02:05,830 --> 00:02:10,799
+Nút mạch là bước bổ sung khi còn chảy máu sau chèn gạc, gặp ở 13 đến 20% ca,
+
+29
+00:02:10,649 --> 00:02:14,286
+hoặc khi CT có thoát thuốc cản quang. Ở người cao tuổi,
+
+30
+00:02:14,136 --> 00:02:17,900
+WSES khuyên cân nhắc nút mạch rộng rãi bất kể huyết động.
+
+31
+00:02:19,350 --> 00:02:23,322
+REBOA là bóng chẹn động mạch chủ nội mạch, đặt ở vùng một hoặc vùng ba;
+
+32
+00:02:23,172 --> 00:02:25,044
+vùng ba nằm dưới động mạch thận,
+
+33
+00:02:24,894 --> 00:02:28,220
+chịu được 4 đến 6 giờ. Đây là chỗ các hội bất đồng rõ nhất.
+
+34
+00:02:28,420 --> 00:02:35,142
+EAST 2025 khuyến cáo có điều kiện chống REBOA trong chảy máu dưới cơ hoành và trong gãy khung chậu,
+
+35
+00:02:34,992 --> 00:02:36,470
+với OR tử vong 2,15,
+
+36
+00:02:36,320 --> 00:02:41,980
+tương đương thêm khoảng 150 ca tử vong trên 1.000 người. Trong thử nghiệm UK-REBOA,
+
+37
+00:02:41,830 --> 00:02:47,623
+xác suất hậu nghiệm có hại là 86,9% và làm chậm cầm máu thêm 19 phút. Nhưng khi ngừng
+
+38
+00:02:47,473 --> 00:02:49,615
+tim do chảy máu dưới cơ hoành,
+
+39
+00:02:49,465 --> 00:02:52,801
+EAST lại ủng hộ có điều kiện REBOA thay mở ngực,
+
+40
+00:02:52,651 --> 00:02:57,050
+OR 0,32. Mọi khuyến cáo này đều có điều kiện, chứng cứ rất thấp.
+
+41
+00:02:57,250 --> 00:03:02,099
+ESTES 2025 không đạt đồng thuận. ERC 2025 xem bít động mạch chủ,
+
+42
+00:03:01,949 --> 00:03:05,843
+bằng mở ngực kẹp hay REBOA, là biện pháp cuối cùng,
+
+43
+00:03:05,693 --> 00:03:09,000
+và không khuyến cáo REBOA ngoài thử nghiệm.
+
+44
+00:03:09,200 --> 00:03:15,811
+Trong khi đó WSES 2017 vẫn cho cân nhắc REBOA vùng ba làm cầu nối trong gãy khung chậu. Bài học:
+
+45
+00:03:15,661 --> 00:03:21,398
+REBOA chỉ có chỗ trong một phác đồ của đội thuần thục, và biến chứng thiếu máu chi,
+
+46
+00:03:21,248 --> 00:03:24,090
+cắt cụt, tổn thương thận cấp là có thật.
+
+47
+00:03:25,540 --> 00:03:31,146
+Hướng dẫn mở ngực cấp cứu tại khoa cấp cứu của EAST năm 2015 chia theo cơ chế và dấu
+
+48
+00:03:30,996 --> 00:03:33,225
+hiệu sống. Vết thương thấu ngực,
+
+49
+00:03:33,075 --> 00:03:37,966
+mất mạch nhưng còn dấu hiệu sống: 21,3% sống, 11,7% nguyên vẹn thần kinh,
+
+50
+00:03:37,816 --> 00:03:39,460
+khuyến cáo mạnh ủng hộ.
+
+51
+00:03:39,660 --> 00:03:44,504
+Vết thương thấu ngoài ngực, ở bụng, cổ hay chi, còn dấu hiệu sống: 15,6% sống,
+
+52
+00:03:44,354 --> 00:03:46,370
+khuyến cáo có điều kiện ủng hộ.
+
+53
+00:03:46,570 --> 00:03:51,140
+Chấn thương kín không có dấu hiệu sống: chỉ 7 trên 995 người sống,
+
+54
+00:03:50,990 --> 00:03:55,360
+1 trên 825 nguyên vẹn thần kinh, khuyến cáo có điều kiện chống.
+
+55
+00:03:55,560 --> 00:03:57,660
+Một lưu ý cho nhân viên:
+
+56
+00:03:57,510 --> 00:04:03,837
+tỉ lệ viêm gan C 9,9 đến 12,3% và HIV 1,9 đến 3,7% ở người chấn thương nặng,
+
+57
+00:04:03,687 --> 00:04:05,950
+nên luôn phòng ngừa chuẩn.
+
+58
+00:04:07,400 --> 00:04:12,582
+Dấu hiệu sống theo ACS và ATLS gồm đáp ứng đồng tử, tự thở, sờ được mạch cảnh,
+
+59
+00:04:12,432 --> 00:04:17,550
+huyết áp đo được, cử động chi, hoặc hoạt động điện tim. Chỉ cần một dấu hiệu.
+
+60
+00:04:17,750 --> 00:04:23,691
+ERC 2025 đưa ra quy tắc 4E: Expertise, tức người có năng lực; Equipment, dụng cụ;
+
+61
+00:04:23,541 --> 00:04:27,980
+Environment, môi trường phù hợp; và Elapsed time, thời gian.
+
+62
+00:04:28,180 --> 00:04:34,005
+Thời gian từ khi mất dấu hiệu sinh tồn tới mở ngực không quá 15 phút. Thiếu một trong bốn tiêu chí,
+
+63
+00:04:33,855 --> 00:04:39,050
+mở ngực là vô ích. EAST cũng nhận xét sống rất hiếm sau hơn 15 phút ép tim ở mọi cơ chế.
+
+64
+00:04:39,250 --> 00:04:44,298
+ESTES 2025 chỉ định mở ngực cấp cứu khi ngừng tim có chứng kiến với thời gian hồi sức
+
+65
+00:04:44,148 --> 00:04:45,681
+trước viện dưới 10 phút,
+
+66
+00:04:45,531 --> 00:04:47,640
+hoặc ngừng tim ngay tại phòng sốc.
+
+67
+00:04:49,090 --> 00:04:50,743
+ERC 2025 tổng hợp:
+
+68
+00:04:50,593 --> 00:04:57,170
+ngừng tim do chấn thương chiếm khoảng 4% ngừng tim ngoài bệnh viện ở châu Âu,
+
+69
+00:04:57,020 --> 00:04:58,840
+tử vong chung 96,2%.
+
+70
+00:04:59,040 --> 00:05:04,275
+Nhưng phần lớn nguyên nhân hồi phục được: chảy máu không kiểm soát 48%,
+
+71
+00:05:04,125 --> 00:05:08,070
+tràn khí màng phổi áp lực 13%, ngạt và thiếu oxy 13%,
+
+72
+00:05:08,270 --> 00:05:13,315
+chèn ép tim 10%. Nhịp khởi đầu là PEA ở 66%, vô tâm thu 30%,
+
+73
+00:05:13,165 --> 00:05:17,803
+rung thất chỉ 4%. Vì vậy sốc điện hiếm khi là lời giải;
+
+74
+00:05:17,653 --> 00:05:20,740
+lời giải là xử trí đúng nguyên nhân.
+
+75
+00:05:22,190 --> 00:05:27,252
+Lưu đồ của ERC 2025 dùng cho cả ngừng tim và gần ngừng tim do chấn thương. Mọi can
+
+76
+00:05:27,102 --> 00:05:29,288
+thiệp cứu mạng được làm song song,
+
+77
+00:05:29,138 --> 00:05:34,260
+ưu tiên nguyên nhân hồi phục cấp nhất, và ép tim không được làm chậm những việc đó.
+
+78
+00:05:34,460 --> 00:05:36,573
+Giảm thể tích: cầm máu ngay, đai chậu,
+
+79
+00:05:36,423 --> 00:05:39,570
+và bắt buộc phục hồi thể tích tuần hoàn bằng chế phẩm máu.
+
+80
+00:05:39,770 --> 00:05:44,631
+Thiếu oxy: kiểm soát đường thở và thông khí, nhưng với thể tích khí lưu thông thấp,
+
+81
+00:05:44,481 --> 00:05:46,391
+PEEP tối thiểu, theo dõi EtCO₂,
+
+82
+00:05:46,241 --> 00:05:49,910
+vì áp lực dương làm giảm thêm cung lượng tim. Tràn khí áp lực:
+
+83
+00:05:49,760 --> 00:05:53,542
+mở thông ngực hở hai bên ở khoang liên sườn bốn đường nách giữa;
+
+84
+00:05:53,392 --> 00:05:56,210
+chọc kim chỉ khi không đủ năng lực hay dụng cụ.
+
+85
+00:05:56,410 --> 00:05:59,976
+Chèn ép tim: mở ngực hồi sức tức thì bởi người đủ năng lực;
+
+86
+00:05:59,826 --> 00:06:02,640
+chọc hút màng tim bằng kim có vai trò hạn chế.
+
+87
+00:06:02,840 --> 00:06:06,949
+Cân nhắc không bắt đầu khi không có dấu hiệu sống trong 15 phút trước đó,
+
+88
+00:06:06,799 --> 00:06:11,451
+hoặc tổn thương rõ ràng không tương thích với sự sống. Gợi ý dừng khi không có tuần
+
+89
+00:06:11,301 --> 00:06:15,519
+hoàn tự nhiên trở lại sau 20 phút kể từ khi đã xử trí nguyên nhân hồi phục,
+
+90
+00:06:15,369 --> 00:06:18,610
+hoặc PEA không có hoạt động tim trên siêu âm sau 20 phút.
+
+91
+00:06:20,060 --> 00:06:25,115
+Tóm tắt khác biệt. Ngừng tim nội khoa xoay quanh ép tim chất lượng cao và sốc điện.
+
+92
+00:06:24,965 --> 00:06:29,428
+Ngừng tim do chấn thương ưu tiên phục hồi thể tích và xử trí nguyên nhân,
+
+93
+00:06:29,278 --> 00:06:30,610
+như ATLS 11 viết rõ.
+
+94
+00:06:30,810 --> 00:06:35,599
+Khi lòng mạch đã cạn, ép tim kém hiệu quả; ở trạng thái gần ngừng tim, hay PEA giả,
+
+95
+00:06:35,449 --> 00:06:39,120
+ép tim còn có thể làm giảm cung lượng tim do giảm thêm hồi lưu.
+
+96
+00:06:39,320 --> 00:06:44,450
+Adrenaline và vận mạch có vai trò chưa rõ, chỉ là cầu nối trong lúc xử trí nguyên nhân,
+
+97
+00:06:44,300 --> 00:06:49,373
+hoặc ở sốc hỗn hợp có thành phần sốc thần kinh. Người không được đào tạo xử trí nguyên
+
+98
+00:06:49,223 --> 00:06:52,350
+nhân thì theo ALS chuẩn và ưu tiên vận chuyển nhanh.
+
+99
+00:06:52,550 --> 00:06:55,900
+Sau khi có tuần hoàn tự nhiên trở lại: CT toàn thân sớm,
+
+100
+00:06:55,750 --> 00:07:00,757
+hồi sức kiểm soát tổn thương với hạ huyết áp cho phép, chế phẩm máu, acid tranexamic,
+
+101
+00:07:00,607 --> 00:07:04,300
+làm ấm chủ động. Dưới 50% người sống có kết cục thần kinh tốt.
+
+102
+00:07:05,750 --> 00:07:08,234
+Tình huống. Nam 22 tuổi, vết đâm ngực trái,
+
+103
+00:07:08,084 --> 00:07:14,043
+mất mạch khi tới cấp cứu nhưng còn hoạt động điện tim và đáp ứng đồng tử. Từ lúc mất mạch chưa đến 10 phút,
+
+104
+00:07:13,893 --> 00:07:16,540
+và có phẫu thuật viên cùng bộ dụng cụ mở ngực.
+
+105
+00:07:16,740 --> 00:07:18,650
+Xử trí ưu tiên là gì?
+
+106
+00:07:18,850 --> 00:07:21,560
+Quý vị có thể tạm dừng video để suy nghĩ.
+
+107
+00:07:30,160 --> 00:07:35,061
+Đáp án là B. Vết thương thấu ngực, còn dấu hiệu sống, đủ bốn E và dưới 15 phút:
+
+108
+00:07:34,911 --> 00:07:39,150
+đây là nhóm được lợi nhất của mở ngực cấp cứu, với tỉ lệ sống 21,3%,
+
+109
+00:07:39,000 --> 00:07:44,201
+khuyến cáo mạnh. Mở ngực để giải phóng chèn ép tim và cầm máu, truyền máu song song,
+
+110
+00:07:44,051 --> 00:07:50,034
+và ép tim không được làm chậm việc này. REBOA không thay mở ngực khi nghi chảy máu trên cơ hoành,
+
+111
+00:07:49,884 --> 00:07:52,500
+còn chọc kim màng tim có vai trò hạn chế.
+
+112
+00:07:53,950 --> 00:07:58,326
+Tóm lại, thứ nhất: phẫu thuật kiểm soát tổn thương dành cho người đã cạn sinh lý,
+
+113
+00:07:58,176 --> 00:08:01,300
+và hồi sức là nơi phục hồi sinh lý trước khi mổ dứt điểm.
+
+114
+00:08:01,500 --> 00:08:05,671
+Thứ hai: gãy khung chậu mất ổn định là WSES độ bốn: đai chậu,
+
+115
+00:08:05,521 --> 00:08:09,890
+chèn gạc trước phúc mạc kèm cố định ngoài, rồi nút mạch bổ sung.
+
+116
+00:08:10,090 --> 00:08:10,673
+Thứ ba:
+
+117
+00:08:10,523 --> 00:08:16,679
+REBOA đang bị EAST 2025 khuyến cáo có điều kiện chống trong chảy máu dưới cơ hoành và khung chậu,
+
+118
+00:08:16,529 --> 00:08:19,280
+còn ERC không khuyến cáo ngoài thử nghiệm.
+
+119
+00:08:19,480 --> 00:08:23,821
+Thứ tư: mở ngực cấp cứu lợi nhất ở vết thương thấu ngực còn dấu hiệu sống,
+
+120
+00:08:23,671 --> 00:08:26,030
+với điều kiện đủ bốn E và dưới 15 phút.
+
+121
+00:08:26,230 --> 00:08:26,820
+Thứ năm:
+
+122
+00:08:26,670 --> 00:08:31,493
+ngừng tim do chấn thương ưu tiên phục hồi thể tích và giải áp trước ép tim. Phần bốn:
+
+123
+00:08:31,343 --> 00:08:33,417
+chấn thương sọ não, tổn thương tuỷ,
+
+124
+00:08:33,267 --> 00:08:38,860
+các nhóm đặc biệt và áp dụng tại giường. Cảm ơn quý đồng nghiệp đã theo dõi Thư Viện Y Khoa Online.
