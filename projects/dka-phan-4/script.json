@@ -1,0 +1,797 @@
+{
+ "title": "Toan ceton và tăng áp lực thẩm thấu do đái tháo đường – Phần 4: Biến chứng, phù não và áp dụng tại giường",
+ "theme": "benh-hoc",
+ "tts": "vieneu",
+ "vieneu": {
+  "voice": "Adam"
+ },
+ "voice": "vi-VN-NamMinhNeural",
+ "rate": "-8%",
+ "series": "THƯ VIỆN Y KHOA ONLINE",
+ "subtitle": "Seri Rối loạn đường huyết cấp · Chuyên đề 1",
+ "part": "Toan ceton và tăng áp lực thẩm thấu do đái tháo đường · Phần 4/4",
+ "source_short": "Nguồn: Đồng thuận ADA/EASD/JBDS/AACE/ENDO 2024 · JBDS 2022 · ADA 2026 · ISPAD 2022 · BYT 2014 · RCT đến 2026",
+ "sign": "Thư Viện Y Khoa Online",
+ "lexicon": {
+  "empagliflozin": "em pa gli phlô din",
+  "PECARN FLUID": "pê ca rơn phờ lu ít",
+  "Plasma-Lyte": "plát ma lai",
+  "Demidowich": "đê mi đô vích",
+  "Goldenberg": "gôn đen bớc",
+  "SCOPE-DKA": "xờ cốp đê ca a",
+  "RINSE-DKA": "rin đê ca a",
+  "Umpierrez": "um pi e rết",
+  "Kreisberg": "krai bớc",
+  "đv/kg/giờ": "đơn vị mỗi ký mỗi giờ",
+  "BEST-DKA": "bét đê ca a",
+  "Kitabchi": "ki táp chi",
+  "Kussmaul": "kút xơ mau",
+  "Babinski": "ba bin xờ ki",
+  "glargine": "gờ la gin",
+  "SALT-ED": "xon e đê",
+  "Pasquel": "pát ken",
+  "Fralick": "phra lích",
+  "Ramanan": "ra ma nan",
+  "mmol/kg": "mi li mol mỗi ký",
+  "mOsm/kg": "mi li ốt mol mỗi ký",
+  "PECARN": "pê ca rơn",
+  "Glaser": "gờ lây dơ",
+  "Sharma": "sạc ma",
+  "mmol/L": "mi li mol mỗi lít",
+  "đv/giờ": "đơn vị mỗi giờ",
+  "mL/giờ": "mi li lít mỗi giờ",
+  "µmol/L": "mi cờ rô mol mỗi lít",
+  "ISPAD": "ít pát",
+  "β-OHB": "bê ta hy đrô xi bu ty rát",
+  "SGLT2": "ét gờ lờ tê hai",
+  "DPP-4": "đê pê pê bốn",
+  "HbA1c": "hê mô glô bin a một xê",
+  "SMART": "xờ mát",
+  "Ennis": "e nít",
+  "mg/dL": "mi li gam mỗi đề xi lít",
+  "đv/kg": "đơn vị mỗi ký",
+  "đv/mL": "đơn vị mỗi mi li lít",
+  "mL/kg": "mi li lít mỗi ký",
+  "EASD": "e a ét đê",
+  "JBDS": "giây bê đê ét",
+  "AACE": "a a xê e",
+  "ENDO": "en đô",
+  "NaCl": "na cờ lo",
+  "Chua": "chua",
+  "TLPT": "trọng lượng phân tử",
+  "ADA": "a đê a",
+  "DKA": "đê ca a",
+  "HHS": "hát hát ét",
+  "KCl": "ca cờ lo",
+  "GCS": "gờ xê ét",
+  "ODS": "ô đê ét",
+  "HDU": "hát đê u",
+  "KTC": "khoảng tin cậy",
+  "OR": "tỷ số chênh",
+  "RR": "nguy cơ tương đối",
+  "HR": "tỷ số nguy cơ"
+ },
+ "brand": {
+  "next": "Trọn bộ chuyên đề: thuvienykhoa.online"
+ },
+ "rail": [
+  {
+   "k": "sl",
+   "t": "Sinh lý bệnh"
+  },
+  {
+   "k": "cd",
+   "t": "Chẩn đoán"
+  },
+  {
+   "k": "dk",
+   "t": "Dịch, kali"
+  },
+  {
+   "k": "in",
+   "t": "Insulin"
+  },
+  {
+   "k": "hh",
+   "t": "HHS, nhóm đặc biệt"
+  },
+  {
+   "k": "tg",
+   "t": "Tại giường"
+  }
+ ],
+ "scenes": [
+  {
+   "layout": "title",
+   "chapter": "Mở đầu",
+   "kicker": "TOAN CETON VÀ TĂNG ÁP LỰC THẨM THẤU · PHẦN 4/4",
+   "title": "Biến chứng, phù não<br>và áp dụng tại giường",
+   "subtitle": "Lưu đồ · bảng bơm tiêm · sai lầm thường gặp",
+   "badges": [
+    {
+     "t": "PECARN FLUID",
+     "c": "violet",
+     "at": 1
+    },
+    {
+     "t": "1 đv/mL",
+     "c": "teal",
+     "at": 2
+    },
+    {
+     "t": "Ôn tập toàn loạt",
+     "c": "blue",
+     "at": 3
+    }
+   ],
+   "note": "Đồng thuận 2024 · JBDS 2022 · ISPAD 2022 · BYT 2014",
+   "note_at": 3,
+   "lines": [
+    "Thưa quý đồng nghiệp, chào mừng quý vị đến với phần bốn, phần cuối của loạt bài Toan ceton và tăng áp lực thẩm thấu do đái tháo đường.",
+    "Phần lớn biến chứng khi điều trị DKA và HHS là do chính điều trị gây ra, và vì thế có thể phòng được. Phần này bắt đầu với các biến chứng đó, rồi đến phù não và thử nghiệm PECARN FLUID ở trẻ em.",
+    "Sau đó chúng ta ráp mọi thứ thành công cụ tại giường: lưu đồ, bảng tốc độ bơm tiêm điện, và đối chiếu với phác đồ Bộ Y tế năm 2014.",
+    "Bài khép lại bằng những sai lầm thường gặp và phần ôn tập toàn loạt."
+   ],
+   "id": "s01"
+  },
+  {
+   "layout": "compare",
+   "rail": "tg",
+   "chapter": "Biến chứng",
+   "title": "Biến chứng do điều trị: phần lớn phòng được",
+   "ref": "Bảng 5.1 chuyên đề · Umpierrez 2024, Bảng 3, tr. 1268–1269 · Pasquel 2020",
+   "head": [
+    "Biến chứng",
+    "Số liệu",
+    "Phòng ngừa"
+   ],
+   "widths": "0.9fr 1.6fr 1.5fr",
+   "rows": [
+    {
+     "cells": [
+      "Hạ đường huyết",
+      "&lt; 3,9 ở 16–28% · &lt; 2,2 ở 2%, OR tử vong 4,8",
+      "glucose mỗi 1–2 giờ · &lt; 13,9: giảm insulin, thêm dextrose"
+     ],
+     "at": 0,
+     "hl": true,
+     "c": "coral"
+    },
+    {
+     "cells": [
+      "Hạ kali",
+      "&lt; 3,5 ở 55% DKA · ≤ 2,5: OR tử vong 4,9",
+      "đo kali mỗi 4 giờ · kali vào dịch"
+     ],
+     "at": 1,
+     "hl": true,
+     "c": "amber"
+    },
+    {
+     "cells": [
+      "Toan tăng clo · huyết khối",
+      "hồi phục thường tự giới hạn · HHS tăng đông",
+      "dịch cân bằng · heparin dự phòng"
+     ],
+     "at": 2
+    },
+    {
+     "cells": [
+      "Phù não · huỷ myelin",
+      "người lớn &lt; 0,1%, tử vong 30% · ODS khi chỉnh natri nhanh",
+      "HHS: hạ 3–8 mOsm/kg/giờ"
+     ],
+     "at": 3
+    },
+    {
+     "cells": [
+      "Tổn thương thận cấp",
+      "50% người lớn",
+      "thường hồi phục sau bù dịch"
+     ],
+     "at": 4
+    }
+   ],
+   "lines": [
+    "Hai biến chứng hay gặp nhất đều liên quan tử vong. Hạ đường huyết dưới 3,9 gặp ở 16 đến 28% người bệnh, và dưới 2,2 ở 2%, với tỷ số chênh tử vong 4,8. Hạ đường huyết trong lúc điều trị thường không có dấu hiệu giao cảm, nên chỉ phát hiện được bằng đo glucose mỗi 1 đến 2 giờ.",
+    "Hạ kali dưới 3,5 gặp ở 55% người bệnh DKA, và kali từ 2,5 trở xuống liên quan tử vong với tỷ số chênh 4,9.",
+    "Toan tăng clo ở giai đoạn hồi phục thường tự giới hạn và ít hơn với dịch cân bằng. Huyết khối cần heparin dự phòng, nhất là ở HHS.",
+    "Phù não có triệu chứng ở người lớn dưới 0,1% nhưng tử vong 30% khi xảy ra. Hội chứng huỷ myelin do thẩm thấu gặp khi chỉnh natri nhanh, nên HHS phải hạ chậm.",
+    "Tổn thương thận cấp gặp ở khoảng một nửa người lớn và thường hồi phục sau bù dịch. Một người bệnh còn ceton cao sau 24 giờ cần rà lại bơm, đường truyền, liều insulin và yếu tố khởi phát."
+   ],
+   "id": "s02"
+  },
+  {
+   "layout": "bars",
+   "rail": "tg",
+   "chapter": "PECARN FLUID",
+   "title": "PECARN FLUID: tốc độ và nồng độ natri của dịch",
+   "ref": "Kuppermann và cs. 2018 (PECARN FLUID, 1 389 đợt DKA, 1 255 trẻ, 13 trung tâm, giai thừa 2 × 2) · GCS &lt; 14: 3,5% số đợt",
+   "groups": [
+    {
+     "t": "Truyền nhanh so với chậm",
+     "d": "GCS &lt; 14 · KTC 95% 0,44–1,33",
+     "at": 1,
+     "c": "teal",
+     "bars": [
+      {
+       "k": "RR",
+       "v": 0.76,
+       "lab": "0,76"
+      },
+      {
+       "k": "Mốc",
+       "v": 1.0,
+       "lab": "1,0"
+      }
+     ]
+    },
+    {
+     "t": "NaCl 0,45% so với 0,9%",
+     "d": "GCS &lt; 14 · KTC 95% 0,46–1,40",
+     "at": 2,
+     "c": "blue",
+     "bars": [
+      {
+       "k": "RR",
+       "v": 0.8,
+       "lab": "0,80"
+      },
+      {
+       "k": "Mốc",
+       "v": 1.0,
+       "lab": "1,0"
+      }
+     ]
+    }
+   ],
+   "max": 1.45,
+   "notes": [
+    {
+     "t": "Tổn thương não rõ: 0,9% số đợt, cũng không khác",
+     "c": "teal",
+     "at": 0
+    },
+    {
+     "t": "Cả hai nhánh đều là phác đồ có kiểm soát",
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "t": "Không có nghĩa được truyền dịch tuỳ ý",
+     "c": "violet",
+     "at": 2
+    },
+    {
+     "t": "Cơ chế trung tâm: giảm tưới máu não và viêm",
+     "c": "coral",
+     "at": 3
+    }
+   ],
+   "lines": [
+    "Ở trẻ em, phù não là biến chứng chính, và giả thuyết lâu nay cho rằng nó do truyền dịch nhanh và dịch nhược trương. Thử nghiệm PECARN FLUID năm 2018 kiểm tra trực tiếp hai yếu tố này, trên 1 389 đợt DKA ở 1 255 trẻ tại 13 trung tâm Hoa Kỳ, theo thiết kế giai thừa hai nhân hai.",
+    "Giảm ý thức với thang Glasgow dưới 14 gặp ở 3,5% số đợt, và không khác giữa truyền nhanh và truyền chậm: nguy cơ tương đối 0,76, khoảng tin cậy cắt qua 1.",
+    "Cũng không khác giữa natri clorid 0,45% và 0,9%: nguy cơ tương đối 0,80. Tổn thương não rõ trên lâm sàng gặp ở 0,9%, cũng không khác.",
+    "Kết quả này cần đọc đúng bối cảnh: các nhánh so sánh đều là phác đồ có kiểm soát, nên không có nghĩa là có thể truyền dịch tuỳ ý. Điều nó cho thấy là trong khoảng thực hành hợp lý, tốc độ và natri của dịch không quyết định kết cục thần kinh, phù hợp với quan niệm mới rằng giảm tưới máu não và viêm mới là cơ chế trung tâm."
+   ],
+   "id": "s03"
+  },
+  {
+   "layout": "cards",
+   "rail": "tg",
+   "chapter": "Phù não",
+   "title": "Phù não: nhận ra sớm, điều trị không chờ chụp",
+   "ref": "Umpierrez 2024 · JBDS-DKA 2022 · ISPAD 2022 (liều nhi khoa) · Chua 2011",
+   "cards": [
+    {
+     "tag": "NGƯỜI LỚN",
+     "t": "&lt; 0,1% · tử vong 30%",
+     "d": "người trẻ, nhẹ cân · GCS giảm → mannitol hoặc NaCl ưu trương, không chờ hình ảnh",
+     "at": 0,
+     "c": "coral"
+    },
+    {
+     "tag": "TRẺ EM",
+     "t": "0,5–0,9% · tử vong 21–24%",
+     "d": "thường trong 12 giờ đầu · nguy cơ: pH &lt; 7,1, tuổi &lt; 5, ĐTĐ mới, bicarbonat",
+     "at": 1,
+     "c": "violet"
+    },
+    {
+     "tag": "DẤU CẢNH BÁO",
+     "t": "Đau đầu, nôn sau khi điều trị",
+     "d": "nhịp chậm, thay đổi tri giác, tiểu không tự chủ · tăng HA đơn độc không phải dấu cảnh báo",
+     "at": 2,
+     "c": "amber"
+    },
+    {
+     "tag": "ISPAD",
+     "t": "Mannitol 0,5–1 g/kg trong 10–15 phút",
+     "d": "hoặc NaCl 3% 2,5–5 mL/kg trong 10–15 phút · chụp não sau khi đã điều trị",
+     "at": 3,
+     "c": "teal"
+    }
+   ],
+   "lines": [
+    "Ở người lớn, phù não có triệu chứng rất hiếm, dưới 0,1%, nhưng tử vong 30%. JBDS lưu ý biến chứng có thể gặp ở người trẻ hoặc nhẹ cân, và nhấn mạnh: khi điểm Glasgow giảm, phải bắt đầu ngay mannitol hoặc natri clorid ưu trương, không trì hoãn để chờ chụp hình.",
+    "Ở trẻ em, theo ISPAD 2022, tổn thương não rõ gặp ở 0,5 đến 0,9% đợt DKA với tử vong 21 đến 24%, thường trong 12 giờ đầu điều trị. Yếu tố nguy cơ gồm pH dưới 7,1, tuổi dưới 5, đái tháo đường mới phát hiện, và dùng bicarbonat.",
+    "Dấu cảnh báo gồm đau đầu hoặc nôn xuất hiện sau khi bắt đầu điều trị, nhịp tim chậm, thay đổi tri giác, tiểu không tự chủ và dấu thần kinh khu trú. Tăng huyết áp đơn độc không phải dấu cảnh báo.",
+    "Các nguồn người lớn không đưa liều cụ thể; ISPAD dùng mannitol 0,5 đến 1 gam mỗi ký tĩnh mạch trong 10 đến 15 phút, hoặc natri clorid 3% 2,5 đến 5 mi li lít mỗi ký trong 10 đến 15 phút. Chụp hình não chỉ sau khi đã bắt đầu điều trị thẩm thấu."
+   ],
+   "id": "s04"
+  },
+  {
+   "layout": "stats",
+   "rail": "tg",
+   "chapter": "Phòng tái phát",
+   "title": "Ra viện: phần điều trị hay bị bỏ quên",
+   "ref": "Umpierrez 2024 · ADA 2026 (KC 16.17, 16.18, mức B) · Primer 2020 · dữ liệu CGM tại Pháp",
+   "tiles": [
+    {
+     "tag": "DKA TÁI PHÁT",
+     "v": 75,
+     "suf": "%",
+     "l": "Do dùng insulin không đủ",
+     "d": "chủ yếu bỏ liều",
+     "c": "coral",
+     "at": 0
+    },
+    {
+     "tag": "CGM · TÍP 1",
+     "v": 53,
+     "suf": "%",
+     "l": "Giảm nhập viện vì DKA",
+     "d": "dữ liệu tại Pháp",
+     "c": "teal",
+     "at": 1
+    },
+    {
+     "tag": "CGM · TÍP 2",
+     "v": 47,
+     "suf": "%",
+     "l": "Giảm nhập viện vì DKA",
+     "d": "dữ liệu tại Pháp",
+     "c": "blue",
+     "at": 1
+    }
+   ],
+   "note": {
+    "t": "Ngày ốm: không bao giờ ngừng insulin · đo ceton ≥ 2 lần/ngày · tái khám 2–4 tuần · sàng lọc tâm thần",
+    "at": 2,
+    "c": "violet"
+   },
+   "lines": [
+    "Phòng tái phát là phần điều trị bị bỏ quên nhiều nhất. Tái nhập viện sau DKA là 10 đến 20%, và tới 75% số lần nhập ở người DKA tái phát là do dùng insulin không đủ, chủ yếu là bỏ liều.",
+    "Theo dõi glucose liên tục nên được đề nghị sau xuất viện vì DKA: dữ liệu tại Pháp cho thấy đi kèm giảm nhập viện vì DKA 53% ở đái tháo đường típ 1 và 47% ở típ 2.",
+    "Trước khi ra viện, người bệnh cần được giáo dục về kỹ thuật tiêm, theo dõi glucose và ceton, có đủ insulin và được dạy quy tắc ngày ốm: không bao giờ ngừng insulin dù không ăn uống được, đo ceton ít nhất 2 lần mỗi ngày, và tăng insulin khi có ceton. Tái khám trong 2 đến 4 tuần, và sàng lọc sức khoẻ tâm thần cùng các yếu tố xã hội."
+   ],
+   "id": "s05"
+  },
+  {
+   "layout": "flow",
+   "rail": "tg",
+   "chapter": "Lưu đồ",
+   "title": "Lưu đồ DKA tại giường",
+   "ref": "Chuyên đề mục 6.1 · viết lại theo phần chữ của đồng thuận 2024 và JBDS 2022 · không phải hình gốc",
+   "nodes": [
+    {
+     "id": "a",
+     "t": "1. Xác nhận, phân độ",
+     "d": "glucose ≥ 11,1 hoặc ĐTĐ · β-OHB ≥ 3,0 · pH &lt; 7,3",
+     "x": 230,
+     "y": 230,
+     "w": 360,
+     "h": 140,
+     "c": "coral",
+     "at": 0
+    },
+    {
+     "id": "b",
+     "t": "2. Dịch",
+     "d": "1 L giờ đầu · rồi 500–1 000 mL/giờ tới giờ 2–4",
+     "x": 660,
+     "y": 230,
+     "w": 380,
+     "h": 140,
+     "c": "teal",
+     "at": 1
+    },
+    {
+     "id": "c",
+     "t": "3. Kali",
+     "d": "&lt; 3,5: hoãn insulin · 3,5–5,0: vào dịch",
+     "x": 1090,
+     "y": 230,
+     "w": 380,
+     "h": 140,
+     "c": "amber",
+     "at": 2
+    },
+    {
+     "id": "d",
+     "t": "4. Insulin 0,1",
+     "d": "đv/kg/giờ · giữ insulin nền · ceton giảm ≥ 0,5/giờ",
+     "x": 1090,
+     "y": 530,
+     "w": 380,
+     "h": 140,
+     "c": "blue",
+     "at": 3
+    },
+    {
+     "id": "e",
+     "t": "5. Glucose &lt; 14",
+     "d": "glucose 10% 125 mL/giờ · insulin 0,05",
+     "x": 660,
+     "y": 530,
+     "w": 380,
+     "h": 140,
+     "c": "violet",
+     "at": 4
+    },
+    {
+     "id": "f",
+     "t": "6. Hết DKA",
+     "d": "ceton &lt; 0,6 + pH ≥ 7,3 → dưới da, chồng lấp 1–2 giờ",
+     "x": 230,
+     "y": 530,
+     "w": 360,
+     "h": 140,
+     "c": "green",
+     "at": 5
+    }
+   ],
+   "edges": [
+    {
+     "a": "a",
+     "b": "b",
+     "c": "teal",
+     "at": 1
+    },
+    {
+     "a": "b",
+     "b": "c",
+     "c": "amber",
+     "at": 2
+    },
+    {
+     "a": "c",
+     "b": "d",
+     "c": "blue",
+     "at": 3
+    },
+    {
+     "a": "d",
+     "b": "e",
+     "c": "violet",
+     "at": 4
+    },
+    {
+     "a": "e",
+     "b": "f",
+     "c": "green",
+     "at": 5
+    }
+   ],
+   "note": {
+    "t": "HHS: dịch trước · hạ 3–8 mOsm/kg/giờ · insulin 0,05 · heparin dự phòng",
+    "at": 5,
+    "c": "amber",
+    "y": 40,
+    "w": 1400
+   },
+   "lines": [
+    "Đây là lưu đồ DKA tại giường, viết lại theo phần chữ của đồng thuận và JBDS. Bước một: xác nhận chẩn đoán với glucose từ 11,1 hoặc đã biết đái tháo đường, beta hydroxybutyrat từ 3,0 và pH dưới 7,3; phân độ, chọn nơi điều trị, tìm yếu tố khởi phát.",
+    "Bước hai: dịch tinh thể đẳng trương 1 lít trong giờ đầu, rồi 500 đến 1 000 mi li lít mỗi giờ tới giờ 2 đến 4.",
+    "Bước ba: kali. Dưới 3,5 thì hoãn insulin và bù kali; 3,5 đến 5,0 thì bắt đầu insulin và cho kali vào dịch.",
+    "Bước bốn: insulin 0,1 đơn vị mỗi ký mỗi giờ, giữ insulin nền đang dùng, theo dõi mỗi giờ với mục tiêu ceton giảm ít nhất 0,5.",
+    "Bước năm: glucose dưới 14 thì thêm glucose 10% 125 mi li lít mỗi giờ và giảm insulin còn 0,05.",
+    "Bước sáu: hết DKA khi ceton dưới 0,6 và pH từ 7,3; khi ăn được thì tiêm insulin dưới da, chồng lấp 1 đến 2 giờ rồi mới ngừng truyền. Với HHS, nhớ ba điều: dịch trước, hạ chậm, và heparin dự phòng."
+   ],
+   "id": "s06"
+  },
+  {
+   "layout": "compare",
+   "rail": "tg",
+   "chapter": "Bảng bơm tiêm",
+   "title": "Tốc độ bơm tiêm điện insulin 1 đv/mL",
+   "ref": "Bảng 6.1 chuyên đề · JBDS-DKA 2022, Bảng 2, tr. 6 · đã kiểm tra liều · 50 đv insulin regular + NaCl 0,9% đủ 50 mL",
+   "head": [
+    "Cân nặng",
+    "0,1 đv/kg/giờ",
+    "0,05 đv/kg/giờ"
+   ],
+   "widths": "1fr 1fr 1fr",
+   "rows": [
+    {
+     "cells": [
+      "50–59 kg",
+      "5 mL/giờ",
+      "2,5 mL/giờ"
+     ],
+     "at": 0
+    },
+    {
+     "cells": [
+      "60–69 kg",
+      "6 mL/giờ",
+      "3 mL/giờ"
+     ],
+     "at": 0
+    },
+    {
+     "cells": [
+      "70–79 kg",
+      "<b>7 mL/giờ</b>",
+      "<b>3,5 mL/giờ</b>"
+     ],
+     "at": 1,
+     "hl": true,
+     "c": "teal"
+    },
+    {
+     "cells": [
+      "80–89 kg",
+      "8 mL/giờ",
+      "4 mL/giờ"
+     ],
+     "at": 0
+    },
+    {
+     "cells": [
+      "90–99 kg",
+      "9 mL/giờ",
+      "4,5 mL/giờ"
+     ],
+     "at": 0
+    },
+    {
+     "cells": [
+      "100–109 kg",
+      "10 mL/giờ",
+      "5 mL/giờ"
+     ],
+     "at": 0
+    }
+   ],
+   "lines": [
+    "Với cách pha 50 đơn vị insulin regular trong natri clorid 0,9% đủ 50 mi li lít, tức 1 đơn vị mỗi mi li lít, tốc độ bơm tính bằng mi li lít mỗi giờ bằng đúng số đơn vị mỗi giờ, và đọc thẳng từ bảng này.",
+    "Ví dụ, người 70 đến 79 ký truyền 7 mi li lít mỗi giờ lúc đầu, và khi glucose dưới 14 thì giảm còn 3,5 mi li lít mỗi giờ.",
+    "Liều 0,05 luôn bằng đúng một nửa. Liều cụ thể vẫn phải theo phác đồ đã được phê duyệt của đơn vị và kiểm tra chế phẩm insulin đang dùng."
+   ],
+   "id": "s07"
+  },
+  {
+   "layout": "compare",
+   "rail": "tg",
+   "chapter": "Bộ Y tế 2014",
+   "title": "Phác đồ Bộ Y tế 2014 cần cập nhật ở đâu",
+   "ref": "Bảng 6.2 chuyên đề · BYT 2014, tr. 188–201 (trích qua bản in 2015, cần đối chiếu văn bản gốc) · Umpierrez 2024 · JBDS 2022",
+   "head": [
+    "Nội dung",
+    "BYT 2014",
+    "Đồng thuận 2024 · JBDS 2022"
+   ],
+   "widths": "1fr 1.4fr 1.5fr",
+   "rows": [
+    {
+     "cells": [
+      "Glucose chẩn đoán DKA",
+      "&gt; 13,9 mmol/L",
+      "≥ 11,1 hoặc đã biết ĐTĐ"
+     ],
+     "at": 0,
+     "hl": true,
+     "c": "coral"
+    },
+    {
+     "cells": [
+      "Dịch sau giờ đầu",
+      "NaCl 0,45% từ giờ 3",
+      "0,45% chủ yếu ở HHS khi áp lực thẩm thấu không giảm"
+     ],
+     "at": 1
+    },
+    {
+     "cells": [
+      "Liều nạp insulin",
+      "0,1–0,15 IU/kg TM",
+      "chỉ khi chậm lập đường truyền (JBDS không nạp TM)"
+     ],
+     "at": 1
+    },
+    {
+     "cells": [
+      "Glucose ~13,9",
+      "glucose 5%, giảm insulin (không ghi mức)",
+      "dextrose + giảm còn 0,05 đv/kg/giờ"
+     ],
+     "at": 2,
+     "hl": true,
+     "c": "amber"
+    },
+    {
+     "cells": [
+      "Ngưỡng hoãn insulin",
+      "K &lt; 3,3",
+      "K &lt; 3,5"
+     ],
+     "at": 2
+    },
+    {
+     "cells": [
+      "Hết DKA",
+      "pH &gt; 7,3, HCO₃⁻ &gt; 18",
+      "ceton &lt; 0,6 + pH ≥ 7,3"
+     ],
+     "at": 3
+    }
+   ],
+   "lines": [
+    "Phác đồ Bộ Y tế ban hành năm 2014, trước JBDS 2022 và đồng thuận 2024, nên phần lớn khác biệt là do thời điểm. Điểm đầu tiên là chẩn đoán: ngưỡng glucose trên 13,9 chưa có chỗ cho DKA bình đường huyết.",
+    "Về dịch, Bộ Y tế chuyển sang natri clorid 0,45% từ giờ thứ ba, sớm hơn thực hành hiện nay. Về insulin, Bộ Y tế vẫn dùng liều nạp tĩnh mạch.",
+    "Khi glucose khoảng 13,9, Bộ Y tế giảm insulin nhưng chưa định lượng mức giảm, và ngưỡng hoãn insulin là kali dưới 3,3 như ADA 2009, thay vì 3,5.",
+    "Hết DKA vẫn dựa vào pH và bicarbonat, chưa dùng ceton. Điểm giống cũng nhiều: Bộ Y tế đã cho phép Ringer lactat, đã có ngưỡng beta hydroxybutyrat 3,0, đã giới hạn bicarbonat ở pH dưới 7,0, đã coi chống đông là bắt buộc trong HHS và đã dặn chồng lấp insulin 1 đến 2 giờ. Một phác đồ nội viện có thể giữ khung của Bộ Y tế và cập nhật năm điểm vừa nêu."
+   ],
+   "id": "s08"
+  },
+  {
+   "layout": "compare",
+   "rail": "tg",
+   "chapter": "Sai lầm",
+   "title": "Bảy sai lầm thường gặp",
+   "ref": "Phụ lục 2 chuyên đề · Umpierrez 2024 · JBDS-DKA 2022 · JBDS-HHS 2022 · Sharma 2025",
+   "head": [
+    "Sai lầm",
+    "Cách làm đúng"
+   ],
+   "widths": "1.3fr 1.5fr",
+   "rows": [
+    {
+     "cells": [
+      "Loại trừ DKA vì glucose 9–11",
+      "đo β-OHB ở người dùng SGLT2i, có thai"
+     ],
+     "at": 0
+    },
+    {
+     "cells": [
+      "Dựa vào ceton niệu",
+      "β-OHB máu để chẩn đoán và kết thúc"
+     ],
+     "at": 0
+    },
+    {
+     "cells": [
+      "Bắt đầu insulin khi chưa biết kali",
+      "kali trước · &lt; 3,5 hoãn insulin"
+     ],
+     "at": 1
+    },
+    {
+     "cells": [
+      "Tắt insulin khi glucose về bình thường",
+      "thêm dextrose, giảm còn 0,05"
+     ],
+     "at": 1,
+     "hl": true,
+     "c": "coral"
+    },
+    {
+     "cells": [
+      "Ngừng truyền trước khi tiêm dưới da",
+      "chồng lấp 1–2 giờ"
+     ],
+     "at": 2
+    },
+    {
+     "cells": [
+      "Đọc HCO₃⁻ thấp do tăng clo là chưa hết DKA",
+      "dựa vào ceton &lt; 0,6"
+     ],
+     "at": 2
+    },
+    {
+     "cells": [
+      "HHS: hạ quá nhanh, quên heparin",
+      "3–8 mOsm/kg/giờ · heparin dự phòng, đệm gót"
+     ],
+     "at": 3
+    }
+   ],
+   "lines": [
+    "Những sai lầm dưới đây đều đã được các hướng dẫn hoặc kiểm toán ghi nhận. Hai sai lầm chẩn đoán: loại trừ DKA vì glucose chỉ 9 đến 11 ở người dùng thuốc ức chế SGLT2 hay có thai, và dựa vào ceton niệu.",
+    "Hai sai lầm về insulin: bắt đầu insulin khi chưa biết kali, và tắt insulin khi glucose về bình thường trong khi ceton còn cao, thay vì thêm dextrose.",
+    "Hai sai lầm khi kết thúc: ngừng truyền trước khi tiêm insulin dưới da, và đọc bicarbonat thấp do toan tăng clo là chưa hết DKA.",
+    "Và với HHS: hạ áp lực thẩm thấu và natri quá nhanh, hoặc quên heparin dự phòng và bảo vệ gót chân. Kèm theo đó, khi ceton không giảm, luôn kiểm tra bơm và đường truyền trước khi tăng liều."
+   ],
+   "id": "s09"
+  },
+  {
+   "layout": "quiz",
+   "rail": "tg",
+   "chapter": "Tình huống",
+   "title": "Tình huống: glucose xuống 12",
+   "ref": "Y lệnh mẫu (chuyên đề mục 6.4) · áp dụng JBDS-DKA 2022, Umpierrez 2024 · Bảng 6.1",
+   "case": "Người lớn 70 kg, DKA vừa – nặng, đang bơm insulin 1 đv/mL tốc độ 7 mL/giờ. Giờ thứ 6: glucose 12 mmol/L, β-OHB 2,8 mmol/L, K 4,4 mmol/L.",
+   "case_at": 0,
+   "q": "Y lệnh tiếp theo phù hợp nhất?",
+   "q_at": 1,
+   "options": [
+    "Ngừng bơm insulin, chuyển glucose 5%",
+    "Giữ 7 mL/giờ, chưa cần dextrose",
+    "Glucose 10% 125 mL/giờ song song · giảm bơm còn 3,5 mL/giờ",
+    "Giảm bơm còn 1 mL/giờ, ngừng dịch"
+   ],
+   "answer": 2,
+   "answer_at": 3,
+   "explain": "Glucose &lt; 14 nhưng ceton còn 2,8 → giữ insulin 0,05 đv/kg/giờ (3,5 mL/giờ) + glucose 10% · không ngừng",
+   "countdown": {
+    "after": 2,
+    "s": 8
+   },
+   "lines": [
+    "Tình huống cuối loạt bài. Một người lớn 70 ký bị DKA vừa đến nặng, đang bơm insulin nồng độ 1 đơn vị mỗi mi li lít, tốc độ 7 mi li lít mỗi giờ. Giờ thứ sáu: glucose 12, beta hydroxybutyrat 2,8, kali 4,4.",
+    "Câu hỏi: y lệnh tiếp theo nào phù hợp nhất?",
+    "Quý vị có thể tạm dừng video để suy nghĩ.",
+    "Đáp án là phương án thứ ba. Glucose đã dưới 14 nhưng ceton còn 2,8, tức DKA chưa hết. Không ngừng insulin: thêm glucose 10% 125 mi li lít mỗi giờ song song với dịch, và giảm insulin còn 0,05 đơn vị mỗi ký mỗi giờ, tức 3,5 mi li lít mỗi giờ theo bảng. Đây đúng là bước mà kiểm toán DEKODE cho thấy thường bị làm chậm hơn 3 giờ, nên nên có sẵn trong phiếu y lệnh."
+   ],
+   "id": "s10"
+  },
+  {
+   "layout": "summary",
+   "rail": "tg",
+   "chapter": "Ôn tập toàn loạt",
+   "title": "Thông điệp của loạt bài",
+   "dense": true,
+   "cols1": false,
+   "items": [
+    {
+     "t": "Một trục thiếu insulin, 1/3 là thể hỗn hợp",
+     "d": "HHS tử vong cao hơn DKA 5–10 lần",
+     "at": 0,
+     "c": "coral"
+    },
+    {
+     "t": "Chẩn đoán bằng β-OHB, glucose bình thường không loại trừ",
+     "d": "≥ 11,1 hoặc đã biết ĐTĐ · SGLT2i, thai kỳ",
+     "at": 1,
+     "c": "teal"
+    },
+    {
+     "t": "Dịch đẳng trương trước, ưu tiên dịch cân bằng",
+     "d": "500–1 000 mL/giờ · đủ và kịp quan trọng hơn loại dịch",
+     "at": 2,
+     "c": "blue"
+    },
+    {
+     "t": "Kali trước, insulin sau; giảm insulin đúng lúc",
+     "d": "0,1 → 0,05 + dextrose khi glucose &lt; 14",
+     "at": 3,
+     "c": "amber"
+    },
+    {
+     "t": "Hết DKA bằng ceton, chuyển dưới da chồng lấp",
+     "d": "ceton &lt; 0,6 + pH ≥ 7,3 · 1–2 giờ",
+     "at": 4,
+     "c": "violet"
+    },
+    {
+     "t": "HHS: hạ chậm, heparin dự phòng",
+     "d": "3–8 mOsm/kg/giờ · bicarbonat không thường quy",
+     "at": 5,
+     "c": "green"
+    }
+   ],
+   "lines": [
+    "Xin khép lại loạt bài bằng sáu thông điệp. Thứ nhất, DKA và HHS là hai điểm trên một trục thiếu insulin, gần một phần ba là thể hỗn hợp, và HHS có tử vong cao hơn DKA 5 đến 10 lần.",
+    "Thứ hai, chẩn đoán DKA dựa vào beta hydroxybutyrat, và glucose bình thường không loại trừ DKA.",
+    "Thứ ba, dịch tinh thể đẳng trương là bước đầu tiên, ưu tiên dịch cân bằng khi sẵn có.",
+    "Thứ tư, kali trước, insulin sau, và giảm insulin đúng lúc cùng với dextrose là cách phòng hạ kali, hạ đường huyết.",
+    "Thứ năm, hết DKA được xác định bằng ceton, và chuyển insulin dưới da phải chồng lấp.",
+    "Và thứ sáu, HHS đòi hỏi hạ chậm và có kiểm soát, kèm heparin dự phòng; bicarbonat không dùng thường quy. Hai chuyên đề tiếp theo của seri là hạ đường huyết cấp cứu và kiểm soát đường huyết ở người bệnh nặng. Cảm ơn quý đồng nghiệp đã theo dõi Thư Viện Y Khoa Online trong trọn loạt bài này."
+   ],
+   "id": "s11"
+  }
+ ]
+}

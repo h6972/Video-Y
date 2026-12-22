@@ -1,0 +1,690 @@
+{
+ "title": "Toan ceton và tăng áp lực thẩm thấu do đái tháo đường – Phần 1: Một trục thiếu insulin: sinh lý bệnh và chẩn đoán",
+ "theme": "benh-hoc",
+ "tts": "vieneu",
+ "vieneu": {
+  "voice": "Adam"
+ },
+ "voice": "vi-VN-NamMinhNeural",
+ "rate": "-8%",
+ "series": "THƯ VIỆN Y KHOA ONLINE",
+ "subtitle": "Seri Rối loạn đường huyết cấp · Chuyên đề 1",
+ "part": "Toan ceton và tăng áp lực thẩm thấu do đái tháo đường · Phần 1/4",
+ "source_short": "Nguồn: Đồng thuận ADA/EASD/JBDS/AACE/ENDO 2024 · JBDS 2022 · ADA 2026 · ISPAD 2022 · BYT 2014 · RCT đến 2026",
+ "sign": "Thư Viện Y Khoa Online",
+ "lexicon": {
+  "empagliflozin": "em pa gli phlô din",
+  "PECARN FLUID": "pê ca rơn phờ lu ít",
+  "Plasma-Lyte": "plát ma lai",
+  "Demidowich": "đê mi đô vích",
+  "Goldenberg": "gôn đen bớc",
+  "SCOPE-DKA": "xờ cốp đê ca a",
+  "RINSE-DKA": "rin đê ca a",
+  "Umpierrez": "um pi e rết",
+  "Kreisberg": "krai bớc",
+  "đv/kg/giờ": "đơn vị mỗi ký mỗi giờ",
+  "BEST-DKA": "bét đê ca a",
+  "Kitabchi": "ki táp chi",
+  "Kussmaul": "kút xơ mau",
+  "Babinski": "ba bin xờ ki",
+  "glargine": "gờ la gin",
+  "SALT-ED": "xon e đê",
+  "Pasquel": "pát ken",
+  "Fralick": "phra lích",
+  "Ramanan": "ra ma nan",
+  "mmol/kg": "mi li mol mỗi ký",
+  "mOsm/kg": "mi li ốt mol mỗi ký",
+  "PECARN": "pê ca rơn",
+  "Glaser": "gờ lây dơ",
+  "Sharma": "sạc ma",
+  "mmol/L": "mi li mol mỗi lít",
+  "đv/giờ": "đơn vị mỗi giờ",
+  "mL/giờ": "mi li lít mỗi giờ",
+  "µmol/L": "mi cờ rô mol mỗi lít",
+  "ISPAD": "ít pát",
+  "β-OHB": "bê ta hy đrô xi bu ty rát",
+  "SGLT2": "ét gờ lờ tê hai",
+  "DPP-4": "đê pê pê bốn",
+  "HbA1c": "hê mô glô bin a một xê",
+  "SMART": "xờ mát",
+  "Ennis": "e nít",
+  "mg/dL": "mi li gam mỗi đề xi lít",
+  "đv/kg": "đơn vị mỗi ký",
+  "đv/mL": "đơn vị mỗi mi li lít",
+  "mL/kg": "mi li lít mỗi ký",
+  "EASD": "e a ét đê",
+  "JBDS": "giây bê đê ét",
+  "AACE": "a a xê e",
+  "ENDO": "en đô",
+  "NaCl": "na cờ lo",
+  "Chua": "chua",
+  "TLPT": "trọng lượng phân tử",
+  "ADA": "a đê a",
+  "DKA": "đê ca a",
+  "HHS": "hát hát ét",
+  "KCl": "ca cờ lo",
+  "GCS": "gờ xê ét",
+  "ODS": "ô đê ét",
+  "HDU": "hát đê u",
+  "KTC": "khoảng tin cậy",
+  "OR": "tỷ số chênh",
+  "RR": "nguy cơ tương đối",
+  "HR": "tỷ số nguy cơ"
+ },
+ "brand": {
+  "next": "Phần 2: Điều trị DKA: dịch, kali, insulin"
+ },
+ "rail": [
+  {
+   "k": "sl",
+   "t": "Sinh lý bệnh"
+  },
+  {
+   "k": "cd",
+   "t": "Chẩn đoán"
+  },
+  {
+   "k": "dk",
+   "t": "Dịch, kali"
+  },
+  {
+   "k": "in",
+   "t": "Insulin"
+  },
+  {
+   "k": "hh",
+   "t": "HHS, nhóm đặc biệt"
+  },
+  {
+   "k": "tg",
+   "t": "Tại giường"
+  }
+ ],
+ "scenes": [
+  {
+   "layout": "title",
+   "chapter": "Mở đầu",
+   "kicker": "TOAN CETON VÀ TĂNG ÁP LỰC THẨM THẤU · PHẦN 1/4",
+   "title": "Một trục thiếu insulin:<br>sinh lý bệnh và chẩn đoán",
+   "subtitle": "DKA · HHS · thể hỗn hợp",
+   "badges": [
+    {
+     "t": "β-OHB ≥ 3,0",
+     "c": "coral",
+     "at": 1
+    },
+    {
+     "t": "Glucose 11,1",
+     "c": "teal",
+     "at": 2
+    },
+    {
+     "t": "27% thể hỗn hợp",
+     "c": "blue",
+     "at": 3
+    }
+   ],
+   "note": "Đồng thuận 2024 · JBDS 2022",
+   "note_at": 3,
+   "lines": [
+    "Thưa quý đồng nghiệp, chào mừng quý vị đến với loạt bài Toan ceton và tăng áp lực thẩm thấu do đái tháo đường, chuyên đề thứ nhất của seri Rối loạn đường huyết cấp. Loạt bài gồm bốn phần, bám theo đồng thuận năm hội ADA, EASD, JBDS, AACE và ENDO năm 2024, hướng dẫn JBDS năm 2022 và phác đồ Bộ Y tế năm 2014.",
+    "Toan ceton đái tháo đường, viết tắt DKA, và tình trạng tăng áp lực thẩm thấu do tăng đường huyết, viết tắt HHS, thường được dạy như hai bệnh riêng. Thực ra chúng là hai điểm trên cùng một trục thiếu insulin, và rất nhiều người bệnh nằm ở giữa.",
+    "Phần một đặt nền móng: cơ chế sinh ceton, lợi niệu thẩm thấu và điện giải, vì sao HHS ít ceton, rồi tiêu chuẩn chẩn đoán mới của đồng thuận 2024 so với các văn bản cũ.",
+    "Ba phần sau lần lượt bàn về điều trị DKA với dịch, kali và insulin; tiếp theo là bicarbonat, tiêu chuẩn hết DKA, HHS và các nhóm đặc biệt; và cuối cùng là biến chứng, phù não và áp dụng tại giường."
+   ],
+   "id": "s01"
+  },
+  {
+   "layout": "stats",
+   "rail": "sl",
+   "chapter": "Dịch tễ",
+   "title": "Một phần ba số cơn là thể hỗn hợp",
+   "ref": "Pasquel và cs. 2020 (1 211 người bệnh, hồi cứu, 2 bệnh viện Hoa Kỳ) · Umpierrez 2024 · ADA 2026",
+   "tiles": [
+    {
+     "tag": "DKA ĐƠN THUẦN",
+     "v": 38,
+     "suf": "%",
+     "l": "Số cơn tăng đường huyết",
+     "d": "tử vong nội viện 3%",
+     "c": "teal",
+     "at": 0
+    },
+    {
+     "tag": "HHS ĐƠN THUẦN",
+     "v": 35,
+     "suf": "%",
+     "l": "Số cơn tăng đường huyết",
+     "d": "tử vong nội viện 5%",
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "tag": "THỂ HỖN HỢP",
+     "v": 27,
+     "suf": "%",
+     "l": "Số cơn tăng đường huyết",
+     "d": "tử vong nội viện 8%",
+     "c": "coral",
+     "at": 2
+    }
+   ],
+   "note": {
+    "t": "Tử vong DKA nay dưới 1% · HHS cao hơn 5–10 lần · một năm sau DKA: tử vong gấp 13 lần dân số chung",
+    "at": 3,
+    "c": "violet"
+   },
+   "lines": [
+    "Hãy bắt đầu bằng một con số ít được nhắc tới. Trong nghiên cứu của Pasquel và cộng sự trên 1 211 người bệnh tại hai bệnh viện Hoa Kỳ, 38% số cơn tăng đường huyết là DKA đơn thuần.",
+    "35% là HHS đơn thuần.",
+    "Và 27%, tức gần một phần ba, là thể hỗn hợp, mang đặc điểm của cả hai. Tử vong nội viện tăng dần: 3% ở DKA, 5% ở HHS và 8% ở thể hỗn hợp. Đây là dữ liệu quan sát, nên chưa chứng minh thể hỗn hợp cần điều trị khác, nhưng nó nhắc chúng ta không nên ép mọi người bệnh vào một trong hai ô.",
+    "Tử vong nội viện của DKA nay dưới 1%, trong khi HHS cao hơn từ 5 đến 10 lần. Và tiên lượng xấu không dừng ở cửa ra viện: một năm sau DKA, tử vong gấp 13 lần dân số chung. Một đợt DKA là dấu hiệu của một người bệnh nguy cơ cao, không phải biến cố đã xong."
+   ],
+   "id": "s02"
+  },
+  {
+   "layout": "pathway",
+   "rail": "sl",
+   "chapter": "Sinh ceton",
+   "title": "Thiếu insulin, hormone đối kháng và sinh ceton",
+   "ref": "Primer 2020 · Umpierrez 2024 · vẽ lại theo cơ chế, không phải hình gốc",
+   "steps": [
+    {
+     "n": "HAI LỰC ĐẨY",
+     "t": "Insulin giảm · hormone đối kháng tăng",
+     "d": "glucagon, cortisol, adrenalin, hormone tăng trưởng",
+     "at": 0,
+     "c": "blue"
+    },
+    {
+     "n": "GLUCOSE",
+     "t": "Tân tạo, phân giải glycogen tăng",
+     "d": "mô ngoại vi giảm dùng glucose · thận góp ~20%",
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "n": "MỠ → GAN",
+     "t": "Ly giải mỡ, acid béo tự do lên gan",
+     "d": "glucagon giảm malonyl-CoA → mở CPT1 → oxy hoá trong ty thể",
+     "at": 2,
+     "c": "violet"
+    },
+    {
+     "n": "CETON",
+     "t": "Acetoacetat · β-OHB · aceton",
+     "d": "tạo vượt khả năng dùng và thanh thải → toan chuyển hoá",
+     "at": 3,
+     "c": "coral"
+    }
+   ],
+   "lines": [
+    "Mọi rối loạn trong DKA bắt nguồn từ hai lực đẩy cùng chiều: insulin giảm, và các hormone đối kháng gồm glucagon, cortisol, adrenalin, hormone tăng trưởng tăng.",
+    "Hệ quả đầu tiên là tăng đường huyết qua ba đường: tân tạo glucose tăng, phân giải glycogen tăng và mô ngoại vi giảm sử dụng glucose. Thận đóng góp khoảng 20% lượng glucose nội sinh.",
+    "Hệ quả thứ hai là sinh ceton. Thiếu insulin làm mô mỡ phân giải, acid béo tự do đổ về gan. Ở gan, glucagon làm giảm malonyl-CoA, gỡ ức chế enzym carnitine palmitoyltransferase một, nên acid béo được đưa vào ty thể để oxy hoá.",
+    "Kết quả là ba thể ceton: acetoacetat, beta hydroxybutyrat và aceton, được tạo ra nhanh hơn khả năng sử dụng và thanh thải, gây toan chuyển hoá. Vòng xoắn khép lại khi mất nước làm hormone đối kháng tăng thêm. Vì vậy điều trị phải cắt cả hai đầu: dịch để phục hồi thể tích, insulin để chặn sinh ceton."
+   ],
+   "id": "s03"
+  },
+  {
+   "layout": "cards",
+   "rail": "sl",
+   "chapter": "Nước và điện giải",
+   "title": "HHS ít ceton, mất nước nhiều, kali đánh lừa",
+   "ref": "Umpierrez 2024 · BYT 2014 · JBDS-DKA 2022, Bảng 1, tr. 5 · JBDS-HHS 2022, Bảng 1, tr. 4 · Primer 2020",
+   "cards": [
+    {
+     "tag": "VÌ SAO HHS ÍT CETON",
+     "t": "Còn đủ insulin chặn ceton",
+     "d": "nhưng không đủ chặn tăng glucose · insulin cửa cao, hormone đối kháng tăng ít hơn",
+     "at": 0,
+     "c": "teal"
+    },
+    {
+     "tag": "MẤT NƯỚC",
+     "t": "DKA 100 · HHS 100–220 mL/kg",
+     "d": "HHS 60 kg: thiếu 6–13 lít · trông ít mất nước hơn thực tế",
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "tag": "KALI",
+     "t": "Thiếu 3–6 mmol/kg",
+     "d": "lúc nhập trung bình 4,8 · sau 24 giờ 67,1% dưới 4,0 mmol/L",
+     "at": 2,
+     "c": "coral"
+    },
+    {
+     "tag": "NATRI HIỆU CHỈNH",
+     "t": "Hệ số 2,4 hay 1,6",
+     "d": "mỗi 5,5 mmol/L glucose · theo dõi xu hướng hơn con số",
+     "at": 3,
+     "c": "violet"
+    }
+   ],
+   "lines": [
+    "Vì sao HHS ít ceton? Theo đồng thuận 2024, người bệnh HHS còn đủ insulin để ngăn tạo ceton, nhưng không đủ để ngăn tăng đường huyết. Phác đồ Bộ Y tế bổ sung: insulin ở tĩnh mạch cửa còn đủ cao, hormone đối kháng tăng ít hơn, và chính tăng áp lực thẩm thấu ức chế ly giải mỡ.",
+    "Lợi niệu thẩm thấu kéo theo nước và điện giải. JBDS ước tính DKA thiếu khoảng 100 mi li lít mỗi ký nước, còn HHS từ 100 đến 220, nghĩa là người 60 ký có thể thiếu 6 đến 13 lít. Người bệnh HHS lại trông ít mất nước hơn thực tế, vì trương lực cao kéo nước vào lòng mạch.",
+    "Kali là điện giải nguy hiểm nhất vì kho toàn thân và nồng độ máu tách rời nhau. Tổng thiếu khoảng 3 đến 6 mi li mol mỗi ký, nhưng đa số người bệnh có kali bình thường hoặc cao lúc nhập. Trong một khảo sát ở Anh, kali lúc nhập trung bình 4,8, nhưng sau 24 giờ có 67,1% người bệnh xuống dưới 4,0. Insulin đẩy kali vào tế bào và làm lộ tình trạng thiếu.",
+    "Natri đo được thấp giả do glucose kéo nước ra lòng mạch. JBDS hiệu chỉnh 2,4 mi li mol natri cho mỗi 5,5 mi li mol glucose; ISPAD, Bộ Y tế và đồng thuận 2024 dùng hệ số 1,6. Khi glucose rất cao, hai hệ số chênh nhau 5 đến 6 đơn vị. Điều quan trọng hơn con số là xu hướng: glucose giảm thì natri đo được tăng, đó là điều được chờ đợi."
+   ],
+   "id": "s04"
+  },
+  {
+   "layout": "box",
+   "rail": "sl",
+   "chapter": "SGLT2i",
+   "title": "DKA bình đường huyết do thuốc ức chế SGLT2",
+   "ref": "Goldenberg 2016 · Umpierrez 2024 · ADA 2026 · Fralick và cs. 2017 (38 045 người mỗi nhóm, ghép điểm xu hướng)",
+   "box": {
+    "tag": "NGHỊCH LÝ",
+    "t": "<b>Ceton cao, glucose gần bình thường</b> · ở loạt ca do SGLT2i, 35% có glucose &lt; 11,1 mmol/L",
+    "at": 1,
+    "c": "coral",
+    "size": 32
+   },
+   "notes": [
+    {
+     "tag": "CƠ CHẾ",
+     "t": "Thải glucose qua niệu → insulin giảm, glucagon tăng → sinh ceton; tăng tái hấp thu ceton ở thận",
+     "at": 0,
+     "c": "violet"
+    },
+    {
+     "tag": "NGUY CƠ",
+     "t": "So với DPP-4: HR 2,2 (KTC 95% 1,4–3,6) · 4,9 so với 2,2 trên 1 000 người-năm",
+     "at": 2,
+     "c": "amber"
+    },
+    {
+     "tag": "ĐIỀU TRỊ",
+     "t": "Dextrose ngay từ lúc bắt đầu insulin",
+     "at": 3,
+     "c": "teal"
+    }
+   ],
+   "lines": [
+    "Thuốc ức chế SGLT2 tạo ra một nghịch lý. Thuốc tăng thải glucose qua nước tiểu, nên glucose máu giảm, kéo theo insulin giảm và glucagon tăng. Tỷ lệ insulin trên glucagon giảm thúc đẩy sinh ceton, và thuốc còn có thể tăng tái hấp thu ceton ở thận.",
+    "Kết quả là ceton cao trong khi glucose gần bình thường. Theo đồng thuận và ADA, khoảng 10% DKA nói chung có glucose dưới 11,1; ở các loạt ca do thuốc ức chế SGLT2, con số này là 35%.",
+    "Nguy cơ tuyệt đối thấp nhưng có thật. Nghiên cứu đoàn hệ của Fralick trên 38 045 người mỗi nhóm cho thấy bắt đầu thuốc ức chế SGLT2 làm tăng nguy cơ DKA so với thuốc ức chế DPP-4, tỷ số nguy cơ 2,2, tương ứng 4,9 so với 2,2 trên 1 000 người-năm.",
+    "Hệ quả lâm sàng: ở người dùng nhóm thuốc này, glucose không còn là chuông báo của DKA. Và vì glucose đã thấp, dextrose phải có ngay từ lúc bắt đầu insulin để insulin đủ liều mà không gây hạ đường huyết."
+   ],
+   "id": "s05"
+  },
+  {
+   "layout": "compare",
+   "rail": "cd",
+   "chapter": "Tiêu chuẩn DKA",
+   "title": "Tiêu chuẩn DKA: bốn văn bản, ba thành phần",
+   "ref": "Bảng 2.1 chuyên đề · Umpierrez 2024, Hình 2A, tr. 1262 · JBDS-DKA 2022, tr. 2 · ADA 2009, Bảng 1 · BYT 2014, tr. 190",
+   "head": [
+    "Thành phần",
+    "Đồng thuận 2024",
+    "JBDS 2022",
+    "ADA 2009 · BYT 2014"
+   ],
+   "widths": "0.8fr 1.5fr 1.3fr 1.4fr",
+   "rows": [
+    {
+     "cells": [
+      "Glucose",
+      "≥ 11,1 mmol/L <b>hoặc đã biết ĐTĐ</b>",
+      "&gt; 11,0 hoặc đã biết ĐTĐ",
+      "&gt; 13,9 mmol/L"
+     ],
+     "at": 0,
+     "hl": true,
+     "c": "coral"
+    },
+    {
+     "cells": [
+      "Ceton",
+      "<b>β-OHB ≥ 3,0</b> hoặc ceton niệu ≥ 2+",
+      "Ceton máu &gt; 3,0 hoặc niệu ≥ 2+",
+      "Nitroprusside dương tính · ceton máu và niệu"
+     ],
+     "at": 1
+    },
+    {
+     "cells": [
+      "Toan",
+      "pH &lt; 7,3 và/hoặc HCO₃⁻ &lt; 18",
+      "HCO₃⁻ &lt; 15 và/hoặc pH TM &lt; 7,3",
+      "ADA: theo phân độ · BYT: pH &lt; 7,2, HCO₃⁻ &lt; 15"
+     ],
+     "at": 2
+    },
+    {
+     "cells": [
+      "Điểm mới",
+      "Hạ ngưỡng glucose · ưu tiên β-OHB",
+      "Không khuyến khích ceton niệu",
+      "BYT 2014 không nhất quán về pH"
+     ],
+     "at": 3,
+     "c": "violet"
+    }
+   ],
+   "lines": [
+    "Các văn bản thống nhất ở cấu trúc ba thành phần: tăng đường huyết, ceton và toan, nhưng khác nhau ở ngưỡng. Thay đổi lớn nhất của đồng thuận 2024 là glucose: chỉ cần từ 11,1 trở lên, hoặc đơn giản là người bệnh đã biết đái tháo đường. ADA 2009 và Bộ Y tế 2014 còn dùng ngưỡng 13,9.",
+    "Về ceton, đồng thuận lấy beta hydroxybutyrat máu từ 3,0 trở lên làm tiêu chuẩn chính; ceton niệu từ hai cộng chỉ là phương án thay thế. ADA 2009 còn dựa vào que nitroprusside.",
+    "Về toan, đồng thuận dùng pH dưới 7,3 và hoặc bicarbonat dưới 18; JBDS dùng ngưỡng bicarbonat dưới 15. Phác đồ Bộ Y tế ghi pH động mạch dưới 7,2 ở tiêu chuẩn chẩn đoán, nhưng bảng phân độ lại ghi mức nhẹ là 7,25 đến 7,30, nên cần đối chiếu văn bản gốc.",
+    "Ngưỡng bicarbonat 18 hay 15 vẫn là điểm còn tranh cãi. Điều cần nhớ là ba thành phần phải có đủ, và ngưỡng glucose thấp hơn giúp không bỏ sót DKA bình đường huyết."
+   ],
+   "id": "s06"
+  },
+  {
+   "layout": "compare",
+   "rail": "cd",
+   "chapter": "Tiêu chuẩn HHS",
+   "title": "Tiêu chuẩn HHS và thể hỗn hợp",
+   "ref": "Bảng 2.2 chuyên đề · Umpierrez 2024, Hình 2B · JBDS-HHS 2022, tr. 1, 3–4 · BYT 2014, tr. 198–199",
+   "head": [
+    "Thành phần",
+    "Đồng thuận 2024",
+    "JBDS 2022",
+    "BYT 2014"
+   ],
+   "widths": "0.9fr 1.5fr 1.4fr 1.3fr",
+   "rows": [
+    {
+     "cells": [
+      "Glucose",
+      "≥ 33,3 mmol/L",
+      "≥ 30 mmol/L",
+      "33,3 mmol/L"
+     ],
+     "at": 0
+    },
+    {
+     "cells": [
+      "Áp lực thẩm thấu",
+      "Hiệu dụng &gt; 300 hoặc toàn phần &gt; 320",
+      "≥ 320 (2Na + glucose + urê)",
+      "&gt; 330 [2(Na + K) + urê + glucose]"
+     ],
+     "at": 1,
+     "hl": true,
+     "c": "amber"
+    },
+    {
+     "cells": [
+      "Ceton · toan",
+      "β-OHB &lt; 3,0 · pH ≥ 7,3, HCO₃⁻ ≥ 15",
+      "≤ 3,0 · pH ≥ 7,3, HCO₃⁻ ≥ 15",
+      "Không hoặc rất nhẹ · pH &gt; 7,3"
+     ],
+     "at": 2
+    },
+    {
+     "cells": [
+      "Thể hỗn hợp (JBDS)",
+      "Áp lực thẩm thấu ≥ 320 + pH &lt; 7,3 + HCO₃⁻ &lt; 15 + ceton &gt; 3,0",
+      "→ insulin 0,1 đv/kg/giờ, dịch theo DKA",
+      "Dương 3–6 lít trong 12 giờ đầu"
+     ],
+     "at": 3,
+     "hl": true,
+     "c": "coral"
+    }
+   ],
+   "lines": [
+    "Tiêu chuẩn HHS khác nhau nhiều hơn, chủ yếu vì cách tính áp lực thẩm thấu. Đồng thuận 2024 yêu cầu đủ bốn thành phần, bắt đầu bằng glucose từ 33,3; JBDS dùng ngưỡng thấp hơn là 30.",
+    "Đồng thuận dùng áp lực thẩm thấu hiệu dụng, bằng hai lần natri cộng glucose, trên 300, hoặc toàn phần trên 320. JBDS tính cả urê, ngưỡng 320; Bộ Y tế tính cả kali, ngưỡng 330. Urê đi qua màng tế bào tự do nên không kéo nước; bỏ urê ra mới là trương lực, đại lượng quyết định nước ra vào tế bào não.",
+    "Hai thành phần còn lại là không có ceton đáng kể và không toan. JBDS còn nhấn mạnh không chẩn đoán HHS chỉ bằng sinh hoá: cốt lõi là một người bệnh giảm thể tích rõ trên lâm sàng.",
+    "Với thể hỗn hợp, JBDS đưa một quy tắc rõ: khi có đủ giảm thể tích, áp lực thẩm thấu từ 320, pH dưới 7,3, bicarbonat dưới 15 và ceton trên 3,0, thì xử trí như thể hỗn hợp, tức truyền insulin 0,1 đơn vị mỗi ký mỗi giờ và dịch theo lộ trình DKA, nhắm cân bằng dịch dương 3 đến 6 lít trong 12 giờ đầu."
+   ],
+   "id": "s07"
+  },
+  {
+   "layout": "cards",
+   "rail": "cd",
+   "chapter": "Đo ceton",
+   "title": "Vì sao phải đo β-hydroxybutyrat",
+   "ref": "Umpierrez 2024 · Primer 2020 · ISPAD 2022 · BYT 2014",
+   "cards": [
+    {
+     "tag": "QUE NITROPRUSSIDE",
+     "t": "Chỉ thấy acetoacetat",
+     "d": "acetoacetat chỉ 15–40% thể ceton · đánh giá thấp lúc đầu, đánh giá cao lúc hồi phục",
+     "at": 0,
+     "c": "coral"
+    },
+    {
+     "tag": "β-OHB MÁU",
+     "t": "≥ 3,0 mmol/L",
+     "d": "độ nhạy và độ đặc hiệu trên 90% · máy tại giường kém chính xác khi ≥ 5",
+     "at": 1,
+     "c": "teal"
+    },
+    {
+     "tag": "TƯƠNG QUAN",
+     "t": "HCO₃⁻ 18 ≈ β-OHB 3,0",
+     "d": "HCO₃⁻ 15 ≈ β-OHB 4,4 mmol/L",
+     "at": 2,
+     "c": "blue"
+    },
+    {
+     "tag": "KHOẢNG TRỐNG ANION",
+     "t": "Chỉ khi không đo được ceton",
+     "d": "không dùng làm tiêu chuẩn hàng đầu chẩn đoán hay hết bệnh",
+     "at": 3,
+     "c": "amber"
+    }
+   ],
+   "lines": [
+    "Đây là thay đổi kỹ thuật quan trọng nhất của đồng thuận 2024, và nó bắt nguồn từ hoá học của xét nghiệm. Que nitroprusside chỉ phản ứng với acetoacetat, trong khi acetoacetat chỉ chiếm 15 đến 40% thể ceton. Vì vậy ceton niệu đánh giá thấp mức nặng lúc đầu. Khi điều trị, beta hydroxybutyrat chuyển thành acetoacetat, nên ceton niệu lại đánh giá cao mức nặng ở giai đoạn muộn, đúng lúc cần biết DKA đã hết hay chưa.",
+    "Đồng thuận khuyến cáo đo trực tiếp beta hydroxybutyrat máu tĩnh mạch hoặc mao mạch; ngưỡng từ 3,0 có độ nhạy và độ đặc hiệu trên 90%. Lưu ý máy đo tại giường kém chính xác khi giá trị từ 5 trở lên.",
+    "Có một tương quan hữu ích: bicarbonat 18 và 15 tương ứng beta hydroxybutyrat khoảng 3,0 và 4,4.",
+    "Khoảng trống anion vẫn có chỗ đứng nhưng hẹp hơn trước. Đồng thuận không dùng nó làm tiêu chuẩn hàng đầu để chẩn đoán hay xác định hết bệnh; nó chỉ hữu ích ở nơi không đo được ceton. Một lý do là chỉ 46% người bệnh DKA có toan tăng khoảng trống anion đơn thuần; 43% có toan hỗn hợp kèm toan tăng clo."
+   ],
+   "id": "s08"
+  },
+  {
+   "layout": "list",
+   "rail": "cd",
+   "chapter": "Bẫy chẩn đoán",
+   "title": "Sáu bẫy đến từ một con số đơn lẻ",
+   "dense": true,
+   "ref": "Umpierrez 2024 · ADA 2026 · Primer 2020 · BYT 2014 · JBDS-HHS 2022",
+   "items": [
+    {
+     "t": "Glucose bình thường không loại trừ DKA",
+     "d": "~10% DKA có glucose &lt; 11,1 · 35% ở loạt ca do SGLT2i",
+     "at": 0,
+     "c": "coral",
+     "hl": true
+    },
+    {
+     "t": "Ceton niệu âm tính hoặc thấp lúc đầu",
+     "d": "ceton chủ yếu là β-OHB",
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "t": "Toan tăng clo che khoảng trống anion",
+     "d": "bicarbonat chậm hồi phục dù ceton đã hết",
+     "at": 2,
+     "c": "violet"
+    },
+    {
+     "t": "Natri thấp giả · kali bình thường giả",
+     "d": "tính natri hiệu chỉnh · kho kali toàn thân vẫn thiếu",
+     "at": 3,
+     "c": "blue"
+    },
+    {
+     "t": "Không sốt không loại trừ nhiễm trùng",
+     "d": "sepsis ở người HHS có thể không sốt",
+     "at": 4,
+     "c": "teal"
+    },
+    {
+     "t": "Ceton cao chưa chắc là DKA",
+     "d": "nhịn đói: β-OHB tới 5–6 nhưng hiếm khi HCO₃⁻ &lt; 18 · toan ceton do rượu: glucose không tăng",
+     "at": 5,
+     "c": "green"
+    }
+   ],
+   "lines": [
+    "Những bẫy chẩn đoán hay gặp nhất đều xuất phát từ việc tin vào một con số đơn lẻ. Thứ nhất, glucose bình thường không loại trừ DKA.",
+    "Thứ hai, ceton niệu có thể âm tính hoặc thấp lúc đầu, vì ceton chủ yếu là beta hydroxybutyrat.",
+    "Thứ ba, toan tăng clo làm khoảng trống anion trông bình thường và bicarbonat chậm hồi phục dù ceton đã hết.",
+    "Thứ tư, natri thấp giả do glucose cao, và kali bình thường hay cao che lấp tình trạng thiếu kali toàn thân.",
+    "Thứ năm, thân nhiệt bình thường hay hạ không loại trừ nhiễm trùng. Dưới 20% người lớn bị DKA mất ý thức, và đa số có thân nhiệt bình thường ngay cả khi có nhiễm trùng.",
+    "Và ngược lại, ceton cao chưa chắc là DKA. Nhịn đói có thể đẩy beta hydroxybutyrat lên 5 đến 6 sau vài ngày, nhưng hiếm khi bicarbonat dưới 18. Toan ceton do rượu phân biệt chủ yếu bằng glucose không tăng."
+   ],
+   "id": "s09"
+  },
+  {
+   "layout": "compare",
+   "rail": "cd",
+   "chapter": "Phân độ",
+   "title": "Phân độ DKA và nơi điều trị",
+   "ref": "Umpierrez 2024, Bảng 2, tr. 1263 · JBDS-DKA 2022 (tiêu chí nặng) · không cần đủ mọi tiêu chí",
+   "head": [
+    "Tiêu chí",
+    "Nhẹ",
+    "Vừa",
+    "Nặng"
+   ],
+   "widths": "0.9fr 1.2fr 1.2fr 1.2fr",
+   "rows": [
+    {
+     "cells": [
+      "β-OHB",
+      "3,0–6,0",
+      "3,0–6,0",
+      "&gt; 6,0 mmol/L"
+     ],
+     "at": 0
+    },
+    {
+     "cells": [
+      "Toan",
+      "pH 7,25–7,30 hoặc HCO₃⁻ 15–18",
+      "pH 7,0–7,25 · HCO₃⁻ 10 – &lt; 15",
+      "pH &lt; 7,0 · HCO₃⁻ &lt; 10"
+     ],
+     "at": 1
+    },
+    {
+     "cells": [
+      "Ý thức",
+      "Tỉnh",
+      "Tỉnh hoặc ngủ gà",
+      "Sững sờ hoặc hôn mê"
+     ],
+     "at": 2
+    },
+    {
+     "cells": [
+      "Nơi điều trị",
+      "Khoa thường",
+      "Đơn vị trung gian",
+      "<b>Hồi sức</b>"
+     ],
+     "at": 3,
+     "hl": true,
+     "c": "coral"
+    },
+    {
+     "cells": [
+      "JBDS thêm",
+      "Kali &lt; 3,5 lúc nhập",
+      "HA tâm thu &lt; 90 · mạch &gt; 100",
+      "GCS &lt; 12 · SpO₂ &lt; 92%"
+     ],
+     "at": 4,
+     "c": "violet"
+    }
+   ],
+   "lines": [
+    "Phân độ có mục đích thực hành: quyết định nơi điều trị và mức theo dõi. Đồng thuận 2024 chia DKA thành ba mức dựa trên beta hydroxybutyrat, pH, bicarbonat và ý thức. Mức nặng là beta hydroxybutyrat trên 6.",
+    "Về toan, mức nặng là pH dưới 7,0 và bicarbonat dưới 10.",
+    "Mức nặng còn đi kèm sững sờ hoặc hôn mê. Đồng thuận nói rõ không cần đủ mọi tiêu chí để xếp một mức.",
+    "DKA nặng, HHS, bệnh khởi phát nặng như nhồi máu cơ tim, nhiễm khuẩn huyết, hoặc rối loạn ý thức là chỉ định điều trị tại hồi sức.",
+    "JBDS đi theo cách khác: chỉ cần một tiêu chí là đủ xếp nặng, và đưa thêm hai yếu tố mà bảng đồng thuận không có: kali dưới 3,5 lúc nhập, và rối loạn huyết động như huyết áp tâm thu dưới 90 hay mạch trên 100."
+   ],
+   "id": "s10"
+  },
+  {
+   "layout": "quiz",
+   "rail": "cd",
+   "chapter": "Tình huống",
+   "title": "Tình huống: sau mổ, glucose 9,5",
+   "ref": "Ca giả định (phụ lục 1, tình huống 3) · áp dụng Umpierrez 2024, JBDS-DKA 2022, ADA 2026",
+   "case": "58 tuổi, ĐTĐ típ 2 dùng empagliflozin, mổ cắt túi mật cấp cứu, nhịn ăn 2 ngày. Ngày 2 sau mổ: buồn nôn, thở nhanh. Glucose 9,5 mmol/L, β-OHB 5,2 mmol/L, pH 7,15, HCO₃⁻ 9 mmol/L.",
+   "case_at": 0,
+   "q": "Nhận định và xử trí phù hợp nhất?",
+   "q_at": 1,
+   "options": [
+    "Không phải DKA vì glucose &lt; 11,1 · theo dõi",
+    "DKA bình đường huyết: ngừng SGLT2i, dịch, insulin 0,1 đv/kg/giờ kèm glucose 10% ngay từ đầu",
+    "Toan ceton do nhịn đói: truyền glucose, chưa cần insulin",
+    "Toan lactic sau mổ: tìm ổ nhiễm, chưa cần insulin"
+   ],
+   "answer": 1,
+   "answer_at": 3,
+   "explain": "Đã biết ĐTĐ + β-OHB ≥ 3,0 + toan → DKA bình đường huyết · glucose 10% từ đầu",
+   "countdown": {
+    "after": 2,
+    "s": 8
+   },
+   "lines": [
+    "Tình huống. Một người bệnh 58 tuổi, đái tháo đường típ 2 dùng empagliflozin, được mổ cắt túi mật cấp cứu và nhịn ăn 2 ngày. Ngày thứ hai sau mổ, người bệnh buồn nôn, thở nhanh. Glucose 9,5, beta hydroxybutyrat 5,2, pH 7,15, bicarbonat 9.",
+    "Câu hỏi: nhận định và xử trí nào phù hợp nhất?",
+    "Quý vị có thể tạm dừng video để suy nghĩ.",
+    "Đáp án là phương án thứ hai. Glucose dưới 11,1 nhưng người bệnh đã biết đái tháo đường, beta hydroxybutyrat từ 3,0 trở lên và có toan, nên đây là DKA bình đường huyết. Nhịn đói hiếm khi kéo bicarbonat xuống dưới 18, nên không giải thích được mức 9. Xử trí là ngừng thuốc ức chế SGLT2, bù dịch, truyền glucose 10% ngay từ đầu cùng insulin 0,1 đơn vị mỗi ký mỗi giờ, và bù kali theo bảng. Phòng ngừa bằng cách ngừng thuốc 3 ngày trước phẫu thuật chương trình."
+   ],
+   "id": "s11"
+  },
+  {
+   "layout": "summary",
+   "rail": "cd",
+   "chapter": "Tổng kết",
+   "title": "Ghi nhớ phần 1",
+   "dense": true,
+   "items": [
+    {
+     "t": "Một trục thiếu insulin, ba thể bệnh",
+     "d": "38% DKA · 35% HHS · 27% hỗn hợp · tử vong 3%, 5%, 8%",
+     "at": 0,
+     "c": "coral"
+    },
+    {
+     "t": "Kali bình thường lúc nhập vẫn là thiếu kali",
+     "d": "thiếu 3–6 mmol/kg · lộ ra khi có insulin",
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "t": "Glucose ≥ 11,1 hoặc đã biết ĐTĐ",
+     "d": "DKA bình đường huyết: SGLT2i, thai kỳ, ăn kém",
+     "at": 2,
+     "c": "teal"
+    },
+    {
+     "t": "Đo β-OHB, không dựa ceton niệu",
+     "d": "≥ 3,0 mmol/L · khoảng trống anion chỉ khi không đo được ceton",
+     "at": 3,
+     "c": "violet"
+    },
+    {
+     "t": "Phân độ để chọn nơi điều trị",
+     "d": "pH &lt; 7,0, HCO₃⁻ &lt; 10, β-OHB &gt; 6 → hồi sức",
+     "at": 4,
+     "c": "blue"
+    }
+   ],
+   "lines": [
+    "Tóm lại phần một. DKA, HHS và thể hỗn hợp nằm trên cùng một trục thiếu insulin, và gần một phần ba số cơn là thể hỗn hợp, với tử vong cao nhất.",
+    "Kali bình thường lúc nhập viện vẫn có thể là thiếu kali toàn thân nặng, và sẽ lộ ra khi bắt đầu insulin.",
+    "Đồng thuận 2024 hạ ngưỡng glucose xuống 11,1 hoặc chỉ cần đã biết đái tháo đường; glucose bình thường không loại trừ DKA.",
+    "Ceton phải đo bằng beta hydroxybutyrat máu, ngưỡng 3,0; ceton niệu và khoảng trống anion chỉ là phương án thay thế.",
+    "Và phân độ để chọn nơi điều trị. Phần hai sẽ đi vào ba trụ cột điều trị DKA: dịch, kali và insulin. Cảm ơn quý đồng nghiệp đã theo dõi Thư Viện Y Khoa Online."
+   ],
+   "id": "s12"
+  }
+ ]
+}
