@@ -1,0 +1,607 @@
+1
+00:00:04,900 --> 00:00:06,103
+Thưa quý đồng nghiệp,
+
+2
+00:00:05,953 --> 00:00:11,370
+chào mừng quý vị trở lại với phần hai của loạt bài Toan ceton và tăng áp lực thẩm thấu do đái tháo đường.
+
+3
+00:00:11,570 --> 00:00:15,637
+Điều trị DKA có ba trụ cột chạy song song là dịch, kali và insulin,
+
+4
+00:00:15,487 --> 00:00:20,724
+cộng với việc tìm và xử trí yếu tố khởi phát. Mỗi trụ cột đều có một câu hỏi thực hành:
+
+5
+00:00:20,574 --> 00:00:25,050
+truyền dịch gì và nhanh đến đâu, bù kali thế nào, và khi nào được bắt đầu,
+
+6
+00:00:24,900 --> 00:00:26,570
+khi nào phải giảm insulin.
+
+7
+00:00:26,770 --> 00:00:31,808
+Phần này đi qua bằng chứng về dịch cân bằng so với natri clorid 0,9%,
+
+8
+00:00:31,658 --> 00:00:36,696
+quy tắc ba ngưỡng kali, và một thay đổi quan trọng của JBDS năm 2022:
+
+9
+00:00:36,546 --> 00:00:38,680
+giảm insulin khi glucose hạ.
+
+10
+00:00:38,880 --> 00:00:43,493
+Chúng ta cũng sẽ xem vì sao một khuyến cáo đúng vẫn chưa cải thiện được kết cục khi áp
+
+11
+00:00:43,343 --> 00:00:44,790
+dụng chưa đúng thời điểm.
+
+12
+00:00:46,240 --> 00:00:48,881
+JBDS tổ chức điều trị theo trục thời gian,
+
+13
+00:00:48,731 --> 00:00:53,031
+lấy mốc thời điểm không là lúc bắt đầu truyền dịch. Trong 60 phút đầu,
+
+14
+00:00:52,881 --> 00:00:57,657
+đánh giá đường thở, hô hấp, tuần hoàn và ý thức, lấy xét nghiệm, bắt đầu dịch,
+
+15
+00:00:57,507 --> 00:01:01,630
+xem kết quả kali rồi mới bắt đầu insulin 0,1 đơn vị mỗi ký mỗi giờ,
+
+16
+00:01:01,480 --> 00:01:03,290
+và chỉ sau khi dịch đã chảy.
+
+17
+00:01:03,490 --> 00:01:05,004
+Từ giờ một đến giờ sáu,
+
+18
+00:01:04,854 --> 00:01:09,929
+đánh giá lại mỗi giờ. Mục tiêu là ceton giảm ít nhất 0,5 mi li mol mỗi lít mỗi giờ;
+
+19
+00:01:09,779 --> 00:01:14,200
+nơi không đo được ceton thì bicarbonat tăng 3 và glucose giảm 3 mỗi giờ.
+
+20
+00:01:14,400 --> 00:01:17,204
+Khi glucose xuống dưới 13,9 đến 14,
+
+21
+00:01:17,054 --> 00:01:21,830
+thêm dextrose và giảm insulin còn 0,05 đơn vị mỗi ký mỗi giờ.
+
+22
+00:01:22,030 --> 00:01:24,501
+Từ giờ sáu đến mười hai, giảm tốc độ dịch,
+
+23
+00:01:24,351 --> 00:01:28,260
+tránh hạ đường huyết và tìm biến chứng như quá tải dịch hay phù não.
+
+24
+00:01:28,460 --> 00:01:29,268
+Lúc 24 giờ,
+
+25
+00:01:29,118 --> 00:01:34,353
+đa số người bệnh đã hết ceton và toan. Người ăn uống được thì chuyển insulin dưới da;
+
+26
+00:01:34,203 --> 00:01:39,439
+người chưa ăn được thì chuyển sang insulin truyền tốc độ thay đổi. Nếu không lập được
+
+27
+00:01:39,289 --> 00:01:40,934
+đường truyền ngay từ đầu,
+
+28
+00:01:40,784 --> 00:01:42,370
+phải gọi hỗ trợ hồi sức.
+
+29
+00:01:43,820 --> 00:01:49,662
+Dịch là biện pháp đầu tiên vì giảm thể tích là đầu mối của vòng xoắn bệnh lý. Bù dịch
+
+30
+00:01:49,512 --> 00:01:51,202
+phục hồi tưới máu thận,
+
+31
+00:01:51,052 --> 00:01:53,345
+giúp thận thải glucose và ceton,
+
+32
+00:01:53,195 --> 00:01:59,103
+đồng thời giảm hormone đối kháng. Chỉ riêng dịch đã làm glucose giảm 2,8 đến 3,9 mi li
+
+33
+00:01:58,953 --> 00:02:02,117
+mol mỗi lít mỗi giờ. Vấn đề nằm ở thành phần:
+
+34
+00:02:01,967 --> 00:02:06,670
+natri clorid 0,9% có clo 154, truyền nhiều lít sẽ gây toan tăng clo.
+
+35
+00:02:06,870 --> 00:02:12,776
+Đồng thuận 2024 khuyến cáo bắt đầu natri clorid 0,9% hoặc dịch tinh thể cân bằng với
+
+36
+00:02:12,626 --> 00:02:16,955
+tốc độ 500 đến 1 000 mi li lít mỗi giờ trong 2 đến 4 giờ đầu,
+
+37
+00:02:16,805 --> 00:02:22,300
+ở người lớn không suy thận hay suy tim, rồi bù phần thiếu trong 24 đến 48 giờ.
+
+38
+00:02:22,500 --> 00:02:26,885
+JBDS giữ natri clorid 0,9% làm dịch mặc định vì lý do thực dụng:
+
+39
+00:02:26,735 --> 00:02:32,642
+dịch pha sẵn kali có ở mọi khoa. Phác đồ mẫu cho người 70 ký là 1 lít trong giờ đầu rồi
+
+40
+00:02:32,492 --> 00:02:35,223
+giảm dần. Nếu huyết áp tâm thu dưới 90,
+
+41
+00:02:35,073 --> 00:02:39,260
+truyền 500 mi li lít trong 10 đến 15 phút và lặp lại nếu cần.
+
+42
+00:02:39,460 --> 00:02:40,118
+Người già,
+
+43
+00:02:39,968 --> 00:02:44,539
+suy tim và người đang lọc máu cần bù từng liều nhỏ 250 mi li lít và đánh giá huyết động
+
+44
+00:02:44,389 --> 00:02:47,130
+thường xuyên. Không văn bản nào dùng dung dịch keo.
+
+45
+00:02:48,580 --> 00:02:54,234
+Bằng chứng mạnh nhất hiện có là phân tích nhóm con của Self và cộng sự năm 2020,
+
+46
+00:02:54,084 --> 00:03:00,976
+gộp 172 người bệnh DKA từ hai thử nghiệm ngẫu nhiên cụm SMART và SALT-ED. Nhóm dùng dịch cân bằng,
+
+47
+00:03:00,826 --> 00:03:05,930
+chủ yếu Ringer lactat, hết DKA nhanh hơn: trung vị 13,0 so với 16,9 giờ.
+
+48
+00:03:06,130 --> 00:03:10,760
+Thời gian truyền insulin cũng ngắn hơn: 9,8 so với 13,4 giờ.
+
+49
+00:03:10,960 --> 00:03:16,448
+Và hạ kali mới dưới 3,0 ít hơn: 10% so với 19%. Tuy vậy đây là phân tích nhóm con,
+
+50
+00:03:16,298 --> 00:03:21,590
+không mù, ở một trung tâm, nên là bằng chứng gợi ý mạnh chứ chưa phải kết luận.
+
+51
+00:03:21,790 --> 00:03:27,603
+Các dữ liệu khác chưa hoàn toàn trùng nhau. Thử nghiệm SCOPE-DKA ở DKA nặng cho tỷ lệ
+
+52
+00:03:27,453 --> 00:03:30,201
+hết DKA trong 24 giờ là 69% so với 36%,
+
+53
+00:03:30,051 --> 00:03:35,797
+theo số liệu được một bài tổng quan năm 2026 dẫn lại. Phân tích gộp của Liu năm 2024
+
+54
+00:03:35,647 --> 00:03:38,062
+không thấy khác thời gian hết DKA,
+
+55
+00:03:37,912 --> 00:03:43,658
+chỉ chắc chắn clo thấp hơn khoảng 3. Phân tích gộp của Szabó thấy nhanh hơn 5,36 giờ
+
+56
+00:03:43,508 --> 00:03:49,321
+nhưng mức chắc chắn thấp. Thử nghiệm BEST-DKA đang chờ kết quả. Thông điệp thực hành:
+
+57
+00:03:49,171 --> 00:03:54,850
+ưu tiên dịch cân bằng khi sẵn có, và bù dịch kịp thời, đủ quan trọng hơn loại dịch.
+
+58
+00:03:56,300 --> 00:03:59,404
+Kali là nguyên nhân tử vong có thể phòng được của DKA,
+
+59
+00:03:59,254 --> 00:04:03,943
+vì kho kali toàn thân thiếu trong khi kali máu lúc nhập thường bình thường hay cao,
+
+60
+00:04:03,793 --> 00:04:08,373
+và insulin sẽ đẩy kali vào tế bào. Mọi văn bản vì thế xây dựng quy tắc ba ngưỡng,
+
+61
+00:04:08,223 --> 00:04:10,780
+và phải biết kali trước khi bắt đầu insulin.
+
+62
+00:04:10,980 --> 00:04:16,046
+Theo đồng thuận 2024, kali trên 5,0 thì bắt đầu insulin, chưa bù kali,
+
+63
+00:04:15,896 --> 00:04:17,450
+và đo lại mỗi 2 giờ.
+
+64
+00:04:17,650 --> 00:04:23,367
+Kali từ 3,5 đến 5,0 thì bắt đầu insulin và bù kali vào dịch để giữ kali máu 4 đến 5.
+
+65
+00:04:23,217 --> 00:04:28,271
+Phần chữ của đồng thuận ghi 20 đến 30 mi li mol mỗi lít dịch thường là đủ;
+
+66
+00:04:28,121 --> 00:04:32,380
+JBDS dùng dịch pha sẵn 40 mi li mol mỗi lít, khi có nước tiểu.
+
+67
+00:04:32,580 --> 00:04:34,662
+Kali dưới 3,5 thì hoãn insulin,
+
+68
+00:04:34,512 --> 00:04:41,330
+bù kali 10 đến 20 mi li mol mỗi giờ tới khi kali trên 3,5. Bù nhanh hơn mức này cần đường truyền trung tâm,
+
+69
+00:04:41,180 --> 00:04:44,570
+và cần monitor tim khi bù trên 10 mi li mol mỗi giờ.
+
+70
+00:04:44,770 --> 00:04:50,460
+JBDS và Bộ Y tế dùng ngưỡng trên của vùng giữa là 5,5. Người lọc máu là ngoại lệ:
+
+71
+00:04:50,310 --> 00:04:53,880
+thường không cần bù kali và có thể tăng kali nặng.
+
+72
+00:04:55,330 --> 00:05:01,920
+Điều đáng chú ý là hạ kali vẫn rất thường gặp dù đã có phác đồ. Trong đoàn hệ của Pasquel,
+
+73
+00:05:01,770 --> 00:05:07,000
+55% người bệnh có kali dưới 3,5 trong 48 giờ đầu, và 62% ở thể hỗn hợp.
+
+74
+00:05:07,200 --> 00:05:11,855
+Và hạ kali có hậu quả: kali từ 2,5 trở xuống liên quan với tử vong,
+
+75
+00:05:11,705 --> 00:05:13,670
+tỷ số chênh hiệu chỉnh 4,9.
+
+76
+00:05:13,870 --> 00:05:19,780
+Ở Anh, 67% người bệnh có kali dưới 4 trong 24 giờ dù được bù theo phác đồ.
+
+77
+00:05:19,980 --> 00:05:24,489
+Hệ quả lâm sàng là bù kali theo bảng là cần nhưng chưa đủ. Phải đo kali đúng lịch,
+
+78
+00:05:24,339 --> 00:05:28,370
+và giảm insulin đúng lúc, vì chính insulin là động lực chính của hạ kali.
+
+79
+00:05:29,820 --> 00:05:34,799
+Insulin là thuốc duy nhất đảo ngược được sinh ceton. Đồng thuận và JBDS cùng dùng
+
+80
+00:05:34,649 --> 00:05:39,568
+insulin tác dụng ngắn truyền tĩnh mạch tốc độ cố định 0,1 đơn vị mỗi ký mỗi giờ,
+
+81
+00:05:39,418 --> 00:05:42,370
+theo cân nặng ước tính, không cần chờ cân thật.
+
+82
+00:05:42,570 --> 00:05:49,056
+Cách pha chuẩn của JBDS là 50 đơn vị insulin nhanh trong natri clorid 0,9% thành 50 mi li lít,
+
+83
+00:05:48,906 --> 00:05:55,932
+tức 1 đơn vị mỗi mi li lít. Khi đó tốc độ bơm tính bằng mi li lít mỗi giờ bằng đúng số đơn vị mỗi giờ:
+
+84
+00:05:55,782 --> 00:05:58,830
+người 60 đến 69 ký truyền 6 đơn vị mỗi giờ.
+
+85
+00:05:59,030 --> 00:06:04,752
+Hai văn bản khác nhau về liều nạp. Đồng thuận cho phép tiêm 0,1 đơn vị mỗi ký tĩnh mạch
+
+86
+00:06:04,602 --> 00:06:07,826
+hoặc tiêm bắp nếu dự kiến chậm lập đường truyền;
+
+87
+00:06:07,676 --> 00:06:13,270
+JBDS không dùng liều nạp tĩnh mạch; Bộ Y tế vẫn dùng liều nạp 0,1 đến 0,15. Ở trẻ em,
+
+88
+00:06:13,120 --> 00:06:16,600
+ISPAD không dùng liều nạp vì nguy cơ sốc và hạ kali.
+
+89
+00:06:16,800 --> 00:06:21,537
+Đích theo dõi là ceton, không phải glucose. Nếu ceton giảm dưới 0,5 mỗi giờ,
+
+90
+00:06:21,387 --> 00:06:26,546
+trước hết kiểm tra bơm và đường truyền, rồi tăng insulin 1 đơn vị mỗi giờ, mỗi giờ,
+
+91
+00:06:26,396 --> 00:06:27,270
+tới khi đạt.
+
+92
+00:06:28,720 --> 00:06:34,972
+Điều trị DKA nhắm vào ceton chứ không phải glucose. Glucose thường xuống dưới 13,9 trong 4 đến 8 giờ,
+
+93
+00:06:34,822 --> 00:06:38,658
+sớm hơn nhiều so với lúc hết toan. Nếu ngừng insulin lúc này,
+
+94
+00:06:38,508 --> 00:06:40,470
+ceton sẽ tiếp tục được tạo ra.
+
+95
+00:06:40,670 --> 00:06:47,482
+Cách đúng là giữ insulin và cho thêm đường. JBDS viết cụ thể: khi glucose dưới 14,
+
+96
+00:06:47,332 --> 00:06:53,495
+bắt đầu glucose 10% 125 mi li lít mỗi giờ song song với natri clorid 0,9%,
+
+97
+00:06:53,345 --> 00:07:00,320
+và cân nhắc giảm insulin còn 0,05 đơn vị mỗi ký mỗi giờ. Đồng thuận 2024 thống nhất,
+
+98
+00:07:00,170 --> 00:07:03,570
+giữ glucose ở đích 8,3 đến 11,1 cho DKA.
+
+99
+00:07:03,770 --> 00:07:07,572
+Lý do giảm insulin đến từ khảo sát quốc gia tại Anh:
+
+100
+00:07:07,422 --> 00:07:12,698
+hạ đường huyết dưới 4,0 gặp ở 27,6% và hạ kali dưới 4,0 ở 67% người bệnh,
+
+101
+00:07:12,548 --> 00:07:16,560
+và JBDS nhận định động lực chính của cả hai là insulin.
+
+102
+00:07:16,760 --> 00:07:18,055
+Nguyên tắc cuối cùng:
+
+103
+00:07:17,905 --> 00:07:22,583
+không ngừng insulin tĩnh mạch và dextrose cho tới khi người bệnh ăn uống được và đã
+
+104
+00:07:22,433 --> 00:07:24,110
+chuyển sang insulin dưới da.
+
+105
+00:07:25,560 --> 00:07:31,697
+Liệu thay đổi này có cải thiện kết cục không? Kiểm toán DEKODE của Sharma và cộng sự
+
+106
+00:07:31,547 --> 00:07:37,754
+trên 753 đợt DKA tại 5 bệnh viện Anh cho câu trả lời đáng suy nghĩ. Chỉ 29% số đợt có
+
+107
+00:07:37,604 --> 00:07:40,320
+giảm insulin khi glucose xuống thấp.
+
+108
+00:07:40,520 --> 00:07:43,441
+Glucose 10% được bắt đầu sau trung vị nửa giờ,
+
+109
+00:07:43,291 --> 00:07:46,213
+nhưng insulin được giảm chậm trung vị 3,2 giờ,
+
+110
+00:07:46,063 --> 00:07:50,430
+nên các tác giả nhận định không đợt nào được thực hiện đúng thời điểm.
+
+111
+00:07:50,630 --> 00:07:55,072
+So sánh giữa các đợt có giảm và không giảm insulin, hạ đường huyết, hạ kali,
+
+112
+00:07:54,922 --> 00:07:59,815
+thời gian DKA và tử vong đều không khác. Các tác giả cho rằng vấn đề nằm ở thực hiện
+
+113
+00:07:59,665 --> 00:08:05,405
+chứ không ở khuyến cáo. Bài học là một thay đổi phác đồ chỉ có tác dụng khi được đưa vào quy trình,
+
+114
+00:08:05,255 --> 00:08:08,850
+ví dụ phiếu y lệnh có sẵn ô glucose dưới 14 thì giảm insulin.
+
+115
+00:08:10,300 --> 00:08:16,028
+Insulin nền tiêm dưới da trong lúc còn truyền giúp tránh khoảng trống insulin khi ngừng
+
+116
+00:08:15,878 --> 00:08:19,682
+truyền. Người đang dùng insulin nền thì tiếp tục liều cũ;
+
+117
+00:08:19,532 --> 00:08:25,068
+người chưa dùng có thể tiêm 0,15 đến 0,3 đơn vị mỗi ký. Thử nghiệm của Hsia năm 2012
+
+118
+00:08:24,918 --> 00:08:30,133
+cho thấy tăng đường huyết dội ngược sau ngừng truyền giảm từ 93,5% xuống 33,3%,
+
+119
+00:08:29,983 --> 00:08:31,800
+không tăng hạ đường huyết.
+
+120
+00:08:32,000 --> 00:08:38,118
+Thử nghiệm của El Feky năm 2025 dùng glargine 0,3 đơn vị mỗi ký trong 3 giờ đầu,
+
+121
+00:08:37,968 --> 00:08:45,130
+rút ngắn thời gian hết DKA còn khoảng 6,3 đến 6,8 giờ so với 11,1 giờ. Các thử nghiệm đều nhỏ,
+
+122
+00:08:44,980 --> 00:08:47,070
+mở, nên cần theo dõi kali.
+
+123
+00:08:47,270 --> 00:08:49,862
+Với DKA nhẹ đến vừa không biến chứng,
+
+124
+00:08:49,712 --> 00:08:55,341
+tổng quan Cochrane năm 2016 cho thấy insulin analog nhanh tiêm dưới da không hơn và
+
+125
+00:08:55,191 --> 00:08:57,123
+không kém truyền tĩnh mạch,
+
+126
+00:08:56,973 --> 00:09:02,140
+với mức chắc chắn thấp. Phác đồ của đồng thuận là 0,1 đơn vị mỗi ký dưới da,
+
+127
+00:09:01,990 --> 00:09:04,450
+rồi 0,1 mỗi giờ hoặc 0,2 mỗi 2 giờ.
+
+128
+00:09:04,650 --> 00:09:09,818
+Giới hạn rõ ràng: insulin analog dưới da không dùng cho DKA nặng, có biến chứng,
+
+129
+00:09:09,668 --> 00:09:10,320
+hay HHS.
+
+130
+00:09:11,770 --> 00:09:17,626
+Tình huống. Một người bệnh 22 tuổi, đái tháo đường típ 1 đã 10 năm,
+
+131
+00:09:17,476 --> 00:09:24,269
+bỏ insulin 3 ngày vì nôn. Mạch 124, huyết áp 92 trên 58, thở Kussmaul, ngủ gà,
+
+132
+00:09:24,119 --> 00:09:31,167
+nặng 60 ký. Glucose 28, beta hydroxybutyrat 6,8, pH tĩnh mạch 6,98, bicarbonat 5,
+
+133
+00:09:31,017 --> 00:09:32,870
+kali 3,2, natri 131.
+
+134
+00:09:33,070 --> 00:09:35,540
+Câu hỏi: xử trí ban đầu nào phù hợp nhất?
+
+135
+00:09:35,740 --> 00:09:38,370
+Quý vị có thể tạm dừng video để suy nghĩ.
+
+136
+00:09:46,970 --> 00:09:51,702
+Đáp án là phương án thứ ba. Đây là DKA nặng theo cả đồng thuận lẫn JBDS,
+
+137
+00:09:51,552 --> 00:09:56,283
+cần điều trị tại hồi sức. Điểm then chốt là kali 3,2: insulin được hoãn,
+
+138
+00:09:56,133 --> 00:10:01,374
+kali clorid bù 10 đến 20 mi li mol mỗi giờ với monitor tim, kali đo lại mỗi giờ,
+
+139
+00:10:01,224 --> 00:10:06,846
+và insulin 6 đơn vị mỗi giờ chỉ bắt đầu khi kali trên 3,5. pH 6,98 nằm dưới ngưỡng cho
+
+140
+00:10:06,696 --> 00:10:08,437
+phép cân nhắc bicarbonat,
+
+141
+00:10:08,287 --> 00:10:11,618
+nhưng kali đang thấp, bicarbonat làm kali hạ thêm,
+
+142
+00:10:11,468 --> 00:10:16,200
+và bằng chứng không cho thấy lợi ích. Liều nạp tĩnh mạch cũng không cần.
+
+143
+00:10:17,650 --> 00:10:23,186
+Tóm lại phần hai. Dịch tinh thể đẳng trương 500 đến 1 000 mi li lít mỗi giờ trong 2 đến 4 giờ đầu,
+
+144
+00:10:23,036 --> 00:10:25,000
+ưu tiên dịch cân bằng khi sẵn có.
+
+145
+00:10:25,200 --> 00:10:30,070
+Kali trước, insulin sau: kali dưới 3,5 thì hoãn insulin và bù kali.
+
+146
+00:10:30,270 --> 00:10:35,940
+Insulin 0,1 đơn vị mỗi ký mỗi giờ, pha 1 đơn vị mỗi mi li lít, theo dõi bằng ceton.
+
+147
+00:10:36,140 --> 00:10:40,781
+Khi glucose dưới 14, thêm glucose 10% và giảm insulin còn 0,05,
+
+148
+00:10:40,631 --> 00:10:43,490
+không ngừng insulin khi ceton còn cao.
+
+149
+00:10:43,690 --> 00:10:46,132
+Insulin nền sớm giúp tránh dội ngược,
+
+150
+00:10:45,982 --> 00:10:51,151
+và insulin dưới da là lựa chọn cho DKA nhẹ đến vừa. Phần ba sẽ bàn về bicarbonat,
+
+151
+00:10:51,001 --> 00:10:52,948
+phosphat, tiêu chuẩn hết DKA,
+
+152
+00:10:52,798 --> 00:10:58,400
+rồi HHS và các nhóm đặc biệt. Cảm ơn quý đồng nghiệp đã theo dõi Thư Viện Y Khoa Online.

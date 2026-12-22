@@ -1,0 +1,23 @@
+1
+00:00:00,700 --> 00:00:05,160
+DKA nặng, kali 3,2. Bạn có truyền insulin ngay không?
+
+2
+00:00:06,610 --> 00:00:12,552
+Người bệnh 60 ký, pH 6,98, bicarbonat 5, kali 3,2.
+
+3
+00:00:12,752 --> 00:00:13,887
+Bạn chọn đi.
+
+4
+00:00:19,487 --> 00:00:24,209
+Đáp án là bù dịch và kali clorid 10 đến 20 mi li mol mỗi giờ,
+
+5
+00:00:24,059 --> 00:00:29,006
+hoãn insulin tới khi kali trên 3,5. Insulin đẩy kali vào tế bào,
+
+6
+00:00:28,856 --> 00:00:35,302
+và kali từ 2,5 trở xuống liên quan tử vong. Xem trọn bài giảng ở link trong bio nhé!

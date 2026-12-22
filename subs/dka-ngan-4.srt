@@ -1,0 +1,23 @@
+1
+00:00:00,700 --> 00:00:07,388
+Người bệnh HHS, áp lực thẩm thấu 363. Bạn được phép hạ nhanh tới mức nào?
+
+2
+00:00:08,838 --> 00:00:13,660
+Theo JBDS: áp lực thẩm thấu giảm 3 đến 8 mỗi giờ, không hơn.
+
+3
+00:00:13,860 --> 00:00:17,961
+Natri giảm không quá 10 trong 24 giờ. Và khi glucose giảm,
+
+4
+00:00:17,811 --> 00:00:23,480
+natri tăng nhẹ là điều được chờ đợi, không phải lý do đổi sang dịch nhược trương.
+
+5
+00:00:23,680 --> 00:00:26,442
+Dịch trước, insulin liều thấp 0,05,
+
+6
+00:00:26,292 --> 00:00:31,069
+kèm heparin dự phòng. Xem trọn bài giảng ở link trong bio nhé!

@@ -1,0 +1,23 @@
+1
+00:00:00,700 --> 00:00:07,542
+Đang truyền insulin cho DKA, glucose xuống 13. Ngừng insulin được chưa?
+
+2
+00:00:08,992 --> 00:00:14,260
+Chưa. Glucose hạ trước, ceton hết sau. Ngừng insulin lúc này,
+
+3
+00:00:14,110 --> 00:00:21,139
+DKA sẽ dội ngược. Cách đúng là truyền glucose 10% 125 mi li lít mỗi giờ song song,
+
+4
+00:00:20,989 --> 00:00:25,082
+và giảm insulin còn 0,05 đơn vị mỗi ký mỗi giờ.
+
+5
+00:00:25,282 --> 00:00:32,842
+Kiểm toán DEKODE cho thấy chỉ 29% số đợt được giảm insulin. Insulin chỉ ngừng khi ceton
+
+6
+00:00:32,692 --> 00:00:39,571
+dưới 0,6 và đã tiêm dưới da chồng lấp. Xem trọn bài giảng ở link trong bio nhé!

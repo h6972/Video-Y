@@ -1,0 +1,531 @@
+1
+00:00:04,900 --> 00:00:07,879
+Thưa quý đồng nghiệp, chào mừng quý vị đến với phần bốn,
+
+2
+00:00:07,729 --> 00:00:11,770
+phần cuối của loạt bài Toan ceton và tăng áp lực thẩm thấu do đái tháo đường.
+
+3
+00:00:11,970 --> 00:00:16,680
+Phần lớn biến chứng khi điều trị DKA và HHS là do chính điều trị gây ra,
+
+4
+00:00:16,530 --> 00:00:20,987
+và vì thế có thể phòng được. Phần này bắt đầu với các biến chứng đó,
+
+5
+00:00:20,837 --> 00:00:24,280
+rồi đến phù não và thử nghiệm PECARN FLUID ở trẻ em.
+
+6
+00:00:24,480 --> 00:00:30,208
+Sau đó chúng ta ráp mọi thứ thành công cụ tại giường: lưu đồ, bảng tốc độ bơm tiêm điện,
+
+7
+00:00:30,058 --> 00:00:32,870
+và đối chiếu với phác đồ Bộ Y tế năm 2014.
+
+8
+00:00:33,070 --> 00:00:36,820
+Bài khép lại bằng những sai lầm thường gặp và phần ôn tập toàn loạt.
+
+9
+00:00:38,270 --> 00:00:45,229
+Hai biến chứng hay gặp nhất đều liên quan tử vong. Hạ đường huyết dưới 3,9 gặp ở 16 đến 28% người bệnh,
+
+10
+00:00:45,079 --> 00:00:46,352
+và dưới 2,2 ở 2%,
+
+11
+00:00:46,202 --> 00:00:52,764
+với tỷ số chênh tử vong 4,8. Hạ đường huyết trong lúc điều trị thường không có dấu hiệu giao cảm,
+
+12
+00:00:52,614 --> 00:00:56,400
+nên chỉ phát hiện được bằng đo glucose mỗi 1 đến 2 giờ.
+
+13
+00:00:56,600 --> 00:01:00,110
+Hạ kali dưới 3,5 gặp ở 55% người bệnh DKA,
+
+14
+00:00:59,960 --> 00:01:05,150
+và kali từ 2,5 trở xuống liên quan tử vong với tỷ số chênh 4,9.
+
+15
+00:01:05,350 --> 00:01:10,471
+Toan tăng clo ở giai đoạn hồi phục thường tự giới hạn và ít hơn với dịch cân bằng.
+
+16
+00:01:10,321 --> 00:01:12,411
+Huyết khối cần heparin dự phòng,
+
+17
+00:01:12,261 --> 00:01:13,260
+nhất là ở HHS.
+
+18
+00:01:13,460 --> 00:01:19,463
+Phù não có triệu chứng ở người lớn dưới 0,1% nhưng tử vong 30% khi xảy ra. Hội chứng
+
+19
+00:01:19,313 --> 00:01:22,947
+huỷ myelin do thẩm thấu gặp khi chỉnh natri nhanh,
+
+20
+00:01:22,797 --> 00:01:24,410
+nên HHS phải hạ chậm.
+
+21
+00:01:24,610 --> 00:01:29,434
+Tổn thương thận cấp gặp ở khoảng một nửa người lớn và thường hồi phục sau bù dịch. Một
+
+22
+00:01:29,284 --> 00:01:32,206
+người bệnh còn ceton cao sau 24 giờ cần rà lại bơm,
+
+23
+00:01:32,056 --> 00:01:34,760
+đường truyền, liều insulin và yếu tố khởi phát.
+
+24
+00:01:36,210 --> 00:01:38,884
+Ở trẻ em, phù não là biến chứng chính,
+
+25
+00:01:38,734 --> 00:01:44,661
+và giả thuyết lâu nay cho rằng nó do truyền dịch nhanh và dịch nhược trương. Thử nghiệm
+
+26
+00:01:44,511 --> 00:01:48,380
+PECARN FLUID năm 2018 kiểm tra trực tiếp hai yếu tố này,
+
+27
+00:01:48,230 --> 00:01:52,033
+trên 1 389 đợt DKA ở 1 255 trẻ tại 13 trung tâm Hoa Kỳ,
+
+28
+00:01:51,883 --> 00:01:54,490
+theo thiết kế giai thừa hai nhân hai.
+
+29
+00:01:54,690 --> 00:01:58,465
+Giảm ý thức với thang Glasgow dưới 14 gặp ở 3,5% số đợt,
+
+30
+00:01:58,315 --> 00:02:03,062
+và không khác giữa truyền nhanh và truyền chậm: nguy cơ tương đối 0,76,
+
+31
+00:02:02,912 --> 00:02:04,680
+khoảng tin cậy cắt qua 1.
+
+32
+00:02:04,880 --> 00:02:08,986
+Cũng không khác giữa natri clorid 0,45% và 0,9%:
+
+33
+00:02:08,836 --> 00:02:15,910
+nguy cơ tương đối 0,80. Tổn thương não rõ trên lâm sàng gặp ở 0,9%, cũng không khác.
+
+34
+00:02:16,110 --> 00:02:20,507
+Kết quả này cần đọc đúng bối cảnh: các nhánh so sánh đều là phác đồ có kiểm soát,
+
+35
+00:02:20,357 --> 00:02:25,646
+nên không có nghĩa là có thể truyền dịch tuỳ ý. Điều nó cho thấy là trong khoảng thực hành hợp lý,
+
+36
+00:02:25,496 --> 00:02:28,793
+tốc độ và natri của dịch không quyết định kết cục thần kinh,
+
+37
+00:02:28,643 --> 00:02:33,040
+phù hợp với quan niệm mới rằng giảm tưới máu não và viêm mới là cơ chế trung tâm.
+
+38
+00:02:34,490 --> 00:02:38,135
+Ở người lớn, phù não có triệu chứng rất hiếm, dưới 0,1%,
+
+39
+00:02:37,985 --> 00:02:42,941
+nhưng tử vong 30%. JBDS lưu ý biến chứng có thể gặp ở người trẻ hoặc nhẹ cân,
+
+40
+00:02:42,791 --> 00:02:45,188
+và nhấn mạnh: khi điểm Glasgow giảm,
+
+41
+00:02:45,038 --> 00:02:50,680
+phải bắt đầu ngay mannitol hoặc natri clorid ưu trương, không trì hoãn để chờ chụp hình.
+
+42
+00:02:50,880 --> 00:02:53,082
+Ở trẻ em, theo ISPAD 2022,
+
+43
+00:02:52,932 --> 00:02:58,448
+tổn thương não rõ gặp ở 0,5 đến 0,9% đợt DKA với tử vong 21 đến 24%,
+
+44
+00:02:58,298 --> 00:03:04,603
+thường trong 12 giờ đầu điều trị. Yếu tố nguy cơ gồm pH dưới 7,1, tuổi dưới 5,
+
+45
+00:03:04,453 --> 00:03:08,470
+đái tháo đường mới phát hiện, và dùng bicarbonat.
+
+46
+00:03:08,670 --> 00:03:13,265
+Dấu cảnh báo gồm đau đầu hoặc nôn xuất hiện sau khi bắt đầu điều trị, nhịp tim chậm,
+
+47
+00:03:13,115 --> 00:03:14,218
+thay đổi tri giác,
+
+48
+00:03:14,068 --> 00:03:18,980
+tiểu không tự chủ và dấu thần kinh khu trú. Tăng huyết áp đơn độc không phải dấu cảnh báo.
+
+49
+00:03:19,180 --> 00:03:21,982
+Các nguồn người lớn không đưa liều cụ thể;
+
+50
+00:03:21,832 --> 00:03:26,528
+ISPAD dùng mannitol 0,5 đến 1 gam mỗi ký tĩnh mạch trong 10 đến 15 phút,
+
+51
+00:03:26,378 --> 00:03:32,021
+hoặc natri clorid 3% 2,5 đến 5 mi li lít mỗi ký trong 10 đến 15 phút. Chụp hình não chỉ
+
+52
+00:03:31,871 --> 00:03:34,420
+sau khi đã bắt đầu điều trị thẩm thấu.
+
+53
+00:03:35,870 --> 00:03:42,180
+Phòng tái phát là phần điều trị bị bỏ quên nhiều nhất. Tái nhập viện sau DKA là 10 đến 20%,
+
+54
+00:03:42,030 --> 00:03:47,054
+và tới 75% số lần nhập ở người DKA tái phát là do dùng insulin không đủ,
+
+55
+00:03:46,904 --> 00:03:48,340
+chủ yếu là bỏ liều.
+
+56
+00:03:48,540 --> 00:03:52,920
+Theo dõi glucose liên tục nên được đề nghị sau xuất viện vì DKA:
+
+57
+00:03:52,770 --> 00:03:59,330
+dữ liệu tại Pháp cho thấy đi kèm giảm nhập viện vì DKA 53% ở đái tháo đường típ 1 và 47% ở típ 2.
+
+58
+00:03:59,530 --> 00:04:03,550
+Trước khi ra viện, người bệnh cần được giáo dục về kỹ thuật tiêm,
+
+59
+00:04:03,400 --> 00:04:07,659
+theo dõi glucose và ceton, có đủ insulin và được dạy quy tắc ngày ốm:
+
+60
+00:04:07,509 --> 00:04:12,601
+không bao giờ ngừng insulin dù không ăn uống được, đo ceton ít nhất 2 lần mỗi ngày,
+
+61
+00:04:12,451 --> 00:04:16,054
+và tăng insulin khi có ceton. Tái khám trong 2 đến 4 tuần,
+
+62
+00:04:15,904 --> 00:04:19,210
+và sàng lọc sức khoẻ tâm thần cùng các yếu tố xã hội.
+
+63
+00:04:20,660 --> 00:04:26,643
+Đây là lưu đồ DKA tại giường, viết lại theo phần chữ của đồng thuận và JBDS. Bước một:
+
+64
+00:04:26,493 --> 00:04:31,188
+xác nhận chẩn đoán với glucose từ 11,1 hoặc đã biết đái tháo đường,
+
+65
+00:04:31,038 --> 00:04:35,936
+beta hydroxybutyrat từ 3,0 và pH dưới 7,3; phân độ, chọn nơi điều trị,
+
+66
+00:04:35,786 --> 00:04:37,360
+tìm yếu tố khởi phát.
+
+67
+00:04:37,560 --> 00:04:40,946
+Bước hai: dịch tinh thể đẳng trương 1 lít trong giờ đầu,
+
+68
+00:04:40,796 --> 00:04:43,950
+rồi 500 đến 1 000 mi li lít mỗi giờ tới giờ 2 đến 4.
+
+69
+00:04:44,150 --> 00:04:48,103
+Bước ba: kali. Dưới 3,5 thì hoãn insulin và bù kali;
+
+70
+00:04:47,953 --> 00:04:51,980
+3,5 đến 5,0 thì bắt đầu insulin và cho kali vào dịch.
+
+71
+00:04:52,180 --> 00:04:57,323
+Bước bốn: insulin 0,1 đơn vị mỗi ký mỗi giờ, giữ insulin nền đang dùng,
+
+72
+00:04:57,173 --> 00:05:01,050
+theo dõi mỗi giờ với mục tiêu ceton giảm ít nhất 0,5.
+
+73
+00:05:01,250 --> 00:05:02,135
+Bước năm:
+
+74
+00:05:01,985 --> 00:05:08,000
+glucose dưới 14 thì thêm glucose 10% 125 mi li lít mỗi giờ và giảm insulin còn 0,05.
+
+75
+00:05:09,200 --> 00:05:14,902
+Bước sáu: hết DKA khi ceton dưới 0,6 và pH từ 7,3; khi ăn được thì tiêm insulin dưới da,
+
+76
+00:05:14,752 --> 00:05:20,328
+chồng lấp 1 đến 2 giờ rồi mới ngừng truyền. Với HHS, nhớ ba điều: dịch trước, hạ chậm,
+
+77
+00:05:20,178 --> 00:05:21,590
+và heparin dự phòng.
+
+78
+00:05:23,040 --> 00:05:28,552
+Với cách pha 50 đơn vị insulin regular trong natri clorid 0,9% đủ 50 mi li lít,
+
+79
+00:05:28,402 --> 00:05:30,385
+tức 1 đơn vị mỗi mi li lít,
+
+80
+00:05:30,235 --> 00:05:34,933
+tốc độ bơm tính bằng mi li lít mỗi giờ bằng đúng số đơn vị mỗi giờ,
+
+81
+00:05:34,783 --> 00:05:36,630
+và đọc thẳng từ bảng này.
+
+82
+00:05:36,830 --> 00:05:41,245
+Ví dụ, người 70 đến 79 ký truyền 7 mi li lít mỗi giờ lúc đầu,
+
+83
+00:05:41,095 --> 00:05:45,300
+và khi glucose dưới 14 thì giảm còn 3,5 mi li lít mỗi giờ.
+
+84
+00:05:45,500 --> 00:05:50,637
+Liều 0,05 luôn bằng đúng một nửa. Liều cụ thể vẫn phải theo phác đồ đã được phê duyệt
+
+85
+00:05:50,487 --> 00:05:53,570
+của đơn vị và kiểm tra chế phẩm insulin đang dùng.
+
+86
+00:05:55,020 --> 00:06:00,499
+Phác đồ Bộ Y tế ban hành năm 2014, trước JBDS 2022 và đồng thuận 2024,
+
+87
+00:06:00,349 --> 00:06:05,600
+nên phần lớn khác biệt là do thời điểm. Điểm đầu tiên là chẩn đoán:
+
+88
+00:06:05,450 --> 00:06:10,320
+ngưỡng glucose trên 13,9 chưa có chỗ cho DKA bình đường huyết.
+
+89
+00:06:10,520 --> 00:06:14,983
+Về dịch, Bộ Y tế chuyển sang natri clorid 0,45% từ giờ thứ ba,
+
+90
+00:06:14,833 --> 00:06:20,270
+sớm hơn thực hành hiện nay. Về insulin, Bộ Y tế vẫn dùng liều nạp tĩnh mạch.
+
+91
+00:06:20,470 --> 00:06:26,608
+Khi glucose khoảng 13,9, Bộ Y tế giảm insulin nhưng chưa định lượng mức giảm,
+
+92
+00:06:26,458 --> 00:06:31,740
+và ngưỡng hoãn insulin là kali dưới 3,3 như ADA 2009, thay vì 3,5.
+
+93
+00:06:31,940 --> 00:06:37,154
+Hết DKA vẫn dựa vào pH và bicarbonat, chưa dùng ceton. Điểm giống cũng nhiều:
+
+94
+00:06:37,004 --> 00:06:41,889
+Bộ Y tế đã cho phép Ringer lactat, đã có ngưỡng beta hydroxybutyrat 3,0,
+
+95
+00:06:41,739 --> 00:06:44,323
+đã giới hạn bicarbonat ở pH dưới 7,0,
+
+96
+00:06:44,173 --> 00:06:49,847
+đã coi chống đông là bắt buộc trong HHS và đã dặn chồng lấp insulin 1 đến 2 giờ. Một
+
+97
+00:06:49,697 --> 00:06:54,780
+phác đồ nội viện có thể giữ khung của Bộ Y tế và cập nhật năm điểm vừa nêu.
+
+98
+00:06:56,230 --> 00:07:02,593
+Những sai lầm dưới đây đều đã được các hướng dẫn hoặc kiểm toán ghi nhận. Hai sai lầm chẩn đoán:
+
+99
+00:07:02,443 --> 00:07:07,836
+loại trừ DKA vì glucose chỉ 9 đến 11 ở người dùng thuốc ức chế SGLT2 hay có thai,
+
+100
+00:07:07,686 --> 00:07:09,260
+và dựa vào ceton niệu.
+
+101
+00:07:09,460 --> 00:07:13,078
+Hai sai lầm về insulin: bắt đầu insulin khi chưa biết kali,
+
+102
+00:07:12,928 --> 00:07:16,957
+và tắt insulin khi glucose về bình thường trong khi ceton còn cao,
+
+103
+00:07:16,807 --> 00:07:18,250
+thay vì thêm dextrose.
+
+104
+00:07:18,450 --> 00:07:22,422
+Hai sai lầm khi kết thúc: ngừng truyền trước khi tiêm insulin dưới da,
+
+105
+00:07:22,272 --> 00:07:25,480
+và đọc bicarbonat thấp do toan tăng clo là chưa hết DKA.
+
+106
+00:07:25,680 --> 00:07:28,791
+Và với HHS: hạ áp lực thẩm thấu và natri quá nhanh,
+
+107
+00:07:28,641 --> 00:07:33,495
+hoặc quên heparin dự phòng và bảo vệ gót chân. Kèm theo đó, khi ceton không giảm,
+
+108
+00:07:33,345 --> 00:07:36,630
+luôn kiểm tra bơm và đường truyền trước khi tăng liều.
+
+109
+00:07:38,080 --> 00:07:42,932
+Tình huống cuối loạt bài. Một người lớn 70 ký bị DKA vừa đến nặng,
+
+110
+00:07:42,782 --> 00:07:46,352
+đang bơm insulin nồng độ 1 đơn vị mỗi mi li lít,
+
+111
+00:07:46,202 --> 00:07:52,550
+tốc độ 7 mi li lít mỗi giờ. Giờ thứ sáu: glucose 12, beta hydroxybutyrat 2,8, kali 4,4.
+
+112
+00:07:52,750 --> 00:07:55,300
+Câu hỏi: y lệnh tiếp theo nào phù hợp nhất?
+
+113
+00:07:55,500 --> 00:07:58,450
+Quý vị có thể tạm dừng video để suy nghĩ.
+
+114
+00:08:07,050 --> 00:08:11,920
+Đáp án là phương án thứ ba. Glucose đã dưới 14 nhưng ceton còn 2,8,
+
+115
+00:08:11,770 --> 00:08:14,597
+tức DKA chưa hết. Không ngừng insulin:
+
+116
+00:08:14,447 --> 00:08:18,683
+thêm glucose 10% 125 mi li lít mỗi giờ song song với dịch,
+
+117
+00:08:18,533 --> 00:08:21,995
+và giảm insulin còn 0,05 đơn vị mỗi ký mỗi giờ,
+
+118
+00:08:21,845 --> 00:08:27,772
+tức 3,5 mi li lít mỗi giờ theo bảng. Đây đúng là bước mà kiểm toán DEKODE cho thấy
+
+119
+00:08:27,622 --> 00:08:29,815
+thường bị làm chậm hơn 3 giờ,
+
+120
+00:08:29,665 --> 00:08:32,210
+nên nên có sẵn trong phiếu y lệnh.
+
+121
+00:08:33,660 --> 00:08:37,526
+Xin khép lại loạt bài bằng sáu thông điệp. Thứ nhất,
+
+122
+00:08:37,376 --> 00:08:43,457
+DKA và HHS là hai điểm trên một trục thiếu insulin, gần một phần ba là thể hỗn hợp,
+
+123
+00:08:43,307 --> 00:08:46,530
+và HHS có tử vong cao hơn DKA 5 đến 10 lần.
+
+124
+00:08:46,730 --> 00:08:50,302
+Thứ hai, chẩn đoán DKA dựa vào beta hydroxybutyrat,
+
+125
+00:08:50,152 --> 00:08:53,120
+và glucose bình thường không loại trừ DKA.
+
+126
+00:08:53,320 --> 00:08:57,870
+Thứ ba, dịch tinh thể đẳng trương là bước đầu tiên, ưu tiên dịch cân bằng khi sẵn có.
+
+127
+00:08:58,070 --> 00:08:59,964
+Thứ tư, kali trước, insulin sau,
+
+128
+00:08:59,814 --> 00:09:04,380
+và giảm insulin đúng lúc cùng với dextrose là cách phòng hạ kali, hạ đường huyết.
+
+129
+00:09:04,580 --> 00:09:09,930
+Thứ năm, hết DKA được xác định bằng ceton, và chuyển insulin dưới da phải chồng lấp.
+
+130
+00:09:10,130 --> 00:09:14,439
+Và thứ sáu, HHS đòi hỏi hạ chậm và có kiểm soát, kèm heparin dự phòng;
+
+131
+00:09:14,289 --> 00:09:19,429
+bicarbonat không dùng thường quy. Hai chuyên đề tiếp theo của seri là hạ đường huyết
+
+132
+00:09:19,279 --> 00:09:24,538
+cấp cứu và kiểm soát đường huyết ở người bệnh nặng. Cảm ơn quý đồng nghiệp đã theo dõi
+
+133
+00:09:24,388 --> 00:09:27,330
+Thư Viện Y Khoa Online trong trọn loạt bài này.

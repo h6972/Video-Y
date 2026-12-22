@@ -1,0 +1,591 @@
+1
+00:00:04,900 --> 00:00:06,175
+Thưa quý đồng nghiệp,
+
+2
+00:00:06,025 --> 00:00:11,530
+chào mừng quý vị đến với phần ba của loạt bài Toan ceton và tăng áp lực thẩm thấu do đái tháo đường.
+
+3
+00:00:11,730 --> 00:00:15,607
+Nửa đầu phần này khép lại điều trị DKA: bicarbonat và phosphat,
+
+4
+00:00:15,457 --> 00:00:18,860
+tiêu chuẩn hết DKA và cách chuyển sang insulin dưới da,
+
+5
+00:00:18,710 --> 00:00:21,640
+cùng những biện pháp không còn được khuyến cáo.
+
+6
+00:00:21,840 --> 00:00:23,303
+Nửa sau chuyển sang HHS,
+
+7
+00:00:23,153 --> 00:00:28,775
+nơi mối nguy không nằm ở ceton mà ở tốc độ thay đổi trương lực. Chúng ta sẽ xem các mục tiêu tốc độ,
+
+8
+00:00:28,625 --> 00:00:33,590
+vì sao natri tăng lúc đầu là bình thường, và hai quan điểm về thời điểm bắt đầu insulin.
+
+9
+00:00:33,790 --> 00:00:37,931
+Cuối cùng là các nhóm đặc biệt: người dùng thuốc ức chế SGLT2, thai kỳ,
+
+10
+00:00:37,781 --> 00:00:40,180
+bệnh thận giai đoạn cuối và thể hỗn hợp.
+
+11
+00:00:41,630 --> 00:00:43,190
+Toan nặng trông đáng sợ,
+
+12
+00:00:43,040 --> 00:00:48,242
+nhưng sinh lý và bằng chứng đều không ủng hộ bicarbonat thường quy. Tổng quan hệ thống
+
+13
+00:00:48,092 --> 00:00:52,178
+của Chua năm 2011 chỉ tìm được 3 thử nghiệm ngẫu nhiên ở người lớn,
+
+14
+00:00:52,028 --> 00:00:53,294
+tổng cộng 73 người,
+
+15
+00:00:53,144 --> 00:00:59,580
+và không thử nghiệm nào có người bệnh pH dưới 6,85. Bicarbonat cải thiện pH thoáng qua nhưng không kéo dài;
+
+16
+00:00:59,430 --> 00:01:02,870
+ceton giảm chậm hơn và người dùng cần bù kali nhiều hơn.
+
+17
+00:01:03,070 --> 00:01:03,828
+Ở trẻ em,
+
+18
+00:01:03,678 --> 00:01:10,453
+bicarbonat là yếu tố điều trị duy nhất liên quan với phù não trong nghiên cứu của Glaser năm 2001,
+
+19
+00:01:10,303 --> 00:01:11,940
+nguy cơ tương đối 4,2.
+
+20
+00:01:12,140 --> 00:01:16,184
+Dù vậy, đồng thuận 2024 vẫn để chỗ cân nhắc khi pH dưới 7,0:
+
+21
+00:01:16,034 --> 00:01:21,376
+100 mi li mol natri bicarbonat dung dịch 8,4% trong 400 mi li lít nước vô khuẩn,
+
+22
+00:01:21,226 --> 00:01:28,125
+có thể lặp lại mỗi 2 giờ tới khi pH trên 7,0. Như vậy đồng thuận đã nâng ngưỡng cân nhắc từ 6,9 lên 7,0,
+
+23
+00:01:27,975 --> 00:01:34,160
+trong khi chưa có thử nghiệm nào ở vùng pH này. Bộ Y tế chỉ dùng bicarbonat đẳng trương 1,4%,
+
+24
+00:01:34,010 --> 00:01:37,470
+và nhấn mạnh dùng bicarbonat thì phải tăng bù kali.
+
+25
+00:01:37,670 --> 00:01:40,824
+Phosphat thiếu toàn thân khoảng 1,0 mi li mol mỗi ký,
+
+26
+00:01:40,674 --> 00:01:45,358
+nhưng bù thường quy không có lợi và bù nhanh gây hạ calci. Chỉ bù khi có yếu cơ,
+
+27
+00:01:45,208 --> 00:01:48,816
+suy hô hấp hoặc rối loạn chức năng tim kèm phosphat dưới 1,0,
+
+28
+00:01:48,666 --> 00:01:51,820
+bằng 20 đến 30 mi li mol kali phosphat thêm vào dịch.
+
+29
+00:01:53,270 --> 00:01:59,847
+Tiêu chuẩn hết DKA quyết định khi nào được ngừng truyền insulin. Đồng thuận 2024 định
+
+30
+00:01:59,697 --> 00:02:03,628
+nghĩa hết DKA là ceton dưới 0,6 mi li mol mỗi lít,
+
+31
+00:02:03,478 --> 00:02:09,450
+kèm pH tĩnh mạch từ 7,3 hoặc bicarbonat từ 18, lý tưởng là glucose dưới 11,1.
+
+32
+00:02:09,650 --> 00:02:13,662
+Khoảng trống anion không được dùng vì bị lệch bởi toan tăng clo,
+
+33
+00:02:13,512 --> 00:02:15,170
+và ceton niệu cũng không,
+
+34
+00:02:15,020 --> 00:02:20,360
+vì beta hydroxybutyrat chuyển thành acetoacetat khi hồi phục làm ceton niệu dương tính
+
+35
+00:02:20,210 --> 00:02:23,618
+kéo dài. JBDS còn không dùng bicarbonat vì cùng lý do:
+
+36
+00:02:23,468 --> 00:02:27,540
+bicarbonat thấp do toan tăng clo không có nghĩa là DKA chưa khỏi.
+
+37
+00:02:27,740 --> 00:02:32,422
+Thời điểm chuyển là lúc DKA đã hết và người bệnh ăn uống được. Nguyên tắc quan trọng
+
+38
+00:02:32,272 --> 00:02:37,277
+nhất là chồng lấp 1 đến 2 giờ. Insulin truyền tĩnh mạch có thời gian bán huỷ chỉ vài phút,
+
+39
+00:02:37,127 --> 00:02:42,240
+nên ngừng truyền khi insulin dưới da chưa có tác dụng sẽ tạo khoảng trống để ceton quay lại.
+
+40
+00:02:42,440 --> 00:02:43,063
+Về liều,
+
+41
+00:02:42,913 --> 00:02:47,974
+đồng thuận dùng tổng liều ngày 0,5 đến 0,6 đơn vị mỗi ký ở người chưa dùng insulin,
+
+42
+00:02:47,824 --> 00:02:52,353
+khoảng 0,3 nếu nguy cơ hạ đường huyết, hoặc dùng lại liều trước nhập viện;
+
+43
+00:02:52,203 --> 00:02:53,891
+40 đến 60% là insulin nền,
+
+44
+00:02:53,741 --> 00:02:59,630
+phần còn lại chia ba bữa. Không bắt đầu hay tiếp tục thuốc ức chế SGLT2 trong thời gian nằm viện.
+
+45
+00:03:01,080 --> 00:03:06,194
+Một phần quan trọng của điều trị đúng là tránh những việc không nên làm. Bicarbonat và
+
+46
+00:03:06,044 --> 00:03:08,734
+phosphat thường quy không cải thiện kết cục,
+
+47
+00:03:08,584 --> 00:03:10,350
+lại gây hạ kali và hạ calci.
+
+48
+00:03:10,550 --> 00:03:14,609
+Liều nạp insulin tĩnh mạch thường quy là không cần khi đã truyền ngay,
+
+49
+00:03:14,459 --> 00:03:16,620
+và ở trẻ em có thể gây sốc, hạ kali.
+
+50
+00:03:16,820 --> 00:03:20,164
+Ngừng insulin khi glucose hạ là sai lầm kinh điển,
+
+51
+00:03:20,014 --> 00:03:25,530
+vì ceton chưa hết sẽ làm DKA dội ngược. Cách đúng là thêm dextrose và giảm còn 0,05.
+
+52
+00:03:25,730 --> 00:03:31,160
+Không dùng khoảng trống anion, bicarbonat hay ceton niệu để xác định hết DKA.
+
+53
+00:03:31,360 --> 00:03:35,653
+Trong HHS không có ceton, không truyền insulin 0,1 ngay từ đầu,
+
+54
+00:03:35,503 --> 00:03:39,270
+vì áp lực thẩm thấu giảm đột ngột có thể gây trụy mạch.
+
+55
+00:03:39,470 --> 00:03:42,734
+Và không dùng dịch nhược trương thường quy trong HHS,
+
+56
+00:03:42,584 --> 00:03:47,140
+cũng như không dùng dung dịch keo. Đó là cầu nối sang nửa sau của bài: HHS.
+
+57
+00:03:48,590 --> 00:03:51,249
+Điều trị HHS khác DKA ở một điểm cốt lõi:
+
+58
+00:03:51,099 --> 00:03:55,227
+mối nguy nằm ở tốc độ thay đổi trương lực. Người bệnh thường già,
+
+59
+00:03:55,077 --> 00:03:56,940
+mất nước kéo dài nhiều ngày,
+
+60
+00:03:56,790 --> 00:04:01,591
+não đã thích nghi với môi trường ưu trương. Vì vậy JBDS đặt mục tiêu tốc độ:
+
+61
+00:04:01,441 --> 00:04:05,140
+áp lực thẩm thấu giảm 3 đến 8 mi li ốt mol mỗi ký mỗi giờ.
+
+62
+00:04:05,340 --> 00:04:08,719
+Natri giảm không quá 10 mi li mol mỗi lít trong 24 giờ,
+
+63
+00:04:08,569 --> 00:04:11,890
+để tránh phù não và hội chứng huỷ myelin do thẩm thấu.
+
+64
+00:04:12,090 --> 00:04:15,958
+Glucose giảm không quá 5 mi li mol mỗi lít mỗi giờ,
+
+65
+00:04:15,808 --> 00:04:21,280
+với đích ban đầu 10 đến 15 theo JBDS, hoặc 11,1 đến 13,9 theo đồng thuận.
+
+66
+00:04:21,480 --> 00:04:22,099
+Về dịch,
+
+67
+00:04:21,949 --> 00:04:27,138
+bù khoảng một nửa lượng thiếu trong 12 giờ đầu và phần còn lại trong 12 giờ sau. Chuẩn
+
+68
+00:04:26,988 --> 00:04:29,248
+hoá hoàn toàn có thể mất tới 72 giờ,
+
+69
+00:04:29,098 --> 00:04:30,830
+và đó là điều được chờ đợi.
+
+70
+00:04:32,280 --> 00:04:34,276
+Dịch là điều trị chính của HHS,
+
+71
+00:04:34,126 --> 00:04:39,217
+và nhiều người bệnh cải thiện rõ chỉ với dịch. Dịch được chọn là natri clorid 0,9%,
+
+72
+00:04:39,067 --> 00:04:42,134
+kèm kali khi cần. Điều đáng chú ý là ở người HHS,
+
+73
+00:04:41,984 --> 00:04:45,468
+dung dịch này tương đối nhược trương so với huyết tương,
+
+74
+00:04:45,318 --> 00:04:47,790
+nên tự nó đã làm giảm trương lực từ từ.
+
+75
+00:04:47,990 --> 00:04:54,064
+Một hiện tượng thường gây lo lắng không cần thiết là natri tăng khi glucose giảm. Khi glucose giảm 5,5,
+
+76
+00:04:53,914 --> 00:04:55,789
+natri đo được tăng khoảng 2,4,
+
+77
+00:04:55,639 --> 00:05:00,620
+vì nước đi theo glucose vào tế bào. Natri tăng nhiều hơn mức này gợi ý dịch chưa đủ.
+
+78
+00:05:00,820 --> 00:05:04,690
+Vì vậy áp lực thẩm thấu được đo hoặc tính mỗi giờ trong giai đoạn đầu,
+
+79
+00:05:04,540 --> 00:05:08,410
+và chỉ đáng lo khi natri tăng mà áp lực thẩm thấu không giảm cùng lúc.
+
+80
+00:05:08,610 --> 00:05:14,744
+Natri clorid 0,45% chỉ được dùng khi áp lực thẩm thấu không giảm dù đã đủ natri clorid
+
+81
+00:05:14,594 --> 00:05:22,120
+0,9%. Đồng thuận 2024 cũng nhấn mạnh natri tăng lúc đầu không phải chỉ định chuyển sang dịch nhược trương.
+
+82
+00:05:23,570 --> 00:05:28,736
+Đây là điểm khác biệt lớn nhất giữa hai văn bản chính. JBDS không bắt đầu insulin trong
+
+83
+00:05:28,586 --> 00:05:33,061
+điều trị ban đầu trừ khi ceton trên 3,0. Người bệnh được truyền dịch trước,
+
+84
+00:05:32,911 --> 00:05:37,962
+và chỉ bắt đầu insulin 0,05 đơn vị mỗi ký mỗi giờ khi glucose ngừng giảm nhờ dịch. Lý
+
+85
+00:05:37,812 --> 00:05:41,018
+do là insulin sớm làm áp lực thẩm thấu giảm đột ngột,
+
+86
+00:05:40,868 --> 00:05:45,400
+nước dịch chuyển vào tế bào gây trụy tuần hoàn ở người vốn đã giảm thể tích.
+
+87
+00:05:45,600 --> 00:05:51,572
+Đồng thuận 2024 tiếp cận theo mức ceton: nếu không toan và beta hydroxybutyrat dưới 3,0,
+
+88
+00:05:51,422 --> 00:05:56,070
+truyền insulin 0,05 ngay; người bệnh tiếp tục insulin nền đang dùng.
+
+89
+00:05:56,270 --> 00:05:59,506
+Nếu có ceton đáng kể kèm toan, tức thể hỗn hợp,
+
+90
+00:05:59,356 --> 00:06:03,380
+cả hai văn bản cùng dùng 0,1 đơn vị mỗi ký mỗi giờ như DKA.
+
+91
+00:06:03,580 --> 00:06:06,245
+Bộ Y tế dùng insulin liều nhỏ chỉ định sớm,
+
+92
+00:06:06,095 --> 00:06:09,461
+1 đến 2 đơn vị mỗi giờ. Cần đọc khác biệt này đúng mức:
+
+93
+00:06:09,311 --> 00:06:13,321
+cả hai văn bản chính cùng dùng liều thấp 0,05, chỉ khác thời điểm,
+
+94
+00:06:13,171 --> 00:06:18,175
+và chưa có nghiên cứu tiến cứu nào so sánh. Một cách dung hoà là truyền dịch trước,
+
+95
+00:06:18,025 --> 00:06:22,620
+theo dõi mỗi giờ, và bắt đầu 0,05 khi glucose không còn giảm hoặc giảm chậm.
+
+96
+00:06:24,070 --> 00:06:28,255
+Khi glucose dưới 14, JBDS thêm glucose 5% hoặc 10%,
+
+97
+00:06:28,105 --> 00:06:31,340
+chọn nồng độ theo nguy cơ quá tải dịch.
+
+98
+00:06:31,540 --> 00:06:37,401
+Bù kali theo JBDS: kali từ 6,0 trở lên thì báo hồi sức; 5,5 đến 5,9 không bổ sung;
+
+99
+00:06:37,251 --> 00:06:43,530
+3,5 đến 5,5 thêm 40 mi li mol mỗi lít dịch; dưới 3,5 bù thêm qua đường truyền trung tâm.
+
+100
+00:06:43,730 --> 00:06:49,010
+Hai biện pháp hỗ trợ có tầm quan trọng ngang điều trị chuyển hoá. Thứ nhất là dự phòng huyết khối:
+
+101
+00:06:48,860 --> 00:06:53,931
+mọi người bệnh HHS cần heparin trọng lượng phân tử thấp liều dự phòng suốt thời gian nằm viện,
+
+102
+00:06:53,781 --> 00:06:58,380
+trừ khi có chống chỉ định. Liều và chỉnh theo chức năng thận theo phác đồ của đơn vị.
+
+103
+00:06:58,580 --> 00:07:02,570
+Thứ hai là bảo vệ bàn chân: đánh giá lúc nhập viện và hằng ngày, kê đệm gót.
+
+104
+00:07:02,770 --> 00:07:06,833
+Hết HHS cần một đánh giá toàn diện: áp lực thẩm thấu dưới 300,
+
+105
+00:07:06,683 --> 00:07:10,557
+nước tiểu từ 0,5 mi li lít mỗi ký mỗi giờ, glucose dưới 15,
+
+106
+00:07:10,407 --> 00:07:16,680
+và nhận thức trở về như trước bệnh. Glucose hay natri bình thường riêng lẻ chưa đủ để nói đã hết.
+
+107
+00:07:18,130 --> 00:07:23,450
+Với DKA bình đường huyết do thuốc ức chế SGLT2, trình tự điều trị đổi một bước:
+
+108
+00:07:23,300 --> 00:07:29,537
+dextrose phải có ngay từ đầu. JBDS truyền glucose 10% 125 mi li lít mỗi giờ cùng insulin 0,1,
+
+109
+00:07:29,387 --> 00:07:35,166
+giảm còn 0,05 nếu glucose tiếp tục giảm. Phòng ngừa bằng cách ngừng thuốc 3 ngày trước
+
+110
+00:07:35,016 --> 00:07:36,737
+phẫu thuật chương trình,
+
+111
+00:07:36,587 --> 00:07:38,700
+riêng ertugliflozin là 4 ngày.
+
+112
+00:07:38,900 --> 00:07:42,752
+Tới 2% thai kỳ ở phụ nữ có đái tháo đường trước mang thai bị DKA,
+
+113
+00:07:42,602 --> 00:07:47,024
+và có thể ở dạng bình đường huyết. Người bệnh cần bác sĩ sản khoa tham gia,
+
+114
+00:07:46,874 --> 00:07:49,530
+và liều insulin tính theo cân nặng hiện tại.
+
+115
+00:07:49,730 --> 00:07:53,632
+Khoảng 4% người bệnh thận giai đoạn cuối có cơn DKA hoặc HHS,
+
+116
+00:07:53,482 --> 00:07:57,752
+với bệnh cảnh khác thường vì không có lợi niệu thẩm thấu: kali cao,
+
+117
+00:07:57,602 --> 00:08:03,103
+beta hydroxybutyrat thấp hơn. Dịch bù từng đợt 250 mi li lít, thường không cần bù kali,
+
+118
+00:08:02,953 --> 00:08:06,240
+và cân nhắc lọc máu khẩn khi tăng kali hay quá tải.
+
+119
+00:08:06,440 --> 00:08:12,715
+Thể hỗn hợp cần thuốc vận mạch nhiều hơn, 13% so với 9% ở DKA và 7% ở HHS,
+
+120
+00:08:12,565 --> 00:08:19,502
+và 62% bị hạ kali trong 48 giờ. Insulin được truyền 0,1 như DKA nhưng vẫn phải tôn
+
+121
+00:08:19,352 --> 00:08:21,985
+trọng mục tiêu tốc độ của HHS,
+
+122
+00:08:21,835 --> 00:08:25,710
+nên điều trị tại hồi sức với kali đo dày hơn.
+
+123
+00:08:27,160 --> 00:08:34,627
+Tình huống. Một phụ nữ 78 tuổi, đái tháo đường típ 2, sốt và lú lẫn 5 ngày, uống kém,
+
+124
+00:08:34,477 --> 00:08:41,773
+nặng 50 ký. Mạch 112, huyết áp 98 trên 60. Glucose 45, natri 148, urê 22, kali 4,6,
+
+125
+00:08:41,623 --> 00:08:45,905
+beta hydroxybutyrat 0,8, pH 7,36, bicarbonat 21;
+
+126
+00:08:45,755 --> 00:08:51,070
+nước tiểu nhiều bạch cầu. Áp lực thẩm thấu theo JBDS là 363.
+
+127
+00:08:51,270 --> 00:08:53,660
+Câu hỏi: xử trí ban đầu nào phù hợp nhất?
+
+128
+00:08:53,860 --> 00:08:56,650
+Quý vị có thể tạm dừng video để suy nghĩ.
+
+129
+00:09:05,250 --> 00:09:09,190
+Đáp án là phương án thứ ba. Người bệnh đủ tiêu chuẩn HHS,
+
+130
+00:09:09,040 --> 00:09:16,371
+áp lực thẩm thấu trên 350 là tiêu chí điều trị tại hồi sức. Natri clorid 0,9% kèm kali 40 mi li mol mỗi lít,
+
+131
+00:09:16,221 --> 00:09:21,425
+nhắm bù khoảng một nửa lượng thiếu trong 12 giờ, đo áp lực thẩm thấu, natri,
+
+132
+00:09:21,275 --> 00:09:25,015
+glucose mỗi giờ. Insulin liều thấp 2,5 đơn vị mỗi giờ:
+
+133
+00:09:24,865 --> 00:09:27,808
+theo JBDS khi glucose ngừng giảm nhờ dịch,
+
+134
+00:09:27,658 --> 00:09:33,127
+theo đồng thuận thì bắt đầu ngay. Kèm kháng sinh và heparin dự phòng. Sau 4 giờ,
+
+135
+00:09:32,977 --> 00:09:37,649
+natri tăng lên 151 trong khi áp lực thẩm thấu giảm khoảng 3 mỗi giờ:
+
+136
+00:09:37,499 --> 00:09:42,170
+đó là điều được chờ đợi, không phải lý do chuyển natri clorid 0,45%.
+
+137
+00:09:43,620 --> 00:09:47,738
+Tóm lại phần ba. Bicarbonat và phosphat không dùng thường quy;
+
+138
+00:09:47,588 --> 00:09:50,170
+chưa có thử nghiệm nào ở pH dưới 6,85.
+
+139
+00:09:50,370 --> 00:09:54,570
+Hết DKA được xác định bằng ceton dưới 0,6 và pH từ 7,3,
+
+140
+00:09:54,420 --> 00:09:58,840
+và chuyển sang insulin dưới da phải chồng lấp 1 đến 2 giờ.
+
+141
+00:09:59,040 --> 00:10:02,814
+HHS cần hạ chậm: áp lực thẩm thấu giảm 3 đến 8 mỗi giờ,
+
+142
+00:10:02,664 --> 00:10:08,150
+natri giảm không quá 10 trong 24 giờ, và natri tăng lúc đầu là điều được chờ đợi.
+
+143
+00:10:08,350 --> 00:10:13,407
+Insulin trong HHS dùng liều thấp 0,05, khác nhau ở thời điểm bắt đầu;
+
+144
+00:10:13,257 --> 00:10:14,900
+thể hỗn hợp dùng 0,1.
+
+145
+00:10:15,100 --> 00:10:18,031
+Và đừng quên heparin dự phòng, bảo vệ gót chân,
+
+146
+00:10:17,881 --> 00:10:22,114
+dextrose từ đầu ở người dùng thuốc ức chế SGLT2. Phần bốn, phần cuối,
+
+147
+00:10:21,964 --> 00:10:23,889
+sẽ bàn về biến chứng, phù não,
+
+148
+00:10:23,739 --> 00:10:29,570
+phòng tái phát và áp dụng tại giường. Cảm ơn quý đồng nghiệp đã theo dõi Thư Viện Y Khoa Online.

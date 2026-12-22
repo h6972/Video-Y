@@ -1,0 +1,651 @@
+1
+00:00:04,900 --> 00:00:06,689
+Thưa quý đồng nghiệp,
+
+2
+00:00:06,539 --> 00:00:13,555
+chào mừng quý vị đến với loạt bài Toan ceton và tăng áp lực thẩm thấu do đái tháo đường,
+
+3
+00:00:13,405 --> 00:00:19,485
+chuyên đề thứ nhất của seri Rối loạn đường huyết cấp. Loạt bài gồm bốn phần,
+
+4
+00:00:19,335 --> 00:00:24,713
+bám theo đồng thuận năm hội ADA, EASD, JBDS, AACE và ENDO năm 2024,
+
+5
+00:00:24,563 --> 00:00:28,770
+hướng dẫn JBDS năm 2022 và phác đồ Bộ Y tế năm 2014.
+
+6
+00:00:28,970 --> 00:00:31,240
+Toan ceton đái tháo đường, viết tắt DKA,
+
+7
+00:00:31,090 --> 00:00:34,950
+và tình trạng tăng áp lực thẩm thấu do tăng đường huyết, viết tắt HHS,
+
+8
+00:00:34,800 --> 00:00:39,985
+thường được dạy như hai bệnh riêng. Thực ra chúng là hai điểm trên cùng một trục thiếu insulin,
+
+9
+00:00:39,835 --> 00:00:41,840
+và rất nhiều người bệnh nằm ở giữa.
+
+10
+00:00:42,040 --> 00:00:47,070
+Phần một đặt nền móng: cơ chế sinh ceton, lợi niệu thẩm thấu và điện giải,
+
+11
+00:00:46,920 --> 00:00:48,388
+vì sao HHS ít ceton,
+
+12
+00:00:48,238 --> 00:00:53,070
+rồi tiêu chuẩn chẩn đoán mới của đồng thuận 2024 so với các văn bản cũ.
+
+13
+00:00:53,270 --> 00:00:57,433
+Ba phần sau lần lượt bàn về điều trị DKA với dịch, kali và insulin;
+
+14
+00:00:57,283 --> 00:01:01,626
+tiếp theo là bicarbonat, tiêu chuẩn hết DKA, HHS và các nhóm đặc biệt;
+
+15
+00:01:01,476 --> 00:01:05,100
+và cuối cùng là biến chứng, phù não và áp dụng tại giường.
+
+16
+00:01:06,550 --> 00:01:11,733
+Hãy bắt đầu bằng một con số ít được nhắc tới. Trong nghiên cứu của Pasquel và cộng sự
+
+17
+00:01:11,583 --> 00:01:14,516
+trên 1 211 người bệnh tại hai bệnh viện Hoa Kỳ,
+
+18
+00:01:14,366 --> 00:01:17,180
+38% số cơn tăng đường huyết là DKA đơn thuần.
+
+19
+00:01:17,380 --> 00:01:20,090
+35% là HHS đơn thuần.
+
+20
+00:01:20,290 --> 00:01:23,428
+Và 27%, tức gần một phần ba, là thể hỗn hợp,
+
+21
+00:01:23,278 --> 00:01:27,637
+mang đặc điểm của cả hai. Tử vong nội viện tăng dần: 3% ở DKA,
+
+22
+00:01:27,487 --> 00:01:31,304
+5% ở HHS và 8% ở thể hỗn hợp. Đây là dữ liệu quan sát,
+
+23
+00:01:31,154 --> 00:01:34,699
+nên chưa chứng minh thể hỗn hợp cần điều trị khác,
+
+24
+00:01:34,549 --> 00:01:39,520
+nhưng nó nhắc chúng ta không nên ép mọi người bệnh vào một trong hai ô.
+
+25
+00:01:39,720 --> 00:01:42,197
+Tử vong nội viện của DKA nay dưới 1%,
+
+26
+00:01:42,047 --> 00:01:47,353
+trong khi HHS cao hơn từ 5 đến 10 lần. Và tiên lượng xấu không dừng ở cửa ra viện:
+
+27
+00:01:47,203 --> 00:01:48,359
+một năm sau DKA,
+
+28
+00:01:48,209 --> 00:01:53,892
+tử vong gấp 13 lần dân số chung. Một đợt DKA là dấu hiệu của một người bệnh nguy cơ cao,
+
+29
+00:01:53,742 --> 00:01:55,590
+không phải biến cố đã xong.
+
+30
+00:01:57,040 --> 00:02:01,552
+Mọi rối loạn trong DKA bắt nguồn từ hai lực đẩy cùng chiều: insulin giảm,
+
+31
+00:02:01,402 --> 00:02:06,630
+và các hormone đối kháng gồm glucagon, cortisol, adrenalin, hormone tăng trưởng tăng.
+
+32
+00:02:06,830 --> 00:02:11,137
+Hệ quả đầu tiên là tăng đường huyết qua ba đường: tân tạo glucose tăng,
+
+33
+00:02:10,987 --> 00:02:16,113
+phân giải glycogen tăng và mô ngoại vi giảm sử dụng glucose. Thận đóng góp khoảng 20%
+
+34
+00:02:15,963 --> 00:02:17,460
+lượng glucose nội sinh.
+
+35
+00:02:17,660 --> 00:02:22,192
+Hệ quả thứ hai là sinh ceton. Thiếu insulin làm mô mỡ phân giải,
+
+36
+00:02:22,042 --> 00:02:26,505
+acid béo tự do đổ về gan. Ở gan, glucagon làm giảm malonyl-CoA,
+
+37
+00:02:26,355 --> 00:02:29,997
+gỡ ức chế enzym carnitine palmitoyltransferase một,
+
+38
+00:02:29,847 --> 00:02:33,010
+nên acid béo được đưa vào ty thể để oxy hoá.
+
+39
+00:02:33,210 --> 00:02:37,279
+Kết quả là ba thể ceton: acetoacetat, beta hydroxybutyrat và aceton,
+
+40
+00:02:37,129 --> 00:02:40,334
+được tạo ra nhanh hơn khả năng sử dụng và thanh thải,
+
+41
+00:02:40,184 --> 00:02:45,233
+gây toan chuyển hoá. Vòng xoắn khép lại khi mất nước làm hormone đối kháng tăng thêm.
+
+42
+00:02:45,083 --> 00:02:47,308
+Vì vậy điều trị phải cắt cả hai đầu:
+
+43
+00:02:47,158 --> 00:02:50,420
+dịch để phục hồi thể tích, insulin để chặn sinh ceton.
+
+44
+00:02:51,870 --> 00:02:54,711
+Vì sao HHS ít ceton? Theo đồng thuận 2024,
+
+45
+00:02:54,561 --> 00:02:57,787
+người bệnh HHS còn đủ insulin để ngăn tạo ceton,
+
+46
+00:02:57,637 --> 00:03:01,951
+nhưng không đủ để ngăn tăng đường huyết. Phác đồ Bộ Y tế bổ sung:
+
+47
+00:03:01,801 --> 00:03:06,180
+insulin ở tĩnh mạch cửa còn đủ cao, hormone đối kháng tăng ít hơn,
+
+48
+00:03:06,030 --> 00:03:09,320
+và chính tăng áp lực thẩm thấu ức chế ly giải mỡ.
+
+49
+00:03:09,520 --> 00:03:16,373
+Lợi niệu thẩm thấu kéo theo nước và điện giải. JBDS ước tính DKA thiếu khoảng 100 mi li lít mỗi ký nước,
+
+50
+00:03:16,223 --> 00:03:17,856
+còn HHS từ 100 đến 220,
+
+51
+00:03:17,706 --> 00:03:24,107
+nghĩa là người 60 ký có thể thiếu 6 đến 13 lít. Người bệnh HHS lại trông ít mất nước hơn thực tế,
+
+52
+00:03:23,957 --> 00:03:26,750
+vì trương lực cao kéo nước vào lòng mạch.
+
+53
+00:03:26,950 --> 00:03:32,145
+Kali là điện giải nguy hiểm nhất vì kho toàn thân và nồng độ máu tách rời nhau. Tổng
+
+54
+00:03:31,995 --> 00:03:34,427
+thiếu khoảng 3 đến 6 mi li mol mỗi ký,
+
+55
+00:03:34,277 --> 00:03:39,652
+nhưng đa số người bệnh có kali bình thường hoặc cao lúc nhập. Trong một khảo sát ở Anh,
+
+56
+00:03:39,502 --> 00:03:41,394
+kali lúc nhập trung bình 4,8,
+
+57
+00:03:41,244 --> 00:03:47,880
+nhưng sau 24 giờ có 67,1% người bệnh xuống dưới 4,0. Insulin đẩy kali vào tế bào và làm lộ tình trạng thiếu.
+
+58
+00:03:48,080 --> 00:03:53,879
+Natri đo được thấp giả do glucose kéo nước ra lòng mạch. JBDS hiệu chỉnh 2,4 mi li mol
+
+59
+00:03:53,729 --> 00:03:56,243
+natri cho mỗi 5,5 mi li mol glucose;
+
+60
+00:03:56,093 --> 00:04:00,841
+ISPAD, Bộ Y tế và đồng thuận 2024 dùng hệ số 1,6. Khi glucose rất cao,
+
+61
+00:04:00,691 --> 00:04:05,833
+hai hệ số chênh nhau 5 đến 6 đơn vị. Điều quan trọng hơn con số là xu hướng:
+
+62
+00:04:05,683 --> 00:04:09,840
+glucose giảm thì natri đo được tăng, đó là điều được chờ đợi.
+
+63
+00:04:11,290 --> 00:04:16,304
+Thuốc ức chế SGLT2 tạo ra một nghịch lý. Thuốc tăng thải glucose qua nước tiểu,
+
+64
+00:04:16,154 --> 00:04:17,596
+nên glucose máu giảm,
+
+65
+00:04:17,446 --> 00:04:23,322
+kéo theo insulin giảm và glucagon tăng. Tỷ lệ insulin trên glucagon giảm thúc đẩy sinh ceton,
+
+66
+00:04:23,172 --> 00:04:26,400
+và thuốc còn có thể tăng tái hấp thu ceton ở thận.
+
+67
+00:04:26,600 --> 00:04:32,438
+Kết quả là ceton cao trong khi glucose gần bình thường. Theo đồng thuận và ADA,
+
+68
+00:04:32,288 --> 00:04:38,414
+khoảng 10% DKA nói chung có glucose dưới 11,1; ở các loạt ca do thuốc ức chế SGLT2,
+
+69
+00:04:38,264 --> 00:04:39,710
+con số này là 35%.
+
+70
+00:04:39,910 --> 00:04:46,522
+Nguy cơ tuyệt đối thấp nhưng có thật. Nghiên cứu đoàn hệ của Fralick trên 38 045 người
+
+71
+00:04:46,372 --> 00:04:53,436
+mỗi nhóm cho thấy bắt đầu thuốc ức chế SGLT2 làm tăng nguy cơ DKA so với thuốc ức chế DPP-4,
+
+72
+00:04:53,286 --> 00:04:58,320
+tỷ số nguy cơ 2,2, tương ứng 4,9 so với 2,2 trên 1 000 người-năm.
+
+73
+00:04:58,520 --> 00:05:01,190
+Hệ quả lâm sàng: ở người dùng nhóm thuốc này,
+
+74
+00:05:01,040 --> 00:05:04,718
+glucose không còn là chuông báo của DKA. Và vì glucose đã thấp,
+
+75
+00:05:04,568 --> 00:05:09,870
+dextrose phải có ngay từ lúc bắt đầu insulin để insulin đủ liều mà không gây hạ đường huyết.
+
+76
+00:05:11,320 --> 00:05:17,321
+Các văn bản thống nhất ở cấu trúc ba thành phần: tăng đường huyết, ceton và toan,
+
+77
+00:05:17,171 --> 00:05:22,738
+nhưng khác nhau ở ngưỡng. Thay đổi lớn nhất của đồng thuận 2024 là glucose:
+
+78
+00:05:22,588 --> 00:05:24,471
+chỉ cần từ 11,1 trở lên,
+
+79
+00:05:24,321 --> 00:05:31,550
+hoặc đơn giản là người bệnh đã biết đái tháo đường. ADA 2009 và Bộ Y tế 2014 còn dùng ngưỡng 13,9.
+
+80
+00:05:31,750 --> 00:05:37,645
+Về ceton, đồng thuận lấy beta hydroxybutyrat máu từ 3,0 trở lên làm tiêu chuẩn chính;
+
+81
+00:05:37,495 --> 00:05:43,660
+ceton niệu từ hai cộng chỉ là phương án thay thế. ADA 2009 còn dựa vào que nitroprusside.
+
+82
+00:05:43,860 --> 00:05:48,410
+Về toan, đồng thuận dùng pH dưới 7,3 và hoặc bicarbonat dưới 18;
+
+83
+00:05:48,260 --> 00:05:55,423
+JBDS dùng ngưỡng bicarbonat dưới 15. Phác đồ Bộ Y tế ghi pH động mạch dưới 7,2 ở tiêu chuẩn chẩn đoán,
+
+84
+00:05:55,273 --> 00:06:01,130
+nhưng bảng phân độ lại ghi mức nhẹ là 7,25 đến 7,30, nên cần đối chiếu văn bản gốc.
+
+85
+00:06:01,330 --> 00:06:06,837
+Ngưỡng bicarbonat 18 hay 15 vẫn là điểm còn tranh cãi. Điều cần nhớ là ba thành phần phải có đủ,
+
+86
+00:06:06,687 --> 00:06:10,520
+và ngưỡng glucose thấp hơn giúp không bỏ sót DKA bình đường huyết.
+
+87
+00:06:11,970 --> 00:06:14,511
+Tiêu chuẩn HHS khác nhau nhiều hơn,
+
+88
+00:06:14,361 --> 00:06:20,044
+chủ yếu vì cách tính áp lực thẩm thấu. Đồng thuận 2024 yêu cầu đủ bốn thành phần,
+
+89
+00:06:19,894 --> 00:06:24,280
+bắt đầu bằng glucose từ 33,3; JBDS dùng ngưỡng thấp hơn là 30.
+
+90
+00:06:24,480 --> 00:06:30,073
+Đồng thuận dùng áp lực thẩm thấu hiệu dụng, bằng hai lần natri cộng glucose, trên 300,
+
+91
+00:06:29,923 --> 00:06:34,883
+hoặc toàn phần trên 320. JBDS tính cả urê, ngưỡng 320; Bộ Y tế tính cả kali,
+
+92
+00:06:34,733 --> 00:06:38,680
+ngưỡng 330. Urê đi qua màng tế bào tự do nên không kéo nước;
+
+93
+00:06:38,530 --> 00:06:43,300
+bỏ urê ra mới là trương lực, đại lượng quyết định nước ra vào tế bào não.
+
+94
+00:06:43,500 --> 00:06:48,209
+Hai thành phần còn lại là không có ceton đáng kể và không toan. JBDS còn nhấn mạnh
+
+95
+00:06:48,059 --> 00:06:50,321
+không chẩn đoán HHS chỉ bằng sinh hoá:
+
+96
+00:06:50,171 --> 00:06:53,490
+cốt lõi là một người bệnh giảm thể tích rõ trên lâm sàng.
+
+97
+00:06:53,690 --> 00:06:58,435
+Với thể hỗn hợp, JBDS đưa một quy tắc rõ: khi có đủ giảm thể tích,
+
+98
+00:06:58,285 --> 00:07:03,657
+áp lực thẩm thấu từ 320, pH dưới 7,3, bicarbonat dưới 15 và ceton trên 3,0,
+
+99
+00:07:03,507 --> 00:07:05,537
+thì xử trí như thể hỗn hợp,
+
+100
+00:07:05,387 --> 00:07:10,480
+tức truyền insulin 0,1 đơn vị mỗi ký mỗi giờ và dịch theo lộ trình DKA,
+
+101
+00:07:10,330 --> 00:07:14,240
+nhắm cân bằng dịch dương 3 đến 6 lít trong 12 giờ đầu.
+
+102
+00:07:15,690 --> 00:07:19,687
+Đây là thay đổi kỹ thuật quan trọng nhất của đồng thuận 2024,
+
+103
+00:07:19,537 --> 00:07:25,363
+và nó bắt nguồn từ hoá học của xét nghiệm. Que nitroprusside chỉ phản ứng với acetoacetat,
+
+104
+00:07:25,213 --> 00:07:30,723
+trong khi acetoacetat chỉ chiếm 15 đến 40% thể ceton. Vì vậy ceton niệu đánh giá thấp
+
+105
+00:07:30,573 --> 00:07:32,678
+mức nặng lúc đầu. Khi điều trị,
+
+106
+00:07:32,528 --> 00:07:35,516
+beta hydroxybutyrat chuyển thành acetoacetat,
+
+107
+00:07:35,366 --> 00:07:39,174
+nên ceton niệu lại đánh giá cao mức nặng ở giai đoạn muộn,
+
+108
+00:07:39,024 --> 00:07:41,570
+đúng lúc cần biết DKA đã hết hay chưa.
+
+109
+00:07:41,770 --> 00:07:47,096
+Đồng thuận khuyến cáo đo trực tiếp beta hydroxybutyrat máu tĩnh mạch hoặc mao mạch;
+
+110
+00:07:46,946 --> 00:07:52,521
+ngưỡng từ 3,0 có độ nhạy và độ đặc hiệu trên 90%. Lưu ý máy đo tại giường kém chính xác
+
+111
+00:07:52,371 --> 00:07:54,080
+khi giá trị từ 5 trở lên.
+
+112
+00:07:54,280 --> 00:07:56,178
+Có một tương quan hữu ích:
+
+113
+00:07:56,028 --> 00:08:00,750
+bicarbonat 18 và 15 tương ứng beta hydroxybutyrat khoảng 3,0 và 4,4.
+
+114
+00:08:00,950 --> 00:08:06,305
+Khoảng trống anion vẫn có chỗ đứng nhưng hẹp hơn trước. Đồng thuận không dùng nó làm
+
+115
+00:08:06,155 --> 00:08:09,712
+tiêu chuẩn hàng đầu để chẩn đoán hay xác định hết bệnh;
+
+116
+00:08:09,562 --> 00:08:14,979
+nó chỉ hữu ích ở nơi không đo được ceton. Một lý do là chỉ 46% người bệnh DKA có toan
+
+117
+00:08:14,829 --> 00:08:17,086
+tăng khoảng trống anion đơn thuần;
+
+118
+00:08:16,936 --> 00:08:19,440
+43% có toan hỗn hợp kèm toan tăng clo.
+
+119
+00:08:20,890 --> 00:08:25,856
+Những bẫy chẩn đoán hay gặp nhất đều xuất phát từ việc tin vào một con số đơn lẻ. Thứ nhất,
+
+120
+00:08:25,706 --> 00:08:27,920
+glucose bình thường không loại trừ DKA.
+
+121
+00:08:28,120 --> 00:08:31,781
+Thứ hai, ceton niệu có thể âm tính hoặc thấp lúc đầu,
+
+122
+00:08:31,631 --> 00:08:34,430
+vì ceton chủ yếu là beta hydroxybutyrat.
+
+123
+00:08:34,630 --> 00:08:35,139
+Thứ ba,
+
+124
+00:08:34,989 --> 00:08:40,220
+toan tăng clo làm khoảng trống anion trông bình thường và bicarbonat chậm hồi phục dù ceton đã hết.
+
+125
+00:08:40,420 --> 00:08:42,807
+Thứ tư, natri thấp giả do glucose cao,
+
+126
+00:08:42,657 --> 00:08:46,810
+và kali bình thường hay cao che lấp tình trạng thiếu kali toàn thân.
+
+127
+00:08:47,010 --> 00:08:47,602
+Thứ năm,
+
+128
+00:08:47,452 --> 00:08:52,853
+thân nhiệt bình thường hay hạ không loại trừ nhiễm trùng. Dưới 20% người lớn bị DKA mất ý thức,
+
+129
+00:08:52,703 --> 00:08:56,280
+và đa số có thân nhiệt bình thường ngay cả khi có nhiễm trùng.
+
+130
+00:08:56,480 --> 00:08:57,433
+Và ngược lại,
+
+131
+00:08:57,283 --> 00:09:03,179
+ceton cao chưa chắc là DKA. Nhịn đói có thể đẩy beta hydroxybutyrat lên 5 đến 6 sau vài ngày,
+
+132
+00:09:03,029 --> 00:09:09,110
+nhưng hiếm khi bicarbonat dưới 18. Toan ceton do rượu phân biệt chủ yếu bằng glucose không tăng.
+
+133
+00:09:10,560 --> 00:09:12,649
+Phân độ có mục đích thực hành:
+
+134
+00:09:12,499 --> 00:09:19,629
+quyết định nơi điều trị và mức theo dõi. Đồng thuận 2024 chia DKA thành ba mức dựa trên beta hydroxybutyrat,
+
+135
+00:09:19,479 --> 00:09:23,830
+pH, bicarbonat và ý thức. Mức nặng là beta hydroxybutyrat trên 6.
+
+136
+00:09:24,030 --> 00:09:27,860
+Về toan, mức nặng là pH dưới 7,0 và bicarbonat dưới 10.
+
+137
+00:09:28,060 --> 00:09:33,650
+Mức nặng còn đi kèm sững sờ hoặc hôn mê. Đồng thuận nói rõ không cần đủ mọi tiêu chí để xếp một mức.
+
+138
+00:09:33,850 --> 00:09:38,440
+DKA nặng, HHS, bệnh khởi phát nặng như nhồi máu cơ tim, nhiễm khuẩn huyết,
+
+139
+00:09:38,290 --> 00:09:41,680
+hoặc rối loạn ý thức là chỉ định điều trị tại hồi sức.
+
+140
+00:09:41,880 --> 00:09:45,612
+JBDS đi theo cách khác: chỉ cần một tiêu chí là đủ xếp nặng,
+
+141
+00:09:45,462 --> 00:09:50,090
+và đưa thêm hai yếu tố mà bảng đồng thuận không có: kali dưới 3,5 lúc nhập,
+
+142
+00:09:49,940 --> 00:09:54,270
+và rối loạn huyết động như huyết áp tâm thu dưới 90 hay mạch trên 100.
+
+143
+00:09:55,720 --> 00:10:01,038
+Tình huống. Một người bệnh 58 tuổi, đái tháo đường típ 2 dùng empagliflozin,
+
+144
+00:10:00,888 --> 00:10:07,022
+được mổ cắt túi mật cấp cứu và nhịn ăn 2 ngày. Ngày thứ hai sau mổ, người bệnh buồn nôn,
+
+145
+00:10:06,872 --> 00:10:11,850
+thở nhanh. Glucose 9,5, beta hydroxybutyrat 5,2, pH 7,15, bicarbonat 9.
+
+146
+00:10:12,050 --> 00:10:15,160
+Câu hỏi: nhận định và xử trí nào phù hợp nhất?
+
+147
+00:10:15,360 --> 00:10:17,990
+Quý vị có thể tạm dừng video để suy nghĩ.
+
+148
+00:10:26,590 --> 00:10:32,097
+Đáp án là phương án thứ hai. Glucose dưới 11,1 nhưng người bệnh đã biết đái tháo đường,
+
+149
+00:10:31,947 --> 00:10:34,929
+beta hydroxybutyrat từ 3,0 trở lên và có toan,
+
+150
+00:10:34,779 --> 00:10:39,855
+nên đây là DKA bình đường huyết. Nhịn đói hiếm khi kéo bicarbonat xuống dưới 18,
+
+151
+00:10:39,705 --> 00:10:44,596
+nên không giải thích được mức 9. Xử trí là ngừng thuốc ức chế SGLT2, bù dịch,
+
+152
+00:10:44,446 --> 00:10:48,905
+truyền glucose 10% ngay từ đầu cùng insulin 0,1 đơn vị mỗi ký mỗi giờ,
+
+153
+00:10:48,755 --> 00:10:54,570
+và bù kali theo bảng. Phòng ngừa bằng cách ngừng thuốc 3 ngày trước phẫu thuật chương trình.
+
+154
+00:10:56,020 --> 00:11:00,932
+Tóm lại phần một. DKA, HHS và thể hỗn hợp nằm trên cùng một trục thiếu insulin,
+
+155
+00:11:00,782 --> 00:11:04,730
+và gần một phần ba số cơn là thể hỗn hợp, với tử vong cao nhất.
+
+156
+00:11:04,930 --> 00:11:09,106
+Kali bình thường lúc nhập viện vẫn có thể là thiếu kali toàn thân nặng,
+
+157
+00:11:08,956 --> 00:11:10,920
+và sẽ lộ ra khi bắt đầu insulin.
+
+158
+00:11:11,120 --> 00:11:16,778
+Đồng thuận 2024 hạ ngưỡng glucose xuống 11,1 hoặc chỉ cần đã biết đái tháo đường;
+
+159
+00:11:16,628 --> 00:11:19,430
+glucose bình thường không loại trừ DKA.
+
+160
+00:11:19,630 --> 00:11:23,176
+Ceton phải đo bằng beta hydroxybutyrat máu, ngưỡng 3,0;
+
+161
+00:11:23,026 --> 00:11:26,820
+ceton niệu và khoảng trống anion chỉ là phương án thay thế.
+
+162
+00:11:27,020 --> 00:11:32,393
+Và phân độ để chọn nơi điều trị. Phần hai sẽ đi vào ba trụ cột điều trị DKA: dịch,
+
+163
+00:11:32,243 --> 00:11:37,170
+kali và insulin. Cảm ơn quý đồng nghiệp đã theo dõi Thư Viện Y Khoa Online.

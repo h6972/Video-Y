@@ -1,0 +1,58 @@
+[
+ {
+  "out": "thumbs/dka-phan-1.png",
+  "hook": "9,5 MÀ<br>VẪN DKA?",
+  "line2": "Một trục thiếu insulin",
+  "chips": [
+   "β-OHB ≥ 3,0",
+   "27% hỗn hợp"
+  ],
+  "badge": "PHẦN 1/4",
+  "tag": "Chẩn đoán",
+  "img": null,
+  "c": "teal",
+  "art": "<svg width=\"620\" height=\"560\" viewBox=\"0 0 620 560\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M310 40 C390 160 480 250 480 350 C480 450 400 520 310 520 C220 520 140 450 140 350 C140 250 230 160 310 40Z\" fill=\"rgba(248,113,113,.14)\" stroke=\"#fca5a5\" stroke-width=\"8\"/><circle cx=\"310\" cy=\"355\" r=\"105\" fill=\"#14b8a6\" stroke=\"#fff\" stroke-width=\"6\"/><text x=\"310\" y=\"378\" text-anchor=\"middle\" font-family=\"Arial\" font-weight=\"800\" font-size=\"80\" fill=\"#fff\">9,5</text><text x=\"310\" y=\"200\" text-anchor=\"middle\" font-family=\"Arial\" font-weight=\"800\" font-size=\"46\" fill=\"#fee2e2\">SGLT2i</text></svg>"
+ },
+ {
+  "out": "thumbs/dka-phan-2.png",
+  "hook": "KALI 3,2:<br>CHỜ INSULIN",
+  "line2": "Dịch · kali · insulin",
+  "chips": [
+   "0,1 → 0,05",
+   "K &lt; 3,5 hoãn"
+  ],
+  "badge": "PHẦN 2/4",
+  "tag": "Điều trị DKA",
+  "img": null,
+  "c": "coral",
+  "art": "<svg width=\"620\" height=\"560\" viewBox=\"0 0 620 560\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M310 40 C390 160 480 250 480 350 C480 450 400 520 310 520 C220 520 140 450 140 350 C140 250 230 160 310 40Z\" fill=\"rgba(248,113,113,.14)\" stroke=\"#fca5a5\" stroke-width=\"8\"/><circle cx=\"310\" cy=\"355\" r=\"105\" fill=\"#f43f5e\" stroke=\"#fff\" stroke-width=\"6\"/><text x=\"310\" y=\"378\" text-anchor=\"middle\" font-family=\"Arial\" font-weight=\"800\" font-size=\"80\" fill=\"#fff\">3,2</text><text x=\"310\" y=\"200\" text-anchor=\"middle\" font-family=\"Arial\" font-weight=\"800\" font-size=\"46\" fill=\"#fee2e2\">kali</text></svg>"
+ },
+ {
+  "out": "thumbs/dka-phan-3.png",
+  "hook": "HHS:<br>HẠ CHẬM",
+  "line2": "HHS · nhóm đặc biệt",
+  "chips": [
+   "3–8 mOsm/kg/giờ",
+   "Heparin dự phòng"
+  ],
+  "badge": "PHẦN 3/4",
+  "tag": "HHS",
+  "img": null,
+  "c": "violet",
+  "art": "<svg width=\"620\" height=\"560\" viewBox=\"0 0 620 560\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M310 40 C390 160 480 250 480 350 C480 450 400 520 310 520 C220 520 140 450 140 350 C140 250 230 160 310 40Z\" fill=\"rgba(248,113,113,.14)\" stroke=\"#fca5a5\" stroke-width=\"8\"/><circle cx=\"310\" cy=\"355\" r=\"105\" fill=\"#8b5cf6\" stroke=\"#fff\" stroke-width=\"6\"/><text x=\"310\" y=\"378\" text-anchor=\"middle\" font-family=\"Arial\" font-weight=\"800\" font-size=\"80\" fill=\"#fff\">363</text><text x=\"310\" y=\"200\" text-anchor=\"middle\" font-family=\"Arial\" font-weight=\"800\" font-size=\"46\" fill=\"#fee2e2\">mOsm/kg</text></svg>"
+ },
+ {
+  "out": "thumbs/dka-phan-4.png",
+  "hook": "PHÙ NÃO<br>LƯU ĐỒ",
+  "line2": "Biến chứng · tại giường",
+  "chips": [
+   "PECARN FLUID",
+   "7 sai lầm"
+  ],
+  "badge": "PHẦN 4/4",
+  "tag": "Áp dụng",
+  "img": null,
+  "c": "amber",
+  "art": "<svg width=\"620\" height=\"560\" viewBox=\"0 0 620 560\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M310 40 C390 160 480 250 480 350 C480 450 400 520 310 520 C220 520 140 450 140 350 C140 250 230 160 310 40Z\" fill=\"rgba(248,113,113,.14)\" stroke=\"#fca5a5\" stroke-width=\"8\"/><circle cx=\"310\" cy=\"355\" r=\"105\" fill=\"#f59e0b\" stroke=\"#fff\" stroke-width=\"6\"/><text x=\"310\" y=\"378\" text-anchor=\"middle\" font-family=\"Arial\" font-weight=\"800\" font-size=\"80\" fill=\"#fff\">1:1</text><text x=\"310\" y=\"200\" text-anchor=\"middle\" font-family=\"Arial\" font-weight=\"800\" font-size=\"46\" fill=\"#fee2e2\">đv/giờ</text></svg>"
+ }
+]

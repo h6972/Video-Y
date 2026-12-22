@@ -1,0 +1,27 @@
+1
+00:00:00,700 --> 00:00:07,534
+Người bệnh đái tháo đường, toan, glucose chỉ 9,5. Bạn có dám loại trừ toan ceton không?
+
+2
+00:00:08,984 --> 00:00:14,022
+Không. Tiêu chuẩn mới là glucose từ 11,1 hoặc đã biết đái tháo đường,
+
+3
+00:00:13,872 --> 00:00:16,785
+kèm beta hydroxybutyrat từ 3,0 và toan.
+
+4
+00:00:16,985 --> 00:00:24,599
+Khoảng 10% DKA có glucose dưới 11,1, và ở người dùng thuốc ức chế SGLT2,
+
+5
+00:00:24,449 --> 00:00:26,465
+con số này là 35%.
+
+6
+00:00:26,665 --> 00:00:28,793
+Xử trí: ngừng thuốc, bù dịch,
+
+7
+00:00:28,643 --> 00:00:34,796
+và truyền glucose 10% ngay từ đầu cùng insulin. Xem trọn bài giảng ở link trong bio nhé!
