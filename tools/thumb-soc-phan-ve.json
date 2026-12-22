@@ -1,0 +1,62 @@
+[
+ {
+  "out": "thumbs/soc-phan-ve-phan-1.png",
+  "hook": "KHÔNG<br>MỀ ĐAY?",
+  "line2": "Vẫn có thể là phản vệ",
+  "chips": [
+   "5 phút",
+   "35% thể tích",
+   "Không đứng dậy"
+  ],
+  "badge": "PHẦN 1/4",
+  "tag": "GA²LEN 2024",
+  "img": null,
+  "c": "coral",
+  "art": "<svg width=\"560\" height=\"560\" viewBox=\"0 0 560 560\"><defs><linearGradient id=\"g\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#5eead4\"/><stop offset=\"1\" stop-color=\"#0f766e\"/></linearGradient></defs><g transform=\"rotate(-40 280 280)\"><rect x=\"110\" y=\"235\" width=\"300\" height=\"90\" rx=\"16\" fill=\"url(#g)\" opacity=\".9\" stroke=\"#99f6e4\" stroke-width=\"6\"/><rect x=\"130\" y=\"250\" width=\"150\" height=\"60\" rx=\"8\" fill=\"#fb7185\" opacity=\".85\"/><line x1=\"170\" y1=\"235\" x2=\"170\" y2=\"260\" stroke=\"#fff\" stroke-width=\"5\"/><line x1=\"220\" y1=\"235\" x2=\"220\" y2=\"260\" stroke=\"#fff\" stroke-width=\"5\"/><line x1=\"270\" y1=\"235\" x2=\"270\" y2=\"260\" stroke=\"#fff\" stroke-width=\"5\"/><rect x=\"410\" y=\"262\" width=\"40\" height=\"36\" rx=\"6\" fill=\"#99f6e4\"/><line x1=\"450\" y1=\"280\" x2=\"540\" y2=\"280\" stroke=\"#e2e8f0\" stroke-width=\"6\" stroke-linecap=\"round\"/><rect x=\"60\" y=\"250\" width=\"50\" height=\"60\" rx=\"6\" fill=\"#99f6e4\"/><rect x=\"20\" y=\"220\" width=\"40\" height=\"120\" rx=\"10\" fill=\"#5eead4\"/></g><polyline points=\"20,470 140,470 170,420 200,520 230,470 330,470 360,500 540,500\" fill=\"none\" stroke=\"#fda4af\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>"
+ },
+ {
+  "out": "thumbs/soc-phan-ve-phan-2.png",
+  "hook": "0,5 mg<br>TIÊM ĐÂU?",
+  "line2": "Giờ đầu · truyền adrenaline",
+  "chips": [
+   "Tiêm bắp đùi",
+   "1 mg/100 mL",
+   "Đừng bolus"
+  ],
+  "badge": "PHẦN 2/4",
+  "tag": "Giờ đầu",
+  "img": null,
+  "c": "teal",
+  "art": "<svg width=\"560\" height=\"560\" viewBox=\"0 0 560 560\"><defs><linearGradient id=\"g\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#5eead4\"/><stop offset=\"1\" stop-color=\"#0f766e\"/></linearGradient></defs><g transform=\"rotate(-40 280 280)\"><rect x=\"110\" y=\"235\" width=\"300\" height=\"90\" rx=\"16\" fill=\"url(#g)\" opacity=\".9\" stroke=\"#99f6e4\" stroke-width=\"6\"/><rect x=\"130\" y=\"250\" width=\"150\" height=\"60\" rx=\"8\" fill=\"#fb7185\" opacity=\".85\"/><line x1=\"170\" y1=\"235\" x2=\"170\" y2=\"260\" stroke=\"#fff\" stroke-width=\"5\"/><line x1=\"220\" y1=\"235\" x2=\"220\" y2=\"260\" stroke=\"#fff\" stroke-width=\"5\"/><line x1=\"270\" y1=\"235\" x2=\"270\" y2=\"260\" stroke=\"#fff\" stroke-width=\"5\"/><rect x=\"410\" y=\"262\" width=\"40\" height=\"36\" rx=\"6\" fill=\"#99f6e4\"/><line x1=\"450\" y1=\"280\" x2=\"540\" y2=\"280\" stroke=\"#e2e8f0\" stroke-width=\"6\" stroke-linecap=\"round\"/><rect x=\"60\" y=\"250\" width=\"50\" height=\"60\" rx=\"6\" fill=\"#99f6e4\"/><rect x=\"20\" y=\"220\" width=\"40\" height=\"120\" rx=\"10\" fill=\"#5eead4\"/></g><polyline points=\"20,470 140,470 170,420 200,520 230,470 330,470 360,500 540,500\" fill=\"none\" stroke=\"#fda4af\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>"
+ },
+ {
+  "out": "thumbs/soc-phan-ve-phan-3.png",
+  "hook": "HA 45<br>ÉP TIM?",
+  "line2": "Kháng trị · chu phẫu",
+  "chips": [
+   "TM 50 µg",
+   "Glucagon",
+   "94% PEA"
+  ],
+  "badge": "PHẦN 3/4",
+  "tag": "Kháng trị · chu phẫu",
+  "img": null,
+  "c": "amber",
+  "art": "<svg width=\"560\" height=\"560\" viewBox=\"0 0 560 560\"><defs><linearGradient id=\"g\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#5eead4\"/><stop offset=\"1\" stop-color=\"#0f766e\"/></linearGradient></defs><g transform=\"rotate(-40 280 280)\"><rect x=\"110\" y=\"235\" width=\"300\" height=\"90\" rx=\"16\" fill=\"url(#g)\" opacity=\".9\" stroke=\"#99f6e4\" stroke-width=\"6\"/><rect x=\"130\" y=\"250\" width=\"150\" height=\"60\" rx=\"8\" fill=\"#fb7185\" opacity=\".85\"/><line x1=\"170\" y1=\"235\" x2=\"170\" y2=\"260\" stroke=\"#fff\" stroke-width=\"5\"/><line x1=\"220\" y1=\"235\" x2=\"220\" y2=\"260\" stroke=\"#fff\" stroke-width=\"5\"/><line x1=\"270\" y1=\"235\" x2=\"270\" y2=\"260\" stroke=\"#fff\" stroke-width=\"5\"/><rect x=\"410\" y=\"262\" width=\"40\" height=\"36\" rx=\"6\" fill=\"#99f6e4\"/><line x1=\"450\" y1=\"280\" x2=\"540\" y2=\"280\" stroke=\"#e2e8f0\" stroke-width=\"6\" stroke-linecap=\"round\"/><rect x=\"60\" y=\"250\" width=\"50\" height=\"60\" rx=\"6\" fill=\"#99f6e4\"/><rect x=\"20\" y=\"220\" width=\"40\" height=\"120\" rx=\"10\" fill=\"#5eead4\"/></g><polyline points=\"20,470 140,470 170,420 200,520 230,470 330,470 360,500 540,500\" fill=\"none\" stroke=\"#fda4af\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>"
+ },
+ {
+  "out": "thumbs/soc-phan-ve-phan-4.png",
+  "hook": "CORTICOID<br>CỨU ĐƯỢC?",
+  "line2": "Hai pha · Thông tư 51",
+  "chips": [
+   "4,6% hai pha",
+   "Tryptase",
+   "TT51 vs quốc tế"
+  ],
+  "badge": "PHẦN 4/4",
+  "tag": "Hỗ trợ · theo dõi",
+  "img": null,
+  "c": "violet",
+  "art": "<svg width=\"560\" height=\"560\" viewBox=\"0 0 560 560\"><defs><linearGradient id=\"g\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#5eead4\"/><stop offset=\"1\" stop-color=\"#0f766e\"/></linearGradient></defs><g transform=\"rotate(-40 280 280)\"><rect x=\"110\" y=\"235\" width=\"300\" height=\"90\" rx=\"16\" fill=\"url(#g)\" opacity=\".9\" stroke=\"#99f6e4\" stroke-width=\"6\"/><rect x=\"130\" y=\"250\" width=\"150\" height=\"60\" rx=\"8\" fill=\"#fb7185\" opacity=\".85\"/><line x1=\"170\" y1=\"235\" x2=\"170\" y2=\"260\" stroke=\"#fff\" stroke-width=\"5\"/><line x1=\"220\" y1=\"235\" x2=\"220\" y2=\"260\" stroke=\"#fff\" stroke-width=\"5\"/><line x1=\"270\" y1=\"235\" x2=\"270\" y2=\"260\" stroke=\"#fff\" stroke-width=\"5\"/><rect x=\"410\" y=\"262\" width=\"40\" height=\"36\" rx=\"6\" fill=\"#99f6e4\"/><line x1=\"450\" y1=\"280\" x2=\"540\" y2=\"280\" stroke=\"#e2e8f0\" stroke-width=\"6\" stroke-linecap=\"round\"/><rect x=\"60\" y=\"250\" width=\"50\" height=\"60\" rx=\"6\" fill=\"#99f6e4\"/><rect x=\"20\" y=\"220\" width=\"40\" height=\"120\" rx=\"10\" fill=\"#5eead4\"/></g><polyline points=\"20,470 140,470 170,420 200,520 230,470 330,470 360,500 540,500\" fill=\"none\" stroke=\"#fda4af\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>"
+ }
+]

@@ -1,0 +1,439 @@
+1
+00:00:04,900 --> 00:00:08,090
+Thưa quý đồng nghiệp, đây là phần cuối của loạt bài Sốc phản vệ.
+
+2
+00:00:08,290 --> 00:00:11,632
+Chúng ta sẽ xem lại vị trí của corticoid và kháng histamin,
+
+3
+00:00:11,482 --> 00:00:15,960
+hai thuốc vẫn được dùng nhiều nhất ngoài thực tế nhưng không phải thuốc cấp cứu.
+
+4
+00:00:16,160 --> 00:00:20,390
+Sau đó là phản ứng hai pha, thời gian theo dõi và cách lấy, đọc tryptase.
+
+5
+00:00:20,590 --> 00:00:25,705
+Cuối cùng là bảng đối chiếu khách quan giữa Thông tư 51 năm 2017 của Bộ Y tế và các
+
+6
+00:00:25,555 --> 00:00:27,380
+hướng dẫn quốc tế hiện hành.
+
+7
+00:00:28,830 --> 00:00:30,270
+Thay đổi lớn nhất:
+
+8
+00:00:30,120 --> 00:00:36,217
+hydrocortisone 200 mi li gam từng là bước thường quy sau hồi sức ban đầu trong RCUK
+
+9
+00:00:36,067 --> 00:00:38,724
+2008. RCUK 2021 bỏ dùng thường quy,
+
+10
+00:00:38,574 --> 00:00:43,740
+và năm 2025 Hội đồng Hồi sức châu Âu khuyến cáo không dùng thường quy.
+
+11
+00:00:43,940 --> 00:00:47,525
+Chlorphenamine tĩnh mạch bị đưa ra khỏi cấp cứu ban đầu;
+
+12
+00:00:47,375 --> 00:00:51,450
+nếu còn triệu chứng da sau khi ổn định thì dùng cetirizine uống.
+
+13
+00:00:51,650 --> 00:00:53,467
+Từ một lưu đồ thành hai lưu đồ,
+
+14
+00:00:53,317 --> 00:00:58,360
+ban đầu và kháng trị. Theo dõi không còn 6 đến 12 giờ cho mọi ca mà phân tầng theo nguy cơ.
+
+15
+00:00:58,560 --> 00:01:03,670
+Và từ năm 2024 có thêm adrenaline xịt mũi cho người bệnh tự dùng.
+
+16
+00:01:05,120 --> 00:01:08,845
+Hội đồng Hồi sức châu Âu 2025, dựa trên ý kiến chuyên gia,
+
+17
+00:01:08,695 --> 00:01:12,790
+không khuyến cáo dùng corticoid thường quy trong xử trí phản vệ.
+
+18
+00:01:12,990 --> 00:01:17,599
+Hai tổng quan Cochrane không tìm được thử nghiệm ngẫu nhiên nào đạt tiêu chuẩn cho cả
+
+19
+00:01:17,449 --> 00:01:19,540
+corticoid lẫn kháng histamin hát một.
+
+20
+00:01:19,740 --> 00:01:24,557
+Kháng histamin giảm ngứa và mề đay, nhưng không giảm tắc nghẽn đường thở hay sốc;
+
+21
+00:01:24,407 --> 00:01:29,570
+kháng hát một tiêm tĩnh mạch nhanh còn gây tụt áp. RCUK không khuyến cáo kháng hát hai.
+
+22
+00:01:29,770 --> 00:01:32,390
+Có thể còn có hại: trong nghiên cứu C-CARE,
+
+23
+00:01:32,240 --> 00:01:36,929
+corticoid trước viện liên quan nhập viện hoặc vào hồi sức với tỉ số chênh 2,84;
+
+24
+00:01:36,779 --> 00:01:40,720
+và dùng các thuốc này trước adrenaline làm chậm điều trị hàng đầu.
+
+25
+00:01:40,920 --> 00:01:41,978
+Ngoại lệ hợp lý:
+
+26
+00:01:41,828 --> 00:01:46,971
+cân nhắc hydrocortisone 200 mi li gam tĩnh mạch sau hồi sức ban đầu ở phản vệ kháng trị,
+
+27
+00:01:46,821 --> 00:01:49,070
+người có hen đang hoạt động hoặc sốc.
+
+28
+00:01:50,520 --> 00:01:54,784
+Phản ứng hai pha theo định nghĩa của Dribin 2022 cần đủ bốn điều kiện:
+
+29
+00:01:54,634 --> 00:01:59,015
+triệu chứng mới đủ tiêu chuẩn phản vệ, triệu chứng đầu đã hết hoàn toàn,
+
+30
+00:01:58,865 --> 00:02:00,249
+không tái phơi nhiễm,
+
+31
+00:02:00,099 --> 00:02:05,480
+và xuất hiện trong 1 đến 48 giờ. Phản vệ kéo dài là triệu chứng kéo dài từ 4 giờ trở lên.
+
+32
+00:02:05,680 --> 00:02:11,990
+Phân tích gộp của Lee năm 2015 cho tần suất 4,6%, tức khoảng một trên hai mươi ca.
+
+33
+00:02:12,190 --> 00:02:16,660
+Thời điểm trung vị 11 giờ, nhưng dao động từ 0,2 tới 72 giờ.
+
+34
+00:02:16,860 --> 00:02:23,493
+Tin tốt: trong sổ bộ châu Âu 2011 đến 2019 có 435 ca hai pha và không ca nào tử vong;
+
+35
+00:02:23,343 --> 00:02:28,450
+hai pha thường nhẹ hơn pha đầu, dù đã có ca tử vong được báo cáo.
+
+36
+00:02:29,900 --> 00:02:34,850
+Yếu tố nguy cơ mạnh nhất là cần hơn một liều adrenaline, tỉ số chênh 4,82.
+
+37
+00:02:35,050 --> 00:02:40,320
+Tụt huyết áp lúc đầu tăng nguy cơ khoảng 2,2 lần, phản vệ nặng khoảng 2,1 lần.
+
+38
+00:02:40,520 --> 00:02:45,288
+Bản thân adrenaline không thay đổi tỉ lệ hai pha, tỉ số chênh 0,91;
+
+39
+00:02:45,138 --> 00:02:49,630
+nhưng tiêm chậm quá 30 phút thì tăng nguy cơ, tỉ số chênh 3,39.
+
+40
+00:02:49,830 --> 00:02:53,917
+Corticoid và kháng histamin không phòng được hai pha;
+
+41
+00:02:53,767 --> 00:02:59,340
+tổng quan GRADE của JTFPP 2020 đề nghị không dùng chúng với mục đích này.
+
+42
+00:03:00,790 --> 00:03:05,817
+RCUK phân tầng. Ra viện sau 2 giờ kể từ khi hết phản vệ nếu đáp ứng tốt với một liều
+
+43
+00:03:05,667 --> 00:03:08,256
+adrenaline cho trong 30 phút từ khởi phát,
+
+44
+00:03:08,106 --> 00:03:11,740
+hết hoàn toàn triệu chứng, có bút tiêm và có người giám sát.
+
+45
+00:03:11,940 --> 00:03:17,996
+Ít nhất 6 giờ nếu cần hai liều tiêm bắp hoặc có tiền sử hai pha. Ít nhất 12 giờ nếu cần trên hai liều,
+
+46
+00:03:17,846 --> 00:03:22,570
+có hen hoặc tổn thương hô hấp nặng, đến muộn ban đêm hoặc khó tiếp cận cấp cứu.
+
+47
+00:03:22,770 --> 00:03:28,974
+EAACI đề nghị 6 đến 8 giờ khi có tổn thương hô hấp và 12 đến 24 giờ khi có tụt huyết áp;
+
+48
+00:03:28,824 --> 00:03:33,240
+ISPAR đề nghị tối thiểu 6 giờ có monitor sau phản vệ chu phẫu.
+
+49
+00:03:33,440 --> 00:03:39,801
+Thông tư 51 yêu cầu theo dõi mọi người bệnh ít nhất 24 giờ sau khi huyết áp ổn định. Với người bệnh hồi sức,
+
+50
+00:03:39,651 --> 00:03:44,230
+đã sốc hay phải truyền adrenaline, mọi nguồn đều thống nhất theo dõi kéo dài;
+
+51
+00:03:44,080 --> 00:03:46,070
+khác biệt chủ yếu ở phản vệ nhẹ.
+
+52
+00:03:47,520 --> 00:03:49,469
+Tryptase tăng rõ sau 30 phút,
+
+53
+00:03:49,319 --> 00:03:55,051
+đạt đỉnh sau 1 đến 2 giờ và có thể về bình thường sau 6 đến 8 giờ. RCUK khuyên lấy ba mẫu:
+
+54
+00:03:54,901 --> 00:03:59,330
+càng sớm càng tốt, lý tưởng trong 2 giờ; mẫu thứ hai sau 1 đến 2 giờ;
+
+55
+00:03:59,180 --> 00:04:03,920
+mẫu nền từ 24 giờ hoặc lúc tái khám. Lấy mẫu không được làm chậm điều trị.
+
+56
+00:04:04,120 --> 00:04:09,687
+Tăng có ý nghĩa khi đỉnh lớn hơn 1,2 lần mức nền cộng 2 mi crô gam mỗi lít. Ví dụ nền
+
+57
+00:04:09,537 --> 00:04:11,790
+10 thì mẫu cấp cần từ 14 trở lên.
+
+58
+00:04:11,990 --> 00:04:18,780
+Tryptase bình thường không loại trừ phản vệ: với thức ăn, 36 đến 40% vẫn dưới 11,4;
+
+59
+00:04:18,630 --> 00:04:25,100
+trong chu phẫu, tryptase tăng ở 68% phản vệ qua IgE nhưng chỉ 4% không qua IgE.
+
+60
+00:04:25,300 --> 00:04:29,566
+Tryptase nền từ 8 trở lên gợi ý tăng alpha-tryptase máu di truyền;
+
+61
+00:04:29,416 --> 00:04:33,370
+trên 20 rất gợi ý mastocytosis hệ thống, cần gửi chuyên khoa.
+
+62
+00:04:34,820 --> 00:04:39,737
+Thông tư 51 là văn bản pháp quy đang hiệu lực. Về adrenaline tiêm bắp,
+
+63
+00:04:39,587 --> 00:04:45,320
+Thông tư dùng 0,5 đến 1 mi li gam, nhắc mỗi 3 đến 5 phút; RCUK dùng 0,5 mi li gam,
+
+64
+00:04:45,170 --> 00:04:46,410
+nhắc sau 5 phút.
+
+65
+00:04:46,610 --> 00:04:48,109
+Adrenaline tĩnh mạch:
+
+66
+00:04:47,959 --> 00:04:53,441
+Thông tư cho tiêm tĩnh mạch chậm 50 đến 100 mi crô gam dung dịch pha 1 phần 10.000,
+
+67
+00:04:53,291 --> 00:04:57,680
+có thể lặp lại, và truyền khởi đầu 0,1 mi crô gam mỗi ký mỗi phút;
+
+68
+00:04:57,530 --> 00:04:59,608
+RCUK ưu tiên truyền liều thấp,
+
+69
+00:04:59,458 --> 00:05:04,040
+bolus 50 mi crô gam chỉ dành cho người có kinh nghiệm khi chờ truyền.
+
+70
+00:05:04,240 --> 00:05:09,755
+Dịch: Thông tư dùng NaCl 0,9% 1 đến 2 lít, thêm dịch keo nếu huyết áp không lên;
+
+71
+00:05:09,605 --> 00:05:13,510
+quốc tế dùng tinh thể, ưu tiên cân bằng, không dùng keo.
+
+72
+00:05:13,710 --> 00:05:17,087
+Corticoid và kháng histamin có trong phác đồ của Thông tư,
+
+73
+00:05:16,937 --> 00:05:21,315
+kể cả kháng hát hai ranitidin, thuốc đã bị rút khỏi thị trường ở nhiều nước;
+
+74
+00:05:21,165 --> 00:05:23,540
+hướng dẫn quốc tế không dùng thường quy.
+
+75
+00:05:23,740 --> 00:05:29,090
+Theo dõi: Thông tư yêu cầu ít nhất 24 giờ cho mọi ca; quốc tế phân tầng theo nguy cơ.
+
+76
+00:05:30,540 --> 00:05:35,910
+Đặt cạnh nhau, hai bên giống nhau ở những điểm cốt lõi: adrenaline tiêm bắp là hàng đầu,
+
+77
+00:05:35,760 --> 00:05:41,070
+truyền adrenaline khởi đầu 0,1 mi crô gam mỗi ký mỗi phút, truyền dịch nhanh lượng lớn,
+
+78
+00:05:40,920 --> 00:05:42,850
+và glucagon khi không đáp ứng.
+
+79
+00:05:43,050 --> 00:05:47,138
+Khác biệt chủ yếu ở vị trí của corticoid và kháng histamin, dịch keo,
+
+80
+00:05:46,988 --> 00:05:51,760
+thời gian theo dõi, và liều tiêm bắp tối đa 1 mi li gam cùng tiêm tĩnh mạch chậm.
+
+81
+00:05:51,960 --> 00:05:57,557
+Phần lớn khác biệt tương ứng với thời điểm: Thông tư ban hành cuối năm 2017,
+
+82
+00:05:57,407 --> 00:06:04,510
+trước khi RCUK 2021 và Hội đồng Hồi sức châu Âu 2025 thay đổi khuyến cáo dựa trên bằng chứng mới.
+
+83
+00:06:04,710 --> 00:06:09,281
+Người làm việc tại Việt Nam phải tuân thủ văn bản pháp quy hiện hành và quy định của cơ
+
+84
+00:06:09,131 --> 00:06:12,940
+sở. Chuyên đề này trình bày bằng chứng để quý vị tham khảo và thảo luận.
+
+85
+00:06:14,390 --> 00:06:20,023
+Sau phản vệ trong mổ phải thở máy, khoảng 30% rút ống trong 6 giờ và 70% trong 24 giờ;
+
+86
+00:06:19,873 --> 00:06:22,700
+kiểm tra rò quanh bóng chèn trước khi rút.
+
+87
+00:06:22,900 --> 00:06:26,684
+Ghi đủ mọi thuốc, chất đã dùng và thời điểm, kèm giờ lấy tryptase,
+
+88
+00:06:26,534 --> 00:06:31,530
+rồi gửi khám dị ứng mọi phản vệ độ hai đến bốn chu phẫu, test với mọi tác nhân nghi ngờ.
+
+89
+00:06:31,730 --> 00:06:36,746
+NAP6 nhắc thêm một việc: hơn 90% người khai dị ứng penicillin thực ra không dị ứng;
+
+90
+00:06:36,596 --> 00:06:39,560
+gỡ nhãn giả giúp tránh dùng kháng sinh hàng hai.
+
+91
+00:06:39,760 --> 00:06:42,961
+Trước khi ra viện, cho ăn nhẹ, kiểm tra hạ huyết áp tư thế,
+
+92
+00:06:42,811 --> 00:06:45,030
+kê bút tiêm và hướng dẫn tránh tác nhân.
+
+93
+00:06:46,480 --> 00:06:50,787
+Tình huống cuối. Nữ 35 tuổi, phản vệ sau ăn tôm: mề đay, khó thở, khò khè,
+
+94
+00:06:50,637 --> 00:06:54,831
+không tụt huyết áp. Tiêm bắp liều một lúc 10 phút, liều hai lúc 15 phút,
+
+95
+00:06:54,681 --> 00:06:57,190
+hết triệu chứng sau 30 phút. Không có hen.
+
+96
+00:06:57,390 --> 00:07:02,980
+Theo RCUK 2021, cần theo dõi tối thiểu bao lâu sau khi hết triệu chứng?
+
+97
+00:07:03,180 --> 00:07:05,970
+Quý vị có thể tạm dừng video để suy nghĩ.
+
+98
+00:07:14,570 --> 00:07:16,372
+Đáp án là B, ít nhất 6 giờ,
+
+99
+00:07:16,222 --> 00:07:21,572
+vì người bệnh cần hai liều tiêm bắp. Mốc 2 giờ chỉ dành cho người đáp ứng tốt với một
+
+100
+00:07:21,422 --> 00:07:23,774
+liều. Nếu làm việc theo Thông tư 51,
+
+101
+00:07:23,624 --> 00:07:25,120
+mốc là ít nhất 24 giờ.
+
+102
+00:07:26,570 --> 00:07:31,393
+Khép lại loạt bài, tám thông điệp. Một: không có ban da vẫn có thể là phản vệ. Hai:
+
+103
+00:07:31,243 --> 00:07:34,320
+adrenaline tiêm bắp 0,5 mi li gam ngay khi nghi ngờ.
+
+104
+00:07:34,520 --> 00:07:38,990
+Ba: đặt nằm, không cho đứng dậy. Bốn: dịch tinh thể sớm và nhiều, không dùng keo.
+
+105
+00:07:39,190 --> 00:07:43,881
+Năm: hai liều tiêm bắp không đỡ thì truyền adrenaline, không bolus ngoài ngừng tim. Sáu:
+
+106
+00:07:43,731 --> 00:07:48,060
+corticoid và kháng histamin không phải thuốc cấp cứu và không phòng được hai pha.
+
+107
+00:07:48,260 --> 00:07:52,479
+Bảy: trong gây mê, phản vệ là tụt huyết áp và áp lực đường thở tăng đột ngột;
+
+108
+00:07:52,329 --> 00:07:56,970
+huyết áp tâm thu dưới 50 dù đã điều trị thì ép tim. Tám: lấy tryptase sớm và mẫu nền.
+
+109
+00:07:57,170 --> 00:08:02,343
+Cảm ơn quý đồng nghiệp đã theo dõi trọn loạt bài Sốc phản vệ. Trọn bộ chuyên đề có trên
+
+110
+00:08:02,193 --> 00:08:08,520
+thuvienykhoa.online. Hẹn gặp lại quý vị trong chuyên đề tiếp theo của seri Sốc trên Thư Viện Y Khoa Online.

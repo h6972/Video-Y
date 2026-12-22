@@ -1,0 +1,463 @@
+1
+00:00:04,900 --> 00:00:06,156
+Thưa quý đồng nghiệp,
+
+2
+00:00:06,006 --> 00:00:11,370
+chào mừng quý vị trở lại với loạt bài Sốc phản vệ. Phần hai bàn về những gì phải làm trong giờ đầu.
+
+3
+00:00:11,570 --> 00:00:15,320
+Thuốc hàng đầu duy nhất là adrenaline, tiêm bắp, ngay khi nghi ngờ.
+
+4
+00:00:15,520 --> 00:00:19,563
+Song song là tư thế nằm và dịch tinh thể lượng lớn, vì như phần một đã thấy,
+
+5
+00:00:19,413 --> 00:00:21,510
+đây là sốc phân bố cộng giảm thể tích.
+
+6
+00:00:21,710 --> 00:00:23,668
+Và khi hai liều tiêm bắp không đỡ,
+
+7
+00:00:23,518 --> 00:00:26,805
+chúng ta chuyển sang truyền adrenaline tĩnh mạch liều thấp,
+
+8
+00:00:26,655 --> 00:00:30,580
+chứ không tiêm bolus. Phần này có bảng pha bơm tiêm điện theo cân nặng.
+
+9
+00:00:32,030 --> 00:00:37,537
+Lưu đồ ban đầu của RCUK 2021 bắt đầu bằng nhận diện: khởi phát nhanh vấn đề đường thở,
+
+10
+00:00:37,387 --> 00:00:40,340
+thở hoặc tuần hoàn, có hoặc không có da niêm.
+
+11
+00:00:40,540 --> 00:00:45,803
+Ngay lập tức: gọi hỗ trợ, loại bỏ tác nhân nếu làm được, ví dụ ngừng thuốc đang truyền,
+
+12
+00:00:45,653 --> 00:00:49,330
+kể cả máu và dịch keo; và tiêm bắp adrenaline 0,5 mi li gam.
+
+13
+00:00:49,530 --> 00:00:53,978
+Đặt người bệnh nằm, cho oxy nồng độ cao rồi chỉnh SpO₂ 94 đến 98%,
+
+14
+00:00:53,828 --> 00:00:58,861
+mở đường truyền và bolus tinh thể 500 đến 1.000 mi li lít. Khi có đủ người,
+
+15
+00:00:58,711 --> 00:01:03,810
+các bước này làm đồng thời; gắn máy theo dõi không được làm chậm adrenaline.
+
+16
+00:01:04,010 --> 00:01:05,731
+Sau 5 phút không cải thiện:
+
+17
+00:01:05,581 --> 00:01:10,735
+tiêm bắp liều thứ hai. Nếu sau hai liều tiêm bắp vẫn còn vấn đề hô hấp hoặc tuần hoàn,
+
+18
+00:01:10,585 --> 00:01:15,040
+đó là phản vệ kháng trị theo RCUK, và chúng ta chuyển sang lưu đồ thứ hai.
+
+19
+00:01:16,490 --> 00:01:19,960
+Adrenaline là thuốc duy nhất tác động lên cả bốn mắt xích:
+
+20
+00:01:19,810 --> 00:01:23,280
+co mạch qua thụ thể an pha một, tăng co bóp qua bê ta một,
+
+21
+00:01:23,480 --> 00:01:26,584
+giãn phế quản qua bê ta hai, và ổn định tế bào mast,
+
+22
+00:01:26,434 --> 00:01:31,470
+giảm phóng thích chất trung gian. EAACI viết: adrenaline hiệu quả với mọi triệu chứng.
+
+23
+00:01:31,670 --> 00:01:34,862
+Bằng chứng chỉ là quan sát, động vật và dược động học;
+
+24
+00:01:34,712 --> 00:01:39,707
+không thể có nghiên cứu so adrenaline với không adrenaline về tử vong. Dù vậy RCUK vẫn
+
+25
+00:01:39,557 --> 00:01:42,412
+khuyến cáo mạnh adrenaline là điều trị hàng đầu,
+
+26
+00:01:42,262 --> 00:01:43,820
+mức chắc chắn trung bình.
+
+27
+00:01:45,270 --> 00:01:50,736
+Liều người lớn là 0,5 mi li gam, tức 0,5 mi li lít dung dịch 1 mi li gam mỗi mi li lít,
+
+28
+00:01:50,586 --> 00:01:53,180
+nhắc lại sau 5 phút nếu không cải thiện.
+
+29
+00:01:53,380 --> 00:01:57,983
+Tiêm vào mặt trước ngoài một phần ba giữa đùi. RCUK nhấn mạnh tiêm bắp là đường hàng
+
+30
+00:01:57,833 --> 00:02:00,475
+đầu kể cả khi người bệnh đã có đường tĩnh mạch;
+
+31
+00:02:00,325 --> 00:02:02,330
+nồng độ đỉnh đạt sau 5 đến 10 phút.
+
+32
+00:02:02,530 --> 00:02:06,687
+Không có chống chỉ định tuyệt đối. Ở người già và người bệnh tim mạch cần thận trọng,
+
+33
+00:02:06,537 --> 00:02:07,960
+nhưng lợi ích vượt nguy cơ.
+
+34
+00:02:08,160 --> 00:02:13,771
+Thông tư 51 của Việt Nam dùng liều 0,5 đến 1 mi li gam, nhắc lại mỗi 3 đến 5 phút,
+
+35
+00:02:13,621 --> 00:02:18,500
+cao hơn trần 0,5 mi li gam của RCUK và WAO. Đây là hai chuẩn khác nhau,
+
+36
+00:02:18,350 --> 00:02:21,430
+quý vị cần biết rõ mình đang theo chuẩn nào.
+
+37
+00:02:22,880 --> 00:02:27,520
+Một lỗi hệ thống dẫn tới tai biến là nhầm ống. RCUK khuyên để riêng ống 1 mi li gam
+
+38
+00:02:27,370 --> 00:02:29,142
+trong 1 mi li lít cho phản vệ,
+
+39
+00:02:28,992 --> 00:02:32,550
+tách khỏi ống 1 mi li gam trong 10 mi li lít của hộp ngừng tim.
+
+40
+00:02:32,750 --> 00:02:37,643
+Bút tiêm tự động đa số chỉ có tối đa 300 mi crô gam, có thể thiếu liều ở người lớn;
+
+41
+00:02:37,493 --> 00:02:40,500
+trong bệnh viện, liều tiếp theo dùng bơm kim tiêm.
+
+42
+00:02:40,700 --> 00:02:46,915
+Từ năm 2024, adrenaline xịt mũi 2 mi li gam cho người từ 30 ký đã được FDA và EMA duyệt,
+
+43
+00:02:46,765 --> 00:02:49,810
+chủ yếu cho người bệnh tự dùng ngoài viện.
+
+44
+00:02:50,010 --> 00:02:54,097
+Adrenaline khí dung, 5 mi li lít dung dịch 1 mi li gam mỗi mi li lít,
+
+45
+00:02:53,947 --> 00:02:57,920
+chỉ là bổ sung cho tắc nghẽn đường thở trên, không thay đường tiêm.
+
+46
+00:02:59,370 --> 00:03:02,841
+Người lớn bolus nhanh 500 đến 1.000 mi li lít tinh thể,
+
+47
+00:03:02,691 --> 00:03:06,525
+lặp lại theo đáp ứng. RCUK ghi rõ có thể cần tới 3 đến 5 lít;
+
+48
+00:03:06,375 --> 00:03:08,880
+trên thực tế dịch thường bị dùng thiếu.
+
+49
+00:03:09,080 --> 00:03:14,830
+Khi truyền nhiều, ưu tiên dịch cân bằng như Hartmann hoặc Plasma-Lyte thay vì NaCl 0,9%.
+
+50
+00:03:15,030 --> 00:03:17,982
+Không dùng dịch keo, và ngừng ngay keo đang truyền,
+
+51
+00:03:17,832 --> 00:03:20,620
+vì gelatin tự nó có thể là tác nhân gây phản vệ.
+
+52
+00:03:20,820 --> 00:03:27,026
+Dodd nhận xét một bolus tinh thể khó gây quá tải trong bối cảnh sốc phản vệ. Ở người dị ứng đậu phộng,
+
+53
+00:03:26,876 --> 00:03:32,250
+500 đến 1.000 mi li lít phục hồi hồi lưu tĩnh mạch tốt hơn một liều adrenaline tiêm bắp.
+
+54
+00:03:33,700 --> 00:03:38,474
+Vì sao không tiêm bolus tĩnh mạch? Tổng hợp của Dodd cho thấy so với tiêm bắp,
+
+55
+00:03:38,324 --> 00:03:42,090
+bolus tĩnh mạch làm tăng 13% quá liều và 8% biến cố tim mạch.
+
+56
+00:03:42,290 --> 00:03:46,017
+Biến chứng thường do truyền quá nhanh, tiêm bolus, và nhầm liều,
+
+57
+00:03:45,867 --> 00:03:50,600
+đặc biệt nhầm dung dịch 1 mi li gam mỗi mi li lít với 0,1 mi li gam mỗi mi li lít.
+
+58
+00:03:50,800 --> 00:03:55,816
+Loạt tử vong của Pumphrey có những ca như 3,5 mi li gam tiêm tĩnh mạch ở một trẻ 13
+
+59
+00:03:55,666 --> 00:03:57,457
+tuổi chỉ có triệu chứng nhẹ,
+
+60
+00:03:57,307 --> 00:03:58,630
+tử vong do phù phổi.
+
+61
+00:03:58,830 --> 00:04:02,556
+Kết luận của Pumphrey: adrenaline tĩnh mạch phải được pha loãng,
+
+62
+00:04:02,406 --> 00:04:07,418
+tiêm chậm và chuẩn độ theo đáp ứng ở người bệnh được theo dõi đầy đủ. RCUK chỉ cho phép
+
+63
+00:04:07,268 --> 00:04:10,100
+người có kinh nghiệm dùng vận mạch làm việc này.
+
+64
+00:04:11,550 --> 00:04:15,357
+Chỉ định truyền: không cải thiện sau hai liều tiêm bắp. Trong lúc chuẩn bị,
+
+65
+00:04:15,207 --> 00:04:20,428
+tiếp tục tiêm bắp mỗi 5 phút đến khi bơm truyền chạy. Truyền qua tĩnh mạch ngoại vi hoặc tuỷ xương được,
+
+66
+00:04:20,278 --> 00:04:21,940
+đến khi có tĩnh mạch trung tâm.
+
+67
+00:04:22,140 --> 00:04:26,199
+Pha 1 mi li gam adrenaline trong 100 mi li lít NaCl 0,9%,
+
+68
+00:04:26,049 --> 00:04:31,890
+được nồng độ 10 mi crô gam mỗi mi li lít, chạy bằng bơm tiêm điện trên đường riêng.
+
+69
+00:04:32,090 --> 00:04:34,810
+Khởi đầu 0,5 mi li lít mỗi ký mỗi giờ,
+
+70
+00:04:34,660 --> 00:04:38,259
+tương đương khoảng 0,08 mi crô gam mỗi ký mỗi phút;
+
+71
+00:04:38,109 --> 00:04:42,925
+RCUK làm tròn thành khoảng 0,1. Nặng, có tụt huyết áp hoặc thiếu oxy,
+
+72
+00:04:42,775 --> 00:04:45,360
+khởi đầu 1 mi li lít mỗi ký mỗi giờ.
+
+73
+00:04:45,560 --> 00:04:50,044
+Theo dõi bắt buộc điện tim, SpO₂ và huyết áp ít nhất mỗi 5 phút. Nhịp nhanh, run,
+
+74
+00:04:49,894 --> 00:04:53,790
+tái nhợt với huyết áp bình thường hoặc cao là dấu hiệu phải giảm liều.
+
+75
+00:04:53,990 --> 00:04:58,913
+Khi cải thiện, giảm còn 50% tốc độ đầu; 1 giờ sau khi hết mọi triệu chứng,
+
+76
+00:04:58,763 --> 00:05:02,460
+giảm dần trong 30 phút rồi ngừng, và theo dõi tái phát.
+
+77
+00:05:03,910 --> 00:05:08,569
+Với nồng độ của RCUK, 10 mi crô gam mỗi mi li lít, con số rất dễ nhớ:
+
+78
+00:05:08,419 --> 00:05:13,340
+tốc độ khởi đầu bằng nửa cân nặng, người 50 ký chạy 25 mi li lít mỗi giờ.
+
+79
+00:05:13,540 --> 00:05:19,130
+Ca nặng chạy bằng đúng cân nặng: 60 ký là 60 mi li lít mỗi giờ, 70 ký là 70.
+
+80
+00:05:19,330 --> 00:05:24,614
+Thông tư 51 pha 1 mi li gam trong 250 mi li lít, tức 4 mi crô gam mỗi mi li lít,
+
+81
+00:05:24,464 --> 00:05:27,180
+khởi đầu 0,1 mi crô gam mỗi ký mỗi phút:
+
+82
+00:05:27,030 --> 00:05:30,966
+người 50 ký chạy 75 mi li lít mỗi giờ. Cùng một người bệnh,
+
+83
+00:05:30,816 --> 00:05:36,100
+hai nồng độ cho hai tốc độ rất khác nhau, nên luôn ghi nồng độ ngay cạnh tốc độ.
+
+84
+00:05:36,300 --> 00:05:40,464
+Một lưu ý thực hành: với nồng độ 1 mi li gam trong 100 mi li lít,
+
+85
+00:05:40,314 --> 00:05:45,713
+bơm 50 mi li lít chỉ đủ khoảng 1 giờ ở tốc độ 1 mi li lít mỗi ký mỗi giờ cho người 50
+
+86
+00:05:45,563 --> 00:05:51,270
+ký. Chuẩn bị bơm thứ hai trước. Quý vị nhớ kiểm tra theo chế phẩm và quy trình của đơn vị.
+
+87
+00:05:52,720 --> 00:05:58,292
+Nghiên cứu tiến cứu của Brown năm 2004 trên 21 phản ứng do nọc kiến cho thấy truyền
+
+88
+00:05:58,142 --> 00:06:03,910
+adrenaline chuẩn độ kèm bolus dịch đạt hiệu quả với tổng liều trung vị 590 mi crô gam.
+
+89
+00:06:04,110 --> 00:06:08,261
+Thời gian truyền trung vị 115 phút, không có tác dụng phụ đáng kể;
+
+90
+00:06:08,111 --> 00:06:12,020
+WAO đánh giá phác đồ này có hồ sơ an toàn và hiệu quả rất tốt.
+
+91
+00:06:12,220 --> 00:06:13,274
+Điều đáng chú ý:
+
+92
+00:06:13,124 --> 00:06:18,808
+9 người tái phát khi ngừng truyền lần đầu và hết khi truyền lại. Vì vậy cai adrenaline phải từ từ,
+
+93
+00:06:18,658 --> 00:06:20,050
+và theo dõi sau ngừng.
+
+94
+00:06:21,500 --> 00:06:22,323
+Tình huống,
+
+95
+00:06:22,173 --> 00:06:28,932
+tiếp ca bệnh phần một. Người bệnh 75 ký. Phút 0 đã tiêm bắp 0,5 mi li gam và truyền 1.000 mi li lít. Phút 5,
+
+96
+00:06:28,782 --> 00:06:34,317
+huyết áp 76 trên 42, tiêm bắp liều hai, thêm 1.000 mi li lít. Phút 10, vẫn tụt huyết áp,
+
+97
+00:06:34,167 --> 00:06:36,030
+thiếu oxy, phổi còn ran rít.
+
+98
+00:06:36,230 --> 00:06:37,580
+Bước tiếp theo là gì?
+
+99
+00:06:37,780 --> 00:06:40,410
+Quý vị có thể tạm dừng video để suy nghĩ.
+
+100
+00:06:49,010 --> 00:06:53,514
+Đáp án là B. Hai liều tiêm bắp không đỡ là phản vệ kháng trị theo RCUK:
+
+101
+00:06:53,364 --> 00:06:58,848
+gọi hồi sức và truyền adrenaline. Có tụt huyết áp và thiếu oxy nên khởi đầu 1 mi li lít
+
+102
+00:06:58,698 --> 00:07:02,343
+mỗi ký mỗi giờ của dung dịch 10 mi crô gam mỗi mi li lít,
+
+103
+00:07:02,193 --> 00:07:05,164
+tức 75 mi li lít mỗi giờ, tiếp tục bolus dịch,
+
+104
+00:07:05,014 --> 00:07:11,050
+và tiêm bắp mỗi 5 phút cho tới khi bơm chạy. Bolus 1 mi li gam tĩnh mạch chỉ dành cho ngừng tim;
+
+105
+00:07:10,900 --> 00:07:14,300
+corticoid và kháng histamin không phải thuốc cấp cứu.
+
+106
+00:07:15,750 --> 00:07:20,082
+Tóm lại, thứ nhất: adrenaline tiêm bắp 0,5 mi li gam ngay khi nghi ngờ,
+
+107
+00:07:19,932 --> 00:07:21,260
+nhắc lại sau 5 phút.
+
+108
+00:07:21,460 --> 00:07:24,490
+Thứ hai: đặt nằm, không cho đứng dậy, cho oxy.
+
+109
+00:07:24,690 --> 00:07:29,009
+Thứ ba: dịch tinh thể sớm và nhiều, 500 đến 1.000 mi li lít mỗi lần,
+
+110
+00:07:28,859 --> 00:07:31,400
+có thể tới 3 đến 5 lít, không dùng keo.
+
+111
+00:07:31,600 --> 00:07:32,196
+Thứ tư:
+
+112
+00:07:32,046 --> 00:07:37,359
+hai liều tiêm bắp không đỡ thì truyền adrenaline 1 mi li gam trong 100 mi li lít,
+
+113
+00:07:37,209 --> 00:07:39,590
+0,5 đến 1 mi li lít mỗi ký mỗi giờ.
+
+114
+00:07:39,790 --> 00:07:43,832
+Thứ năm: không bolus adrenaline tĩnh mạch, trừ khi ngừng tim. Phần ba:
+
+115
+00:07:43,682 --> 00:07:44,832
+phản vệ kháng trị,
+
+116
+00:07:44,682 --> 00:07:49,780
+phản vệ chu phẫu và ngừng tim. Cảm ơn quý đồng nghiệp đã theo dõi Thư Viện Y Khoa Online.

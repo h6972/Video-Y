@@ -1,0 +1,595 @@
+1
+00:00:04,900 --> 00:00:08,648
+Thưa quý đồng nghiệp, chào mừng quý vị đến với loạt bài Sốc phản vệ,
+
+2
+00:00:08,498 --> 00:00:11,770
+chuyên đề thứ sáu của seri Sốc trên Thư Viện Y Khoa Online.
+
+3
+00:00:11,970 --> 00:00:15,609
+Một người bệnh đang truyền kháng sinh bỗng tụt huyết áp và khò khè,
+
+4
+00:00:15,459 --> 00:00:19,880
+nhưng không hề có mề đay, không ngứa. Câu hỏi đầu tiên: đây có phải phản vệ không?
+
+5
+00:00:20,080 --> 00:00:25,391
+Phần một sẽ trả lời câu hỏi đó bằng định nghĩa mới của đồng thuận GA²LEN 2024,
+
+6
+00:00:25,241 --> 00:00:29,030
+cơ chế bệnh sinh và sinh lý huyết động của sốc phản vệ.
+
+7
+00:00:29,230 --> 00:00:32,249
+Sau đó chúng ta đi qua ba bộ tiêu chuẩn chẩn đoán,
+
+8
+00:00:32,099 --> 00:00:35,462
+các bẫy chẩn đoán và các thang phân độ. Điểm xuyên suốt:
+
+9
+00:00:35,312 --> 00:00:37,700
+adrenaline không cần chờ đủ tiêu chuẩn.
+
+10
+00:00:39,150 --> 00:00:43,248
+Theo phân tích gộp mới trong Sách trắng WAO 2026,
+
+11
+00:00:43,098 --> 00:00:50,580
+tần suất phản vệ khoảng 46 đợt trên 100.000 người mỗi năm và đang tăng khoảng 7,4% mỗi năm.
+
+12
+00:00:50,780 --> 00:00:54,768
+Ở Anh, thuốc chỉ chiếm 17% số nhập viện vì phản vệ,
+
+13
+00:00:54,618 --> 00:01:01,090
+nhưng chiếm tới 39% số tử vong. Thức ăn ngược lại: 35% số nhập viện, 19% số tử vong.
+
+14
+00:01:01,290 --> 00:01:02,325
+Trong phòng mổ,
+
+15
+00:01:02,175 --> 00:01:06,749
+kiểm toán quốc gia NAP6 ghi nhận khoảng 1 ca phản vệ trên 11.752 ca gây mê,
+
+16
+00:01:06,599 --> 00:01:11,645
+và cứ khoảng 27 ca thì có 1 ca tử vong. Người hồi sức gặp phản vệ chủ yếu do thuốc,
+
+17
+00:01:11,495 --> 00:01:13,710
+ở người lớn tuổi, có bệnh tim mạch.
+
+18
+00:01:15,160 --> 00:01:18,538
+Năm 1977, Ring và Messmer đề xuất thang bốn độ,
+
+19
+00:01:18,388 --> 00:01:22,110
+tới nay vẫn là thang dùng nhiều nhất trong chu phẫu.
+
+20
+00:01:22,310 --> 00:01:23,078
+Năm 2000,
+
+21
+00:01:22,928 --> 00:01:29,262
+Pumphrey phân tích 164 ca tử vong ở Anh và đưa ra những bài học vẫn còn giá trị. Năm 2006,
+
+22
+00:01:29,112 --> 00:01:34,140
+hội nghị NIAID và FAAN thống nhất định nghĩa và ba tiêu chuẩn lâm sàng.
+
+23
+00:01:34,340 --> 00:01:41,053
+Năm 2017, Bộ Y tế ban hành Thông tư 51 về phòng, chẩn đoán và xử trí phản vệ,
+
+24
+00:01:40,903 --> 00:01:45,740
+văn bản đang hiệu lực. WAO 2020 rút còn hai tiêu chuẩn;
+
+25
+00:01:45,590 --> 00:01:51,280
+RCUK 2021 thay bản 2008 bằng hai lưu đồ, bỏ corticoid thường quy.
+
+26
+00:01:51,480 --> 00:01:56,532
+Năm 2024, đồng thuận GA²LEN đưa ra ba tiêu chuẩn theo mức phơi nhiễm; năm 2025,
+
+27
+00:01:56,382 --> 00:02:01,309
+Hội đồng Hồi sức châu Âu khuyến cáo không dùng corticoid thường quy. Cần nhớ:
+
+28
+00:02:01,159 --> 00:02:04,970
+chưa có thử nghiệm ngẫu nhiên nào cho các điều trị phản vệ.
+
+29
+00:02:06,420 --> 00:02:11,064
+Đồng thuận GA²LEN 2024, với 46 chuyên gia từ 14 nước và 93,5% đồng ý,
+
+30
+00:02:10,914 --> 00:02:13,865
+định nghĩa phản vệ là phản ứng dị ứng nặng,
+
+31
+00:02:13,715 --> 00:02:17,772
+có thể tiến triển nhanh và gây tử vong. Câu quan trọng nhất:
+
+32
+00:02:17,622 --> 00:02:21,680
+thể đe doạ tính mạng là tổn thương hô hấp và, hoặc tim mạch,
+
+33
+00:02:21,530 --> 00:02:24,090
+và có thể không có biểu hiện da niêm.
+
+34
+00:02:24,290 --> 00:02:28,600
+Sốc phản vệ được định nghĩa là một dạng sốc phân bố gây giảm tưới máu cơ quan đích.
+
+35
+00:02:28,800 --> 00:02:32,392
+WAO đề nghị bỏ thuật ngữ phản ứng dạng phản vệ hay giả dị ứng:
+
+36
+00:02:32,242 --> 00:02:37,110
+phản vệ gồm cả cơ chế miễn dịch và không miễn dịch, và lâm sàng không phân biệt được.
+
+37
+00:02:37,310 --> 00:02:39,088
+Không có xét nghiệm chuẩn vàng,
+
+38
+00:02:38,938 --> 00:02:43,447
+và chưa có thử nghiệm ngẫu nhiên nào về điều trị. Mọi khuyến cáo dựa trên quan sát,
+
+39
+00:02:43,297 --> 00:02:46,020
+nghiên cứu động vật, dược động học và đồng thuận.
+
+40
+00:02:47,470 --> 00:02:50,575
+Cơ chế kinh điển và hay gặp nhất là qua IgE:
+
+41
+00:02:50,425 --> 00:02:56,820
+dị nguyên bắc cầu các phân tử IgE gắn trên thụ thể FcεRI của tế bào mast và bạch cầu ái kiềm.
+
+42
+00:02:57,020 --> 00:03:01,399
+Con đường thứ hai là miễn dịch nhưng không qua IgE: bổ thể C3a, C5a,
+
+43
+00:03:01,249 --> 00:03:04,820
+hệ tiếp xúc hoặc IgG. Con đường thứ ba không miễn dịch:
+
+44
+00:03:04,670 --> 00:03:09,547
+thuốc hoạt hoá trực tiếp tế bào mast qua thụ thể MRGPRX2, như thuốc giãn cơ,
+
+45
+00:03:09,397 --> 00:03:11,040
+fluoroquinolone, opioid.
+
+46
+00:03:11,240 --> 00:03:16,155
+Ba con đường hội tụ ở tế bào mast và bạch cầu ái kiềm. Trong chu phẫu,
+
+47
+00:03:16,005 --> 00:03:19,150
+cơ chế qua IgE chiếm 50 đến 60% số phản ứng.
+
+48
+00:03:19,350 --> 00:03:23,706
+Kết quả là phóng thích đồng thời nhiều chất trung gian: histamin, tryptase,
+
+49
+00:03:23,556 --> 00:03:26,846
+prostaglandin D2, leukotriene, yếu tố hoạt hoá tiểu cầu,
+
+50
+00:03:26,696 --> 00:03:28,697
+cytokine. Vì nhiều chất cùng lúc,
+
+51
+00:03:28,547 --> 00:03:33,800
+thuốc đối kháng một chất như kháng histamin hát một không thể đảo ngược phản ứng toàn thân.
+
+52
+00:03:35,250 --> 00:03:41,320
+Sốc phản vệ không chỉ là sốc phân bố. RCUK mô tả đây là sốc hỗn hợp giảm thể tích và phân bố.
+
+53
+00:03:41,520 --> 00:03:45,204
+Giãn mạch làm giảm sức cản và trương lực tĩnh mạch. Cùng lúc,
+
+54
+00:03:45,054 --> 00:03:46,942
+tăng tính thấm gây thoát dịch:
+
+55
+00:03:46,792 --> 00:03:51,808
+nghiên cứu của Fisher trên 205 phản vệ chu phẫu cho thấy có thể mất tới 35% thể tích
+
+56
+00:03:51,658 --> 00:03:53,430
+máu tuần hoàn trong 10 phút.
+
+57
+00:03:53,630 --> 00:03:57,925
+Hồi lưu tĩnh mạch giảm, siêu âm thấy tim tăng động nhưng rỗng. Sách Oh's nhấn mạnh:
+
+58
+00:03:57,775 --> 00:04:02,420
+thuốc vận mạch đơn độc sẽ kém hiệu quả nếu cung lượng tim không được giữ bằng bù thể tích.
+
+59
+00:04:02,620 --> 00:04:04,038
+Tim cũng bị ảnh hưởng:
+
+60
+00:04:03,888 --> 00:04:08,420
+Brown ghi nhận nhịp tim giảm 15 đến 65 lần mỗi phút đúng lúc bắt đầu tụt áp,
+
+61
+00:04:08,270 --> 00:04:13,090
+có thể do phản xạ Bezold–Jarisch; ngoài ra có thiếu máu cơ tim, hội chứng Kounis.
+
+62
+00:04:13,290 --> 00:04:17,126
+Đích điều trị vì vậy rất rõ: adrenaline để co mạch, tăng co bóp,
+
+63
+00:04:16,976 --> 00:04:19,200
+và dịch tinh thể lượng lớn, lặp lại.
+
+64
+00:04:20,650 --> 00:04:24,644
+Pumphrey phân tích 164 ca tử vong do phản vệ ở Anh. Với thuốc,
+
+65
+00:04:24,494 --> 00:04:28,240
+thời gian trung vị từ phơi nhiễm tới ngừng tim chỉ 5 phút.
+
+66
+00:04:28,440 --> 00:04:31,739
+Với nọc côn trùng là 15 phút, với thức ăn là 30 phút,
+
+67
+00:04:31,589 --> 00:04:34,590
+và ở nhóm thức ăn ngừng thở thường xảy ra trước.
+
+68
+00:04:34,790 --> 00:04:37,915
+Chỉ 14% được tiêm adrenaline trước khi ngừng tim,
+
+69
+00:04:37,765 --> 00:04:43,138
+trong khi quá liều adrenaline lại gây ít nhất 3 ca tử vong. Hai bài học trái chiều này
+
+70
+00:04:42,988 --> 00:04:45,020
+sẽ theo chúng ta suốt phần hai.
+
+71
+00:04:45,220 --> 00:04:51,563
+RCUK ghi nhận ngừng tim hiếm khi xảy ra sau 4 giờ kể từ phơi nhiễm. Với phản vệ do thuốc trong bệnh viện,
+
+72
+00:04:51,413 --> 00:04:53,450
+cửa sổ hành động tính bằng phút.
+
+73
+00:04:54,900 --> 00:04:59,589
+Một chi tiết sinh lý có ý nghĩa sống còn: trong loạt của Pumphrey năm 2003,
+
+74
+00:04:59,439 --> 00:05:04,250
+10 trên 38 ca tử vong ngoài viện đột tử ngay sau khi chuyển sang tư thế đứng.
+
+75
+00:05:04,450 --> 00:05:07,125
+Khi thất đã rỗng do thoát dịch và giãn tĩnh mạch,
+
+76
+00:05:06,975 --> 00:05:11,557
+việc đứng dậy làm hồi lưu sụp hẳn. Tư thế đứng hoặc ngồi là đặc điểm chung của tử vong
+
+77
+00:05:11,407 --> 00:05:12,000
+do thức ăn và nọc côn trùng.
+
+78
+00:05:13,200 --> 00:05:17,872
+Vì vậy: không cho người bệnh đứng, đi hay ngồi dậy đột ngột. Tụt huyết áp thì nằm phẳng,
+
+79
+00:05:17,722 --> 00:05:21,110
+có thể kê chân; khó thở thì nửa nằm; thai phụ nằm nghiêng trái.
+
+80
+00:05:22,560 --> 00:05:29,237
+Năm 2006, NIAID và FAAN đưa ra ba tiêu chuẩn, thẩm định tiến cứu có độ nhạy 95%,
+
+81
+00:05:29,087 --> 00:05:32,337
+độ đặc hiệu 71%. WAO 2020 rút còn hai;
+
+82
+00:05:32,187 --> 00:05:38,700
+GA²LEN 2024 trở lại ba tiêu chuẩn nhưng xếp theo mức phơi nhiễm với dị nguyên.
+
+83
+00:05:38,900 --> 00:05:43,770
+Khi chưa rõ dị nguyên: cả ba đều yêu cầu có da niêm kèm ít nhất một hệ cơ quan khác.
+
+84
+00:05:43,970 --> 00:05:46,262
+Khi tiếp xúc dị nguyên có khả năng:
+
+85
+00:05:46,112 --> 00:05:52,200
+ít nhất hai hệ cơ quan bất kỳ. Chữ tiêu hoá kéo dài của năm 2006 đã được đổi thành tiêu hoá nặng.
+
+86
+00:05:52,400 --> 00:05:55,454
+Quan trọng nhất với người hồi sức: sau dị nguyên đã biết,
+
+87
+00:05:55,304 --> 00:05:57,900
+chỉ cần tổn thương hô hấp hoặc tim mạch đơn độc,
+
+88
+00:05:57,750 --> 00:06:01,670
+không cần da. Thông tư 51 của Việt Nam dùng khung ba bệnh cảnh theo NIAID.
+
+89
+00:06:03,120 --> 00:06:06,344
+Thông điệp then chốt của cả hai văn bản mới:
+
+90
+00:06:06,194 --> 00:06:12,422
+tiêu chuẩn chẩn đoán không phải là điều kiện để tiêm adrenaline. Khuyến cáo 6 của AAAAI
+
+91
+00:06:12,272 --> 00:06:18,500
+và ACAAI 2023 ghi rõ không cần đáp ứng tiêu chuẩn chẩn đoán trước khi dùng epinephrine.
+
+92
+00:06:18,700 --> 00:06:22,308
+GA²LEN viết: adrenaline nên tiêm ngay khi nghi ngờ phản vệ,
+
+93
+00:06:22,158 --> 00:06:24,770
+và được tiêm cho người chưa đủ tiêu chuẩn.
+
+94
+00:06:24,970 --> 00:06:25,665
+Ngược lại,
+
+95
+00:06:25,515 --> 00:06:31,120
+khuyến cáo 7 nhắc rằng việc đã tiêm hay đáp ứng với adrenaline không được dùng để chẩn đoán phản vệ.
+
+96
+00:06:31,320 --> 00:06:34,316
+Lý do là các tiêu chuẩn chỉ là công cụ ước khả năng,
+
+97
+00:06:34,166 --> 00:06:36,670
+chấp nhận độ đặc hiệu thấp để không bỏ sót.
+
+98
+00:06:38,120 --> 00:06:42,323
+Ngất phế vị là chẩn đoán phân biệt kinh điển: khởi phát vài giây, nhịp chậm,
+
+99
+00:06:42,173 --> 00:06:45,630
+da tái và cải thiện ngay khi nằm, không có mề đay hay khò khè.
+
+100
+00:06:45,830 --> 00:06:50,047
+Hen cấp không có tụt huyết áp và biểu hiện da, nhưng chú ý chiều ngược lại:
+
+101
+00:06:49,897 --> 00:06:54,060
+phản vệ do thức ăn hay bị chẩn đoán nhầm thành hen, và adrenaline bị chậm.
+
+102
+00:06:54,260 --> 00:06:57,812
+Phù mạch do bradykinin, ví dụ do thuốc ức chế men chuyển,
+
+103
+00:06:57,662 --> 00:07:00,916
+không có mề đay và gần như không đáp ứng adrenaline,
+
+104
+00:07:00,766 --> 00:07:06,706
+kháng histamin hay corticoid. Hội chứng người đỏ do vancomycin và ngộ độc cá scombroid gây đỏ da,
+
+105
+00:07:06,556 --> 00:07:09,870
+tụt áp, với histamin tăng nhưng tryptase bình thường.
+
+106
+00:07:10,070 --> 00:07:13,904
+Cuối cùng, các thể sốc khác, nhồi máu cơ tim, thuyên tắc phổi: bối cảnh,
+
+107
+00:07:13,754 --> 00:07:15,900
+siêu âm tim và điện tim giúp phân biệt.
+
+108
+00:07:17,350 --> 00:07:23,087
+Bẫy thứ nhất là chờ ban da. Da vắng ở 10 đến 20% ca nói chung; trong kiểm toán NAP6,
+
+109
+00:07:22,937 --> 00:07:25,748
+ban da chỉ gặp ở 56,4% phản vệ chu phẫu,
+
+110
+00:07:25,598 --> 00:07:29,340
+và thường chỉ xuất hiện sau khi huyết động đã ổn định.
+
+111
+00:07:29,540 --> 00:07:34,730
+Bẫy thứ hai: nhầm phản vệ do thức ăn với hen nặng, dùng phác đồ hen và chậm adrenaline.
+
+112
+00:07:34,930 --> 00:07:40,503
+Bẫy thứ ba, trong gây mê: tụt huyết áp gặp ở mọi ca, áp lực đường thở tăng đột ngột;
+
+113
+00:07:40,353 --> 00:07:46,120
+co thắt phế quản là dấu đầu tiên thường gặp hơn ở người hen và béo phì, 34% so với 15%.
+
+114
+00:07:46,320 --> 00:07:47,119
+Bẫy thứ tư:
+
+115
+00:07:46,969 --> 00:07:52,136
+đoán tác nhân theo thời điểm là không chính xác. Phải ghi đủ mọi chất đã dùng trong 1
+
+116
+00:07:51,986 --> 00:07:53,671
+đến 2 giờ trước khởi phát,
+
+117
+00:07:53,521 --> 00:07:56,150
+kể cả sát khuẩn chlorhexidine và dịch keo.
+
+118
+00:07:57,600 --> 00:08:01,954
+Ring–Messmer sửa đổi vẫn là thang của chu phẫu: độ ba là tụt huyết áp nặng,
+
+119
+00:08:01,804 --> 00:08:05,204
+co thắt phế quản nặng; độ bốn là ngừng tim hoặc ngừng thở;
+
+120
+00:08:05,054 --> 00:08:07,110
+ở độ ba và bốn có thể không có da.
+
+121
+00:08:07,310 --> 00:08:13,064
+Thang Brown 2004 dùng ở cấp cứu: mức nặng gồm tím hoặc SpO₂ từ 92% trở xuống,
+
+122
+00:08:12,914 --> 00:08:18,740
+huyết áp tâm thu dưới 90, lú lẫn, trụy. Mức trung bình và nặng đều là phản vệ.
+
+123
+00:08:18,940 --> 00:08:23,881
+Thang năm bậc của Dribin 2021 chủ yếu cho nghiên cứu, và tác giả ghi rõ:
+
+124
+00:08:23,731 --> 00:08:26,210
+hệ phân độ không quyết định xử trí.
+
+125
+00:08:26,410 --> 00:08:30,355
+Thông tư 51 dùng bốn độ, độ hai là biểu hiện từ hai cơ quan trở lên,
+
+126
+00:08:30,205 --> 00:08:32,309
+tương ứng mức trung bình của Brown,
+
+127
+00:08:32,159 --> 00:08:37,109
+và đã chỉ định tiêm bắp adrenaline từ độ hai. Điều này phù hợp với nguyên tắc tiêm sớm
+
+128
+00:08:36,959 --> 00:08:38,560
+của các hướng dẫn quốc tế.
+
+129
+00:08:40,010 --> 00:08:43,896
+Tình huống. Nam 68 tuổi, tăng huyết áp, bệnh mạch vành,
+
+130
+00:08:43,746 --> 00:08:47,905
+đang dùng bisoprolol và perindopril. Vào viện vì viêm phổi;
+
+131
+00:08:47,755 --> 00:08:51,913
+4 phút sau khi truyền ceftriaxone thì choáng váng, khó thở,
+
+132
+00:08:51,763 --> 00:08:56,940
+khò khè. Huyết áp 70 trên 40, mạch 62, SpO₂ 89%. Không mề đay, không ngứa.
+
+133
+00:08:57,140 --> 00:08:58,490
+Nhận định nào đúng?
+
+134
+00:08:58,690 --> 00:09:01,400
+Quý vị có thể tạm dừng video để suy nghĩ.
+
+135
+00:09:10,000 --> 00:09:13,130
+Đáp án là B. Sau tiếp xúc một dị nguyên có khả năng,
+
+136
+00:09:12,980 --> 00:09:17,142
+có tổn thương hai hệ hô hấp và tim mạch: đủ tiêu chuẩn hai của GA²LEN,
+
+137
+00:09:16,992 --> 00:09:22,300
+không cần da. Mạch 62 khi tụt áp có thể do chẹn beta hoặc nhịp chậm tương đối của phản vệ,
+
+138
+00:09:22,150 --> 00:09:25,223
+không phải lý do để nghĩ ngất phế vị. Lấy tryptase,
+
+139
+00:09:25,073 --> 00:09:29,750
+nhưng không được để việc đó làm chậm adrenaline. Ca này sẽ tiếp tục ở phần hai.
+
+140
+00:09:31,200 --> 00:09:34,336
+Tóm lại, thứ nhất: không có ban da vẫn có thể là phản vệ;
+
+141
+00:09:34,186 --> 00:09:37,270
+thể đe doạ tính mạng là tổn thương hô hấp hoặc tim mạch.
+
+142
+00:09:37,470 --> 00:09:39,960
+Thứ hai: thuốc là tác nhân gây tử vong nhiều nhất,
+
+143
+00:09:39,810 --> 00:09:42,020
+thời gian trung vị tới ngừng tim chỉ 5 phút.
+
+144
+00:09:42,220 --> 00:09:45,204
+Thứ ba: sốc phản vệ là sốc phân bố cộng giảm thể tích;
+
+145
+00:09:45,054 --> 00:09:47,250
+không cho người bệnh đứng hay ngồi dậy.
+
+146
+00:09:47,450 --> 00:09:52,880
+Thứ tư: GA²LEN 2024 dùng ba tiêu chuẩn theo mức phơi nhiễm, ưu tiên độ nhạy.
+
+147
+00:09:53,080 --> 00:09:57,133
+Thứ năm: tiêm adrenaline khi nghi ngờ, không chờ đủ tiêu chuẩn. Phần hai:
+
+148
+00:09:56,983 --> 00:09:59,271
+giờ đầu với adrenaline tiêm bắp, tư thế,
+
+149
+00:09:59,121 --> 00:10:04,350
+dịch và truyền adrenaline tĩnh mạch. Cảm ơn quý đồng nghiệp đã theo dõi Thư Viện Y Khoa Online.

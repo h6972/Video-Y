@@ -1,0 +1,23 @@
+1
+00:00:00,700 --> 00:00:05,585
+Hai liều tiêm bắp không đỡ. Bạn có tiêm bolus adrenaline tĩnh mạch không?
+
+2
+00:00:07,035 --> 00:00:13,669
+Không. Hãy gọi hồi sức và truyền adrenaline liều thấp: 1 mi li gam trong 100 mi li lít,
+
+3
+00:00:13,519 --> 00:00:19,929
+khởi đầu 0,5 đến 1 mi li lít mỗi ký mỗi giờ. Người 60 ký nặng: 60 mi li lít mỗi giờ.
+
+4
+00:00:20,129 --> 00:00:25,571
+Bolus tĩnh mạch làm tăng 13% quá liều và 8% biến cố tim mạch.
+
+5
+00:00:25,771 --> 00:00:27,738
+Bolus chỉ dành cho ngừng tim,
+
+6
+00:00:27,588 --> 00:00:34,067
+hoặc người có kinh nghiệm tiêm 50 mi crô gam khi chờ truyền. Xem trọn bài giảng ở link trong bio nhé!

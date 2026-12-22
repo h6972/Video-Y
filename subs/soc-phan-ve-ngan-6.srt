@@ -1,0 +1,27 @@
+1
+00:00:00,700 --> 00:00:03,214
+Người dùng chẹn beta bị phản vệ,
+
+2
+00:00:03,064 --> 00:00:08,017
+đã truyền adrenaline và ba lít dịch mà vẫn tụt áp. Thêm thuốc gì?
+
+3
+00:00:09,467 --> 00:00:15,060
+Glucagon: 1 mi li gam tĩnh mạch, nhắc lại hoặc truyền 1 đến 2 mi li gam mỗi giờ.
+
+4
+00:00:15,260 --> 00:00:19,633
+Glucagon hoạt hoá adenylyl cyclase mà không cần thụ thể beta,
+
+5
+00:00:19,483 --> 00:00:23,925
+nên vẫn tác dụng khi bị chẹn beta. Vậy mà trong sổ bộ châu Âu,
+
+6
+00:00:23,775 --> 00:00:27,594
+6 ca kháng trị dùng chẹn beta không ai được glucagon.
+
+7
+00:00:27,794 --> 00:00:32,886
+Thuốc hay gây nôn, nhớ bảo vệ đường thở. Xem trọn bài giảng ở link trong bio nhé!

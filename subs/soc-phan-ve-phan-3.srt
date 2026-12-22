@@ -1,0 +1,431 @@
+1
+00:00:04,900 --> 00:00:06,079
+Thưa quý đồng nghiệp,
+
+2
+00:00:05,929 --> 00:00:10,490
+phần ba của loạt bài Sốc phản vệ dành cho những tình huống nặng nhất mà người hồi sức gặp.
+
+3
+00:00:10,690 --> 00:00:14,920
+Thứ nhất là phản vệ kháng trị: hiếm, nhưng tử vong cao gấp hàng chục lần.
+
+4
+00:00:15,120 --> 00:00:18,828
+Thứ hai là phản vệ chu phẫu, nơi mọi quy tắc của phần hai thay đổi:
+
+5
+00:00:18,678 --> 00:00:21,430
+adrenaline tĩnh mạch liều nhỏ trở thành hàng đầu.
+
+6
+00:00:21,630 --> 00:00:25,785
+Và thứ ba là ngừng tim do phản vệ, gần như luôn là hoạt động điện vô mạch,
+
+7
+00:00:25,635 --> 00:00:27,300
+với ngưỡng ép tim rất riêng.
+
+8
+00:00:28,750 --> 00:00:34,144
+Chưa có định nghĩa thống nhất. RCUK 2021 gọi là kháng trị khi còn triệu chứng hô hấp
+
+9
+00:00:33,994 --> 00:00:37,140
+hoặc tim mạch dù đã hai liều tiêm bắp thích hợp.
+
+10
+00:00:37,340 --> 00:00:42,850
+GA²LEN và AAAAI đặt mốc từ ba liều trở lên, hoặc khi đã phải truyền liên tục.
+
+11
+00:00:43,050 --> 00:00:47,440
+Thông tư 51 chuyển sang tĩnh mạch khi không cải thiện sau hai đến ba lần tiêm bắp.
+
+12
+00:00:47,640 --> 00:00:49,625
+Chuyên đề này hành động theo RCUK:
+
+13
+00:00:49,475 --> 00:00:53,836
+sau hai liều không đỡ là gọi hồi sức và bắt đầu truyền. GA²LEN cũng nhấn mạnh:
+
+14
+00:00:53,686 --> 00:00:57,129
+không đáp ứng với adrenaline là lý do để tăng cường điều trị,
+
+15
+00:00:56,979 --> 00:00:58,910
+không phải để nghi ngờ chẩn đoán.
+
+16
+00:01:00,360 --> 00:01:06,990
+Trong sổ bộ phản vệ châu Âu, Francuzik xác định 42 ca kháng trị, chiếm 0,37% tổng số ca.
+
+17
+00:01:07,190 --> 00:01:15,740
+Nhưng tử vong là 26,2%, so với 0,35% ở phản vệ khác; ngừng tim 42,9% so với 3,07%.
+
+18
+00:01:15,940 --> 00:01:21,149
+Kháng trị gặp gấp 9,3 lần ở chu phẫu và cơ sở y tế, thuốc chiếm một nửa,
+
+19
+00:01:20,999 --> 00:01:25,998
+nhất là kháng sinh, cản quang và giãn cơ. Ít biểu hiện da, chỉ 26,2%,
+
+20
+00:01:25,848 --> 00:01:31,830
+trong khi hô hấp gặp ở 81%. Và 6 người dùng chẹn beta nhưng không ai được glucagon.
+
+21
+00:01:33,280 --> 00:01:35,064
+Hai liều tiêm bắp không đỡ:
+
+22
+00:01:34,914 --> 00:01:39,725
+gọi hồi sức sớm. Hàng đầu cho tuần hoàn là truyền adrenaline cộng bolus dịch;
+
+23
+00:01:39,575 --> 00:01:41,904
+RCUK nhắc dịch thường bị dùng thiếu,
+
+24
+00:01:41,754 --> 00:01:47,110
+có thể cần 3 đến 5 lít. Truyền adrenaline quan trọng với mọi biểu hiện, không chỉ sốc.
+
+25
+00:01:47,310 --> 00:01:50,465
+Đường thở: oxy hoá quan trọng hơn đặt nội khí quản,
+
+26
+00:01:50,315 --> 00:01:55,061
+và đặt ống theo phác đồ đường thở khó. Co thắt phế quản: giãn phế quản hỗ trợ;
+
+27
+00:01:54,911 --> 00:01:58,420
+magnesi sulfat không khuyến cáo vì gây giãn mạch, tụt áp.
+
+28
+00:01:58,620 --> 00:01:59,388
+Vẫn tụt áp:
+
+29
+00:01:59,238 --> 00:02:04,217
+thêm vận mạch thứ hai theo quy trình tại chỗ. Người dùng chẹn beta còn kháng trị dù đã
+
+30
+00:02:04,067 --> 00:02:06,014
+truyền adrenaline và bù đủ dịch:
+
+31
+00:02:05,864 --> 00:02:10,450
+glucagon 1 mi li gam tĩnh mạch, nhắc lại hoặc truyền 1 đến 2 mi li gam mỗi giờ.
+
+32
+00:02:10,650 --> 00:02:15,258
+Sốc không đáp ứng: siêu âm tim ngay để phân biệt thiếu dịch, liệt mạch, suy bơm,
+
+33
+00:02:15,108 --> 00:02:18,880
+suy thất phải hay hội chứng Kounis, và cân nhắc ECMO khi suy bơm.
+
+34
+00:02:20,330 --> 00:02:25,417
+Vận mạch thứ hai: Dodd ghi nhận chưa có thuốc nào trong dopamine, dobutamine,
+
+35
+00:02:25,267 --> 00:02:26,315
+noradrenaline,
+
+36
+00:02:26,165 --> 00:02:32,918
+phenylephrine hay vasopressin chứng minh hơn thuốc khác. Phụ lục RCUK gợi ý vasopressin bolus 2 đơn vị;
+
+37
+00:02:32,768 --> 00:02:37,150
+ISPAR gợi ý noradrenaline 0,05 đến 0,5 mi crô gam mỗi ký mỗi phút.
+
+38
+00:02:37,350 --> 00:02:41,279
+Glucagon hoạt hoá adenylyl cyclase không qua thụ thể beta,
+
+39
+00:02:41,129 --> 00:02:46,100
+nên có lý ở người dùng chẹn beta. Thuốc hay gây nôn, cần bảo vệ đường thở;
+
+40
+00:02:45,950 --> 00:02:50,140
+và trên thực tế rất ít được dùng: NAP6 chỉ 1 lần trong 266 ca.
+
+41
+00:02:50,340 --> 00:02:54,796
+Xanh methylen ức chế guanylate cyclase, chặn giãn mạch qua oxit nitric;
+
+42
+00:02:54,646 --> 00:02:59,770
+bằng chứng chỉ là báo cáo ca, sách Oh's ghi liều 2 mi li gam mỗi ký trong 20 phút.
+
+43
+00:02:59,970 --> 00:03:04,760
+Atropine 0,5 mi li gam tĩnh mạch khi nhịp chậm nặng kéo dài dù đã bù đủ dịch.
+
+44
+00:03:06,210 --> 00:03:10,869
+Trong phòng mổ, phản vệ khởi phát rất nhanh: theo NAP6, 66,2% dưới 5 phút,
+
+45
+00:03:10,719 --> 00:03:15,560
+và thời gian tới ngừng tim sau phơi nhiễm tĩnh mạch thường chỉ 5 đến 10 phút.
+
+46
+00:03:15,760 --> 00:03:19,903
+Tụt huyết áp gặp ở mọi ca; dấu hiệu đầu tiên là tụt áp ở 46%,
+
+47
+00:03:19,753 --> 00:03:25,533
+co thắt hoặc áp lực đường thở cao ở 18%. Ban da chỉ gặp ở 56,4% trong cả đợt và thường
+
+48
+00:03:25,383 --> 00:03:28,610
+xuất hiện muộn. Hội đồng Hồi sức châu Âu mô tả:
+
+49
+00:03:28,460 --> 00:03:34,240
+áp lực thông khí tăng đột ngột, thở ra kéo dài, kèm tụt huyết áp, có hoặc không có da.
+
+50
+00:03:34,440 --> 00:03:39,676
+Một số tác nhân hay bị bỏ sót: chlorhexidine chỉ được bác sĩ gây mê nghi ngờ ở 28%;
+
+51
+00:03:39,526 --> 00:03:44,578
+catheter tĩnh mạch trung tâm tẩm chlorhexidine gây phản ứng dưới 5 phút và nặng,
+
+52
+00:03:44,428 --> 00:03:46,110
+khi đó phải rút catheter.
+
+53
+00:03:46,310 --> 00:03:49,522
+NAP6 khuyên cho kháng sinh vài phút trước khởi mê khi được,
+
+54
+00:03:49,372 --> 00:03:54,140
+để người bệnh còn tỉnh báo triệu chứng sớm. Liều test kháng sinh không làm giảm mức nặng.
+
+55
+00:03:55,590 --> 00:04:01,856
+Nghĩ tới phản vệ khi có tổn thương tim mạch hoặc hô hấp đáng kể không giải thích được. Ngừng mọi thuốc,
+
+56
+00:04:01,706 --> 00:04:03,340
+gọi hỗ trợ, cho oxy 100%.
+
+57
+00:04:03,540 --> 00:04:09,157
+Lưu đồ RCUK chu phẫu 2024 đặt adrenaline tĩnh mạch làm hàng đầu: liều đầu 50 mi crô gam,
+
+58
+00:04:09,007 --> 00:04:11,767
+tức 0,5 mi li lít dung dịch 1 phần 10.000,
+
+59
+00:04:11,617 --> 00:04:15,246
+kèm bolus tinh thể nhanh 500 đến 1.000 mi li lít. Lý do:
+
+60
+00:04:15,096 --> 00:04:20,278
+người bệnh đã có đường tĩnh mạch, được theo dõi sát, người gây mê có kinh nghiệm,
+
+61
+00:04:20,128 --> 00:04:24,130
+trong khi hấp thu tiêm bắp chậm và khó đoán khi tuần hoàn kém.
+
+62
+00:04:24,330 --> 00:04:29,200
+Còn dấu hiệu dù đã bolus: bắt đầu truyền adrenaline, qua tĩnh mạch ngoại vi được.
+
+63
+00:04:29,400 --> 00:04:31,172
+Và điểm khác biệt quan trọng:
+
+64
+00:04:31,022 --> 00:04:36,430
+bắt đầu ép tim nếu huyết áp tâm thu dưới 50 mi li mét thuỷ ngân dù đã dùng adrenaline và dịch.
+
+65
+00:04:36,630 --> 00:04:41,318
+Đồng thời kiểm tra vị trí ống nội khí quản và hệ thống thở để loại trừ đặt nhầm thực
+
+66
+00:04:41,168 --> 00:04:45,100
+quản. Kháng histamin và corticoid không có ích trong điều trị tức thì.
+
+67
+00:04:46,550 --> 00:04:52,358
+Đồng thuận ISPAR năm 2019 chia liều bolus theo độ Ring–Messmer. Độ một chỉ có da niêm:
+
+68
+00:04:52,208 --> 00:04:53,740
+không cần adrenaline.
+
+69
+00:04:53,940 --> 00:04:59,470
+Độ hai: 20 mi crô gam tĩnh mạch, không đáp ứng sau 2 phút thì 50, nhắc lại mỗi 2 phút;
+
+70
+00:04:59,320 --> 00:05:04,162
+không có đường tĩnh mạch thì 300 mi crô gam tiêm bắp. Độ ba: 50 mi crô gam,
+
+71
+00:05:04,012 --> 00:05:07,290
+không đáp ứng sau 2 phút thì 200, nhắc mỗi 2 phút.
+
+72
+00:05:07,490 --> 00:05:11,640
+Độ bốn là ngừng tim: 1 mi li gam theo hồi sinh tim phổi nâng cao.
+
+73
+00:05:11,840 --> 00:05:13,896
+Kháng trị: gấp đôi liều bolus,
+
+74
+00:05:13,746 --> 00:05:19,231
+và sau hơn ba bolus thì truyền 0,05 đến 0,1 mi crô gam mỗi ký mỗi phút. Lưu ý đây là
+
+75
+00:05:19,081 --> 00:05:22,026
+liều cho người gây mê đang theo dõi xâm lấn,
+
+76
+00:05:21,876 --> 00:05:24,630
+không áp dụng cho phản vệ ngoài phòng mổ.
+
+77
+00:05:26,080 --> 00:05:30,218
+Theo NAP7, được Hội đồng Hồi sức châu Âu 2025 dẫn lại,
+
+78
+00:05:30,068 --> 00:05:34,870
+94% ngừng tim do phản vệ có nhịp đầu là hoạt động điện vô mạch.
+
+79
+00:05:35,070 --> 00:05:39,574
+Trong NAP6 có 40 ca ngừng tim, tức 15%: 34 ca hoạt động điện vô mạch,
+
+80
+00:05:39,424 --> 00:05:42,540
+4 rung thất hoặc nhịp nhanh thất, 2 vô tâm thu;
+
+81
+00:05:42,390 --> 00:05:45,380
+mọi ca tử vong đều là hoạt động điện vô mạch.
+
+82
+00:05:45,580 --> 00:05:50,343
+Nhưng 77,5% sống. Sách Oh's ghi nhận hồi sức trên 60 phút vẫn có kết cục tốt,
+
+83
+00:05:50,193 --> 00:05:55,554
+nên nỗ lực hồi sức kéo dài hơn thường lệ. Xử trí theo hồi sinh tim phổi nâng cao chuẩn,
+
+84
+00:05:55,404 --> 00:05:58,909
+adrenaline tĩnh mạch hoặc tuỷ xương theo liều ngừng tim,
+
+85
+00:05:58,759 --> 00:06:03,521
+vì tiêm bắp không tin cậy khi ngừng tuần hoàn; bù thể tích, xử trí thiếu oxy,
+
+86
+00:06:03,371 --> 00:06:04,360
+cân nhắc ECPR.
+
+87
+00:06:05,810 --> 00:06:11,832
+Tình huống. Nữ 52 tuổi, béo phì, mổ nội soi túi mật. Khởi mê bằng propofol, rocuronium,
+
+88
+00:06:11,682 --> 00:06:17,771
+cefazolin. 3 phút sau đặt ống, áp lực đỉnh đường thở tăng từ 18 lên 38 xăng ti mét nước,
+
+89
+00:06:17,621 --> 00:06:21,888
+EtCO₂ dạng tắc nghẽn rồi giảm, huyết áp 55 trên 30, nhịp 130,
+
+90
+00:06:21,738 --> 00:06:27,625
+không ban da. Đã tiêm adrenaline 50 mi crô gam tĩnh mạch và 1.000 mi li lít tinh thể,
+
+91
+00:06:27,475 --> 00:06:29,920
+nhưng huyết áp tâm thu chỉ còn 45.
+
+92
+00:06:30,120 --> 00:06:31,550
+Bước tiếp theo là gì?
+
+93
+00:06:31,750 --> 00:06:34,380
+Quý vị có thể tạm dừng video để suy nghĩ.
+
+94
+00:06:42,980 --> 00:06:50,287
+Đáp án là B. Huyết áp tâm thu dưới 50 dù đã adrenaline và dịch là chỉ định ép tim theo RCUK chu phẫu 2024;
+
+95
+00:06:50,137 --> 00:06:53,596
+chuẩn độ adrenaline theo đáp ứng, bắt đầu truyền,
+
+96
+00:06:53,446 --> 00:06:58,998
+và dịch tới 3 đến 5 lít. Song song loại trừ ống lệch và mê nông. Sau đó hoãn mổ,
+
+97
+00:06:58,848 --> 00:07:03,117
+lấy tryptase, vào hồi sức, và gửi khám dị ứng với rocuronium,
+
+98
+00:07:02,967 --> 00:07:04,940
+cefazolin và chlorhexidine.
+
+99
+00:07:06,390 --> 00:07:10,524
+Tóm lại, thứ nhất: hai liều tiêm bắp không đỡ là kháng trị; gọi hồi sức,
+
+100
+00:07:10,374 --> 00:07:13,180
+truyền adrenaline cộng dịch, có thể 3 đến 5 lít.
+
+101
+00:07:13,380 --> 00:07:18,289
+Thứ hai: vận mạch thứ hai theo quy trình tại chỗ, glucagon nếu đang dùng chẹn beta,
+
+102
+00:07:18,139 --> 00:07:20,410
+không dùng magnesi làm giãn phế quản.
+
+103
+00:07:20,610 --> 00:07:25,073
+Thứ ba: trong phòng mổ, adrenaline tĩnh mạch 50 mi crô gam là hàng đầu,
+
+104
+00:07:24,923 --> 00:07:27,320
+kèm tinh thể 500 đến 1.000 mi li lít.
+
+105
+00:07:27,520 --> 00:07:31,750
+Thứ tư: huyết áp tâm thu dưới 50 dù đã adrenaline và dịch thì ép tim.
+
+106
+00:07:31,950 --> 00:07:35,925
+Thứ năm: ngừng tim do phản vệ gần như luôn là hoạt động điện vô mạch,
+
+107
+00:07:35,775 --> 00:07:40,304
+và hồi sức kéo dài có thể thành công. Phần bốn: thuốc hỗ trợ, phản ứng hai pha,
+
+108
+00:07:40,154 --> 00:07:45,460
+theo dõi và đối chiếu Thông tư 51. Cảm ơn quý đồng nghiệp đã theo dõi Thư Viện Y Khoa Online.

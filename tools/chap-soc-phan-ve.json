@@ -1,0 +1,82 @@
+{
+ "phan-1": {
+  "phut": 10,
+  "ch": [
+   "00:00 Mở đầu",
+   "00:38 Phản vệ hiếm, nhưng thuốc là tác nhân gây chết nhiều nhất",
+   "01:14 Từ Ring–Messmer tới GA²LEN 2024",
+   "02:05 Định nghĩa GA²LEN 2024",
+   "02:46 Ba con đường dẫn tới phóng thích chất trung gian",
+   "03:34 Sốc phân bố cộng giảm thể tích",
+   "04:19 Thời gian trung vị tới ngừng tim",
+   "04:54 Không cho người bệnh đứng hay ngồi dậy",
+   "05:21 Ba bộ tiêu chuẩn: NIAID 2006 – WAO 2020 – GA²LEN 2024",
+   "06:02 Không cần đủ tiêu chuẩn mới tiêm adrenaline",
+   "06:37 Chẩn đoán phân biệt hay gặp",
+   "07:16 Bốn bẫy chẩn đoán",
+   "07:56 Bốn thang phân độ",
+   "08:39 Tình huống: không có ban da",
+   "09:30 Năm thông điệp mang về"
+  ]
+ },
+ "phan-2": {
+  "phut": 8,
+  "ch": [
+   "00:00 Mở đầu",
+   "00:31 Lưu đồ ban đầu",
+   "01:15 Adrenaline tác động ở đâu",
+   "01:44 Adrenaline tiêm bắp: cách làm",
+   "02:22 Bút tiêm, hộp phản vệ và adrenaline xịt mũi",
+   "02:58 Dịch: sớm, nhiều, tinh thể",
+   "03:33 Bolus tĩnh mạch so với tiêm bắp",
+   "04:10 Truyền adrenaline liều thấp (RCUK 2021)",
+   "05:03 Tốc độ bơm theo cân nặng (mL/giờ)",
+   "05:52 Truyền liều thấp: nghiên cứu Brown 2004",
+   "06:20 Tình huống: phút thứ 10",
+   "07:15 Năm thông điệp mang về"
+  ]
+ },
+ "phan-3": {
+  "phut": 8,
+  "ch": [
+   "00:00 Mở đầu",
+   "00:28 Phản vệ kháng trị: chưa có định nghĩa thống nhất",
+   "00:59 Kháng trị: hiếm nhưng chết nhiều",
+   "01:32 Lưu đồ phản vệ kháng trị",
+   "02:19 Khi adrenaline và dịch chưa đủ",
+   "03:05 Phản vệ chu phẫu khác ở đâu",
+   "03:54 Phản vệ chu phẫu: adrenaline TM là hàng đầu",
+   "04:45 Bolus adrenaline TM theo độ Ring–Messmer (ISPAR)",
+   "05:25 Ngừng tim do phản vệ",
+   "06:05 Tình huống: sau khởi mê",
+   "07:05 Năm thông điệp mang về"
+  ]
+ },
+ "phan-4": {
+  "phut": 8,
+  "ch": [
+   "00:00 Mở đầu",
+   "00:28 Những gì đã thay đổi",
+   "01:04 Corticoid và kháng histamin không phải thuốc cấp cứu",
+   "01:49 Phản ứng hai pha",
+   "02:29 Ai dễ bị phản ứng hai pha",
+   "03:00 Theo dõi bao lâu",
+   "03:46 Tryptase: lấy khi nào, đọc thế nào",
+   "04:34 Thông tư 51/2017 và hướng dẫn quốc tế",
+   "05:29 Giống nhiều hơn khác",
+   "06:13 Trước khi rời hồi sức",
+   "06:45 Tình huống: ra viện lúc nào?",
+   "07:25 Tám thông điệp của loạt bài"
+  ]
+ },
+ "ngan": {
+  "1": 36,
+  "2": 35,
+  "3": 35,
+  "4": 38,
+  "5": 38,
+  "6": 37,
+  "7": 37,
+  "8": 35
+ }
+}
