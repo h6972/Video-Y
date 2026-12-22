@@ -1,0 +1,27 @@
+1
+00:00:00,700 --> 00:00:05,718
+Người bệnh sốc, máy đo đầu ngón tay báo 3,6. Bạn tin hay không?
+
+2
+00:00:07,168 --> 00:00:13,032
+Người bệnh sốc, dùng vận mạch, phù chi, đang truyền insulin, đầu ngón tay báo 3,6.
+
+3
+00:00:13,232 --> 00:00:14,990
+Bạn chọn đi.
+
+4
+00:00:20,590 --> 00:00:26,439
+Đáp án là ngừng insulin, cho glucose và kiểm lại ngay bằng máu động mạch. Đừng bỏ qua,
+
+5
+00:00:26,289 --> 00:00:30,880
+vì sai số có thể theo cả hai chiều. Khi sốc, phù hay dùng vận mạch,
+
+6
+00:00:30,730 --> 00:00:33,001
+máu đầu ngón tay không đáng tin,
+
+7
+00:00:32,851 --> 00:00:38,701
+và máy cầm tay sai số nhiều nhất ở vùng thấp. Xem trọn bài giảng ở link trong bio nhé!

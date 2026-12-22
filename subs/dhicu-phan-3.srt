@@ -1,0 +1,607 @@
+1
+00:00:04,900 --> 00:00:06,071
+Thưa quý đồng nghiệp,
+
+2
+00:00:05,921 --> 00:00:10,250
+chào mừng quý vị đến với phần ba của loạt bài Kiểm soát đường huyết ở người bệnh nặng.
+
+3
+00:00:10,450 --> 00:00:15,165
+Sau hai mươi năm thử nghiệm, các hướng dẫn hiện hành đồng thuận khá rộng về hai điểm:
+
+4
+00:00:15,015 --> 00:00:16,454
+khi nào bắt đầu insulin,
+
+5
+00:00:16,304 --> 00:00:22,040
+và mức nào không nên nhắm tới. Khác biệt còn lại nằm ở độ rộng của dải mục tiêu và một số nhóm đặc biệt.
+
+6
+00:00:22,240 --> 00:00:25,784
+Nửa sau của phần này bàn về một vấn đề hay bị xem nhẹ:
+
+7
+00:00:25,634 --> 00:00:29,430
+mọi phác đồ chỉ an toàn bằng con số glucose mà nó dựa vào.
+
+8
+00:00:29,630 --> 00:00:30,364
+Đo bằng gì,
+
+9
+00:00:30,214 --> 00:00:34,820
+lấy máu ở đâu và đo bao lâu một lần quan trọng ngang với câu hỏi mục tiêu bao nhiêu.
+
+10
+00:00:36,270 --> 00:00:40,237
+SCCM 2024 là văn bản cập nhật nhất dành riêng cho người bệnh nặng,
+
+11
+00:00:40,087 --> 00:00:45,153
+xây dựng theo GRADE. Về ngưỡng bắt đầu, hướng dẫn đưa ra một phát biểu thực hành tốt:
+
+12
+00:00:45,003 --> 00:00:47,929
+khởi động phác đồ khi tăng đường huyết dai dẳng,
+
+13
+00:00:47,779 --> 00:00:51,747
+hai giá trị liên tiếp từ 10 trở lên. Và trước khi bắt đầu insulin,
+
+14
+00:00:51,597 --> 00:00:56,200
+hãy đánh giá lượng glucose đang đưa vào, từ dịch truyền, dinh dưỡng và thuốc.
+
+15
+00:00:56,400 --> 00:01:00,001
+Khuyến cáo trung tâm được phát biểu theo chiều phủ định:
+
+16
+00:00:59,851 --> 00:01:02,897
+không chỉnh insulin để giữ glucose 4,4 đến 7,7,
+
+17
+00:01:02,747 --> 00:01:07,211
+và dải chấp nhận được là 7,8 đến 11,1. Đây là khuyến cáo có điều kiện,
+
+18
+00:01:07,061 --> 00:01:08,320
+mức chắc chắn vừa,
+
+19
+00:01:08,170 --> 00:01:13,990
+dựa trên phân tích gộp với hạ đường huyết nặng nguy cơ tương đối 3,75 và tử vong không giảm.
+
+20
+00:01:14,190 --> 00:01:19,126
+Hội đồng cũng thừa nhận ở trung tâm chọn lọc, có phương tiện đo chính xác,
+
+21
+00:01:18,976 --> 00:01:21,714
+phác đồ được kiểm định và theo dõi chặt,
+
+22
+00:01:21,564 --> 00:01:26,500
+dải 6,1 đến 7,8 có thể chấp nhận được. Đây là cách SCCM dung hoà TGC-fast.
+
+23
+00:01:26,700 --> 00:01:32,195
+So với bản năm 2012 bắt đầu từ 8,3 với mức chắc chắn rất thấp,
+
+24
+00:01:32,045 --> 00:01:36,850
+SCCM 2024 đã nâng ngưỡng lên 10, trùng với ADA và SSC.
+
+25
+00:01:38,300 --> 00:01:42,850
+Đặt các hội cạnh nhau, điểm đồng thuận rõ nhất là ngưỡng 10:
+
+26
+00:01:42,700 --> 00:01:45,490
+SCCM 2024 yêu cầu hai lần liên tiếp.
+
+27
+00:01:45,690 --> 00:01:48,874
+ADA 2026 bắt đầu khi tăng dai dẳng từ 10, mức A,
+
+28
+00:01:48,724 --> 00:01:52,602
+và giữ 7,8 đến 10 cho phần lớn người bệnh nặng, cũng mức A;
+
+29
+00:01:52,452 --> 00:01:58,101
+mục tiêu chặt hơn có thể phù hợp ở người chọn lọc nếu không gây hạ đường huyết đáng kể,
+
+30
+00:01:57,951 --> 00:01:58,480
+mức B.
+
+31
+00:01:58,680 --> 00:02:04,589
+ESPEN 2023 cho insulin khi glucose vượt 10 ở người được nuôi dưỡng, mức A;
+
+32
+00:02:04,439 --> 00:02:10,270
+SSC 2026 khuyến cáo mạnh bắt đầu insulin từ 10 ở người nhiễm khuẩn huyết.
+
+33
+00:02:10,470 --> 00:02:14,698
+ACP 2011 khuyến cáo mạnh không bình thường hoá glucose,
+
+34
+00:02:14,548 --> 00:02:20,851
+nếu dùng insulin thì giữ 7,8 đến 11,1; còn JBDS, viết cho người bệnh ngoài hồi sức,
+
+35
+00:02:20,701 --> 00:02:24,781
+giữ 6 đến 10. Khác biệt duy nhất là cận trên: ADA 10,
+
+36
+00:02:24,631 --> 00:02:29,748
+SCCM và ACP 11,1. Chuyên đề chọn 7,8 đến 10 làm mục tiêu thực hành,
+
+37
+00:02:29,598 --> 00:02:33,010
+vì nằm trong cả hai dải và có mức A của ADA.
+
+38
+00:02:34,460 --> 00:02:38,863
+Hãy hình dung các con số trên một trục. Dưới 3,9 là hạ đường huyết,
+
+39
+00:02:38,713 --> 00:02:40,450
+từ 2,2 trở xuống là nặng.
+
+40
+00:02:40,650 --> 00:02:45,432
+Dải 4,4 đến 7,7 là vùng SCCM 2024 khuyến cáo không nhắm tới,
+
+41
+00:02:45,282 --> 00:02:49,600
+vì đó là vùng của kiểm soát chặt trong các thử nghiệm.
+
+42
+00:02:49,800 --> 00:02:56,350
+Mục tiêu thực hành là 7,8 đến 10; SCCM 2024 chấp nhận rộng tới 11,1.
+
+43
+00:02:56,550 --> 00:03:03,142
+Dải 6,1 đến 7,8 chỉ chấp nhận ở trung tâm chọn lọc. Và insulin bắt đầu khi glucose từ
+
+44
+00:03:02,992 --> 00:03:05,340
+10 trở lên hai lần liên tiếp.
+
+45
+00:03:05,540 --> 00:03:10,326
+Ở người suy thận nặng, lọc máu, nguy cơ hạ đường huyết cao hoặc bệnh giai đoạn cuối,
+
+46
+00:03:10,176 --> 00:03:14,410
+ADA chấp nhận glucose tới 13,9: nới phía trên để giảm nguy cơ ở phía dưới.
+
+47
+00:03:15,860 --> 00:03:21,443
+Phẫu thuật tim là nơi kiểm soát chặt từng cho kết quả tốt nhất. Phân nhóm của SCCM 2024
+
+48
+00:03:21,293 --> 00:03:23,067
+thấy tử vong hồi sức giảm,
+
+49
+00:03:22,917 --> 00:03:28,187
+nguy cơ tương đối 0,43, nhưng chỉ có 2 thử nghiệm, bị chi phối bởi một thử nghiệm,
+
+50
+00:03:28,037 --> 00:03:34,932
+và hạ đường huyết nặng tăng với nguy cơ tương đối 4. Hội đồng kết luận xử trí như người bệnh nặng nói chung;
+
+51
+00:03:34,782 --> 00:03:39,740
+ADA cho rằng 6,1 đến 7,8 có thể phù hợp nếu không gây hạ đường huyết đáng kể.
+
+52
+00:03:39,940 --> 00:03:45,928
+Ở người tổn thương não, SCCM 2012 đề nghị tránh glucose dưới 5,6 khi truyền insulin,
+
+53
+00:03:45,778 --> 00:03:51,975
+và xử trí hạ đường huyết ngay khi glucose dưới 5,6. JBDS khuyên không để dưới 6 ở người
+
+54
+00:03:51,825 --> 00:03:54,060
+đột quỵ và hội chứng vành cấp.
+
+55
+00:03:54,260 --> 00:03:56,021
+Với người đái tháo đường,
+
+56
+00:03:55,871 --> 00:04:01,111
+SCCM 2024 ghi nhận tín hiệu tăng tử vong khi kiểm soát chặt trong 6 thử nghiệm,
+
+57
+00:04:00,961 --> 00:04:03,882
+nguy cơ tương đối 1,12, mức chắc chắn thấp,
+
+58
+00:04:03,732 --> 00:04:09,166
+nhưng chưa đủ bằng chứng để đặt mục tiêu riêng. Bằng chứng hiện có đủ để tránh kéo
+
+59
+00:04:09,016 --> 00:04:11,421
+glucose quá thấp ở người HbA1c cao,
+
+60
+00:04:11,271 --> 00:04:13,870
+nhưng chưa đủ để đặt mục tiêu cao hơn.
+
+61
+00:04:14,070 --> 00:04:20,496
+Ở trẻ em, thử nghiệm HALF-PINT trên 713 trẻ so sánh 4,4 đến 6,1 với 8,3 đến 10:
+
+62
+00:04:20,346 --> 00:04:23,277
+số ngày không nằm hồi sức như nhau,
+
+63
+00:04:23,127 --> 00:04:29,235
+nhưng nhóm chặt nhiều nhiễm khuẩn liên quan chăm sóc hơn, 3,4% so với 1,1%,
+
+64
+00:04:29,085 --> 00:04:37,100
+và hạ đường huyết 5,2% so với 2%. SCCM 2024 khuyến cáo mạnh không nhắm 4,4 đến 7,7 ở trẻ bệnh nặng.
+
+65
+00:04:38,550 --> 00:04:43,236
+Hướng dẫn SCCM đặt ra một thứ bậc mẫu máu. Mẫu động mạch cho kết quả gần với glucose
+
+66
+00:04:43,086 --> 00:04:45,180
+huyết tương ở phòng xét nghiệm nhất.
+
+67
+00:04:45,380 --> 00:04:48,489
+Mẫu tĩnh mạch chấp nhận được nếu không lẫn dịch truyền,
+
+68
+00:04:48,339 --> 00:04:51,770
+nhất là khi lấy qua catheter nhiều nòng đang truyền dextrose.
+
+69
+00:04:51,970 --> 00:04:55,681
+Mẫu mao mạch đầu ngón tay lệch không hằng định khi tụt huyết áp,
+
+70
+00:04:55,531 --> 00:04:59,408
+phù hay dùng vận mạch. Và ngay cả với mẫu động mạch hoặc tĩnh mạch,
+
+71
+00:04:59,258 --> 00:05:03,080
+máy đo tại giường vẫn có thể lệch hơn 20% so với phòng xét nghiệm.
+
+72
+00:05:03,280 --> 00:05:06,358
+Vì vậy SCCM 2012 đề nghị, mức chắc chắn vừa,
+
+73
+00:05:06,208 --> 00:05:11,816
+dùng máu toàn phần động mạch hoặc tĩnh mạch thay cho máu đầu ngón tay ở người sốc,
+
+74
+00:05:11,666 --> 00:05:14,012
+dùng vận mạch, phù ngoại vi nặng,
+
+75
+00:05:13,862 --> 00:05:21,200
+và mọi người đang truyền insulin kéo dài. SCCM 2024 giữ cùng tinh thần ưu tiên máu động mạch hoặc tĩnh mạch.
+
+76
+00:05:21,400 --> 00:05:26,040
+Và quy tắc đơn giản của ADA: khi kết quả tại giường không khớp lâm sàng, đo lại;
+
+77
+00:05:25,890 --> 00:05:29,070
+nếu lần hai vẫn tương tự, gửi mẫu về phòng xét nghiệm.
+
+78
+00:05:30,520 --> 00:05:35,319
+Tổng quan hệ thống của Inoue và cộng sự là dữ liệu tổng hợp về độ chính xác của các
+
+79
+00:05:35,169 --> 00:05:40,864
+phương tiện đo trong hồi sức. Máy khí máu có xu hướng chính xác hơn máy cầm tay dùng máu động mạch,
+
+80
+00:05:40,714 --> 00:05:44,953
+dù chưa có ý nghĩa thống kê. Nhưng ở vùng hạ đường huyết, sai số tăng rõ:
+
+81
+00:05:44,803 --> 00:05:47,810
+tỷ số chênh 1,84 với máy cầm tay dùng máu mao mạch.
+
+82
+00:05:48,010 --> 00:05:50,935
+Và 2,33 với máy cầm tay dùng máu động mạch. Phù,
+
+83
+00:05:50,785 --> 00:05:56,947
+vận mạch và insulin đều làm tăng sai số. Sai số lớn nhất xuất hiện đúng ở vùng mà sai số nguy hiểm nhất:
+
+84
+00:05:56,797 --> 00:06:01,803
+một máy báo 4,5 trong khi glucose thật là 3,5 có thể khiến phác đồ tiếp tục insulin.
+
+85
+00:06:01,653 --> 00:06:03,306
+Người đang truyền insulin,
+
+86
+00:06:03,156 --> 00:06:07,526
+nhất là khi sốc hoặc phù, nên đo bằng máu động mạch, ưu tiên máy khí máu,
+
+87
+00:06:07,376 --> 00:06:09,780
+và mọi giá trị thấp phải được kiểm lại.
+
+88
+00:06:11,230 --> 00:06:13,273
+Với người đang truyền insulin,
+
+89
+00:06:13,123 --> 00:06:18,132
+các hướng dẫn thống nhất phải đo dày. SCCM 2024 đề nghị mỗi giờ hoặc dày hơn,
+
+90
+00:06:17,982 --> 00:06:23,622
+kể cả liên tục hoặc gần liên tục khi chưa ổn định. Bằng chứng gồm 6 thử nghiệm cho thấy
+
+91
+00:06:23,472 --> 00:06:25,326
+đo dày giảm hạ đường huyết,
+
+92
+00:06:25,176 --> 00:06:27,030
+dù không ảnh hưởng tử vong.
+
+93
+00:06:27,230 --> 00:06:30,744
+SCCM 2012 cụ thể hơn: mỗi 1 đến 2 giờ cho đa số,
+
+94
+00:06:30,594 --> 00:06:35,579
+ít nhất mỗi giờ khi đang chỉnh catecholamine, corticoid hay dextrose,
+
+95
+00:06:35,429 --> 00:06:37,752
+mỗi 15 phút sau hạ đường huyết,
+
+96
+00:06:37,602 --> 00:06:42,237
+và không đo thường quy mỗi 4 giờ. ADA nêu mỗi 30 phút đến 2 giờ;
+
+97
+00:06:42,087 --> 00:06:44,690
+JBDS mỗi giờ suốt thời gian truyền.
+
+98
+00:06:44,890 --> 00:06:47,182
+Phác đồ Yale đưa ra cách giãn hợp lý:
+
+99
+00:06:47,032 --> 00:06:51,061
+mỗi giờ đến khi ba giá trị liên tiếp trong mục tiêu, rồi mỗi 2 giờ;
+
+100
+00:06:50,911 --> 00:06:56,214
+ổn định 12 đến 24 giờ thì có thể mỗi 4 giờ. Và quay lại đo mỗi giờ khi đổi tốc độ truyền,
+
+101
+00:06:56,064 --> 00:07:00,440
+thay đổi dinh dưỡng, vận mạch, corticoid, hay bắt đầu hoặc ngừng lọc máu.
+
+102
+00:07:01,890 --> 00:07:08,927
+SCCM 2012 dẫn một phân tích hồi cứu 6 069 đợt truyền insulin: khi xảy ra hạ đường huyết,
+
+103
+00:07:08,777 --> 00:07:12,840
+lần đo bị trễ trung vị 21,8 phút so với mốc 1 giờ.
+
+104
+00:07:13,040 --> 00:07:18,011
+Mô hình hoá còn gợi ý hạ đường huyết nặng có thể xảy ra khi lần đo trễ chỉ 12 phút. Một
+
+105
+00:07:17,861 --> 00:07:21,724
+phác đồ đúng nhưng đo không đúng giờ vẫn có thể gây hạ đường huyết,
+
+106
+00:07:21,574 --> 00:07:24,550
+nên phác đồ tốt phải ghi rõ thời điểm đo tiếp theo.
+
+107
+00:07:24,750 --> 00:07:27,019
+Theo dõi glucose liên tục, CGM,
+
+108
+00:07:26,869 --> 00:07:32,829
+hấp dẫn vì có thể phát hiện xu hướng giảm trước khi glucose xuống thấp. SCCM 2024 ghi
+
+109
+00:07:32,679 --> 00:07:36,316
+nhận CGM phần lớn là dùng ngoài nhãn trong hồi sức,
+
+110
+00:07:36,166 --> 00:07:39,392
+vẫn phải kiểm lại bằng xét nghiệm tại giường;
+
+111
+00:07:39,242 --> 00:07:44,040
+một thử nghiệm cho thấy CGM giảm 19 phút công điều dưỡng mỗi 24 giờ.
+
+112
+00:07:44,240 --> 00:07:49,342
+Một nghiên cứu ngẫu nhiên một trung tâm ở Trung Quốc năm 2026 trên người nhiễm khuẩn
+
+113
+00:07:49,192 --> 00:07:54,588
+huyết ghi nhận chênh lệch tương đối tuyệt đối trung bình 10,69% so với khí máu động mạch,
+
+114
+00:07:54,438 --> 00:07:56,710
+nhưng chưa báo cáo kết cục lâm sàng.
+
+115
+00:07:56,910 --> 00:08:02,477
+ADA 2026 nêu chưa có CGM nào được cơ quan quản lý Hoa Kỳ duyệt dùng trong bệnh viện;
+
+116
+00:08:02,327 --> 00:08:07,893
+người đang dùng CGM cá nhân có thể tiếp tục, kèm đo tại giường để xác nhận. Tóm lại,
+
+117
+00:08:07,743 --> 00:08:13,310
+CGM đầy hứa hẹn nhưng chưa thay được máu động mạch hoặc tĩnh mạch khi chỉnh insulin.
+
+118
+00:08:14,760 --> 00:08:19,884
+Một chương trình kiểm soát đường huyết không thể đánh giá bằng cảm nhận. SCCM 2012
+
+119
+00:08:19,734 --> 00:08:23,584
+khuyến cáo mọi chương trình cần chỉ số chất lượng và an toàn;
+
+120
+00:08:23,434 --> 00:08:29,650
+SCCM 2024 đưa việc chuẩn hoá các chỉ số dao động và thời gian trong mục tiêu vào ưu tiên nghiên cứu.
+
+121
+00:08:29,850 --> 00:08:33,436
+Từ đó, một khoa có thể bắt đầu với ba chỉ số đơn giản,
+
+122
+00:08:33,286 --> 00:08:38,400
+là gợi ý của người soạn. Thứ nhất, tỷ lệ giá trị glucose nằm trong 7,8 đến 10.
+
+123
+00:08:38,600 --> 00:08:43,710
+Thứ hai, tỷ lệ người bệnh có ít nhất một giá trị dưới 3,9 và dưới 2,2.
+
+124
+00:08:43,910 --> 00:08:44,439
+Thứ ba,
+
+125
+00:08:44,289 --> 00:08:49,151
+thời gian từ lúc phát hiện đến lúc xử trí hạ đường huyết. Ba chỉ số này đủ để phát hiện
+
+126
+00:08:49,001 --> 00:08:50,776
+phác đồ quá chặt hay quá lỏng,
+
+127
+00:08:50,626 --> 00:08:52,780
+và tính được từ bảng theo dõi sẵn có.
+
+128
+00:08:54,230 --> 00:08:59,543
+Tình huống. Một người đàn ông 70 tuổi sốc nhiễm khuẩn, norepinephrine liều cao, phù chi,
+
+129
+00:08:59,393 --> 00:09:04,588
+đang truyền insulin 3 đơn vị mỗi giờ. Điều dưỡng đo đường huyết đầu ngón tay được 3,6;
+
+130
+00:09:04,438 --> 00:09:05,820
+một giờ trước là 6,2.
+
+131
+00:09:06,020 --> 00:09:07,850
+Câu hỏi: xử trí nào phù hợp nhất?
+
+132
+00:09:08,050 --> 00:09:10,760
+Quý vị có thể tạm dừng video để suy nghĩ.
+
+133
+00:09:19,360 --> 00:09:24,507
+Đáp án là phương án thứ hai. Glucose dưới 3,9 khi đang truyền insulin thì ngừng insulin,
+
+134
+00:09:24,357 --> 00:09:29,391
+cho glucose theo phác đồ và đo lại sau 15 phút. Không được bỏ qua chỉ vì nghĩ máy sai,
+
+135
+00:09:29,241 --> 00:09:33,650
+vì sai số cũng có thể theo chiều ngược lại. Đồng thời, người bệnh đang sốc,
+
+136
+00:09:33,500 --> 00:09:36,943
+dùng vận mạch và phù, nên máu đầu ngón tay không đáng tin:
+
+137
+00:09:36,793 --> 00:09:40,010
+kiểm lại ngay bằng máu động mạch, ưu tiên máy khí máu,
+
+138
+00:09:39,860 --> 00:09:44,950
+và từ nay đo bằng máu động mạch. Glucose giảm từ 6,2 xuống nhanh như vậy là tín hiệu để
+
+139
+00:09:44,800 --> 00:09:49,777
+rà lại phác đồ và nguồn glucose. Còn tăng dịch glucose mà giữ insulin là sửa sai chỗ,
+
+140
+00:09:49,627 --> 00:09:51,310
+chúng ta sẽ bàn ở phần bốn.
+
+141
+00:09:52,760 --> 00:09:57,117
+Tóm lại phần ba. Insulin bắt đầu khi glucose từ 10 trở lên hai lần liên tiếp,
+
+142
+00:09:56,967 --> 00:09:59,630
+và trước đó hãy rà nguồn glucose đang đưa vào.
+
+143
+00:09:59,830 --> 00:10:04,209
+Mục tiêu thực hành 7,8 đến 10; không nhắm 4,4 đến 7,7;
+
+144
+00:10:04,059 --> 00:10:07,420
+dải 6,1 đến 7,8 chỉ ở trung tâm chọn lọc.
+
+145
+00:10:07,620 --> 00:10:12,423
+Người tổn thương não tránh dưới 5,6; người suy thận nặng có thể chấp nhận tới 13,9;
+
+146
+00:10:12,273 --> 00:10:14,890
+người đái tháo đường chưa có mục tiêu riêng.
+
+147
+00:10:15,090 --> 00:10:18,534
+Người sốc, dùng vận mạch hay phù cần máu động mạch hoặc tĩnh mạch,
+
+148
+00:10:18,384 --> 00:10:20,680
+vì sai số máy cầm tay lớn nhất ở vùng thấp.
+
+149
+00:10:20,880 --> 00:10:22,689
+Và đo mỗi giờ khi chưa ổn định,
+
+150
+00:10:22,539 --> 00:10:25,739
+vì trễ đo là một nguyên nhân hạ đường huyết. Ở phần cuối,
+
+151
+00:10:25,589 --> 00:10:29,057
+chúng ta đi vào insulin tại giường: cách pha, hai phác đồ mẫu,
+
+152
+00:10:28,907 --> 00:10:34,730
+chuyển sang tiêm dưới da và các bẫy thường gặp. Cảm ơn quý đồng nghiệp đã theo dõi Thư Viện Y Khoa Online.

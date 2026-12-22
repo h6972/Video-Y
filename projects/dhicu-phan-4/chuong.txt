@@ -1,0 +1,12 @@
+00:00 Mở đầu
+00:32 Lưu đồ sáu bước tại giường
+01:22 Năm tiêu chí tối thiểu của SCCM 2024
+02:11 Pha insulin bơm tiêm điện
+02:58 Phác đồ mẫu 1: Yale, hai biến đầu vào
+04:02 Phác đồ mẫu 2: VRIII của JBDS (đv/giờ = mL/giờ)
+04:52 Hạ đường huyết, ngừng nuôi ăn, corticoid
+06:14 Chuyển sang tiêm dưới da: ai, khi nào, bao nhiêu
+07:34 Quy đổi theo cân nặng: người bệnh 70 kg
+08:15 Tình huống: tính liều chuyển tiếp
+09:32 Bảy sai lầm thường gặp tại giường
+10:14 Thông điệp của loạt bài

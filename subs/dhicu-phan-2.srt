@@ -1,0 +1,547 @@
+1
+00:00:04,900 --> 00:00:06,040
+Thưa quý đồng nghiệp,
+
+2
+00:00:05,890 --> 00:00:10,330
+chào mừng quý vị trở lại với phần hai của loạt bài Kiểm soát đường huyết ở người bệnh nặng.
+
+3
+00:00:10,530 --> 00:00:13,059
+Ở phần một, chúng ta thấy tăng đường huyết,
+
+4
+00:00:12,909 --> 00:00:17,761
+dao động và hạ đường huyết đều liên quan tử vong trong dữ liệu quan sát. Phần hai trả
+
+5
+00:00:17,611 --> 00:00:19,034
+lời câu hỏi quyết định:
+
+6
+00:00:18,884 --> 00:00:21,800
+hạ glucose xuống thì có cứu được người bệnh không?
+
+7
+00:00:22,000 --> 00:00:25,312
+Câu trả lời đến từ hai mươi năm thử nghiệm ngẫu nhiên,
+
+8
+00:00:25,162 --> 00:00:28,065
+mở đầu bằng một kết quả gây chấn động năm 2001,
+
+9
+00:00:27,915 --> 00:00:30,642
+rồi một chuỗi thử nghiệm không lặp lại được,
+
+10
+00:00:30,492 --> 00:00:34,390
+và kết thúc bằng một thử nghiệm hơn 9 nghìn người bệnh năm 2023.
+
+11
+00:00:34,590 --> 00:00:38,690
+Quan trọng hơn kết quả của từng thử nghiệm là lý do vì sao chúng khác nhau,
+
+12
+00:00:38,540 --> 00:00:41,060
+vì đó chính là bài học để áp dụng tại giường.
+
+13
+00:00:42,510 --> 00:00:45,634
+Dòng thời gian này tóm tắt cả câu chuyện. Năm 2001,
+
+14
+00:00:45,484 --> 00:00:50,067
+Leuven một ở hồi sức ngoại khoa cho thấy kiểm soát chặt giảm tử vong rõ rệt,
+
+15
+00:00:49,917 --> 00:00:51,700
+và thử nghiệm phải dừng sớm.
+
+16
+00:00:51,900 --> 00:00:55,648
+Từ 2006 đến 2009, Leuven hai ở hồi sức nội khoa,
+
+17
+00:00:55,498 --> 00:01:00,221
+rồi VISEP và Glucontrol ở châu Âu không lặp lại được lợi ích,
+
+18
+00:01:00,071 --> 00:01:02,770
+trong khi hạ đường huyết tăng vọt.
+
+19
+00:01:02,970 --> 00:01:03,757
+Năm 2009,
+
+20
+00:01:03,607 --> 00:01:09,920
+NICE-SUGAR với hơn 6 nghìn người bệnh cho thấy kiểm soát chặt làm tăng tử vong 90 ngày.
+
+21
+00:01:10,120 --> 00:01:16,859
+Những năm 2021 và 2022 chuyển sang câu hỏi mục tiêu cá thể hoá với CONTROLING và LUCID;
+
+22
+00:01:16,709 --> 00:01:23,070
+còn TGC-fast năm 2023 làm lại câu hỏi gốc trong bối cảnh không nuôi tĩnh mạch sớm.
+
+23
+00:01:23,270 --> 00:01:28,364
+Điểm chung: hầu hết đều so sánh khoảng 4,4 đến 6,1 với một mục tiêu cao hơn. Điểm riêng:
+
+24
+00:01:28,214 --> 00:01:30,780
+bối cảnh rất khác nhau, và đó là chìa khoá.
+
+25
+00:01:32,230 --> 00:01:37,155
+Leuven một phân ngẫu nhiên 1 548 người bệnh hồi sức ngoại khoa,
+
+26
+00:01:37,005 --> 00:01:43,748
+phần lớn sau phẫu thuật tim. Nhóm tích cực giữ glucose 4,4 đến 6,1 bằng insulin truyền;
+
+27
+00:01:43,598 --> 00:01:50,266
+nhóm thường quy chỉ truyền insulin khi glucose vượt 11,9 và giữ ở 10 đến 11,1. Tử vong
+
+28
+00:01:50,116 --> 00:01:52,540
+hồi sức giảm từ 8% xuống 4,6%.
+
+29
+00:01:52,740 --> 00:01:55,155
+Tử vong viện giảm từ 10,9% xuống 7,2%,
+
+30
+00:01:55,005 --> 00:02:00,162
+thử nghiệm dừng sớm. Cái giá là hạ đường huyết từ 2,2 trở xuống ở 39 người nhóm tích
+
+31
+00:02:00,012 --> 00:02:03,679
+cực so với 6 người nhóm chứng. Nhưng hãy đọc đúng bối cảnh:
+
+32
+00:02:03,529 --> 00:02:07,613
+ngày đầu người bệnh được truyền 200 đến 300 gam glucose tĩnh mạch,
+
+33
+00:02:07,463 --> 00:02:09,997
+sau đó nuôi ăn sớm kể cả nuôi tĩnh mạch;
+
+34
+00:02:09,847 --> 00:02:12,858
+glucose đo bằng máy khí máu động mạch chính xác;
+
+35
+00:02:12,708 --> 00:02:17,984
+điều dưỡng được huấn luyện sâu và tự chỉnh insulin. Đây là so sánh giữa kiểm soát chặt
+
+36
+00:02:17,834 --> 00:02:19,653
+và tăng đường huyết khá cao,
+
+37
+00:02:19,503 --> 00:02:21,620
+trên nền glucose đưa vào rất lớn.
+
+38
+00:02:23,070 --> 00:02:23,840
+Năm 2006,
+
+39
+00:02:23,690 --> 00:02:30,801
+cùng nhóm Leuven lặp lại thiết kế ở 1 200 người bệnh hồi sức nội khoa. Tử vong viện 37,3% so với 40%,
+
+40
+00:02:30,651 --> 00:02:32,317
+không khác có ý nghĩa,
+
+41
+00:02:32,167 --> 00:02:38,934
+P bằng 0,33. Lợi ích chỉ xuất hiện ở nhóm nằm hồi sức từ 3 ngày trở lên. Đây là nhóm định trước,
+
+42
+00:02:38,784 --> 00:02:43,620
+nhưng chỉ xác định được sau khi phân ngẫu nhiên, nên cần thận trọng.
+
+43
+00:02:43,820 --> 00:02:47,563
+VISEP, thiết kế giai thừa ở người nhiễm khuẩn huyết nặng,
+
+44
+00:02:47,413 --> 00:02:54,118
+phải dừng nhánh insulin vì hạ đường huyết từ 2,2 trở xuống gặp ở 12,1% nhóm chặt so với 2,1% nhóm chứng,
+
+45
+00:02:53,968 --> 00:02:56,450
+trong khi tử vong 28 ngày không khác.
+
+46
+00:02:56,650 --> 00:03:01,034
+Glucontrol ở nhiều khoa hồi sức hỗn hợp châu Âu cũng dừng sớm:
+
+47
+00:03:00,884 --> 00:03:06,362
+tử vong 17,2% so với 15,3%, hạ đường huyết 8,7% so với 2,7%. Thông điệp chung:
+
+48
+00:03:06,212 --> 00:03:10,186
+ngoài môi trường Leuven, kiểm soát chặt khó làm an toàn,
+
+49
+00:03:10,036 --> 00:03:12,440
+và lợi ích về tử vong không thấy.
+
+50
+00:03:13,890 --> 00:03:19,903
+NICE-SUGAR là thử nghiệm đã thay đổi thực hành. 6 104 người bệnh ở 42 bệnh viện được
+
+51
+00:03:19,753 --> 00:03:27,162
+phân ngẫu nhiên vào mục tiêu 4,5 đến 6 hoặc không quá 10. Tử vong 90 ngày cao hơn ở nhóm kiểm soát chặt:
+
+52
+00:03:27,012 --> 00:03:30,373
+27,5% so với 24,9%, tỷ số chênh 1,14. Tính ra,
+
+53
+00:03:30,223 --> 00:03:34,700
+cứ khoảng 38 người được điều trị chặt thì thêm một ca tử vong.
+
+54
+00:03:34,900 --> 00:03:40,320
+Hạ đường huyết nặng gặp ở 6,8% so với 0,5%. Khác với các thử nghiệm trước,
+
+55
+00:03:40,170 --> 00:03:44,948
+NICE-SUGAR đủ lớn, đa trung tâm và lấy tử vong làm kết cục chính,
+
+56
+00:03:44,798 --> 00:03:51,072
+nên được xem là bằng chứng đủ mạnh để loại bỏ kiểm soát chặt như một chiến lược thường
+
+57
+00:03:50,922 --> 00:03:52,639
+quy. COIITSS năm 2010,
+
+58
+00:03:52,489 --> 00:03:57,837
+ở 509 người sốc nhiễm khuẩn dùng hydrocortisone, cũng không thấy lợi ích:
+
+59
+00:03:57,687 --> 00:03:59,760
+tử vong 47,9% so với 46,5%.
+
+60
+00:04:01,210 --> 00:04:04,993
+Phân tích gộp của SCCM năm 2024 cho kết quả rõ ràng:
+
+61
+00:04:04,843 --> 00:04:09,744
+kiểm soát chặt làm tăng hạ đường huyết nặng, nguy cơ tương đối 3,75,
+
+62
+00:04:09,594 --> 00:04:11,840
+trên 29 thử nghiệm ngẫu nhiên.
+
+63
+00:04:12,040 --> 00:04:17,995
+Trong khi tử vong nội viện không giảm, nguy cơ tương đối 0,91 với khoảng tin cậy chạm 1,
+
+64
+00:04:17,845 --> 00:04:23,471
+trên 23 thử nghiệm. Các phân tích gộp trước đó của Wiener năm 2008 và Griesdale năm
+
+65
+00:04:23,321 --> 00:04:25,252
+2009 cho cùng một hình ảnh:
+
+66
+00:04:25,102 --> 00:04:26,439
+tử vong không đổi,
+
+67
+00:04:26,289 --> 00:04:32,046
+nguy cơ tương đối hạ đường huyết 5,13 và 6,0. Phân tích mạng lưới của Yatabe năm 2017
+
+68
+00:04:31,896 --> 00:04:36,004
+cho thấy hai dải 6,1 đến 8 và 8 đến 10 có xác suất tốt nhất,
+
+69
+00:04:35,854 --> 00:04:40,094
+nhưng không có khác biệt có ý nghĩa. Vì vậy, ngay từ năm 2011,
+
+70
+00:04:39,944 --> 00:04:45,240
+ACP đã khuyến cáo mạnh không dùng insulin tích cực để bình thường hoá glucose.
+
+71
+00:04:46,690 --> 00:04:52,877
+Một thử nghiệm không nhắm vào glucose lại giúp hiểu các thử nghiệm glucose. EPaNIC so
+
+72
+00:04:52,727 --> 00:04:57,920
+sánh nuôi tĩnh mạch sớm với nuôi muộn từ ngày thứ 8 ở 4 640 người bệnh,
+
+73
+00:04:57,770 --> 00:05:05,520
+cả hai nhánh đều giữ glucose 4,4 đến 6,1. Nhóm nuôi muộn ra hồi sức sống sớm hơn và ít nhiễm khuẩn mới hơn,
+
+74
+00:05:05,370 --> 00:05:06,870
+22,8% so với 26,2%.
+
+75
+00:05:07,070 --> 00:05:10,813
+Hệ quả là các thử nghiệm Leuven, vốn làm trên nền nuôi tĩnh mạch sớm,
+
+76
+00:05:10,663 --> 00:05:15,343
+đã kiểm định kiểm soát chặt trong một bối cảnh khác với khuyến cáo dinh dưỡng hiện nay.
+
+77
+00:05:15,193 --> 00:05:19,300
+Nhóm chứng có tăng đường huyết nặng một phần vì chính lượng glucose đưa vào.
+
+78
+00:05:19,500 --> 00:05:24,050
+Câu hỏi tự nhiên tiếp theo: nếu bỏ nuôi tĩnh mạch sớm, kiểm soát chặt còn có lợi không?
+
+79
+00:05:25,500 --> 00:05:31,618
+TGC-fast được thiết kế chính để trả lời câu hỏi đó. 9 230 người bệnh ở 11 khoa hồi sức Bỉ,
+
+80
+00:05:31,468 --> 00:05:34,536
+không ai được nuôi tĩnh mạch trong tuần đầu,
+
+81
+00:05:34,386 --> 00:05:40,570
+được phân ngẫu nhiên vào kiểm soát chặt 4,4 đến 6,1 điều chỉnh bằng phần mềm LOGIC-Insulin,
+
+82
+00:05:40,420 --> 00:05:46,273
+hoặc kiểm soát lỏng với ngưỡng 10 đến 11,9. Thời gian cần chăm sóc hồi sức không khác,
+
+83
+00:05:46,123 --> 00:05:49,920
+tỷ số nguy cơ 1,00; tử vong 90 ngày 10,5% so với 10,1%.
+
+84
+00:05:50,120 --> 00:05:54,863
+Hạ đường huyết dưới 2,2 chỉ 1% so với 0,7%. Kết quả có hai mặt. Thứ nhất,
+
+85
+00:05:54,713 --> 00:05:59,645
+kiểm soát chặt không mang lại lợi ích khi không nuôi tĩnh mạch sớm. Thứ hai,
+
+86
+00:05:59,495 --> 00:06:02,161
+với phần mềm hỗ trợ và máy đo chính xác,
+
+87
+00:06:02,011 --> 00:06:08,516
+kiểm soát chặt có thể làm an toàn hơn nhiều so với NICE-SUGAR. Tín hiệu có lợi ở nhóm bệnh thần kinh,
+
+88
+00:06:08,366 --> 00:06:12,920
+tỷ số chênh 0,69 với khoảng tin cậy chạm 1, chỉ nên xem là giả thuyết.
+
+89
+00:06:14,370 --> 00:06:19,722
+Dữ liệu quan sát ở phần một gợi ý người đái tháo đường kiểm soát kém có thể chịu hại
+
+90
+00:06:19,572 --> 00:06:26,349
+khi glucose bị hạ quá thấp so với nền. CONTROLING phân ngẫu nhiên 1 917 người bệnh vào mục tiêu cá thể hoá,
+
+91
+00:06:26,199 --> 00:06:31,242
+tính từ đường huyết thường ngày ước theo HbA1c cộng 15 mi li gam mỗi đề xi lít,
+
+92
+00:06:31,092 --> 00:06:36,383
+so với kiểm soát thường quy. LUCID thì ngược lại: ở 419 người đái tháo đường týp 2,
+
+93
+00:06:36,233 --> 00:06:38,860
+so mục tiêu lỏng 10 đến 14 với 6 đến 10.
+
+94
+00:06:39,060 --> 00:06:43,507
+LUCID giảm rõ hạ đường huyết dưới 4: 5% so với 18%. Còn CONTROLING,
+
+95
+00:06:43,357 --> 00:06:48,767
+ở người không đái tháo đường, hạ đường huyết nặng lại nhiều hơn ở nhóm cá thể hoá,
+
+96
+00:06:48,617 --> 00:06:53,770
+4,2% so với 1,8%, vì đường huyết thường ngày của họ gần với một mục tiêu chặt.
+
+97
+00:06:53,970 --> 00:06:59,429
+Về tử vong, CONTROLING dừng sớm khi mới đạt 49% cỡ mẫu, 32,8% so với 30,5%;
+
+98
+00:06:59,279 --> 00:07:05,234
+LUCID 29,5% so với 24,9%, không có ý nghĩa nhưng nghiêng về phía nhóm lỏng tệ hơn,
+
+99
+00:07:05,084 --> 00:07:11,181
+và LUCID không đủ lực cho tử vong. Phân tích gộp mạng lưới năm 2025 ở người đái tháo
+
+100
+00:07:11,031 --> 00:07:18,260
+đường cũng không thấy khác biệt tử vong. Vì vậy chưa thể khuyến cáo mục tiêu lỏng như một chuẩn mới.
+
+101
+00:07:19,710 --> 00:07:21,475
+Đặt các thử nghiệm cạnh nhau,
+
+102
+00:07:21,325 --> 00:07:26,767
+có thể thấy ít nhất bốn khác biệt giải thích phần lớn sự trái ngược. Thứ nhất là nguồn glucose:
+
+103
+00:07:26,617 --> 00:07:29,385
+Leuven truyền glucose liều cao rồi nuôi ăn sớm,
+
+104
+00:07:29,235 --> 00:07:33,173
+nên nhóm chứng tăng đường huyết nặng và nhóm chặt cần nhiều insulin;
+
+105
+00:07:33,023 --> 00:07:35,290
+TGC-fast thì không nuôi tĩnh mạch sớm.
+
+106
+00:07:35,490 --> 00:07:38,561
+Thứ hai là cách đo: Leuven một dùng máy khí máu động mạch,
+
+107
+00:07:38,411 --> 00:07:42,390
+còn nhiều thử nghiệm đa trung tâm dùng máy đo tại giường với sai số lớn hơn,
+
+108
+00:07:42,240 --> 00:07:43,800
+nhất là ở vùng glucose thấp.
+
+109
+00:07:44,000 --> 00:07:47,019
+Thứ ba là chất lượng phác đồ: TGC-fast có phần mềm,
+
+110
+00:07:46,869 --> 00:07:49,270
+Leuven có đội điều dưỡng huấn luyện sâu.
+
+111
+00:07:49,470 --> 00:07:53,208
+Thứ tư là tỷ lệ hạ đường huyết, kết quả của ba yếu tố trên,
+
+112
+00:07:53,058 --> 00:07:55,702
+dao động từ khoảng 1% đến 12,1%. Bài học:
+
+113
+00:07:55,552 --> 00:08:00,932
+mục tiêu đường huyết không thể tách khỏi bối cảnh. Một mục tiêu an toàn ở trung tâm có
+
+114
+00:08:00,782 --> 00:08:05,980
+phần mềm và máy khí máu có thể nguy hiểm ở nơi đo bằng máy cầm tay mỗi 2 đến 4 giờ.
+
+115
+00:08:07,430 --> 00:08:13,760
+Tình huống. Một đồng nghiệp đề xuất giữ glucose 4,4 đến 6,1 cho mọi người bệnh hồi sức ngoại khoa,
+
+116
+00:08:13,610 --> 00:08:19,246
+với lập luận Leuven một giảm tử vong hồi sức từ 8% xuống 4,6%. Khoa đang đo đường huyết
+
+117
+00:08:19,096 --> 00:08:23,030
+bằng máy cầm tay mỗi 2 đến 4 giờ và chưa có phần mềm hỗ trợ.
+
+118
+00:08:23,230 --> 00:08:25,540
+Câu hỏi: quý vị phản biện thế nào?
+
+119
+00:08:25,740 --> 00:08:28,290
+Quý vị có thể tạm dừng video để suy nghĩ.
+
+120
+00:08:36,890 --> 00:08:43,109
+Đáp án là phương án thứ ba. Leuven một được làm trên nền glucose tĩnh mạch liều cao và nuôi tĩnh mạch sớm,
+
+121
+00:08:42,959 --> 00:08:46,945
+đo bằng máy khí máu, có điều dưỡng chuyên trách. Ngoài bối cảnh đó,
+
+122
+00:08:46,795 --> 00:08:49,293
+NICE-SUGAR cho thấy tử vong 90 ngày tăng,
+
+123
+00:08:49,143 --> 00:08:54,045
+và phân tích gộp cho thấy hạ đường huyết nặng tăng với nguy cơ tương đối 3,75 mà tử
+
+124
+00:08:53,895 --> 00:08:56,392
+vong không giảm. Với máy cầm tay đo thưa,
+
+125
+00:08:56,242 --> 00:09:01,316
+sai số ở vùng thấp càng làm kiểm soát chặt nguy hiểm. Mục tiêu 10 đến 14 của LUCID chỉ
+
+126
+00:09:01,166 --> 00:09:06,870
+áp dụng ở người đái tháo đường týp 2 và cũng không giảm tử vong. Giữ 7,8 đến 10 là lựa chọn đúng.
+
+127
+00:09:08,320 --> 00:09:12,829
+Tóm lại phần hai. Leuven một cho thấy lợi ích, nhưng trong một bối cảnh đặc biệt:
+
+128
+00:09:12,679 --> 00:09:17,510
+glucose tĩnh mạch liều cao, nuôi tĩnh mạch sớm, máy khí máu và điều dưỡng chuyên trách.
+
+129
+00:09:17,710 --> 00:09:20,124
+NICE-SUGAR, thử nghiệm lớn nhất,
+
+130
+00:09:19,974 --> 00:09:26,420
+cho thấy kiểm soát chặt làm tăng tử vong 90 ngày và hạ đường huyết nặng 6,8% so với 0,5%.
+
+131
+00:09:26,620 --> 00:09:29,685
+Các phân tích gộp suốt mười lăm năm cho cùng một hình ảnh:
+
+132
+00:09:29,535 --> 00:09:32,450
+hạ đường huyết nặng tăng nhiều lần, tử vong không giảm.
+
+133
+00:09:32,650 --> 00:09:37,074
+TGC-fast cho thấy khi không nuôi tĩnh mạch sớm, kiểm soát chặt không có lợi,
+
+134
+00:09:36,924 --> 00:09:40,560
+nhưng với phần mềm và máy đo chính xác thì có thể làm an toàn.
+
+135
+00:09:40,760 --> 00:09:45,850
+Và mục tiêu cá thể hoá theo HbA1c vẫn chưa chứng minh được lợi ích tử vong. Ở phần ba,
+
+136
+00:09:45,700 --> 00:09:50,733
+chúng ta chuyển các bằng chứng này thành con số cụ thể: ngưỡng bắt đầu, dải mục tiêu,
+
+137
+00:09:50,583 --> 00:09:55,730
+và cách đo đường huyết đúng. Cảm ơn quý đồng nghiệp đã theo dõi Thư Viện Y Khoa Online.

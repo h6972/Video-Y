@@ -1,0 +1,27 @@
+1
+00:00:00,700 --> 00:00:05,934
+Người bệnh hồi sức, đường huyết 12. Bạn bắt đầu insulin chưa, và kéo xuống bao nhiêu?
+
+2
+00:00:07,384 --> 00:00:08,571
+Theo SCCM 2024:
+
+3
+00:00:08,421 --> 00:00:14,103
+bắt đầu insulin khi đường huyết từ 10 trở lên hai lần liên tiếp. Nhưng trước đó,
+
+4
+00:00:13,953 --> 00:00:17,353
+hãy xem người bệnh đang nhận bao nhiêu glucose.
+
+5
+00:00:17,553 --> 00:00:22,019
+Mục tiêu thực hành là 7,8 đến 10, mức A của ADA.
+
+6
+00:00:22,219 --> 00:00:24,545
+Và đừng kéo xuống 4,4 đến 7,7:
+
+7
+00:00:24,395 --> 00:00:30,926
+hạ đường huyết nặng tăng mà tử vong không giảm. Xem trọn bài giảng ở link trong bio nhé!

@@ -1,0 +1,27 @@
+1
+00:00:00,700 --> 00:00:06,071
+Người bệnh ngừng nuôi ăn để làm thủ thuật, nhưng insulin vẫn chạy. Chuyện gì xảy ra?
+
+2
+00:00:07,521 --> 00:00:10,308
+Hạ đường huyết. Ở thử nghiệm Leuven hai,
+
+3
+00:00:10,158 --> 00:00:15,844
+ngừng nuôi ăn liên quan tới 62% các cơn hạ đường huyết. Vì vậy phác đồ phải ghi sẵn:
+
+4
+00:00:15,694 --> 00:00:20,261
+ngừng nuôi ăn thì truyền glucose 5% cùng tốc độ dịch nuôi đã ngừng.
+
+5
+00:00:20,461 --> 00:00:25,516
+Và cách pha chuẩn: 50 đơn vị insulin trong 50 mi li lít muối sinh lý,
+
+6
+00:00:25,366 --> 00:00:27,507
+được 1 đơn vị mỗi mi li lít,
+
+7
+00:00:27,357 --> 00:00:34,119
+nên số mi li lít mỗi giờ chính là số đơn vị mỗi giờ. Xem trọn bài giảng ở link trong bio nhé!

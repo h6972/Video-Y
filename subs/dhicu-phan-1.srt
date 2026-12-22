@@ -1,0 +1,691 @@
+1
+00:00:04,900 --> 00:00:06,344
+Thưa quý đồng nghiệp,
+
+2
+00:00:06,194 --> 00:00:10,905
+chào mừng quý vị đến với loạt bài Kiểm soát đường huyết ở người bệnh nặng,
+
+3
+00:00:10,755 --> 00:00:15,465
+chuyên đề thứ ba của seri Rối loạn đường huyết cấp. Loạt bài gồm bốn phần,
+
+4
+00:00:15,315 --> 00:00:20,580
+bám theo hướng dẫn SCCM năm 2024, ADA năm 2026 và hai mươi năm thử nghiệm lâm sàng.
+
+5
+00:00:20,780 --> 00:00:26,233
+Gần như người bệnh nào nằm hồi sức cũng có lúc đường huyết tăng. Câu hỏi không phải là có tăng hay không,
+
+6
+00:00:26,083 --> 00:00:29,970
+mà là: vì sao tăng, tăng đến đâu thì có hại, và hạ xuống bao nhiêu là vừa.
+
+7
+00:00:30,170 --> 00:00:35,806
+Phần một đặt nền móng sinh lý bệnh: đáp ứng stress, các yếu tố do chính điều trị gây ra,
+
+8
+00:00:35,656 --> 00:00:39,920
+vai trò của HbA1c, và khái niệm ba miền của kiểm soát đường huyết.
+
+9
+00:00:40,120 --> 00:00:44,755
+Ba phần sau lần lượt bàn về hai mươi năm thử nghiệm từ Leuven đến TGC-fast, ngưỡng,
+
+10
+00:00:44,605 --> 00:00:48,430
+mục tiêu và cách đo đường huyết, và cuối cùng là insulin tại giường.
+
+11
+00:00:49,880 --> 00:00:55,218
+Trước hết cần thống nhất mỗi con số đang chỉ điều gì. ADA định nghĩa tăng đường huyết ở
+
+12
+00:00:55,068 --> 00:00:58,379
+người nằm viện là glucose trên 7,8 mi li mol mỗi lít,
+
+13
+00:00:58,229 --> 00:01:03,150
+tức 140 mi li gam mỗi đề xi lít. Đây là ngưỡng mô tả, chưa phải ngưỡng điều trị.
+
+14
+00:01:03,350 --> 00:01:07,674
+Trong hồi sức, SCCM 2024 dùng khái niệm tăng đường huyết dai dẳng:
+
+15
+00:01:07,524 --> 00:01:13,049
+hai giá trị liên tiếp từ 10 trở lên. Đó mới là mốc kích hoạt phác đồ. Một giá trị cao
+
+16
+00:01:12,899 --> 00:01:18,550
+đơn lẻ ngay sau truyền dextrose hay sau một liều corticoid thì phải đo lại và xác nhận.
+
+17
+00:01:18,750 --> 00:01:24,323
+SCCM 2024 còn dùng thuật ngữ rối loạn đường huyết, gộp cả tăng trên 10 lẫn hạ dưới 4,4,
+
+18
+00:01:24,173 --> 00:01:30,618
+và nhấn mạnh rằng chuẩn chăm sóc hiện nay là tránh cả hai. Cách nhìn này khác hẳn thời kỳ sau Leuven,
+
+19
+00:01:30,468 --> 00:01:33,610
+khi mục tiêu duy nhất là kéo glucose xuống thấp.
+
+20
+00:01:33,810 --> 00:01:34,779
+Về phía dưới,
+
+21
+00:01:34,629 --> 00:01:40,892
+các thử nghiệm lớn trong hồi sức thống nhất gọi hạ đường huyết nặng khi glucose từ 2,2 trở xuống;
+
+22
+00:01:40,742 --> 00:01:45,240
+SCCM 2012 thêm mức vừa từ 2,2 đến 3,3 khi xây dựng chỉ số chất lượng.
+
+23
+00:01:46,690 --> 00:01:50,188
+Tăng đường huyết trong bệnh nặng không phải rối loạn đơn độc của tuỵ,
+
+24
+00:01:50,038 --> 00:01:54,263
+mà là một phần của đáp ứng stress toàn thân. Ba hệ thống cùng tham gia: trục hạ đồi,
+
+25
+00:01:54,113 --> 00:01:57,320
+tuyến yên, thượng thận; hệ giao cảm; và các cytokine tiền viêm.
+
+26
+00:01:57,520 --> 00:02:02,581
+Mức hoạt hoá đi theo độ nặng bệnh. Marik và Bellomo nêu rằng cortisol có thể tăng tới
+
+27
+00:02:02,431 --> 00:02:04,430
+khoảng mười lần khi stress nặng;
+
+28
+00:02:04,280 --> 00:02:09,110
+trong sốc, epinephrine huyết tương tăng tới 50 lần và norepinephrine tăng 10 lần.
+
+29
+00:02:09,310 --> 00:02:11,241
+Hệ quả chuyển hoá chủ yếu ở gan:
+
+30
+00:02:11,091 --> 00:02:15,639
+tân tạo đường và phân giải glycogen tăng. Điều đáng chú ý là ở người bệnh nặng,
+
+31
+00:02:15,489 --> 00:02:20,204
+sản xuất glucose nội sinh không bị ức chế khi đưa glucose và insulin từ ngoài vào.
+
+32
+00:02:20,054 --> 00:02:23,432
+Glucose truyền vào không thay thế glucose gan tự sản xuất,
+
+33
+00:02:23,282 --> 00:02:24,490
+mà cộng dồn lên đó.
+
+34
+00:02:24,690 --> 00:02:25,614
+Ở ngoại biên,
+
+35
+00:02:25,464 --> 00:02:30,554
+cytokine và hormone đối kháng gây đề kháng insulin ở cơ vân và mô mỡ. Trong khi đó,
+
+36
+00:02:30,404 --> 00:02:34,006
+các mô thu nhận glucose không cần insulin như não, nội mô,
+
+37
+00:02:33,856 --> 00:02:36,208
+tế bào máu vẫn tiếp tục nhận glucose,
+
+38
+00:02:36,058 --> 00:02:39,720
+và chính chúng chịu tác động trực tiếp khi glucose máu cao.
+
+39
+00:02:41,170 --> 00:02:43,172
+Bên cạnh đáp ứng stress nội sinh,
+
+40
+00:02:43,022 --> 00:02:47,997
+nhiều can thiệp trong hồi sức tự nó làm tăng glucose. Bảng này gom các cơ chế chính và
+
+41
+00:02:47,847 --> 00:02:49,344
+đích điều trị tương ứng,
+
+42
+00:02:49,194 --> 00:02:52,150
+và là khung để đọc ba phần sau. Với cơ chế stress,
+
+43
+00:02:52,000 --> 00:02:56,190
+đích là insulin khi glucose từ 10 dai dẳng, không nhắm đẳng đường huyết.
+
+44
+00:02:56,390 --> 00:03:01,771
+Glucose ngoại sinh từ dextrose và nuôi tĩnh mạch làm nhu cầu insulin tăng theo lượng
+
+45
+00:03:01,621 --> 00:03:06,940
+carbohydrate. ESPEN giới hạn glucose đưa vào không quá 5 mi li gam mỗi ký mỗi phút.
+
+46
+00:03:07,140 --> 00:03:10,122
+Corticoid gây kháng insulin ở gan, cơ, mô mỡ;
+
+47
+00:03:09,972 --> 00:03:14,213
+ADA ghi nhận 56 đến 86% người dùng corticoid bị tăng đường huyết,
+
+48
+00:03:14,063 --> 00:03:16,730
+và đường huyết tăng theo giờ dùng thuốc.
+
+49
+00:03:16,930 --> 00:03:19,299
+Khi tưới máu da kém, phù hay dùng vận mạch,
+
+50
+00:03:19,149 --> 00:03:23,532
+insulin tiêm dưới da hấp thu thất thường và mẫu máu mao mạch cho kết quả sai lệch,
+
+51
+00:03:23,382 --> 00:03:26,680
+nên cần truyền tĩnh mạch và lấy máu động mạch hoặc tĩnh mạch.
+
+52
+00:03:26,880 --> 00:03:30,785
+Và suy thận làm giảm thanh thải insulin, dẫn đến hạ đường huyết;
+
+53
+00:03:30,635 --> 00:03:33,190
+đích là thang nhạy insulin và đo dày hơn.
+
+54
+00:03:34,640 --> 00:03:38,036
+Câu hỏi nền tảng của cả lĩnh vực: tăng đường huyết có hại thật,
+
+55
+00:03:37,886 --> 00:03:42,261
+hay chỉ là dấu hiệu của bệnh nặng? Marik và Bellomo đại diện quan điểm thích nghi:
+
+56
+00:03:42,111 --> 00:03:43,498
+đây là đáp ứng sinh tồn,
+
+57
+00:03:43,348 --> 00:03:47,878
+mức tăng đi theo độ nặng bệnh nhưng không gây tử vong. Họ đưa ra giả thuyết chỉ người
+
+58
+00:03:47,728 --> 00:03:51,536
+có glucose trên khoảng 12,2 mới có thể hưởng lợi từ kiểm soát vừa phải,
+
+59
+00:03:51,386 --> 00:03:54,370
+và chính họ ghi rõ giả thuyết này chưa được kiểm chứng.
+
+60
+00:03:54,570 --> 00:03:56,727
+Nhóm Leuven đại diện quan điểm ngược lại:
+
+61
+00:03:56,577 --> 00:04:01,378
+tăng đường huyết nặng gây độc cho các tế bào thu nhận glucose thụ động theo chênh lệch nồng độ,
+
+62
+00:04:01,228 --> 00:04:04,609
+như tế bào gan, ống thận, nội mô, thần kinh và miễn dịch. Theo họ,
+
+63
+00:04:04,459 --> 00:04:07,938
+lợi ích trong các thử nghiệm đầu đến từ việc tránh tăng đường huyết,
+
+64
+00:04:07,788 --> 00:04:11,121
+không phải từ tăng insulin máu. Cả hai đều là lập luận tổng quan;
+
+65
+00:04:10,971 --> 00:04:13,960
+câu trả lời phải đến từ thử nghiệm ngẫu nhiên, ở phần hai.
+
+66
+00:04:14,160 --> 00:04:18,397
+Vì sao mốc 10 xuất hiện ở hầu hết hướng dẫn? SCCM giải thích hai lý do:
+
+67
+00:04:18,247 --> 00:04:21,103
+tác dụng ức chế miễn dịch của tăng đường huyết,
+
+68
+00:04:20,953 --> 00:04:24,327
+và việc vượt ngưỡng tái hấp thu của thận gây đường niệu,
+
+69
+00:04:24,177 --> 00:04:26,630
+kéo theo lợi niệu thẩm thấu và mất dịch.
+
+70
+00:04:26,830 --> 00:04:28,348
+Ở người tổn thương não,
+
+71
+00:04:28,198 --> 00:04:33,343
+vấn đề nằm ở phía ngược lại. SCCM 2012 lưu ý kiểm soát chặt có thể gây thiếu glucose
+
+72
+00:04:33,193 --> 00:04:35,721
+khu trú ở mô não sau chấn thương sọ não,
+
+73
+00:04:35,571 --> 00:04:38,100
+ngay cả khi glucose toàn thân chưa thấp.
+
+74
+00:04:39,550 --> 00:04:40,981
+Một khó khăn thực tế:
+
+75
+00:04:40,831 --> 00:04:46,229
+nhiều trường hợp gọi là tăng đường huyết do stress thực ra là đái tháo đường chưa được
+
+76
+00:04:46,079 --> 00:04:49,280
+chẩn đoán. Vì không thể chờ ra viện mới phân biệt,
+
+77
+00:04:49,130 --> 00:04:54,528
+ADA khuyến cáo làm HbA1c cho mọi người đái tháo đường và mọi người có glucose trên 7,8
+
+78
+00:04:54,378 --> 00:04:57,457
+lúc nhập viện nếu chưa có kết quả trong 3 tháng,
+
+79
+00:04:57,307 --> 00:05:01,484
+mức B. HbA1c bình thường gợi ý tăng đường huyết chủ yếu do stress;
+
+80
+00:05:01,334 --> 00:05:03,620
+HbA1c cao gợi ý đái tháo đường nền.
+
+81
+00:05:03,820 --> 00:05:08,699
+Các nghiên cứu làm nghiệm pháp dung nạp glucose sau hội chứng vành cấp hay đột quỵ phát
+
+82
+00:05:08,549 --> 00:05:11,090
+hiện đái tháo đường ở 10 đến 46% người bệnh.
+
+83
+00:05:11,290 --> 00:05:17,375
+Từ đó nảy sinh ý tưởng đo mức tăng so với nền của chính người bệnh. Roberts và cộng sự
+
+84
+00:05:17,225 --> 00:05:20,135
+đưa ra tỷ số tăng đường huyết do stress,
+
+85
+00:05:19,985 --> 00:05:20,411
+SHR,
+
+86
+00:05:20,261 --> 00:05:26,207
+bằng glucose lúc nhập viện chia cho glucose trung bình ước tính từ HbA1c. Trên 2 290
+
+87
+00:05:26,057 --> 00:05:27,864
+người nhập viện cấp cứu,
+
+88
+00:05:27,714 --> 00:05:32,280
+SHR liên quan độc lập với bệnh nặng, OR 1,20 cho mỗi 0,1 đơn vị.
+
+89
+00:05:32,480 --> 00:05:36,021
+Sau hiệu chỉnh, glucose tuyệt đối không còn liên quan,
+
+90
+00:05:35,871 --> 00:05:41,296
+OR 1,03. Nghĩa là cùng một giá trị glucose có thể mang ý nghĩa rất khác nhau tuỳ nền
+
+91
+00:05:41,146 --> 00:05:45,629
+đường huyết mạn. Đây là cơ sở cho giả thuyết đặt mục tiêu theo HbA1c,
+
+92
+00:05:45,479 --> 00:05:47,450
+sẽ được kiểm định ở phần hai.
+
+93
+00:05:48,900 --> 00:05:49,673
+Thời kỳ đầu,
+
+94
+00:05:49,523 --> 00:05:54,190
+kiểm soát đường huyết được đánh giá bằng một con số duy nhất là glucose trung bình. Các
+
+95
+00:05:54,040 --> 00:05:59,071
+nghiên cứu quan sát lớn sau đó cho thấy ít nhất ba thuộc tính khác nhau đều liên quan tử vong,
+
+96
+00:05:58,921 --> 00:05:59,850
+gọi là ba miền.
+
+97
+00:06:00,050 --> 00:06:04,040
+Miền thứ nhất là mức glucose: tăng đường huyết nặng trên 10 liên quan tử vong.
+
+98
+00:06:04,240 --> 00:06:09,058
+Miền thứ hai là dao động. Krinsley phân tích 3 252 người bệnh:
+
+99
+00:06:08,908 --> 00:06:13,199
+tử vong tăng dần theo tứ phân vị độ lệch chuẩn glucose,
+
+100
+00:06:13,049 --> 00:06:18,845
+từ 12,1% lên 37,8%. Đáng chú ý nhất, ở nhóm glucose trung bình 4,4 đến 6,1,
+
+101
+00:06:18,695 --> 00:06:21,857
+đúng khoảng mục tiêu của kiểm soát chặt,
+
+102
+00:06:21,707 --> 00:06:27,880
+tử vong đi từ 4,2% ở nhóm dao động ít nhất lên 27,5% ở nhóm dao động nhiều nhất.
+
+103
+00:06:28,080 --> 00:06:31,590
+Miền thứ ba là hạ đường huyết, kể cả hạ nhẹ dưới 3,9.
+
+104
+00:06:31,790 --> 00:06:37,834
+Đoàn hệ quốc tế của Krinsley năm 2013, gần 45 nghìn người bệnh ở 23 khoa hồi sức,
+
+105
+00:06:37,684 --> 00:06:43,219
+cho thấy ba miền tác động cộng dồn lên nhau. Ở người không đái tháo đường,
+
+106
+00:06:43,069 --> 00:06:48,750
+hệ số biến thiên trên 40% đi kèm tử vong cao hơn hơn ba lần so với dưới 20%.
+
+107
+00:06:50,200 --> 00:06:55,562
+Egi và cộng sự phân tích 4 946 người bệnh hồi sức để xem mối liên quan giữa glucose và
+
+108
+00:06:55,412 --> 00:07:01,017
+tử vong có khác nhau theo tình trạng đái tháo đường không. Hình này là minh hoạ định tính,
+
+109
+00:07:00,867 --> 00:07:02,350
+không phải số liệu đo.
+
+110
+00:07:02,550 --> 00:07:04,635
+Ở người không đái tháo đường,
+
+111
+00:07:04,485 --> 00:07:10,573
+glucose trung bình càng cao thì tỷ số chênh tử vong so với người đái tháo đường càng lớn:
+
+112
+00:07:10,423 --> 00:07:13,442
+1,71 khi glucose trung bình 9, 2,23 khi 10,
+
+113
+00:07:13,292 --> 00:07:18,380
+và 3,83 khi 12. Cả giá trị dưới 4,4 lẫn trên 8 đều liên quan tăng tử vong.
+
+114
+00:07:18,580 --> 00:07:22,253
+Ở người đái tháo đường, đường cong phẳng hơn nhiều:
+
+115
+00:07:22,103 --> 00:07:28,126
+chỉ giá trị dưới 4,4 liên quan rõ. Krinsley năm 2013 còn thấy người đái tháo đường có
+
+116
+00:07:27,976 --> 00:07:33,100
+glucose trung bình 4,4 đến 6,1 lại có tử vong cao hơn so với 6,1 đến 10.
+
+117
+00:07:33,300 --> 00:07:37,580
+Nói cách khác, người đái tháo đường dường như dung nạp tăng đường huyết tốt hơn,
+
+118
+00:07:37,430 --> 00:07:40,162
+có lẽ vì mô đã thích nghi với glucose cao kéo dài,
+
+119
+00:07:40,012 --> 00:07:42,330
+và kéo họ xuống quá thấp có thể là có hại.
+
+120
+00:07:43,780 --> 00:07:49,762
+Phân tích của NICE-SUGAR năm 2012 trên 6 026 người bệnh là nguồn dữ liệu lớn nhất về hạ
+
+121
+00:07:49,612 --> 00:07:54,588
+đường huyết và tử vong trong hồi sức. So với người không hạ đường huyết,
+
+122
+00:07:54,438 --> 00:07:59,750
+tỷ số nguy cơ tử vong hiệu chỉnh là 1,41 với hạ đường huyết vừa, 2,3 đến 3,9.
+
+123
+00:07:59,950 --> 00:08:05,380
+Và 2,10 với hạ đường huyết nặng, từ 2,2 trở xuống: một quan hệ kiểu liều và đáp ứng.
+
+124
+00:08:05,580 --> 00:08:08,324
+Egi năm 2016 thêm một chiều nữa:
+
+125
+00:08:08,174 --> 00:08:15,458
+nền đường huyết mạn quyết định mức nguy hiểm của hạ đường huyết. Ở 3 084 người có HbA1c,
+
+126
+00:08:15,308 --> 00:08:21,620
+hạ đường huyết nặng đi kèm tỷ số chênh tử vong 23,4 khi HbA1c từ 8% trở lên,
+
+127
+00:08:21,470 --> 00:08:28,673
+so với 1,50 khi HbA1c dưới 6,5%. Lưu ý bảng 3 của bài báo đảo nhãn so với phần tóm tắt,
+
+128
+00:08:28,523 --> 00:08:31,510
+chúng tôi lấy số theo phần tóm tắt.
+
+129
+00:08:31,710 --> 00:08:35,957
+Tất cả đều là dữ liệu quan sát: người nặng hơn vừa dao động nhiều hơn,
+
+130
+00:08:35,807 --> 00:08:37,479
+vừa dễ hạ đường huyết hơn,
+
+131
+00:08:37,329 --> 00:08:41,752
+vừa dễ tử vong hơn. SCCM 2024 ghi nhận khi gộp các thử nghiệm ngẫu nhiên,
+
+132
+00:08:41,602 --> 00:08:47,312
+không thấy hạ đường huyết trực tiếp làm tăng tử vong. Ba miền là dấu chỉ tiên lượng có giá trị,
+
+133
+00:08:47,162 --> 00:08:50,180
+nhưng chưa phải đích điều trị đã được chứng minh.
+
+134
+00:08:51,630 --> 00:08:53,930
+Mặt trái của insulin là hạ đường huyết,
+
+135
+00:08:53,780 --> 00:08:58,615
+và các yếu tố nguy cơ phần lớn là những thay đổi đột ngột trong cân bằng giữa insulin
+
+136
+00:08:58,465 --> 00:09:01,867
+và nguồn glucose. Đứng đầu là ngừng nuôi ăn ngoài kế hoạch:
+
+137
+00:09:01,717 --> 00:09:03,852
+trong Leuven hai ở hồi sức nội khoa,
+
+138
+00:09:03,702 --> 00:09:07,490
+ngừng nuôi ăn đường ruột liên quan với 62% các cơn hạ đường huyết.
+
+139
+00:09:07,690 --> 00:09:11,582
+Tiếp theo là giảm corticoid đột ngột, giảm tốc độ dextrose, nôn,
+
+140
+00:09:11,432 --> 00:09:13,920
+và suy thận làm giảm thanh thải insulin.
+
+141
+00:09:14,120 --> 00:09:18,082
+Một yếu tố hay bị coi nhẹ là trễ hoặc bỏ lỡ lần đo glucose;
+
+142
+00:09:17,932 --> 00:09:20,990
+chúng ta sẽ quay lại con số cụ thể ở phần ba.
+
+143
+00:09:21,190 --> 00:09:24,214
+ADA còn nêu một dấu hiệu báo trước rất hữu ích:
+
+144
+00:09:24,064 --> 00:09:29,472
+84% người có cơn dưới 2,2 đã có một cơn dưới 3,9 trước đó trong cùng đợt nằm viện. Mỗi
+
+145
+00:09:29,322 --> 00:09:32,834
+cơn hạ nhẹ phải được xem là tín hiệu để rà lại phác đồ,
+
+146
+00:09:32,684 --> 00:09:35,280
+không chỉ là một giá trị cần bù glucose.
+
+147
+00:09:36,730 --> 00:09:42,228
+Tình huống. Một phụ nữ 64 tuổi, nặng 60 ký, không có tiền sử đái tháo đường,
+
+148
+00:09:42,078 --> 00:09:46,310
+vào hồi sức vì sốc nhiễm khuẩn do viêm phổi, đang thở máy,
+
+149
+00:09:46,160 --> 00:09:52,080
+dùng norepinephrine và hydrocortisone 50 mi li gam tĩnh mạch mỗi 6 giờ. Giờ thứ 6,
+
+150
+00:09:51,930 --> 00:09:57,710
+glucose máu động mạch là 13,2 rồi 12,8. HbA1c 5,6%, khí máu không có toan ceton.
+
+151
+00:09:57,910 --> 00:10:00,860
+Câu hỏi: nhận định và xử trí nào phù hợp nhất?
+
+152
+00:10:01,060 --> 00:10:03,770
+Quý vị có thể tạm dừng video để suy nghĩ.
+
+153
+00:10:12,370 --> 00:10:17,974
+Đáp án là phương án thứ hai. Hai giá trị liên tiếp từ 10 trở lên là tăng đường huyết
+
+154
+00:10:17,824 --> 00:10:19,532
+dai dẳng theo SCCM 2024,
+
+155
+00:10:19,382 --> 00:10:25,181
+đủ để khởi động phác đồ. HbA1c 5,6% gợi ý tăng đường huyết do stress chứ không phải đái
+
+156
+00:10:25,031 --> 00:10:28,622
+tháo đường nền. Người bệnh đang sốc và dùng vận mạch,
+
+157
+00:10:28,472 --> 00:10:31,868
+nên insulin truyền tĩnh mạch và lấy máu động mạch,
+
+158
+00:10:31,718 --> 00:10:37,193
+kèm rà lại nguồn glucose và vai trò của hydrocortisone. Thang hiệu chỉnh đơn thuần
+
+159
+00:10:37,043 --> 00:10:38,881
+không còn được khuyến cáo,
+
+160
+00:10:38,731 --> 00:10:44,010
+và đích 4,4 đến 6,1 là chiến lược đã bị loại bỏ, như quý vị sẽ thấy ở phần hai.
+
+161
+00:10:45,460 --> 00:10:49,811
+Tóm lại phần một. Ba con số có ba mục đích: trên 7,8 là ngưỡng mô tả,
+
+162
+00:10:49,661 --> 00:10:52,672
+hai lần từ 10 trở lên là mốc khởi động phác đồ,
+
+163
+00:10:52,522 --> 00:10:55,290
+và từ 2,2 trở xuống là hạ đường huyết nặng.
+
+164
+00:10:55,490 --> 00:10:58,225
+Tăng đường huyết là một phần của đáp ứng stress,
+
+165
+00:10:58,075 --> 00:11:02,641
+trong đó gan sản xuất glucose không bị ức chế, và dextrose, dinh dưỡng, corticoid,
+
+166
+00:11:02,491 --> 00:11:03,880
+vận mạch cộng thêm vào.
+
+167
+00:11:04,080 --> 00:11:08,290
+Làm HbA1c cho mọi người có glucose trên 7,8 lúc nhập viện;
+
+168
+00:11:08,140 --> 00:11:13,750
+cùng một con số glucose có thể mang ý nghĩa khác nhau tuỳ nền đường huyết mạn.
+
+169
+00:11:13,950 --> 00:11:18,420
+Mức glucose, dao động và hạ đường huyết là ba miền tác động cộng dồn lên tử vong,
+
+170
+00:11:18,270 --> 00:11:21,300
+và khác nhau giữa người có và không có đái tháo đường.
+
+171
+00:11:21,500 --> 00:11:25,335
+Nhưng đó là dữ liệu quan sát. Muốn biết hạ glucose có lợi hay không,
+
+172
+00:11:25,185 --> 00:11:28,262
+cần thử nghiệm ngẫu nhiên, và đó là nội dung phần hai:
+
+173
+00:11:28,112 --> 00:11:33,410
+hai mươi năm từ Leuven đến TGC-fast. Cảm ơn quý đồng nghiệp đã theo dõi Thư Viện Y Khoa Online.

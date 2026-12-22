@@ -1,0 +1,58 @@
+[
+ {
+  "out": "thumbs/dhicu-phan-1.png",
+  "hook": "GLUCOSE 13:<br>CÓ HẠI?",
+  "line2": "Tăng ĐH do stress",
+  "chips": [
+   "Ngưỡng 10",
+   "HbA1c · SHR"
+  ],
+  "badge": "PHẦN 1/4",
+  "tag": "Sinh lý bệnh",
+  "img": null,
+  "c": "teal",
+  "art": "<svg width=\"620\" height=\"560\" viewBox=\"0 0 620 560\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M310 40 C390 160 480 250 480 350 C480 450 400 520 310 520 C220 520 140 450 140 350 C140 250 230 160 310 40Z\" fill=\"rgba(248,113,113,.14)\" stroke=\"#fca5a5\" stroke-width=\"8\"/><circle cx=\"310\" cy=\"355\" r=\"105\" fill=\"#14b8a6\" stroke=\"#fff\" stroke-width=\"6\"/><text x=\"310\" y=\"378\" text-anchor=\"middle\" font-family=\"Arial\" font-weight=\"800\" font-size=\"64\" fill=\"#fff\">13,2</text><text x=\"310\" y=\"200\" text-anchor=\"middle\" font-family=\"Arial\" font-weight=\"800\" font-size=\"46\" fill=\"#fee2e2\">stress</text></svg>"
+ },
+ {
+  "out": "thumbs/dhicu-phan-2.png",
+  "hook": "4,4–6,1:<br>SAI LẦM?",
+  "line2": "Leuven → NICE-SUGAR",
+  "chips": [
+   "Tử vong 27,5%",
+   "TGC-fast"
+  ],
+  "badge": "PHẦN 2/4",
+  "tag": "Bằng chứng",
+  "img": null,
+  "c": "coral",
+  "art": "<svg width=\"620\" height=\"560\" viewBox=\"0 0 620 560\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M310 40 C390 160 480 250 480 350 C480 450 400 520 310 520 C220 520 140 450 140 350 C140 250 230 160 310 40Z\" fill=\"rgba(248,113,113,.14)\" stroke=\"#fca5a5\" stroke-width=\"8\"/><circle cx=\"310\" cy=\"355\" r=\"105\" fill=\"#f43f5e\" stroke=\"#fff\" stroke-width=\"6\"/><text x=\"310\" y=\"378\" text-anchor=\"middle\" font-family=\"Arial\" font-weight=\"800\" font-size=\"80\" fill=\"#fff\">6,1</text><text x=\"310\" y=\"200\" text-anchor=\"middle\" font-family=\"Arial\" font-weight=\"800\" font-size=\"46\" fill=\"#fee2e2\">RCT</text></svg>"
+ },
+ {
+  "out": "thumbs/dhicu-phan-3.png",
+  "hook": "MÁY BÁO 3,6<br>TIN ĐƯỢC?",
+  "line2": "Mục tiêu · mẫu máu",
+  "chips": [
+   "Mục tiêu 7,8–10",
+   "Máu ĐM khi sốc"
+  ],
+  "badge": "PHẦN 3/4",
+  "tag": "Đo đường huyết",
+  "img": null,
+  "c": "violet",
+  "art": "<svg width=\"620\" height=\"560\" viewBox=\"0 0 620 560\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M310 40 C390 160 480 250 480 350 C480 450 400 520 310 520 C220 520 140 450 140 350 C140 250 230 160 310 40Z\" fill=\"rgba(248,113,113,.14)\" stroke=\"#fca5a5\" stroke-width=\"8\"/><circle cx=\"310\" cy=\"355\" r=\"105\" fill=\"#8b5cf6\" stroke=\"#fff\" stroke-width=\"6\"/><text x=\"310\" y=\"378\" text-anchor=\"middle\" font-family=\"Arial\" font-weight=\"800\" font-size=\"80\" fill=\"#fff\">3,6</text><text x=\"310\" y=\"200\" text-anchor=\"middle\" font-family=\"Arial\" font-weight=\"800\" font-size=\"46\" fill=\"#fee2e2\">?</text></svg>"
+ },
+ {
+  "out": "thumbs/dhicu-phan-4.png",
+  "hook": "PHA INSULIN<br>TẠI GIƯỜNG",
+  "line2": "1 đv/mL · chuyển tiếp",
+  "chips": [
+   "50 đv / 50 mL",
+   "Nền 2 giờ trước"
+  ],
+  "badge": "PHẦN 4/4",
+  "tag": "Insulin",
+  "img": null,
+  "c": "amber",
+  "art": "<svg width=\"620\" height=\"560\" viewBox=\"0 0 620 560\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M310 40 C390 160 480 250 480 350 C480 450 400 520 310 520 C220 520 140 450 140 350 C140 250 230 160 310 40Z\" fill=\"rgba(248,113,113,.14)\" stroke=\"#fca5a5\" stroke-width=\"8\"/><circle cx=\"310\" cy=\"355\" r=\"105\" fill=\"#f59e0b\" stroke=\"#fff\" stroke-width=\"6\"/><text x=\"310\" y=\"378\" text-anchor=\"middle\" font-family=\"Arial\" font-weight=\"800\" font-size=\"80\" fill=\"#fff\">1:1</text><text x=\"310\" y=\"200\" text-anchor=\"middle\" font-family=\"Arial\" font-weight=\"800\" font-size=\"46\" fill=\"#fee2e2\">đv/giờ</text></svg>"
+ }
+]
