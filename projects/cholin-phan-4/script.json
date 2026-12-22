@@ -1,0 +1,722 @@
+{
+ "title": "Ngộ độc thuốc ức chế cholinesterase – Phần 4: Sau cơn cấp: hội chứng trung gian, carbamate, chất độc thần kinh",
+ "theme": "benh-hoc",
+ "tts": "vieneu",
+ "vieneu": {
+  "voice": "Adam"
+ },
+ "voice": "vi-VN-NamMinhNeural",
+ "rate": "-8%",
+ "series": "THƯ VIỆN Y KHOA ONLINE",
+ "subtitle": "Bệnh học Hồi sức cấp cứu",
+ "part": "Ngộ độc thuốc ức chế cholinesterase · Phần 4/4",
+ "source_short": "Nguồn: AHA 2025 · Eddleston 2004, 2008 · Goldfrank 11e · Bộ Y tế 2015 · RCT Abedin, Eddleston, Pawar · umbrella 2026",
+ "sign": "Thư Viện Y Khoa Online",
+ "lexicon": {
+  "butyrylcholinesterase": "bu ti rin cô lin e xtê rát",
+  "succinylcholine": "xúc xi nin cô lin",
+  "cholinesterase": "cô lin e xtê rát",
+  "glycopyrrolate": "gly cô pi rô lát",
+  "pyridostigmine": "pi ri đô xtích min",
+  "norepinephrine": "no a đrê na lin",
+  "acetylcholine": "a xê tin cô lin",
+  "chlorpyrifos": "clo pi ri phốt",
+  "rivastigmine": "ri va xtích min",
+  "cholinergic": "cô li néc gích",
+  "pralidoxime": "pra li đốc xim",
+  "Jayawardane": "gia ia oa đa nê",
+  "neostigmine": "nê ô xtích min",
+  "muscarinic": "mút ca ri ních",
+  "rocuronium": "rô cu rô ni um",
+  "mivacurium": "mi va cu ri um",
+  "dimethoate": "đi mê thô át",
+  "fenobucarb": "phê nô bu cáp",
+  "carbofuran": "cáp bô phu ran",
+  "profenofos": "prô phê nô phốt",
+  "Senanayake": "xê na na gia kê",
+  "Pichamuthu": "pi cha mu thu",
+  "Bangladesh": "băng la đét",
+  "dobutamine": "đô bu ta min",
+  "nicotinic": "ni cô ti ních",
+  "carbamate": "các ba mát",
+  "obidoxime": "ô bi đốc xim",
+  "midazolam": "mi đa dô lam",
+  "dimethoxy": "đi mê tô xi",
+  "Salisbury": "xôn x bơ ri",
+  "Eddleston": "ét đồ xtơn",
+  "Goldfrank": "gôn phreng",
+  "Dhanarisi": "đa na ri xi",
+  "Sri Lanka": "xri lan ca",
+  "donepezil": "đô nê pê din",
+  "mg/kg/giờ": "mi li gam mỗi ký mỗi giờ",
+  "carbamat": "các ba mát",
+  "atropine": "a trô pin",
+  "diazepam": "đi a dê pam",
+  "fenthion": "phen thi ông",
+  "carbaryl": "cáp ba rin",
+  "diethoxy": "đi ê tô xi",
+  "dimethyl": "đi mê thin",
+  "Novichok": "nô vi chốc",
+  "Cochrane": "cốc rên",
+  "de Santi": "đơ xan ti",
+  "dopamine": "đô pa min",
+  "phospho": "phốt pho",
+  "atropin": "a trô pin",
+  "diethyl": "đi ê thin",
+  "ORCHIDS": "oóc kít",
+  "Abedin": "a bê đin",
+  "Basher": "ba sơ",
+  "mg/giờ": "mi li gam mỗi giờ",
+  "oxime": "ốc xim",
+  "sarin": "xa rin",
+  "soman": "xô man",
+  "tabun": "ta bun",
+  "Pawar": "pa oa",
+  "Irwin": "ơ uyn",
+  "Namba": "nam ba",
+  "Tokyo": "tô ki ô",
+  "GRADE": "grết",
+  "mg/kg": "mi li gam mỗi ký",
+  "SpO₂": "ét pê ô hai",
+  "mmHg": "mi li mét thủy ngân",
+  "AHA": "a hát a",
+  "WHO": "tổ chức y tế thế giới",
+  "QTc": "khoảng QT hiệu chỉnh",
+  "aHR": "tỷ số nguy cơ hiệu chỉnh",
+  "aOR": "tỷ số chênh hiệu chỉnh",
+  "AUC": "diện tích dưới đường cong",
+  "OR": "tỷ số chênh",
+  "RR": "nguy cơ tương đối",
+  "VX": "vê ích",
+  "mL": "mi li lít"
+ },
+ "brand": {
+  "next": "Trọn bộ chuyên đề: thuvienykhoa.online"
+ },
+ "rail": [
+  {
+   "k": "cc",
+   "t": "Cơ chế"
+  },
+  {
+   "k": "ls",
+   "t": "Lâm sàng, chẩn đoán"
+  },
+  {
+   "k": "at",
+   "t": "Atropine"
+  },
+  {
+   "k": "ox",
+   "t": "Oxime, đường thở"
+  },
+  {
+   "k": "bt",
+   "t": "Khử độc, bổ trợ"
+  },
+  {
+   "k": "sc",
+   "t": "Sau cơn cấp"
+  }
+ ],
+ "scenes": [
+  {
+   "layout": "title",
+   "chapter": "Mở đầu",
+   "kicker": "NGỘ ĐỘC THUỐC ỨC CHẾ CHOLINESTERASE · PHẦN 4/4",
+   "title": "Hội chứng trung gian,<br>carbamate, chất độc thần kinh",
+   "subtitle": "Cơ gấp cổ · carbamate · sarin, VX · lưu đồ giờ đầu",
+   "badges": [
+    {
+     "t": "Theo dõi 24–96 giờ",
+     "c": "violet",
+     "at": 1
+    },
+    {
+     "t": "Carbamate không luôn nhẹ",
+     "c": "amber",
+     "at": 2
+    },
+    {
+     "t": "Tám sai lầm",
+     "c": "coral",
+     "at": 3
+    }
+   ],
+   "note": "Goldfrank 11e · Jayawardane 2008 · Bộ Y tế 2015<br>Hulse 2019 · AHA 2025 · Eddleston 2004",
+   "note_at": 3,
+   "lines": [
+    "Thưa quý đồng nghiệp, chào mừng quý vị đến với phần cuối của loạt bài Ngộ độc thuốc ức chế cholinesterase.",
+    "Khi cơn cholinergic đã được kiểm soát, người bệnh tỉnh lại, phổi khô, ta dễ nghĩ nguy hiểm đã qua. Nhưng từ 24 đến 96 giờ, hội chứng trung gian có thể làm người bệnh ngừng thở trong khi vẫn tỉnh.",
+    "Phần này cũng bàn về carbamate, nhẹ hơn nhưng không phải lúc nào cũng lành tính, và chất độc thần kinh, với những khác biệt quan trọng so với thuốc trừ sâu.",
+    "Cuối cùng, chúng ta ghép toàn bộ loạt bài thành một lưu đồ giờ đầu và điểm lại tám sai lầm thường gặp."
+   ],
+   "id": "s01"
+  },
+  {
+   "layout": "stats",
+   "rail": "sc",
+   "chapter": "Hội chứng trung gian",
+   "title": "Hội chứng trung gian không hiếm",
+   "ref": "Jayawardane 2008, PLoS Med, 78 bệnh nhân, 76% chlorpyrifos, tr. 1143–1146",
+   "tiles": [
+    {
+     "tag": "ĐIỂN HÌNH",
+     "v": 12.8,
+     "dec": 1,
+     "suf": "%",
+     "l": "Hội chứng trung gian điển hình",
+     "d": "10/78 bệnh nhân",
+     "c": "violet",
+     "at": 0
+    },
+    {
+     "tag": "KHÔNG HOÀN TOÀN",
+     "v": 38.5,
+     "dec": 1,
+     "suf": "%",
+     "l": "Thể không hoàn toàn",
+     "d": "30/78 · không ca nào suy hô hấp",
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "tag": "SUY HÔ HẤP",
+     "v": 5,
+     "suf": "/10",
+     "l": "Ca điển hình cần thông khí",
+     "d": "suy hô hấp muộn",
+     "c": "coral",
+     "at": 2
+    },
+    {
+     "tag": "ĐIỆN CƠ",
+     "v": 5,
+     "suf": "/10",
+     "l": "Bất thường trong 24 giờ đầu",
+     "d": "xuất hiện trước lâm sàng",
+     "c": "teal",
+     "at": 3
+    }
+   ],
+   "cols": 4,
+   "lines": [
+    "Nghiên cứu tiến cứu của Jayawardane năm 2008 theo dõi 78 bệnh nhân, phần lớn ngộ độc chlorpyrifos, với khám lâm sàng và điện cơ kích thích lặp hằng ngày. Hội chứng trung gian điển hình gặp ở 10 người, tức 12,8%.",
+    "Thêm 30 người, 38,5%, có thể không hoàn toàn, với yếu cơ nhẹ hơn và không ai suy hô hấp.",
+    "Trong 10 ca điển hình, một nửa bị suy hô hấp muộn và cần thông khí.",
+    "Đáng chú ý, bất thường điện cơ xuất hiện trước biểu hiện lâm sàng, trong 24 giờ đầu ở 5 trên 10 ca điển hình. Ở nơi không có điện cơ, khám lâm sàng lặp lại là công cụ chính."
+   ],
+   "id": "s02"
+  },
+  {
+   "layout": "pathway",
+   "rail": "sc",
+   "chapter": "Diễn tiến",
+   "title": "Hội chứng trung gian diễn ra thế nào",
+   "ref": "Goldfrank 11e, tr. 1493, 1498 · Irwin 9e, pdf 3758 · Eddleston, Annu Rev 2019, tr. 19.3 · vẽ lại, không phải hình gốc",
+   "steps": [
+    {
+     "n": "24–96 GIỜ",
+     "t": "Hết cơn cholinergic",
+     "d": "người bệnh tỉnh, đã atropin hoá",
+     "at": 0,
+     "c": "teal"
+    },
+    {
+     "n": "DẤU ĐẦU TIÊN",
+     "t": "Yếu cơ gấp cổ",
+     "d": "không nhấc được đầu khỏi giường · rồi gốc chi, dây sọ",
+     "at": 1,
+     "c": "violet"
+    },
+    {
+     "n": "CƠ HÔ HẤP",
+     "t": "Suy hô hấp, ý thức còn",
+     "d": "atropine không tác dụng · cần thở máy",
+     "at": 2,
+     "c": "coral"
+    },
+    {
+     "n": "HỒI PHỤC",
+     "t": "Trong 5–18 ngày",
+     "d": "suy hô hấp muộn: thở máy trung vị 284 giờ",
+     "at": 3,
+     "c": "amber"
+    }
+   ],
+   "lines": [
+    "Kịch bản kinh điển: 24 đến 96 giờ sau ngộ độc, sau khi cơn cholinergic đã qua, người bệnh tỉnh táo và đã atropin hoá.",
+    "Dấu hiệu đầu tiên thường là yếu cơ gấp cổ: người bệnh không nhấc được đầu khỏi giường. Sau đó yếu cơ gốc chi, các dây thần kinh sọ vận động như sụp mi, yếu cơ mặt, khó nuốt.",
+    "Khi tới cơ hô hấp, người bệnh suy hô hấp trong khi vẫn tỉnh. Atropine và oxime không chữa được hội chứng này; điều trị là thở máy hỗ trợ.",
+    "Hồi phục thường trong 5 đến 18 ngày. Eddleston mô tả người bệnh suy hô hấp muộn, sau 24 giờ, cần thở máy trung vị 284 giờ, so với 45 giờ ở nhóm được đặt ống sớm; đây là so sánh mô tả giữa hai kiểu bệnh cảnh, không phải bằng chứng trực tiếp cho lợi ích của đặt sớm."
+   ],
+   "id": "s03"
+  },
+  {
+   "layout": "list",
+   "rail": "sc",
+   "chapter": "Checklist",
+   "title": "Checklist từ giờ 24 đến ngày 4",
+   "ref": "Goldfrank 11e, tr. 1493, 1496 · Jayawardane 2008, tr. 1146 · Peter 2014, tr. 738 · Irwin 9e, pdf 3758",
+   "items": [
+    {
+     "t": "Mỗi ca trực: thử nhấc đầu khỏi giường",
+     "d": "kèm lực cơ gốc chi, sụp mi, cơ mặt, nuốt, tần số thở",
+     "at": 0,
+     "c": "violet",
+     "hl": true
+    },
+    {
+     "t": "Có yếu cơ: đo chức năng hô hấp",
+     "d": "thể tích khí lưu thông, lực hít vào âm ít nhất mỗi 4–6 giờ",
+     "at": 1,
+     "c": "coral"
+    },
+    {
+     "t": "Nhóm nguy cơ cao",
+     "d": "fenthion, chất tan mỡ, atropine liều lớn ≥ 30 mg, oxime không đủ",
+     "at": 2,
+     "c": "amber"
+    },
+    {
+     "t": "Sẵn sàng đặt ống",
+     "d": "thở máy hỗ trợ · vẫn dùng atropine nếu còn dấu cholinergic",
+     "at": 3,
+     "c": "teal"
+    }
+   ],
+   "lines": [
+    "Từ giờ thứ 24 đến ngày thứ 4, mỗi ca trực hãy khám: thử cho người bệnh nhấc đầu khỏi giường, đánh giá lực cơ gốc chi, sụp mi, cơ mặt, khả năng nuốt và tần số thở.",
+    "Khi đã có yếu cơ, Goldfrank khuyên đo thể tích khí lưu thông hoặc lực hít vào âm ít nhất mỗi 4 đến 6 giờ.",
+    "Nhóm nguy cơ cao gồm fenthion và các chất tan mỡ, người bệnh đã cần atropine liều lớn, thường từ 30 mi li gam trở lên, và người dùng oxime không đủ.",
+    "Luôn sẵn sàng đặt ống. Atropine và oxime không chữa hội chứng trung gian, nhưng vẫn dùng nếu người bệnh còn triệu chứng cholinergic."
+   ],
+   "id": "s04"
+  },
+  {
+   "layout": "compare",
+   "rail": "sc",
+   "chapter": "Carbamate",
+   "title": "Carbamate: điều trị giống, diễn tiến khác",
+   "ref": "Goldfrank 11e, tr. 1493, 1498–1499, 1510 · AHA 2025, tr. S657, S659 · Bộ Y tế 2015, tr. 32, 61–62",
+   "head": [
+    "",
+    "Goldfrank · AHA 2025",
+    "Bộ Y tế 2015 (carbamat)"
+   ],
+   "widths": "0.9fr 1.8fr 1.8fr",
+   "rows": [
+    {
+     "cells": [
+      "Atropine, đường thở",
+      "Như phospho hữu cơ · khuyến cáo AHA áp dụng cho cả carbamate",
+      "1–2 mg mỗi 10–15 phút đến thấm (tuyến cơ sở)"
+     ],
+     "at": 0,
+     "c": "teal"
+    },
+    {
+     "cells": [
+      "Oxime",
+      "Không thường quy · nhưng dùng khi chưa rõ chất, không trì hoãn ở ca nặng",
+      "Không dùng PAM"
+     ],
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "cells": [
+      "Hồi phục",
+      "Triệu chứng thường tự hết trong 24–48 giờ",
+      "Hồi phục hoàn toàn sau 48–72 giờ"
+     ],
+     "at": 2,
+     "c": "blue"
+    },
+    {
+     "cells": [
+      "Ngừng atropine",
+      "Theo lâm sàng",
+      "Giảm dần, ngừng khi tới 0,5 mg/24 giờ · <b>không cắt sớm</b>: thiếu atropin ngày 3–5 có thể tử vong"
+     ],
+     "at": 3,
+     "c": "coral",
+     "hl": true
+    }
+   ],
+   "lines": [
+    "Nền tảng điều trị carbamate giống phospho hữu cơ: hồi sức và chuẩn độ atropine. Các khuyến cáo của Hội Tim mạch Hoa Kỳ về atropine, đặt ống, benzodiazepine, phòng hộ và tránh succinylcholine áp dụng cho cả carbamate. Tuyến cơ sở, Bộ Y tế cho atropin 1 đến 2 mi li gam mỗi 10 đến 15 phút đến khi thấm.",
+    "Về oxime, các nguồn chưa thống nhất. Goldfrank không khuyến cáo thường quy, nhưng dùng pralidoxime khi chưa rõ là phospho hữu cơ hay carbamate và không trì hoãn ở ca nặng; Hội Tim mạch Hoa Kỳ cho rằng dữ liệu chưa đủ để khuyến cáo. Bộ Y tế không dùng PAM cho carbamat.",
+    "Diễn tiến thường ngắn: Goldfrank ghi triệu chứng tự hết trong 24 đến 48 giờ, Bộ Y tế ghi hồi phục hoàn toàn sau 48 đến 72 giờ.",
+    "Nhưng Bộ Y tế có một cảnh báo quan trọng: giảm atropin dần, ngừng khi liều giảm tới 0,5 mi li gam mỗi 24 giờ, và không cắt quá sớm hay đột ngột, vì có thể thiếu atropin vào ngày thứ ba đến thứ năm gây tử vong."
+   ],
+   "id": "s05"
+  },
+  {
+   "layout": "cards",
+   "rail": "sc",
+   "chapter": "Chất độc thần kinh",
+   "title": "Chất độc thần kinh: những gì khác",
+   "ref": "Hulse 2019, tr. 2–5 · Goldfrank 11e, A35, tr. 1504–1506, 1511 · Irwin 9e, pdf 3765",
+   "cards": [
+    {
+     "tag": "LÃO HOÁ NHANH",
+     "t": "Soman 2 phút · sarin 5 giờ",
+     "d": "VX &gt; 40 giờ · atropine và oxime càng sớm càng tốt",
+     "c": "violet",
+     "at": 0
+    },
+    {
+     "tag": "ATROPINE ÍT HƠN",
+     "t": "Tổng 2–4 mg thường đủ",
+     "d": "hôn mê, ngừng thở 5–15 mg · Tokyo: ca nặng chỉ 1,5–9 mg",
+     "c": "teal",
+     "at": 1,
+     "hl": true
+    },
+    {
+     "tag": "BỘ TIÊM TỰ ĐỘNG",
+     "t": "Atropine 2,1 mg + pralidoxime 600 mg",
+     "d": "tiêm bắp mặt ngoài đùi",
+     "c": "amber",
+     "at": 2
+    },
+    {
+     "tag": "AN TOÀN",
+     "t": "Khử độc tại chỗ",
+     "d": "VX ngấm qua da · ưu tiên chất hấp phụ khô (ORCHIDS)",
+     "c": "coral",
+     "at": 3
+    }
+   ],
+   "lines": [
+    "Chất độc thần kinh như sarin, soman, VX và Novichok là phospho hữu cơ cực độc, với vài khác biệt quan trọng. Thứ nhất, lão hoá rất nhanh: soman 2 phút, sarin 5 giờ, VX trên 40 giờ, nên atropine và oxime cần dùng càng sớm càng tốt. Co giật cũng gặp nhiều hơn.",
+    "Thứ hai, tổng liều atropine thấp hơn nhiều so với thuốc trừ sâu. Theo Goldfrank, người lớn tỉnh có triệu chứng dùng 2 mi li gam mỗi 5 đến 10 phút, tổng 2 đến 4 mi li gam thường đủ; hôn mê hoặc ngừng thở 5 đến 15 mi li gam. Trong vụ tấn công ở Tokyo, bốn ca nặng cần thở máy chỉ dùng 1,5 đến 9 mi li gam.",
+    "Thứ ba, bộ tiêm tự động quân sự chứa atropine 2,1 mi li gam và pralidoxime 600 mi li gam, tiêm bắp ở mặt ngoài đùi.",
+    "Thứ tư, khử độc ngay tại chỗ. VX ngấm qua da, và quy trình của Anh ưu tiên chất hấp phụ khô theo hướng dẫn ORCHIDS. Vụ Novichok ở Salisbury năm 2018 có 6 người nhiễm độc, 1 người tử vong."
+   ],
+   "id": "s06"
+  },
+  {
+   "layout": "list",
+   "rail": "sc",
+   "chapter": "Biến chứng muộn, ra viện",
+   "title": "Bệnh thần kinh muộn và tiêu chuẩn ra viện",
+   "ref": "Goldfrank 11e, tr. 1493–1494, 1498 · Irwin 9e, pdf 3758–3759, 3761 · Bộ Y tế 2015, tr. 35",
+   "items": [
+    {
+     "t": "Bệnh thần kinh muộn: 1–3 tuần",
+     "d": "thoái hoá sợi trục · bàn chân rũ, mất cảm giác găng–vớ · hồi phục sau 6–18 tháng",
+     "at": 0,
+     "c": "blue"
+    },
+    {
+     "t": "Atropine, oxime không thay đổi diễn tiến",
+     "d": "phân biệt với hội chứng trung gian và bệnh lý thần kinh cơ hồi sức",
+     "at": 1,
+     "c": "violet"
+    },
+    {
+     "t": "Ra viện: hết triệu chứng, không cần atropine 1–2 ngày",
+     "d": "không dựa vào hoạt độ men · không mặc lại quần áo lúc ngộ độc",
+     "at": 2,
+     "c": "teal",
+     "hl": true
+    },
+    {
+     "t": "Ca nhẹ: theo dõi ít nhất 12 giờ",
+     "d": "lâu hơn với chất tan mỡ · khám tâm thần cho người tự đầu độc",
+     "at": 3,
+     "c": "amber"
+    }
+   ],
+   "lines": [
+    "Bệnh thần kinh muộn do phospho hữu cơ xuất hiện 1 đến 3 tuần sau cơn cấp, do ức chế và lão hoá men neuropathy target esterase, gây thoái hoá sợi trục kiểu chết ngược: đau, tê, yếu ngọn chi, bàn chân rũ, mất cảm giác kiểu găng vớ, hồi phục chậm, thường sau 6 đến 18 tháng.",
+    "Atropine và pralidoxime không thay đổi khởi phát hay diễn tiến của bệnh này. Cần phân biệt với hội chứng trung gian, xuất hiện sớm hơn và không mất cảm giác.",
+    "Về ra viện, Goldfrank cho rằng hợp lý khi người bệnh hết triệu chứng và không cần atropine trong 1 đến 2 ngày, không dựa vào hoạt độ men, và người bệnh không mặc lại quần áo lúc ngộ độc.",
+    "Với ca nhẹ, Irwin khuyên theo dõi ít nhất 12 giờ; người không có triệu chứng suốt 12 giờ ít khả năng ngộ độc nặng, trừ chất tan mỡ hoặc cần hoạt hoá. Bộ Y tế nhắc khám tâm thần cho mọi người bệnh tự đầu độc."
+   ],
+   "id": "s07"
+  },
+  {
+   "layout": "flow",
+   "rail": "sc",
+   "chapter": "Lưu đồ giờ đầu",
+   "title": "Lưu đồ giờ đầu",
+   "ref": "Tổng hợp từ AHA 2025, Eddleston 2004, Goldfrank 11e · không phải hình gốc",
+   "nodes": [
+    {
+     "id": "p",
+     "t": "Phòng hộ",
+     "d": "cởi quần áo sau hồi sức cấp · rửa da",
+     "x": 189,
+     "y": 220,
+     "w": 298,
+     "h": 130,
+     "c": "blue",
+     "at": 0
+    },
+    {
+     "id": "a",
+     "t": "Đường thở",
+     "d": "oxy, hút đờm · hôn mê: đặt ống bằng rocuronium",
+     "x": 556,
+     "y": 220,
+     "w": 338,
+     "h": 130,
+     "c": "coral",
+     "at": 0
+    },
+    {
+     "id": "t",
+     "t": "Atropine",
+     "d": "1–2 mg, nhân đôi mỗi 5 phút → truyền 10–20%/giờ",
+     "x": 954,
+     "y": 220,
+     "w": 358,
+     "h": 130,
+     "c": "teal",
+     "at": 1
+    },
+    {
+     "id": "o",
+     "t": "Pralidoxime",
+     "d": "cân nhắc sớm, không tiêm nhanh",
+     "x": 1321,
+     "y": 220,
+     "w": 298,
+     "h": 130,
+     "c": "amber",
+     "at": 2
+    },
+    {
+     "id": "b",
+     "t": "Diazepam",
+     "d": "co giật, kích động",
+     "x": 556,
+     "y": 520,
+     "w": 298,
+     "h": 120,
+     "c": "violet",
+     "at": 2
+    },
+    {
+     "id": "g",
+     "t": "Khử độc tiêu hoá",
+     "d": "chỉ khi tới sớm, đường thở an toàn",
+     "x": 954,
+     "y": 520,
+     "w": 338,
+     "h": 120,
+     "c": "blue",
+     "at": 3
+    },
+    {
+     "id": "m",
+     "t": "Theo dõi",
+     "d": "sốc 12–48 giờ · cơ gấp cổ 24–96 giờ",
+     "x": 1321,
+     "y": 520,
+     "w": 298,
+     "h": 120,
+     "c": "coral",
+     "at": 3
+    }
+   ],
+   "edges": [
+    {
+     "a": "p",
+     "b": "a",
+     "c": "coral",
+     "at": 0
+    },
+    {
+     "a": "a",
+     "b": "t",
+     "c": "teal",
+     "at": 1
+    },
+    {
+     "a": "t",
+     "b": "o",
+     "c": "amber",
+     "at": 2
+    },
+    {
+     "a": "t",
+     "b": "b",
+     "c": "violet",
+     "at": 2
+    },
+    {
+     "a": "t",
+     "b": "g",
+     "c": "blue",
+     "at": 3
+    },
+    {
+     "a": "o",
+     "b": "m",
+     "c": "coral",
+     "at": 3
+    }
+   ],
+   "note": {
+    "t": "Lấy máu đo men (ống không fluoride) nhưng không chờ kết quả",
+    "at": 3,
+    "c": "teal",
+    "y": 40
+   },
+   "lines": [
+    "Ghép toàn bộ loạt bài thành lưu đồ giờ đầu. Bắt đầu bằng phòng hộ cá nhân, cởi bỏ quần áo và rửa da sau khi hồi sức cấp. Đường thở: oxy, hút đờm, người bệnh hôn mê thì đặt ống bằng rocuronium, không dùng succinylcholine.",
+    "Atropine 1 đến 2 mi li gam, hôn mê 1,8 đến 3, nhân đôi mỗi 5 phút đến khi phổi trong, mạch trên 80, huyết áp tâm thu trên 80, rồi truyền 10 đến 20% tổng liều nạp mỗi giờ.",
+    "Cân nhắc pralidoxime sớm khi nghi phospho hữu cơ, kể cả khi chưa rõ chất, và không tiêm nhanh. Diazepam cho co giật và kích động.",
+    "Khử độc tiêu hoá chỉ khi người bệnh tới sớm và đường thở an toàn. Lấy máu đo men nhưng không chờ kết quả. Sau đó theo dõi sốc trong 12 đến 48 giờ với dimethoate, và khám cơ gấp cổ từ giờ 24 đến 96."
+   ],
+   "id": "s08"
+  },
+  {
+   "layout": "list",
+   "rail": "sc",
+   "chapter": "Tám sai lầm",
+   "title": "Tám sai lầm thường gặp",
+   "dense": true,
+   "ref": "Abedin 2012 · Eddleston 2004 · Goldfrank 11e · AHA 2025 · Bộ Y tế 2015",
+   "items": [
+    {
+     "t": "Tiêm atropine liều nhỏ rải rác",
+     "d": "thay vì nhân đôi",
+     "at": 0,
+     "c": "coral"
+    },
+    {
+     "t": "Ngừng atropine vì mạch nhanh",
+     "d": "khi phổi còn ran",
+     "at": 0,
+     "c": "coral"
+    },
+    {
+     "t": "Dùng succinylcholine",
+     "d": "khi đặt ống",
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "t": "Chờ kết quả men",
+     "d": "mới điều trị",
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "t": "Rửa dạ dày",
+     "d": "khi chưa bảo vệ đường thở",
+     "at": 2,
+     "c": "violet"
+    },
+    {
+     "t": "Cắt atropine đột ngột",
+     "d": "thiếu atropin ngày 3–5 ở carbamat",
+     "at": 2,
+     "c": "violet"
+    },
+    {
+     "t": "Bỏ sót hội chứng trung gian",
+     "d": "ở người bệnh tỉnh, đã hết cơn cấp",
+     "at": 3,
+     "c": "blue"
+    },
+    {
+     "t": "Tiêm pralidoxime nhanh",
+     "d": "nguy cơ ngừng tim, ngừng thở",
+     "at": 3,
+     "c": "blue"
+    }
+   ],
+   "lines": [
+    "Để khép lại, đây là tám sai lầm thường gặp. Một, tiêm atropine liều nhỏ rải rác thay vì nhân đôi. Hai, ngừng atropine vì mạch nhanh trong khi phổi còn ran.",
+    "Ba, dùng succinylcholine khi đặt ống. Bốn, chờ kết quả men cholinesterase mới điều trị.",
+    "Năm, rửa dạ dày khi chưa bảo vệ đường thở. Sáu, cắt atropine đột ngột, nhất là ở ngộ độc carbamat.",
+    "Bảy, bỏ sót hội chứng trung gian ở người bệnh đã tỉnh, đã hết cơn cấp. Và tám, tiêm pralidoxime tĩnh mạch nhanh."
+   ],
+   "id": "s09"
+  },
+  {
+   "layout": "quiz",
+   "rail": "sc",
+   "chapter": "Tình huống",
+   "title": "Tình huống: ngày thứ ba",
+   "ref": "Ca giả định · áp dụng Goldfrank 11e, tr. 1493, 1496, 1498; Jayawardane 2008",
+   "case": "Nam 38 tuổi, ngộ độc fenthion, đã atropin hoá, ngừng truyền atropine từ hôm qua. Ngày 3: tỉnh, đồng tử 4 mm, phổi trong, nhưng không nhấc được đầu khỏi gối, sụp mi hai bên, nói nhỏ, thở 28 lần/phút, nông.",
+   "case_at": 0,
+   "q": "Xử trí phù hợp?",
+   "q_at": 1,
+   "options": [
+    "Truyền lại atropine liều cao",
+    "Đo khí lưu thông, lực hít vào; chuẩn bị đặt ống, thở máy",
+    "Bệnh thần kinh muộn: chuyển phục hồi chức năng",
+    "Pralidoxime liều cao sẽ làm cơ hồi phục nhanh"
+   ],
+   "answer": 1,
+   "answer_at": 3,
+   "explain": "Hội chứng trung gian: không đáp ứng atropine; theo dõi chức năng hô hấp, đặt ống kịp thời.",
+   "countdown": {
+    "after": 2,
+    "s": 8
+   },
+   "lines": [
+    "Tình huống. Một người đàn ông 38 tuổi ngộ độc fenthion, đã atropin hoá và ngừng truyền atropine từ hôm qua. Ngày thứ ba, anh tỉnh, đồng tử 4 mi li mét, phổi trong, nhưng không nhấc được đầu khỏi gối, sụp mi hai bên, nói nhỏ, thở 28 lần mỗi phút và nông.",
+    "Câu hỏi: xử trí nào phù hợp?",
+    "Quý vị có thể tạm dừng video để suy nghĩ.",
+    "Đáp án: đo thể tích khí lưu thông và lực hít vào, chuẩn bị đặt ống và thở máy. Đây là hội chứng trung gian: yếu cơ gấp cổ, sụp mi, yếu cơ hô hấp ở người tỉnh, đã hết cơn cholinergic, và fenthion là chất nguy cơ cao. Atropine không có tác dụng vì không còn dấu muscarinic; bệnh thần kinh muộn xuất hiện sau 1 đến 3 tuần và có mất cảm giác; oxime không chữa hội chứng trung gian."
+   ],
+   "id": "s10"
+  },
+  {
+   "layout": "summary",
+   "rail": "sc",
+   "chapter": "Tổng kết loạt",
+   "title": "Ghi nhớ toàn loạt",
+   "dense": true,
+   "items": [
+    {
+     "t": "Mỗi hoạt chất một bệnh",
+     "d": "hỏi tên chất · dimethyl lão hoá nhanh · dimethoate sốc 12–48 giờ",
+     "at": 0,
+     "c": "coral"
+    },
+    {
+     "t": "Atropine nhân đôi tới đích tim phổi",
+     "d": "phổi trong · mạch &gt; 80 · huyết áp tâm thu &gt; 80 · rồi truyền",
+     "at": 1,
+     "c": "teal"
+    },
+    {
+     "t": "Oxime 2a, bằng chứng mâu thuẫn",
+     "d": "có lý nhất khi diethyl, tới sớm · không tiêm nhanh",
+     "at": 2,
+     "c": "amber"
+    },
+    {
+     "t": "Đặt ống sớm, không succinylcholine",
+     "d": "bổ trợ và khử độc tiêu hoá không thường quy",
+     "at": 3,
+     "c": "violet"
+    },
+    {
+     "t": "Sau cơn cấp vẫn còn nguy hiểm",
+     "d": "cơ gấp cổ 24–96 giờ · carbamate không cắt atropine đột ngột",
+     "at": 4,
+     "c": "blue"
+    }
+   ],
+   "lines": [
+    "Tóm lại toàn loạt bài. Mỗi hoạt chất là một bệnh: hãy hỏi tên chất, nhớ nhóm dimethyl lão hoá nhanh và dimethoate có thể gây sốc kháng trị trong 12 đến 48 giờ.",
+    "Atropine nhân đôi liều mỗi 5 phút tới đích tim phổi, rồi truyền duy trì và theo dõi ngộ độc atropine.",
+    "Oxime được xếp mức 2a nhưng bằng chứng còn mâu thuẫn; có lý nhất với nhóm diethyl và khi tới sớm.",
+    "Đặt ống sớm, không dùng succinylcholine; các điều trị bổ trợ và khử độc tiêu hoá không dùng thường quy.",
+    "Và sau cơn cấp vẫn còn nguy hiểm: khám cơ gấp cổ từ 24 đến 96 giờ, không cắt atropine đột ngột ở carbamate. Nội dung là tài liệu học tập cho nhân viên y tế, không thay thế phán đoán lâm sàng. Trọn bộ chuyên đề có tại thuvienykhoa.online. Cảm ơn quý đồng nghiệp đã theo dõi Thư Viện Y Khoa Online."
+   ],
+   "id": "s11"
+  }
+ ]
+}
