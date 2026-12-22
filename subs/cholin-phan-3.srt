@@ -1,0 +1,539 @@
+1
+00:00:04,900 --> 00:00:06,224
+Thưa quý đồng nghiệp,
+
+2
+00:00:06,074 --> 00:00:10,810
+chào mừng quý vị đến với phần ba của loạt bài Ngộ độc thuốc ức chế cholinesterase.
+
+3
+00:00:11,010 --> 00:00:13,355
+Nếu atropine có bằng chứng rõ ràng,
+
+4
+00:00:13,205 --> 00:00:18,811
+thì oxime là thuốc gây tranh cãi nhất trong ngộ độc phospho hữu cơ. Hội Tim mạch Hoa Kỳ
+
+5
+00:00:18,661 --> 00:00:20,944
+năm 2025 xếp pralidoxime ở mức 2a,
+
+6
+00:00:20,794 --> 00:00:25,020
+tức hợp lý, nhưng hai thử nghiệm lớn cho kết quả trái ngược nhau.
+
+7
+00:00:25,220 --> 00:00:29,850
+Phần này cũng bàn về đường thở: đặt nội khí quản sớm, và thuốc giãn cơ không được dùng.
+
+8
+00:00:30,050 --> 00:00:34,981
+Cuối cùng là danh sách những biện pháp từng phổ biến nhưng nay không còn được khuyến cáo thường quy:
+
+9
+00:00:34,831 --> 00:00:38,280
+rửa dạ dày, than hoạt đa liều, magnesi, huyết tương, lọc máu hấp phụ.
+
+10
+00:00:39,730 --> 00:00:45,490
+Thử nghiệm thứ nhất của Eddleston năm 2009 tại Sri Lanka, mù đôi, 235 bệnh nhân,
+
+11
+00:00:45,340 --> 00:00:51,240
+so sánh pralidoxime chloride 2 gam trong 20 phút rồi 0,5 gam mỗi giờ với giả dược.
+
+12
+00:00:51,440 --> 00:00:58,415
+Tử vong là 24,8% ở nhóm pralidoxime so với 15,8% ở nhóm giả dược. Tỷ số nguy cơ hiệu chỉnh 1,69,
+
+13
+00:00:58,265 --> 00:01:02,396
+khoảng tin cậy 0,88 đến 3,26, không có ý nghĩa thống kê,
+
+14
+00:01:02,246 --> 00:01:06,590
+nhưng xu hướng nghiêng về phía có hại. Thử nghiệm dừng sớm.
+
+15
+00:01:06,790 --> 00:01:11,055
+Thử nghiệm thứ hai của Pawar năm 2006 tại Ấn Độ, nhãn mở,
+
+16
+00:01:10,905 --> 00:01:13,509
+200 bệnh nhân trung bình đến nặng,
+
+17
+00:01:13,359 --> 00:01:19,717
+so sánh hai liều pralidoxime iodide. Nhóm liều cao truyền liên tục 1 gam mỗi giờ trong
+
+18
+00:01:19,567 --> 00:01:23,182
+48 giờ có tử vong 1% so với 8% ở nhóm liều thấp,
+
+19
+00:01:23,032 --> 00:01:27,080
+nguy cơ tương đối 0,13, khoảng tin cậy 0,016 đến 0,98.
+
+20
+00:01:27,280 --> 00:01:33,991
+Nhóm liều cao còn cần ít atropine hơn, trung vị 6 so với 30 mi li gam trong 24 giờ đầu,
+
+21
+00:01:33,841 --> 00:01:39,270
+ít đặt ống hơn, 64% so với 88%, và thở máy ngắn hơn, 5 so với 10 ngày.
+
+22
+00:01:40,720 --> 00:01:45,613
+Hai thử nghiệm khác nhau ở nhiều điểm. Thiết kế: Sri Lanka mù đôi so với giả dược;
+
+23
+00:01:45,463 --> 00:01:49,430
+Ấn Độ nhãn mở và so sánh hai liều, không có nhóm không dùng oxime.
+
+24
+00:01:49,630 --> 00:01:55,331
+Muối và liều: Sri Lanka dùng chloride, duy trì 0,5 gam mỗi giờ; Ấn Độ dùng iodide,
+
+25
+00:01:55,181 --> 00:01:57,700
+duy trì 1 gam mỗi giờ trong 48 giờ.
+
+26
+00:01:57,900 --> 00:02:01,752
+Bối cảnh và thời điểm: Sri Lanka ở bệnh viện tuyến huyện,
+
+27
+00:02:01,602 --> 00:02:07,078
+người bệnh tới trung vị 4,3 giờ; Ấn Độ ở hồi sức bệnh viện tư, tới trung vị 2 giờ,
+
+28
+00:02:06,928 --> 00:02:11,170
+nhưng 66% đã đặt ống lúc vào nghiên cứu so với 17% ở Sri Lanka.
+
+29
+00:02:11,370 --> 00:02:15,755
+Và Ấn Độ không đo men hay nồng độ thuốc trừ sâu. Tỷ lệ các chất nhóm dimethyl,
+
+30
+00:02:15,605 --> 00:02:18,090
+vốn lão hoá nhanh và đáp ứng kém với oxime,
+
+31
+00:02:17,940 --> 00:02:23,520
+cũng có thể khác giữa hai quần thể. Vì vậy hai kết quả chưa thể gộp lại thành một kết luận đơn giản.
+
+32
+00:02:24,970 --> 00:02:30,312
+Hội Tim mạch Hoa Kỳ năm 2025 cho rằng pralidoxime là hợp lý ở người lớn ngộ độc phospho
+
+33
+00:02:30,162 --> 00:02:31,745
+hữu cơ đe doạ tính mạng,
+
+34
+00:02:31,595 --> 00:02:34,132
+mức 2a, chứng cứ A, và ở trẻ em, mức 2a,
+
+35
+00:02:33,982 --> 00:02:39,801
+chứng cứ B-R. Căn cứ là phân tích gộp ba thử nghiệm so với giả dược không thấy lợi ích tử vong,
+
+36
+00:02:39,651 --> 00:02:43,800
+nhưng hai thử nghiệm liều cao so với liều thấp nghiêng về liều cao.
+
+37
+00:02:44,000 --> 00:02:49,670
+Hội cũng nhấn mạnh không trì hoãn hay bỏ oxime chỉ vì chưa rõ là phospho hữu cơ hay carbamate.
+
+38
+00:02:49,870 --> 00:02:54,213
+Tổng quan Cochrane năm 2011 với ba thử nghiệm, 366 bệnh nhân,
+
+39
+00:02:54,063 --> 00:02:58,269
+cho tỷ số chênh tử vong 2,68, khoảng tin cậy 0,93 đến 7,72,
+
+40
+00:02:58,119 --> 00:03:04,180
+chất lượng chứng cứ rất thấp, và kết luận chưa đủ bằng chứng để nói có lợi hay có hại.
+
+41
+00:03:04,380 --> 00:03:09,212
+Tổng quan hệ thống tổng hợp năm 2026 cho nguy cơ tương đối tử vong 1,53,
+
+42
+00:03:09,062 --> 00:03:11,097
+khoảng tin cậy 0,97 đến 2,41,
+
+43
+00:03:10,947 --> 00:03:14,998
+và kết luận không thể khuyến cáo hay bác bỏ dứt khoát oxime,
+
+44
+00:03:14,848 --> 00:03:19,810
+nhưng vẫn cho phép bổ sung oxime theo hướng dẫn của Tổ chức Y tế Thế giới.
+
+45
+00:03:21,260 --> 00:03:26,786
+Liều pralidoxime khác nhau đáng kể giữa các nguồn. Hội Tim mạch Hoa Kỳ năm 2025 cho
+
+46
+00:03:26,636 --> 00:03:29,830
+người lớn 2 gam tĩnh mạch trong 15 đến 30 phút,
+
+47
+00:03:29,680 --> 00:03:34,040
+hoặc 0,6 gam tiêm bắp, tối đa ba liều, rồi duy trì 1 gam mỗi giờ;
+
+48
+00:03:33,890 --> 00:03:36,242
+trẻ em 20 đến 50 mi li gam mỗi ký,
+
+49
+00:03:36,092 --> 00:03:40,970
+duy trì 10 đến 20 mi li gam mỗi ký mỗi giờ. Bảng này không ghi dạng muối.
+
+50
+00:03:41,170 --> 00:03:46,935
+Tổ chức Y tế Thế giới, với dạng chloride, khuyến cáo nạp ít nhất 30 mi li gam mỗi ký,
+
+51
+00:03:46,785 --> 00:03:52,617
+duy trì ít nhất 8 mi li gam mỗi ký mỗi giờ. Goldfrank cụ thể hơn: 30 mi li gam mỗi ký,
+
+52
+00:03:52,467 --> 00:03:57,770
+tối đa 2 gam, trong 15 đến 30 phút, duy trì 8 đến 10 mi li gam mỗi ký mỗi giờ,
+
+53
+00:03:57,620 --> 00:04:01,800
+tối đa 650 mi li gam mỗi giờ. Ví dụ người 60 ký: nạp 1,8 gam,
+
+54
+00:04:01,650 --> 00:04:04,310
+duy trì 480 đến 600 mi li gam mỗi giờ.
+
+55
+00:04:04,510 --> 00:04:09,897
+Bộ Y tế năm 2015 chia theo mức độ: nặng 1 gam trong 10 phút, trung bình 1 gam,
+
+56
+00:04:09,747 --> 00:04:10,703
+nhẹ 0,5 gam,
+
+57
+00:04:10,553 --> 00:04:15,940
+rồi duy trì và chỉnh liều theo liều atropin và men cholinesterase huyết tương.
+
+58
+00:04:16,140 --> 00:04:19,880
+Điểm chung là không tiêm tĩnh mạch nhanh, vì có thể gây ngừng tim,
+
+59
+00:04:19,730 --> 00:04:24,831
+ngừng thở do co thắt thanh quản và cứng cơ. Goldfrank ngừng khi người bệnh hết triệu chứng,
+
+60
+00:04:24,681 --> 00:04:29,346
+hết yếu cơ và không cần atropine trong 12 đến 24 giờ. Hãy kiểm tra dạng muối và hàm
+
+61
+00:04:29,196 --> 00:04:30,760
+lượng lọ thuốc của đơn vị.
+
+62
+00:04:32,210 --> 00:04:37,098
+Kết nối với cơ chế ở phần một, oxime có lý nhất khi chất thuộc nhóm diethyl,
+
+63
+00:04:36,948 --> 00:04:41,960
+như chlorpyrifos, vì lão hoá chậm và men được tái hoạt hoá rõ sau pralidoxime.
+
+64
+00:04:42,160 --> 00:04:47,744
+Thời điểm cũng quan trọng: với nhóm dimethyl, càng sớm càng tốt, trong 3 đến 4 giờ đầu;
+
+65
+00:04:47,594 --> 00:04:51,179
+với nhóm diethyl, oxime vẫn có thể hiệu quả sau 48 giờ,
+
+66
+00:04:51,029 --> 00:04:53,990
+và với chất rất tan mỡ có thể sau nhiều tuần.
+
+67
+00:04:54,190 --> 00:04:58,900
+Goldfrank cho rằng không có giới hạn thời gian tuyệt đối nếu người bệnh còn triệu chứng.
+
+68
+00:04:59,100 --> 00:05:02,243
+Ngược lại, với dimethoate, fenthion hay profenofos,
+
+69
+00:05:02,093 --> 00:05:04,415
+phần lớn men đã lão hoá khi tới viện,
+
+70
+00:05:04,265 --> 00:05:09,345
+nên lợi ích của oxime thấp. Goldfrank cũng lưu ý không chuẩn độ pralidoxime theo men
+
+71
+00:05:09,195 --> 00:05:10,930
+cholinesterase huyết tương.
+
+72
+00:05:12,380 --> 00:05:17,460
+Hội Tim mạch Hoa Kỳ khuyến cáo đặt nội khí quản sớm, ở người lớn mức 1, chứng cứ C-LD,
+
+73
+00:05:17,310 --> 00:05:20,498
+ở trẻ em mức 1, chứng cứ C-EO, khi người bệnh hôn mê,
+
+74
+00:05:20,348 --> 00:05:25,313
+yếu cơ rõ hoặc không kiểm soát được tiết dịch. Eddleston khuyên đặt ống ngay lúc hồi
+
+75
+00:05:25,163 --> 00:05:26,803
+sức cho người bệnh hôn mê,
+
+76
+00:05:26,653 --> 00:05:28,580
+kể cả khi canuyn còn thông tốt.
+
+77
+00:05:28,780 --> 00:05:31,928
+Không dùng succinylcholine hay mivacurium, mức 3,
+
+78
+00:05:31,778 --> 00:05:36,210
+không có lợi. Hai thuốc này được chuyển hoá bởi butyrylcholinesterase,
+
+79
+00:05:36,060 --> 00:05:39,330
+men đang bị ức chế, nên gây liệt kéo dài nhiều giờ.
+
+80
+00:05:39,530 --> 00:05:44,493
+Thay vào đó dùng rocuronium cho khởi mê nhanh. Nhưng không truyền rocuronium kéo dài
+
+81
+00:05:44,343 --> 00:05:46,155
+với hy vọng rút ngắn thở máy:
+
+82
+00:05:46,005 --> 00:05:50,509
+trong thử nghiệm pha hai của Dhanarisi, nhóm rocuronium lại thở máy dài hơn,
+
+83
+00:05:50,359 --> 00:05:52,400
+dù hai nhóm mất cân bằng lúc nền.
+
+84
+00:05:52,600 --> 00:05:58,149
+Co giật và kích động được điều trị bằng benzodiazepine, mức 1, C-EO, ưu tiên diazepam,
+
+85
+00:05:57,999 --> 00:06:00,723
+10 mi li gam tĩnh mạch chậm, lặp khi cần,
+
+86
+00:06:00,573 --> 00:06:07,190
+tối đa 30 đến 40 mi li gam mỗi 24 giờ. Goldfrank lưu ý không dùng benzodiazepine thường quy cho mọi ca.
+
+87
+00:06:08,640 --> 00:06:10,174
+Về khử độc tiêu hoá,
+
+88
+00:06:10,024 --> 00:06:16,194
+dữ liệu chính đến từ thử nghiệm than hoạt đa liều của Eddleston năm 2008 với 4.629 bệnh
+
+89
+00:06:16,044 --> 00:06:19,931
+nhân tự đầu độc. Than hoạt đa liều không giảm tử vong,
+
+90
+00:06:19,781 --> 00:06:25,952
+tỷ số chênh hiệu chỉnh 0,96. Ở phân nhóm phospho hữu cơ và carbamate, tỷ số chênh 0,78,
+
+91
+00:06:25,802 --> 00:06:29,550
+khoảng tin cậy 0,51 đến 1,19, cũng không có ý nghĩa.
+
+92
+00:06:29,750 --> 00:06:34,644
+Than hoạt một liều chưa có bằng chứng kết luận; Goldfrank khuyến cáo 1 gam mỗi ký,
+
+93
+00:06:34,494 --> 00:06:36,380
+chỉ khi bảo vệ được đường thở.
+
+94
+00:06:36,580 --> 00:06:37,399
+Rửa dạ dày:
+
+95
+00:06:37,249 --> 00:06:42,573
+tổng quan năm 2026 đưa ra khuyến cáo có điều kiện chống dùng thường quy. Goldfrank và
+
+96
+00:06:42,423 --> 00:06:46,224
+Eddleston chỉ cân nhắc khi người bệnh tới trong 1 đến 2 giờ,
+
+97
+00:06:46,074 --> 00:06:49,450
+uống lượng đe doạ tính mạng, và đường thở đã an toàn.
+
+98
+00:06:49,650 --> 00:06:54,578
+Gây nôn và ipecac là chống chỉ định. Phác đồ năm 2015 của Bộ Y tế còn gây nôn,
+
+99
+00:06:54,428 --> 00:06:57,335
+rửa dạ dày 5 đến 10 lít và than hoạt đa liều;
+
+100
+00:06:57,185 --> 00:07:00,520
+những biện pháp này nay không còn bằng chứng ủng hộ.
+
+101
+00:07:01,970 --> 00:07:05,450
+Nhiều điều trị bổ trợ đã được thử. Với magnesi sulfat,
+
+102
+00:07:05,300 --> 00:07:10,937
+phân tích gộp của de Santi năm 2025 trên 7 thử nghiệm cho nguy cơ tương đối tử vong 0,37,
+
+103
+00:07:10,787 --> 00:07:15,500
+nhưng khi chỉ xét các thử nghiệm nguy cơ sai lệch thấp thì lợi ích mất đi.
+
+104
+00:07:15,700 --> 00:07:20,207
+Huyết tương tươi đông lạnh làm tăng men cholinesterase huyết tương,
+
+105
+00:07:20,057 --> 00:07:25,930
+nhưng nguy cơ tương đối tử vong 0,56 với khoảng tin cậy 0,25 đến 1,26, không có ý nghĩa.
+
+106
+00:07:26,130 --> 00:07:30,414
+Lọc máu hấp phụ phối hợp có tín hiệu giảm tử vong nhưng chứng cứ rất thấp;
+
+107
+00:07:30,264 --> 00:07:35,163
+nhũ dịch lipid và kiềm hoá không thấy khác biệt. Tổng quan năm 2026 đưa ra khuyến cáo
+
+108
+00:07:35,013 --> 00:07:38,738
+có điều kiện chống dùng thường quy với tất cả các biện pháp này,
+
+109
+00:07:38,588 --> 00:07:40,470
+mức chứng cứ thấp đến rất thấp.
+
+110
+00:07:40,670 --> 00:07:42,334
+Goldfrank kết luận ngắn gọn:
+
+111
+00:07:42,184 --> 00:07:47,525
+hiện không biện pháp nào trong số này được khuyến cáo. Nguồn lực nên dồn vào atropine đúng cách,
+
+112
+00:07:47,375 --> 00:07:48,660
+đường thở và hồi sức.
+
+113
+00:07:50,110 --> 00:07:53,940
+Tình huống. Một người đàn ông 50 tuổi, 60 ký, uống dimethoate,
+
+114
+00:07:53,790 --> 00:07:58,985
+tới viện sau 10 giờ. Anh đã được atropin hoá và đặt nội khí quản bằng rocuronium. Gia
+
+115
+00:07:58,835 --> 00:08:01,300
+đình hỏi có nên dùng pralidoxime không.
+
+116
+00:08:01,500 --> 00:08:03,810
+Câu hỏi: cách tiếp cận nào hợp lý?
+
+117
+00:08:04,010 --> 00:08:06,800
+Quý vị có thể tạm dừng video để suy nghĩ.
+
+118
+00:08:15,400 --> 00:08:20,083
+Đáp án: có thể dùng pralidoxime theo khuyến cáo 2a của Hội Tim mạch Hoa Kỳ,
+
+119
+00:08:19,933 --> 00:08:24,071
+ví dụ theo Goldfrank nạp 1,8 gam trong 15 đến 30 phút rồi duy trì,
+
+120
+00:08:23,921 --> 00:08:26,368
+nhưng cần nói rõ lợi ích kỳ vọng thấp,
+
+121
+00:08:26,218 --> 00:08:31,626
+vì dimethoate thuộc nhóm dimethyl và men đã lão hoá phần lớn sau 10 giờ. Không có chống
+
+122
+00:08:31,476 --> 00:08:33,680
+chỉ định tuyệt đối theo thời gian,
+
+123
+00:08:33,530 --> 00:08:35,554
+oxime không chắc chắn cứu sống,
+
+124
+00:08:35,404 --> 00:08:40,510
+và magnesi không được khuyến cáo thường quy. Điều quan trọng hơn với dimethoate là
+
+125
+00:08:40,360 --> 00:08:43,350
+chuẩn bị cho sốc kháng trị trong 12 đến 48 giờ.
+
+126
+00:08:44,800 --> 00:08:47,505
+Tóm lại phần ba. Pralidoxime được xếp mức 2a,
+
+127
+00:08:47,355 --> 00:08:50,230
+nhưng hai thử nghiệm lớn cho kết quả trái chiều.
+
+128
+00:08:50,430 --> 00:08:53,897
+Oxime có lý nhất với nhóm diethyl và khi người bệnh tới sớm;
+
+129
+00:08:53,747 --> 00:08:57,380
+không trì hoãn khi chưa rõ chất, và không tiêm tĩnh mạch nhanh.
+
+130
+00:08:57,580 --> 00:09:02,259
+Đặt nội khí quản sớm, không dùng succinylcholine hay mivacurium,
+
+131
+00:09:02,109 --> 00:09:05,090
+và dùng diazepam cho co giật, kích động.
+
+132
+00:09:05,290 --> 00:09:10,000
+Khử độc tiêu hoá ở mức tối thiểu: than hoạt đa liều không giảm tử vong, không gây nôn.
+
+133
+00:09:10,200 --> 00:09:13,169
+Các điều trị bổ trợ không dùng thường quy. Ở phần cuối,
+
+134
+00:09:13,019 --> 00:09:16,245
+chúng ta bàn về giai đoạn sau cơn cấp: hội chứng trung gian,
+
+135
+00:09:16,095 --> 00:09:20,910
+carbamate và chất độc thần kinh. Cảm ơn quý đồng nghiệp đã theo dõi Thư Viện Y Khoa Online.

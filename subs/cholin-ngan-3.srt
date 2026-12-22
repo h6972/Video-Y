@@ -1,0 +1,31 @@
+1
+00:00:00,700 --> 00:00:05,936
+Đặt nội khí quản cho người bệnh ngộ độc phospho hữu cơ: dùng succinylcholine được không?
+
+2
+00:00:07,386 --> 00:00:13,233
+Không. Succinylcholine và mivacurium được chuyển hoá bởi butyrylcholinesterase,
+
+3
+00:00:13,083 --> 00:00:15,253
+chính là men đang bị ức chế,
+
+4
+00:00:15,103 --> 00:00:21,383
+nên gây liệt kéo dài nhiều giờ. Hội Tim mạch Hoa Kỳ năm 2025 xếp mức 3, không có lợi,
+
+5
+00:00:21,233 --> 00:00:24,484
+áp dụng cho cả phospho hữu cơ và carbamate.
+
+6
+00:00:24,684 --> 00:00:26,574
+Hãy dùng rocuronium.
+
+7
+00:00:26,774 --> 00:00:29,202
+Và đặt ống sớm khi người bệnh hôn mê,
+
+8
+00:00:29,052 --> 00:00:34,373
+yếu cơ hoặc không kiểm soát được tiết dịch. Xem trọn bài giảng ở link trong bio nhé!

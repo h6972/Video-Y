@@ -1,0 +1,491 @@
+1
+00:00:04,900 --> 00:00:06,202
+Thưa quý đồng nghiệp,
+
+2
+00:00:06,052 --> 00:00:10,810
+chào mừng quý vị đến với phần cuối của loạt bài Ngộ độc thuốc ức chế cholinesterase.
+
+3
+00:00:11,010 --> 00:00:15,221
+Khi cơn cholinergic đã được kiểm soát, người bệnh tỉnh lại, phổi khô,
+
+4
+00:00:15,071 --> 00:00:18,282
+ta dễ nghĩ nguy hiểm đã qua. Nhưng từ 24 đến 96 giờ,
+
+5
+00:00:18,132 --> 00:00:22,520
+hội chứng trung gian có thể làm người bệnh ngừng thở trong khi vẫn tỉnh.
+
+6
+00:00:22,720 --> 00:00:26,999
+Phần này cũng bàn về carbamate, nhẹ hơn nhưng không phải lúc nào cũng lành tính,
+
+7
+00:00:26,849 --> 00:00:30,870
+và chất độc thần kinh, với những khác biệt quan trọng so với thuốc trừ sâu.
+
+8
+00:00:31,070 --> 00:00:31,751
+Cuối cùng,
+
+9
+00:00:31,601 --> 00:00:36,580
+chúng ta ghép toàn bộ loạt bài thành một lưu đồ giờ đầu và điểm lại tám sai lầm thường gặp.
+
+10
+00:00:38,030 --> 00:00:42,645
+Nghiên cứu tiến cứu của Jayawardane năm 2008 theo dõi 78 bệnh nhân,
+
+11
+00:00:42,495 --> 00:00:44,644
+phần lớn ngộ độc chlorpyrifos,
+
+12
+00:00:44,494 --> 00:00:51,374
+với khám lâm sàng và điện cơ kích thích lặp hằng ngày. Hội chứng trung gian điển hình gặp ở 10 người,
+
+13
+00:00:51,224 --> 00:00:52,040
+tức 12,8%.
+
+14
+00:00:52,240 --> 00:00:58,310
+Thêm 30 người, 38,5%, có thể không hoàn toàn, với yếu cơ nhẹ hơn và không ai suy hô hấp.
+
+15
+00:00:58,510 --> 00:01:02,580
+Trong 10 ca điển hình, một nửa bị suy hô hấp muộn và cần thông khí.
+
+16
+00:01:02,780 --> 00:01:06,543
+Đáng chú ý, bất thường điện cơ xuất hiện trước biểu hiện lâm sàng,
+
+17
+00:01:06,393 --> 00:01:10,155
+trong 24 giờ đầu ở 5 trên 10 ca điển hình. Ở nơi không có điện cơ,
+
+18
+00:01:10,005 --> 00:01:12,290
+khám lâm sàng lặp lại là công cụ chính.
+
+19
+00:01:13,740 --> 00:01:18,947
+Kịch bản kinh điển: 24 đến 96 giờ sau ngộ độc, sau khi cơn cholinergic đã qua,
+
+20
+00:01:18,797 --> 00:01:21,410
+người bệnh tỉnh táo và đã atropin hoá.
+
+21
+00:01:21,610 --> 00:01:23,921
+Dấu hiệu đầu tiên thường là yếu cơ gấp cổ:
+
+22
+00:01:23,771 --> 00:01:27,318
+người bệnh không nhấc được đầu khỏi giường. Sau đó yếu cơ gốc chi,
+
+23
+00:01:27,168 --> 00:01:30,560
+các dây thần kinh sọ vận động như sụp mi, yếu cơ mặt, khó nuốt.
+
+24
+00:01:30,760 --> 00:01:31,870
+Khi tới cơ hô hấp,
+
+25
+00:01:31,720 --> 00:01:36,670
+người bệnh suy hô hấp trong khi vẫn tỉnh. Atropine và oxime không chữa được hội chứng này;
+
+26
+00:01:36,520 --> 00:01:38,110
+điều trị là thở máy hỗ trợ.
+
+27
+00:01:38,310 --> 00:01:43,330
+Hồi phục thường trong 5 đến 18 ngày. Eddleston mô tả người bệnh suy hô hấp muộn,
+
+28
+00:01:43,180 --> 00:01:48,201
+sau 24 giờ, cần thở máy trung vị 284 giờ, so với 45 giờ ở nhóm được đặt ống sớm;
+
+29
+00:01:48,051 --> 00:01:50,941
+đây là so sánh mô tả giữa hai kiểu bệnh cảnh,
+
+30
+00:01:50,791 --> 00:01:54,350
+không phải bằng chứng trực tiếp cho lợi ích của đặt sớm.
+
+31
+00:01:55,800 --> 00:01:58,832
+Từ giờ thứ 24 đến ngày thứ 4, mỗi ca trực hãy khám:
+
+32
+00:01:58,682 --> 00:02:03,408
+thử cho người bệnh nhấc đầu khỏi giường, đánh giá lực cơ gốc chi, sụp mi, cơ mặt,
+
+33
+00:02:03,258 --> 00:02:04,990
+khả năng nuốt và tần số thở.
+
+34
+00:02:05,190 --> 00:02:06,360
+Khi đã có yếu cơ,
+
+35
+00:02:06,210 --> 00:02:11,580
+Goldfrank khuyên đo thể tích khí lưu thông hoặc lực hít vào âm ít nhất mỗi 4 đến 6 giờ.
+
+36
+00:02:11,780 --> 00:02:16,797
+Nhóm nguy cơ cao gồm fenthion và các chất tan mỡ, người bệnh đã cần atropine liều lớn,
+
+37
+00:02:16,647 --> 00:02:20,250
+thường từ 30 mi li gam trở lên, và người dùng oxime không đủ.
+
+38
+00:02:20,450 --> 00:02:24,791
+Luôn sẵn sàng đặt ống. Atropine và oxime không chữa hội chứng trung gian,
+
+39
+00:02:24,641 --> 00:02:28,120
+nhưng vẫn dùng nếu người bệnh còn triệu chứng cholinergic.
+
+40
+00:02:29,570 --> 00:02:32,713
+Nền tảng điều trị carbamate giống phospho hữu cơ:
+
+41
+00:02:32,563 --> 00:02:37,661
+hồi sức và chuẩn độ atropine. Các khuyến cáo của Hội Tim mạch Hoa Kỳ về atropine,
+
+42
+00:02:37,511 --> 00:02:39,126
+đặt ống, benzodiazepine,
+
+43
+00:02:38,976 --> 00:02:43,524
+phòng hộ và tránh succinylcholine áp dụng cho cả carbamate. Tuyến cơ sở,
+
+44
+00:02:43,374 --> 00:02:47,800
+Bộ Y tế cho atropin 1 đến 2 mi li gam mỗi 10 đến 15 phút đến khi thấm.
+
+45
+00:02:48,000 --> 00:02:52,543
+Về oxime, các nguồn chưa thống nhất. Goldfrank không khuyến cáo thường quy,
+
+46
+00:02:52,393 --> 00:02:58,107
+nhưng dùng pralidoxime khi chưa rõ là phospho hữu cơ hay carbamate và không trì hoãn ở ca nặng;
+
+47
+00:02:57,957 --> 00:03:03,730
+Hội Tim mạch Hoa Kỳ cho rằng dữ liệu chưa đủ để khuyến cáo. Bộ Y tế không dùng PAM cho carbamat.
+
+48
+00:03:03,930 --> 00:03:09,041
+Diễn tiến thường ngắn: Goldfrank ghi triệu chứng tự hết trong 24 đến 48 giờ,
+
+49
+00:03:08,891 --> 00:03:12,240
+Bộ Y tế ghi hồi phục hoàn toàn sau 48 đến 72 giờ.
+
+50
+00:03:12,440 --> 00:03:16,056
+Nhưng Bộ Y tế có một cảnh báo quan trọng: giảm atropin dần,
+
+51
+00:03:15,906 --> 00:03:20,990
+ngừng khi liều giảm tới 0,5 mi li gam mỗi 24 giờ, và không cắt quá sớm hay đột ngột,
+
+52
+00:03:20,840 --> 00:03:24,750
+vì có thể thiếu atropin vào ngày thứ ba đến thứ năm gây tử vong.
+
+53
+00:03:26,200 --> 00:03:30,944
+Chất độc thần kinh như sarin, soman, VX và Novichok là phospho hữu cơ cực độc,
+
+54
+00:03:30,794 --> 00:03:35,951
+với vài khác biệt quan trọng. Thứ nhất, lão hoá rất nhanh: soman 2 phút, sarin 5 giờ,
+
+55
+00:03:35,801 --> 00:03:36,835
+VX trên 40 giờ,
+
+56
+00:03:36,685 --> 00:03:41,370
+nên atropine và oxime cần dùng càng sớm càng tốt. Co giật cũng gặp nhiều hơn.
+
+57
+00:03:41,570 --> 00:03:46,236
+Thứ hai, tổng liều atropine thấp hơn nhiều so với thuốc trừ sâu. Theo Goldfrank,
+
+58
+00:03:46,086 --> 00:03:49,906
+người lớn tỉnh có triệu chứng dùng 2 mi li gam mỗi 5 đến 10 phút,
+
+59
+00:03:49,756 --> 00:03:51,769
+tổng 2 đến 4 mi li gam thường đủ;
+
+60
+00:03:51,619 --> 00:03:55,608
+hôn mê hoặc ngừng thở 5 đến 15 mi li gam. Trong vụ tấn công ở Tokyo,
+
+61
+00:03:55,458 --> 00:03:58,600
+bốn ca nặng cần thở máy chỉ dùng 1,5 đến 9 mi li gam.
+
+62
+00:03:58,800 --> 00:03:59,411
+Thứ ba,
+
+63
+00:03:59,261 --> 00:04:04,744
+bộ tiêm tự động quân sự chứa atropine 2,1 mi li gam và pralidoxime 600 mi li gam,
+
+64
+00:04:04,594 --> 00:04:06,390
+tiêm bắp ở mặt ngoài đùi.
+
+65
+00:04:06,590 --> 00:04:09,655
+Thứ tư, khử độc ngay tại chỗ. VX ngấm qua da,
+
+66
+00:04:09,505 --> 00:04:15,032
+và quy trình của Anh ưu tiên chất hấp phụ khô theo hướng dẫn ORCHIDS. Vụ Novichok ở
+
+67
+00:04:14,882 --> 00:04:17,623
+Salisbury năm 2018 có 6 người nhiễm độc,
+
+68
+00:04:17,473 --> 00:04:18,660
+1 người tử vong.
+
+69
+00:04:20,110 --> 00:04:24,313
+Bệnh thần kinh muộn do phospho hữu cơ xuất hiện 1 đến 3 tuần sau cơn cấp,
+
+70
+00:04:24,163 --> 00:04:27,200
+do ức chế và lão hoá men neuropathy target esterase,
+
+71
+00:04:27,050 --> 00:04:31,364
+gây thoái hoá sợi trục kiểu chết ngược: đau, tê, yếu ngọn chi, bàn chân rũ,
+
+72
+00:04:31,214 --> 00:04:35,140
+mất cảm giác kiểu găng vớ, hồi phục chậm, thường sau 6 đến 18 tháng.
+
+73
+00:04:35,340 --> 00:04:40,096
+Atropine và pralidoxime không thay đổi khởi phát hay diễn tiến của bệnh này. Cần phân
+
+74
+00:04:39,946 --> 00:04:41,722
+biệt với hội chứng trung gian,
+
+75
+00:04:41,572 --> 00:04:43,890
+xuất hiện sớm hơn và không mất cảm giác.
+
+76
+00:04:44,090 --> 00:04:44,814
+Về ra viện,
+
+77
+00:04:44,664 --> 00:04:49,927
+Goldfrank cho rằng hợp lý khi người bệnh hết triệu chứng và không cần atropine trong 1 đến 2 ngày,
+
+78
+00:04:49,777 --> 00:04:53,840
+không dựa vào hoạt độ men, và người bệnh không mặc lại quần áo lúc ngộ độc.
+
+79
+00:04:54,040 --> 00:04:56,848
+Với ca nhẹ, Irwin khuyên theo dõi ít nhất 12 giờ;
+
+80
+00:04:56,698 --> 00:05:00,320
+người không có triệu chứng suốt 12 giờ ít khả năng ngộ độc nặng,
+
+81
+00:05:00,170 --> 00:05:05,310
+trừ chất tan mỡ hoặc cần hoạt hoá. Bộ Y tế nhắc khám tâm thần cho mọi người bệnh tự đầu độc.
+
+82
+00:05:06,760 --> 00:05:11,092
+Ghép toàn bộ loạt bài thành lưu đồ giờ đầu. Bắt đầu bằng phòng hộ cá nhân,
+
+83
+00:05:10,942 --> 00:05:15,048
+cởi bỏ quần áo và rửa da sau khi hồi sức cấp. Đường thở: oxy, hút đờm,
+
+84
+00:05:14,898 --> 00:05:19,230
+người bệnh hôn mê thì đặt ống bằng rocuronium, không dùng succinylcholine.
+
+85
+00:05:19,430 --> 00:05:25,213
+Atropine 1 đến 2 mi li gam, hôn mê 1,8 đến 3, nhân đôi mỗi 5 phút đến khi phổi trong,
+
+86
+00:05:25,063 --> 00:05:30,780
+mạch trên 80, huyết áp tâm thu trên 80, rồi truyền 10 đến 20% tổng liều nạp mỗi giờ.
+
+87
+00:05:30,980 --> 00:05:35,510
+Cân nhắc pralidoxime sớm khi nghi phospho hữu cơ, kể cả khi chưa rõ chất,
+
+88
+00:05:35,360 --> 00:05:38,810
+và không tiêm nhanh. Diazepam cho co giật và kích động.
+
+89
+00:05:39,010 --> 00:05:44,699
+Khử độc tiêu hoá chỉ khi người bệnh tới sớm và đường thở an toàn. Lấy máu đo men nhưng
+
+90
+00:05:44,549 --> 00:05:49,466
+không chờ kết quả. Sau đó theo dõi sốc trong 12 đến 48 giờ với dimethoate,
+
+91
+00:05:49,316 --> 00:05:51,720
+và khám cơ gấp cổ từ giờ 24 đến 96.
+
+92
+00:05:53,170 --> 00:05:56,031
+Để khép lại, đây là tám sai lầm thường gặp. Một,
+
+93
+00:05:55,881 --> 00:05:59,024
+tiêm atropine liều nhỏ rải rác thay vì nhân đôi. Hai,
+
+94
+00:05:58,874 --> 00:06:01,960
+ngừng atropine vì mạch nhanh trong khi phổi còn ran.
+
+95
+00:06:02,160 --> 00:06:08,150
+Ba, dùng succinylcholine khi đặt ống. Bốn, chờ kết quả men cholinesterase mới điều trị.
+
+96
+00:06:08,350 --> 00:06:12,888
+Năm, rửa dạ dày khi chưa bảo vệ đường thở. Sáu, cắt atropine đột ngột,
+
+97
+00:06:12,738 --> 00:06:14,580
+nhất là ở ngộ độc carbamat.
+
+98
+00:06:14,780 --> 00:06:19,146
+Bảy, bỏ sót hội chứng trung gian ở người bệnh đã tỉnh, đã hết cơn cấp. Và tám,
+
+99
+00:06:18,996 --> 00:06:20,930
+tiêm pralidoxime tĩnh mạch nhanh.
+
+100
+00:06:22,380 --> 00:06:25,685
+Tình huống. Một người đàn ông 38 tuổi ngộ độc fenthion,
+
+101
+00:06:25,535 --> 00:06:29,929
+đã atropin hoá và ngừng truyền atropine từ hôm qua. Ngày thứ ba, anh tỉnh,
+
+102
+00:06:29,779 --> 00:06:34,748
+đồng tử 4 mi li mét, phổi trong, nhưng không nhấc được đầu khỏi gối, sụp mi hai bên,
+
+103
+00:06:34,598 --> 00:06:36,870
+nói nhỏ, thở 28 lần mỗi phút và nông.
+
+104
+00:06:37,070 --> 00:06:39,140
+Câu hỏi: xử trí nào phù hợp?
+
+105
+00:06:39,340 --> 00:06:42,130
+Quý vị có thể tạm dừng video để suy nghĩ.
+
+106
+00:06:50,730 --> 00:06:53,545
+Đáp án: đo thể tích khí lưu thông và lực hít vào,
+
+107
+00:06:53,395 --> 00:06:57,895
+chuẩn bị đặt ống và thở máy. Đây là hội chứng trung gian: yếu cơ gấp cổ, sụp mi,
+
+108
+00:06:57,745 --> 00:07:00,669
+yếu cơ hô hấp ở người tỉnh, đã hết cơn cholinergic,
+
+109
+00:07:00,519 --> 00:07:05,454
+và fenthion là chất nguy cơ cao. Atropine không có tác dụng vì không còn dấu muscarinic;
+
+110
+00:07:05,304 --> 00:07:09,043
+bệnh thần kinh muộn xuất hiện sau 1 đến 3 tuần và có mất cảm giác;
+
+111
+00:07:08,893 --> 00:07:11,110
+oxime không chữa hội chứng trung gian.
+
+112
+00:07:12,560 --> 00:07:16,713
+Tóm lại toàn loạt bài. Mỗi hoạt chất là một bệnh: hãy hỏi tên chất,
+
+113
+00:07:16,563 --> 00:07:22,150
+nhớ nhóm dimethyl lão hoá nhanh và dimethoate có thể gây sốc kháng trị trong 12 đến 48 giờ.
+
+114
+00:07:22,350 --> 00:07:25,495
+Atropine nhân đôi liều mỗi 5 phút tới đích tim phổi,
+
+115
+00:07:25,345 --> 00:07:28,260
+rồi truyền duy trì và theo dõi ngộ độc atropine.
+
+116
+00:07:28,460 --> 00:07:31,613
+Oxime được xếp mức 2a nhưng bằng chứng còn mâu thuẫn;
+
+117
+00:07:31,463 --> 00:07:34,050
+có lý nhất với nhóm diethyl và khi tới sớm.
+
+118
+00:07:34,250 --> 00:07:36,722
+Đặt ống sớm, không dùng succinylcholine;
+
+119
+00:07:36,572 --> 00:07:40,320
+các điều trị bổ trợ và khử độc tiêu hoá không dùng thường quy.
+
+120
+00:07:40,520 --> 00:07:44,682
+Và sau cơn cấp vẫn còn nguy hiểm: khám cơ gấp cổ từ 24 đến 96 giờ,
+
+121
+00:07:44,532 --> 00:07:50,092
+không cắt atropine đột ngột ở carbamate. Nội dung là tài liệu học tập cho nhân viên y tế,
+
+122
+00:07:49,942 --> 00:07:55,380
+không thay thế phán đoán lâm sàng. Trọn bộ chuyên đề có tại thuvienykhoa.online. Cảm ơn
+
+123
+00:07:55,230 --> 00:07:58,480
+quý đồng nghiệp đã theo dõi Thư Viện Y Khoa Online.

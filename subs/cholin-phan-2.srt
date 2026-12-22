@@ -1,0 +1,495 @@
+1
+00:00:04,900 --> 00:00:06,167
+Thưa quý đồng nghiệp,
+
+2
+00:00:06,017 --> 00:00:10,792
+chào mừng quý vị trở lại với phần hai của loạt bài Ngộ độc thuốc ức chế cholinesterase.
+
+3
+00:00:10,642 --> 00:00:12,494
+Phần này dành trọn cho atropine,
+
+4
+00:00:12,344 --> 00:00:13,770
+thuốc giải độc nền tảng.
+
+5
+00:00:13,970 --> 00:00:19,584
+Hội Tim mạch Hoa Kỳ năm 2025 khuyến cáo dùng atropine ngay cho người lớn và trẻ em ngộ
+
+6
+00:00:19,434 --> 00:00:22,824
+độc phospho hữu cơ hoặc carbamate đe doạ tính mạng,
+
+7
+00:00:22,674 --> 00:00:24,920
+mức khuyến cáo 1, mức chứng cứ A.
+
+8
+00:00:25,120 --> 00:00:28,678
+Câu hỏi thực hành không còn là có dùng hay không, mà là dùng bao nhiêu,
+
+9
+00:00:28,528 --> 00:00:31,990
+tăng nhanh tới đâu. Câu trả lời hiện nay là nhân đôi liều mỗi 5 phút.
+
+10
+00:00:32,190 --> 00:00:34,652
+Và dừng lại khi nào: khi đạt các đích tim phổi,
+
+11
+00:00:34,502 --> 00:00:38,980
+trong đó phổi trong là đích quan trọng nhất, chứ không phải đồng tử giãn hay mạch nhanh.
+
+12
+00:00:40,430 --> 00:00:45,772
+Bằng chứng then chốt là thử nghiệm ngẫu nhiên của Abedin năm 2012 tại Bangladesh,
+
+13
+00:00:45,622 --> 00:00:46,669
+156 bệnh nhân,
+
+14
+00:00:46,519 --> 00:00:52,053
+tất cả đều được dùng pralidoxime. Nhóm quy ước được tiêm 2 đến 5 mi li gam atropine,
+
+15
+00:00:51,903 --> 00:00:55,770
+lặp lại; thời gian trung bình tới atropin hoá là 152 phút.
+
+16
+00:00:55,970 --> 00:01:00,122
+Nhóm còn lại dùng phác đồ nhân đôi: khởi đầu 1,8 đến 3 mi li gam,
+
+17
+00:00:59,972 --> 00:01:02,462
+chưa đạt đích thì nhân đôi mỗi 5 phút,
+
+18
+00:01:02,312 --> 00:01:06,280
+rồi truyền duy trì. Thời gian tới atropin hoá chỉ còn 24 phút.
+
+19
+00:01:06,480 --> 00:01:12,264
+Tử vong là 22,5% ở nhóm quy ước so với 8% ở nhóm nhân đôi liều. Lưu ý,
+
+20
+00:01:12,114 --> 00:01:17,818
+tổng liều atropine ở các ca hồi phục lại hơi cao hơn ở nhóm nhân đôi,
+
+21
+00:01:17,668 --> 00:01:19,830
+136 so với 109 mi li gam.
+
+22
+00:01:20,030 --> 00:01:24,080
+Cần đọc kết quả này một cách thận trọng: thử nghiệm nhãn mở, một trung tâm,
+
+23
+00:01:23,930 --> 00:01:24,964
+và thiếu máy thở,
+
+24
+00:01:24,814 --> 00:01:28,812
+tám người bệnh hội chứng trung gian phải bóp bóng tay đều tử vong. Dù vậy,
+
+25
+00:01:28,662 --> 00:01:32,660
+đây là thử nghiệm so sánh trực tiếp hai cách dùng atropine mà ta đang bàn.
+
+26
+00:01:34,110 --> 00:01:39,620
+Nhìn rộng hơn các kết cục phụ. Tử vong giảm từ 22,5% xuống 8%.
+
+27
+00:01:39,820 --> 00:01:44,264
+Đáng chú ý, nhóm nhân đôi liều, dù tổng liều hơi cao hơn,
+
+28
+00:01:44,114 --> 00:01:50,365
+lại ít bị ngộ độc atropine hơn, 12% so với 28,4%, và ít hội chứng trung gian hơn,
+
+29
+00:01:50,215 --> 00:01:51,570
+4% so với 13,6%.
+
+30
+00:01:51,770 --> 00:01:54,219
+Tỷ lệ cần hỗ trợ hô hấp cũng thấp hơn,
+
+31
+00:01:54,069 --> 00:01:59,482
+8% so với 24,7%. Một cách giải thích là chuẩn độ nhanh tới đích rồi truyền duy trì giúp
+
+32
+00:01:59,332 --> 00:02:02,022
+kiểm soát liều tốt hơn tiêm bolus lặp lại;
+
+33
+00:02:01,872 --> 00:02:05,410
+đây là nhận định, chưa được thử nghiệm chứng minh riêng.
+
+34
+00:02:06,860 --> 00:02:12,981
+Hãy so sánh phác đồ của Bộ Y tế năm 2015 với khuyến cáo hiện nay. Bộ Y tế cho atropin 2
+
+35
+00:02:12,831 --> 00:02:18,404
+đến 5 mi li gam tĩnh mạch. Hội Tim mạch Hoa Kỳ cho người lớn 1 đến 2 mi li gam;
+
+36
+00:02:18,254 --> 00:02:23,620
+Eddleston dùng 1,8 đến 3 mi li gam khi hôn mê; trẻ em 0,02 mi li gam mỗi ký.
+
+37
+00:02:23,820 --> 00:02:28,665
+Điểm khác cốt lõi là cách tăng liều. Bộ Y tế nhắc lại sau 5 đến 10 phút. Khuyến cáo
+
+38
+00:02:28,515 --> 00:02:30,589
+hiện nay nhân đôi liều mỗi 5 phút,
+
+39
+00:02:30,439 --> 00:02:31,890
+không lặp lại liều đầu.
+
+40
+00:02:32,090 --> 00:02:36,367
+Đích cũng khác. Bộ Y tế dùng bảng điểm ngấm atropin với da hồng ấm,
+
+41
+00:02:36,217 --> 00:02:37,968
+đồng tử 3 đến 5 mi li mét,
+
+42
+00:02:37,818 --> 00:02:42,958
+mạch 70 đến 100. Hội Tim mạch Hoa Kỳ và Eddleston dùng đích tim phổi: phổi trong,
+
+43
+00:02:42,808 --> 00:02:45,360
+mạch trên 80, huyết áp tâm thu trên 80.
+
+44
+00:02:45,560 --> 00:02:49,270
+Sau khi đạt đích, Bộ Y tế tạm ngừng rồi tính liều duy trì;
+
+45
+00:02:49,120 --> 00:02:53,506
+khuyến cáo hiện nay truyền liên tục 10 đến 20% tổng liều nạp mỗi giờ,
+
+46
+00:02:53,356 --> 00:02:58,723
+Hội Tim mạch Hoa Kỳ ghi tối đa 2 mi li gam mỗi giờ ở người lớn. Bộ Y tế ngừng atropin
+
+47
+00:02:58,573 --> 00:03:01,240
+khi liều giảm tới 2 mi li gam mỗi 24 giờ.
+
+48
+00:03:02,690 --> 00:03:06,512
+Theo bảng hai của Eddleston, có năm đích. Quan trọng nhất là phổi trong,
+
+49
+00:03:06,362 --> 00:03:07,430
+không còn ran rít,
+
+50
+00:03:07,280 --> 00:03:11,000
+vì tăng tiết và co thắt phế quản là thứ giết người bệnh trong cơn cấp.
+
+51
+00:03:11,200 --> 00:03:16,975
+Tiếp theo là mạch trên 80 lần mỗi phút và huyết áp tâm thu trên 80 mi li mét thủy ngân;
+
+52
+00:03:16,825 --> 00:03:19,431
+Goldfrank đặt ngưỡng huyết áp cao hơn,
+
+53
+00:03:19,281 --> 00:03:23,375
+trên 90. Eddleston nhấn mạnh không cần nhắm mạch 120 đến 140,
+
+54
+00:03:23,225 --> 00:03:27,060
+vì nhịp nhanh như vậy có thể gây hại ở người có bệnh tim.
+
+55
+00:03:27,260 --> 00:03:32,219
+Nách khô và đồng tử không còn co nhỏ là tiêu chí phụ. Đồng tử là dấu thay đổi muộn,
+
+56
+00:03:32,069 --> 00:03:34,131
+và nếu thuốc trừ sâu bắn vào mắt,
+
+57
+00:03:33,981 --> 00:03:39,810
+đồng tử có thể co kéo dài dù đã đủ atropine. Vì vậy không chờ đồng tử giãn mới coi là đủ atropine.
+
+58
+00:03:41,260 --> 00:03:44,890
+Phác đồ bắt đầu bằng liều đầu 1 đến 2 mi li gam tĩnh mạch,
+
+59
+00:03:44,740 --> 00:03:48,370
+hôn mê thì 1,8 đến 3 mi li gam. Không chờ có oxy mới tiêm:
+
+60
+00:03:48,220 --> 00:03:50,950
+trong đoàn hệ gần hai nghìn ca ở Sri Lanka,
+
+61
+00:03:50,800 --> 00:03:54,610
+tiêm atropine khi chưa có oxy không gây loạn nhịp nhanh thất.
+
+62
+00:03:54,810 --> 00:03:58,951
+Sau 3 đến 5 phút, đánh giá năm đích. Nếu chưa đạt, nhân đôi liều trước đó,
+
+63
+00:03:58,801 --> 00:04:02,240
+rồi đánh giá lại. Vòng lặp này tiếp tục cho tới khi đạt đích.
+
+64
+00:04:02,440 --> 00:04:03,364
+Khi đạt đích,
+
+65
+00:04:03,214 --> 00:04:08,366
+bắt đầu truyền liên tục 10 đến 20% tổng liều nạp mỗi giờ. Eddleston ghi hiếm khi cần
+
+66
+00:04:08,216 --> 00:04:10,212
+trên 3 đến 5 mi li gam mỗi giờ;
+
+67
+00:04:10,062 --> 00:04:15,630
+Hội Tim mạch Hoa Kỳ ghi tối đa 2 mi li gam mỗi giờ ở người lớn. Hãy chuẩn độ theo lâm sàng.
+
+68
+00:04:15,830 --> 00:04:18,914
+Theo dõi mỗi 15 phút ngay sau khi atropin hoá,
+
+69
+00:04:18,764 --> 00:04:22,996
+sau đó ít nhất mỗi giờ trong 6 giờ đầu. Nếu mất dấu atropin hoá,
+
+70
+00:04:22,846 --> 00:04:25,420
+tiêm bolus thêm và tăng tốc độ truyền.
+
+71
+00:04:26,870 --> 00:04:31,970
+Bảng này cho thấy sức mạnh của nhân đôi liều. Khởi đầu 2 mi li gam, lần thứ hai 4,
+
+72
+00:04:31,820 --> 00:04:33,660
+tổng 6 mi li gam sau 5 phút.
+
+73
+00:04:33,860 --> 00:04:36,559
+Lần thứ ba 8, tổng 14; lần thứ tư 16,
+
+74
+00:04:36,409 --> 00:04:43,450
+tổng 30 mi li gam chỉ sau 15 phút. Nếu khởi đầu 3 mi li gam thì sau 15 phút tổng đã là 45 mi li gam.
+
+75
+00:04:43,650 --> 00:04:44,599
+Lần thứ năm,
+
+76
+00:04:44,449 --> 00:04:50,524
+tổng lên tới 62 hoặc 93 mi li gam sau 20 phút. Với kiểu tiêm nhắc 2 mi li gam mỗi 5 phút,
+
+77
+00:04:50,374 --> 00:04:53,320
+cần hơn hai giờ mới đạt được 62 mi li gam.
+
+78
+00:04:53,520 --> 00:04:55,000
+Quy đổi sang duy trì:
+
+79
+00:04:54,850 --> 00:05:00,132
+tổng nạp 30 mi li gam thì 10 đến 20% là 3 đến 6 mi li gam mỗi giờ theo Eddleston,
+
+80
+00:04:59,982 --> 00:05:05,961
+trong khi Hội Tim mạch Hoa Kỳ ghi tối đa 2 mi li gam mỗi giờ. Ví dụ trong thử nghiệm Abedin:
+
+81
+00:05:05,811 --> 00:05:07,038
+nạp 18 mi li gam,
+
+82
+00:05:06,888 --> 00:05:12,360
+truyền 1,8 mi li gam mỗi giờ. Lưu ý kiểm tra hàm lượng ống atropine của đơn vị mình.
+
+83
+00:05:13,810 --> 00:05:17,864
+Mặt trái của atropine liều cao là ngộ độc atropine. Theo Eddleston,
+
+84
+00:05:17,714 --> 00:05:21,127
+ba dấu cần theo dõi là lú lẫn, sốt và mất nhu động ruột,
+
+85
+00:05:20,977 --> 00:05:24,391
+có thể kèm bí tiểu. Irwin ngừng truyền khi có đủ ba dấu;
+
+86
+00:05:24,241 --> 00:05:28,120
+Goldfrank giảm hoặc ngừng khi có các dấu này mà không đòi đủ ba.
+
+87
+00:05:28,320 --> 00:05:33,670
+Xử trí là ngừng truyền, đánh giá lại sau 30 phút và mỗi 30 phút cho tới khi hết dấu.
+
+88
+00:05:33,870 --> 00:05:38,796
+Khi hết, khởi lại truyền ở 70 đến 80% tốc độ cũ. Đây là cách điều chỉnh từng bước,
+
+89
+00:05:38,646 --> 00:05:41,300
+tránh dao động giữa thiếu và thừa atropine.
+
+90
+00:05:41,500 --> 00:05:45,528
+Người bệnh kích động do atropine cần được an thần bằng diazepam,
+
+91
+00:05:45,378 --> 00:05:49,890
+không trói khi chưa an thần; Eddleston ưu tiên diazepam hơn haloperidol.
+
+92
+00:05:51,340 --> 00:05:53,949
+Bẫy thứ nhất, cũng là sai lầm thường gặp nhất:
+
+93
+00:05:53,799 --> 00:05:59,027
+ngừng atropine vì mạch nhanh trong khi phổi còn ran. Nhịp nhanh có thể do kích thích nicotinic,
+
+94
+00:05:58,877 --> 00:06:03,090
+thiếu oxy, giảm thể tích hay hít sặc, và không phải chống chỉ định atropine.
+
+95
+00:06:03,290 --> 00:06:06,160
+Bẫy thứ hai: ran khu trú một bên thường do hít sặc,
+
+96
+00:06:06,010 --> 00:06:11,760
+không phải thiếu atropine. Ran rít lan toả là dấu tốt hơn để nhận biết thiếu atropine ở người đã hít sặc.
+
+97
+00:06:11,960 --> 00:06:15,170
+Bẫy thứ ba: tiêm liều nhỏ rải rác thay vì nhân đôi,
+
+98
+00:06:15,020 --> 00:06:19,070
+làm chậm atropin hoá hàng giờ như ta đã thấy ở thử nghiệm Abedin.
+
+99
+00:06:19,270 --> 00:06:20,087
+Bẫy thứ tư:
+
+100
+00:06:19,937 --> 00:06:25,116
+cắt atropine đột ngột. Bộ Y tế cảnh báo ở ngộ độc carbamat có thể thiếu atropin vào
+
+101
+00:06:24,966 --> 00:06:27,297
+ngày thứ ba đến thứ năm gây tử vong;
+
+102
+00:06:27,147 --> 00:06:29,660
+hãy giảm liều dần và theo dõi tái phát.
+
+103
+00:06:31,110 --> 00:06:36,667
+Tình huống. Một người đàn ông 45 tuổi uống thuốc trừ sâu phospho hữu cơ một giờ trước.
+
+104
+00:06:36,517 --> 00:06:38,427
+Anh đã được tiêm atropine 2,
+
+105
+00:06:38,277 --> 00:06:41,004
+rồi 4, rồi 8 mi li gam, cách nhau 5 phút,
+
+106
+00:06:40,854 --> 00:06:45,782
+tổng 14 mi li gam. Hiện phổi còn ran ẩm và ran rít lan toả hai bên, mạch 88,
+
+107
+00:06:45,632 --> 00:06:48,360
+huyết áp 96 trên 60, đồng tử 2 mi li mét.
+
+108
+00:06:48,560 --> 00:06:50,550
+Câu hỏi: bước tiếp theo là gì?
+
+109
+00:06:50,750 --> 00:06:53,700
+Quý vị có thể tạm dừng video để suy nghĩ.
+
+110
+00:07:02,300 --> 00:07:07,326
+Đáp án: tiêm 16 mi li gam, đánh giá lại sau 3 đến 5 phút. Mạch và huyết áp đã đạt,
+
+111
+00:07:07,176 --> 00:07:08,634
+nhưng phổi chưa trong,
+
+112
+00:07:08,484 --> 00:07:12,916
+và ran rít lan toả hai bên là dấu thiếu atropine. Không lặp lại liều cũ,
+
+113
+00:07:12,766 --> 00:07:17,019
+không chờ đồng tử giãn. Khi phổi trong, tổng nạp khoảng 30 mi li gam,
+
+114
+00:07:16,869 --> 00:07:21,300
+bắt đầu truyền 10 đến 20% tổng liều nạp mỗi giờ, chuẩn độ theo lâm sàng.
+
+115
+00:07:22,750 --> 00:07:27,495
+Tóm lại phần hai. Atropine dùng ngay khi ngộ độc đe doạ tính mạng, mức khuyến cáo 1,
+
+116
+00:07:27,345 --> 00:07:30,340
+chứng cứ A, không chờ oxy, không chờ xét nghiệm men.
+
+117
+00:07:30,540 --> 00:07:36,609
+Khởi đầu 1 đến 2 mi li gam, hôn mê 1,8 đến 3 mi li gam, trẻ em 0,02 mi li gam mỗi ký,
+
+118
+00:07:36,459 --> 00:07:38,210
+và nhân đôi mỗi 5 phút.
+
+119
+00:07:38,410 --> 00:07:43,625
+Đích là tim phổi: phổi trong, mạch trên 80, huyết áp tâm thu trên 80;
+
+120
+00:07:43,475 --> 00:07:45,680
+không nhắm mạch 120 đến 140.
+
+121
+00:07:45,880 --> 00:07:50,510
+Sau khi đạt đích, truyền 10 đến 20% tổng liều nạp mỗi giờ và theo dõi sát.
+
+122
+00:07:50,710 --> 00:07:55,185
+Nhận ra ngộ độc atropine qua lú lẫn, sốt, mất nhu động ruột: ngừng truyền,
+
+123
+00:07:55,035 --> 00:07:59,978
+đánh giá lại sau 30 phút, khởi lại ở 70 đến 80%. Ở phần ba, chúng ta bàn về oxime,
+
+124
+00:07:59,828 --> 00:08:05,940
+đường thở và những biện pháp không nên làm. Cảm ơn quý đồng nghiệp đã theo dõi Thư Viện Y Khoa Online.

@@ -1,0 +1,563 @@
+1
+00:00:04,900 --> 00:00:06,474
+Thưa quý đồng nghiệp,
+
+2
+00:00:06,324 --> 00:00:11,222
+chào mừng quý vị đến với loạt bài Ngộ độc thuốc ức chế cholinesterase,
+
+3
+00:00:11,072 --> 00:00:14,884
+gồm phospho hữu cơ và carbamate. Loạt bài có bốn phần,
+
+4
+00:00:14,734 --> 00:00:20,581
+dựa trên hướng dẫn của Hội Tim mạch Hoa Kỳ năm 2025, phác đồ của Eddleston năm 2004,
+
+5
+00:00:20,431 --> 00:00:22,073
+sách Goldfrank bản 11,
+
+6
+00:00:21,923 --> 00:00:26,820
+hướng dẫn của Bộ Y tế năm 2015 và các thử nghiệm ngẫu nhiên then chốt.
+
+7
+00:00:27,020 --> 00:00:31,265
+Đây là ngộ độc mà chẩn đoán chủ yếu dựa vào lâm sàng. Goldfrank nhấn mạnh:
+
+8
+00:00:31,115 --> 00:00:33,810
+không trì hoãn điều trị để chờ xét nghiệm men.
+
+9
+00:00:34,010 --> 00:00:38,812
+Nhưng phospho hữu cơ không phải một bệnh đồng nhất. Mỗi hoạt chất có tốc độ lão hoá men,
+
+10
+00:00:38,662 --> 00:00:43,200
+độ tan mỡ và kiểu tử vong riêng, và điều đó quyết định cách ta dùng thuốc giải độc.
+
+11
+00:00:43,400 --> 00:00:48,771
+Phần một đi từ cơ chế ở synap tới ba hội chứng lâm sàng và vai trò của xét nghiệm men.
+
+12
+00:00:48,621 --> 00:00:51,017
+Ba phần sau lần lượt bàn về atropine,
+
+13
+00:00:50,867 --> 00:00:53,870
+oxime cùng đường thở, và giai đoạn sau cơn cấp.
+
+14
+00:00:55,320 --> 00:01:01,934
+Tự đầu độc bằng thuốc trừ sâu gây khoảng 110 nghìn ca tử vong mỗi năm trong giai đoạn 2010 đến 2014,
+
+15
+00:01:01,784 --> 00:01:05,036
+chiếm khoảng một phần bảy số ca tự sát toàn cầu,
+
+16
+00:01:04,886 --> 00:01:11,500
+phần lớn ở châu Á. Thuốc ức chế cholinesterase chiếm khoảng hai phần ba số tử vong do thuốc trừ sâu.
+
+17
+00:01:11,700 --> 00:01:17,800
+Đoàn hệ tiến cứu của Eddleston ở Sri Lanka năm 2005 theo dõi 802 bệnh nhân ngộ độc ba
+
+18
+00:01:17,650 --> 00:01:23,190
+hoạt chất cùng nhóm độc tính hai của Tổ chức Y tế Thế giới. Với chlorpyrifos,
+
+19
+00:01:23,040 --> 00:01:24,170
+tử vong là 8%.
+
+20
+00:01:24,370 --> 00:01:30,833
+Với fenthion, tử vong 16,2%, và với dimethoate, 23,1%, tức gần gấp ba chlorpyrifos,
+
+21
+00:01:30,683 --> 00:01:35,320
+dù cả ba được xếp cùng một nhóm theo liều gây chết ở chuột.
+
+22
+00:01:35,520 --> 00:01:37,383
+Thông điệp của các tác giả rất rõ:
+
+23
+00:01:37,233 --> 00:01:42,069
+ngộ độc phospho hữu cơ không phải một thực thể đồng nhất. Câu hỏi đầu tiên tại giường nên là:
+
+24
+00:01:41,919 --> 00:01:43,430
+người bệnh đã uống chất gì.
+
+25
+00:01:44,880 --> 00:01:45,774
+Bình thường,
+
+26
+00:01:45,624 --> 00:01:51,042
+men acetylcholinesterase thuỷ phân acetylcholine trong vài micro giây. Phospho hữu cơ
+
+27
+00:01:50,892 --> 00:01:54,638
+gắn cộng hoá trị vào serine ở trung tâm hoạt động của men,
+
+28
+00:01:54,488 --> 00:01:57,179
+gọi là phosphoryl hoá. Men mất hoạt tính,
+
+29
+00:01:57,029 --> 00:02:00,650
+acetylcholine ứ đọng và kích thích liên tục các thụ thể.
+
+30
+00:02:00,850 --> 00:02:05,835
+Từ trạng thái này có hai lối ra. Men có thể được tái hoạt hoá, tự phát nhưng rất chậm,
+
+31
+00:02:05,685 --> 00:02:09,320
+hoặc nhờ oxime, thuốc tấn công và tách gốc phosphate khỏi men.
+
+32
+00:02:09,520 --> 00:02:12,980
+Lối ra thứ hai là lão hoá: phức hợp mất thêm một nhóm alkyl,
+
+33
+00:02:12,830 --> 00:02:16,677
+không cần men xúc tác. Men đã lão hoá thì oxime không còn tác dụng;
+
+34
+00:02:16,527 --> 00:02:19,270
+cơ thể chỉ hồi phục bằng cách tổng hợp men mới.
+
+35
+00:02:19,470 --> 00:02:22,668
+Tốc độ lão hoá khác nhau rất lớn. Theo Goldfrank,
+
+36
+00:02:22,518 --> 00:02:27,146
+thời gian bán lão hoá trong ống nghiệm với nhóm dimethyl khoảng 3,7 giờ,
+
+37
+00:02:26,996 --> 00:02:29,074
+với nhóm diethyl khoảng 31 giờ;
+
+38
+00:02:28,924 --> 00:02:34,050
+các chỗ khác trong sách ghi 3,3 và 30 giờ. Với chất độc thần kinh còn nhanh hơn:
+
+39
+00:02:33,900 --> 00:02:35,667
+soman 2 phút, sarin 5 giờ,
+
+40
+00:02:35,517 --> 00:02:40,830
+VX trên 40 giờ. Đây là nền tảng để hiểu vì sao oxime có lúc hiệu quả, có lúc không.
+
+41
+00:02:42,280 --> 00:02:48,681
+Lão hoá không chỉ là lý thuyết. Eddleston đo men acetylcholinesterase hồng cầu trước và
+
+42
+00:02:48,531 --> 00:02:51,770
+sau liều nạp pralidoxime. Với chlorpyrifos,
+
+43
+00:02:51,620 --> 00:02:56,369
+nhóm diethyl, men tăng từ 63,5 lên 391,8 đơn vị chỉ sau một giờ;
+
+44
+00:02:56,219 --> 00:02:59,530
+lúc nhập viện chỉ khoảng 19% men đã lão hoá.
+
+45
+00:02:59,730 --> 00:03:04,242
+Với dimethoate, nhóm dimethyl, men chỉ tăng từ 69 lên 110,
+
+46
+00:03:04,092 --> 00:03:06,724
+rồi giảm lại còn 42,5 sau 12 giờ,
+
+47
+00:03:06,574 --> 00:03:12,440
+vì 72% men đã lão hoá ngay lúc nhập viện và phần còn lại tiếp tục bị ức chế.
+
+48
+00:03:12,640 --> 00:03:17,606
+Với fenthion, men gần như không đáp ứng, từ 64,2 lên 68,1. Kết luận thực hành:
+
+49
+00:03:17,456 --> 00:03:21,990
+oxime có cơ hội nhất khi chất thuộc nhóm diethyl và người bệnh tới sớm,
+
+50
+00:03:21,840 --> 00:03:25,510
+trước khi men lão hoá. Ta sẽ quay lại điều này ở phần ba.
+
+51
+00:03:26,960 --> 00:03:28,656
+Carbamate cũng ức chế men,
+
+52
+00:03:28,506 --> 00:03:32,699
+nhưng bằng carbamyl hoá. Liên kết này tự thuỷ phân và không lão hoá,
+
+53
+00:03:32,549 --> 00:03:35,910
+nên chức năng men thường hồi phục trong 24 đến 48 giờ.
+
+54
+00:03:36,110 --> 00:03:39,571
+Vì vậy triệu chứng carbamate thường ngắn hơn nhiều, tính bằng giờ,
+
+55
+00:03:39,421 --> 00:03:42,180
+và không tái phát kéo dài như phospho hữu cơ tan mỡ.
+
+56
+00:03:42,380 --> 00:03:45,095
+Tuy vậy, carbamate vẫn qua được hàng rào máu não,
+
+57
+00:03:44,945 --> 00:03:49,650
+với nồng độ cao trong dịch não tuỷ và mô não, và ca nặng vẫn có thể hôn mê, suy hô hấp.
+
+58
+00:03:49,850 --> 00:03:52,593
+Bộ Y tế mô tả ngộ độc carbamat thường nhẹ hơn,
+
+59
+00:03:52,443 --> 00:03:57,554
+đáp ứng với vài chục mi li gam atropin và hồi phục hoàn toàn sau 48 đến 72 giờ. Nhẹ hơn,
+
+60
+00:03:57,404 --> 00:04:00,880
+nhưng không có nghĩa là luôn lành tính; phần bốn sẽ bàn kỹ.
+
+61
+00:04:02,330 --> 00:04:06,179
+Acetylcholine ứ đọng kích thích bốn nhóm đích. Ở thụ thể muscarinic,
+
+62
+00:04:06,029 --> 00:04:09,770
+ta có tăng tiết phế quản, co thắt phế quản, nhịp chậm, co đồng tử,
+
+63
+00:04:09,620 --> 00:04:13,360
+nôn và tiêu chảy. Đây là nhóm triệu chứng atropine đối kháng được.
+
+64
+00:04:13,560 --> 00:04:17,632
+Ở khớp nối thần kinh cơ, thụ thể nicotinic gây giật bó cơ, chuột rút,
+
+65
+00:04:17,482 --> 00:04:22,350
+rồi yếu và liệt cơ. Atropine không có tác dụng ở đây; điều trị là oxime và thở máy.
+
+66
+00:04:22,550 --> 00:04:27,436
+Thụ thể nicotinic ở hạch giao cảm và tuỷ thượng thận gây nhịp nhanh, tăng huyết áp,
+
+67
+00:04:27,286 --> 00:04:30,860
+thậm chí giãn đồng tử, và có thể che lấp các dấu muscarinic.
+
+68
+00:04:31,060 --> 00:04:34,156
+Ở thần kinh trung ương, người bệnh lú lẫn, hôn mê,
+
+69
+00:04:34,006 --> 00:04:38,988
+co giật và ức chế hô hấp trung ương. Benzodiazepine và đặt nội khí quản là công cụ
+
+70
+00:04:38,838 --> 00:04:42,583
+chính. Ghi nhớ sơ đồ này giúp ta biết thuốc nào chữa được gì,
+
+71
+00:04:42,433 --> 00:04:43,290
+và gì không.
+
+72
+00:04:44,740 --> 00:04:49,906
+Suy hô hấp trong ngộ độc phospho hữu cơ không phải một cơ chế duy nhất. Thứ nhất là ở phế quản:
+
+73
+00:04:49,756 --> 00:04:52,810
+tăng tiết dịch và co thắt phế quản, làm phổi ngập dịch.
+
+74
+00:04:53,010 --> 00:04:58,920
+Thứ hai là suy khớp nối thần kinh cơ của các cơ hô hấp. Thứ ba là ức chế trung tâm hô hấp ở thân não.
+
+75
+00:04:59,120 --> 00:05:03,243
+Chỉ cơ chế thứ nhất đáp ứng với atropine. Hai cơ chế sau không đáp ứng,
+
+76
+00:05:03,093 --> 00:05:07,607
+và người bệnh cần đặt ống, thở máy. Đó là lý do một người bệnh đã atropin hoá,
+
+77
+00:05:07,457 --> 00:05:09,510
+phổi đã khô, vẫn có thể ngừng thở.
+
+78
+00:05:09,710 --> 00:05:14,695
+Thêm vào đó, hít sặc chế phẩm thuốc trừ sâu và dung môi gây viêm phổi hoá chất,
+
+79
+00:05:14,545 --> 00:05:19,040
+không đáp ứng với atropine hay oxime. Trong một chuỗi ca ở hồi sức Đức,
+
+80
+00:05:18,890 --> 00:05:21,060
+27 trên 33 người bệnh có hít sặc.
+
+81
+00:05:22,510 --> 00:05:27,300
+Hãy hình dung diễn tiến theo trục thời gian. Cơn cholinergic cấp có thể bắt đầu chỉ 5
+
+82
+00:05:27,150 --> 00:05:29,211
+phút sau khi uống chế phẩm đậm đặc,
+
+83
+00:05:29,061 --> 00:05:31,940
+và hầu hết người bệnh có triệu chứng trong 24 giờ.
+
+84
+00:05:32,140 --> 00:05:38,342
+Với dimethoate, có một nguy cơ riêng: tụt huyết áp kháng trị. Trong đoàn hệ Sri Lanka,
+
+85
+00:05:38,192 --> 00:05:44,252
+35 trên 60 ca tử vong, tức 58%, xảy ra 12 đến 48 giờ sau uống do sốc, dù đã thở máy,
+
+86
+00:05:44,102 --> 00:05:45,730
+atropine và vận mạch.
+
+87
+00:05:45,930 --> 00:05:51,678
+Từ 24 đến 96 giờ, sau khi cơn cholinergic đã qua, hội chứng trung gian có thể xuất hiện:
+
+88
+00:05:51,528 --> 00:05:56,640
+yếu cơ gấp cổ, cơ gốc chi, dây sọ và cơ hô hấp, trong khi người bệnh vẫn tỉnh.
+
+89
+00:05:56,840 --> 00:06:01,993
+Một đến ba tuần sau là bệnh thần kinh muộn do phospho hữu cơ, với thoái hoá sợi trục,
+
+90
+00:06:01,843 --> 00:06:05,348
+bàn chân rũ và mất cảm giác kiểu găng vớ. Riêng fenthion,
+
+91
+00:06:05,198 --> 00:06:09,468
+người bệnh có thể ít triệu chứng trong 24 đến 48 giờ đầu rồi nặng dần;
+
+92
+00:06:09,318 --> 00:06:12,234
+không ca fenthion nào tử vong trong 24 giờ đầu,
+
+93
+00:06:12,084 --> 00:06:15,000
+và phần lớn ca tử vong phải đặt ống sau 30 giờ.
+
+94
+00:06:16,450 --> 00:06:22,016
+Có hai loại men được đo. Acetylcholinesterase hồng cầu phản ánh mức ức chế tại synap
+
+95
+00:06:21,866 --> 00:06:25,626
+tốt hơn. Butyrylcholinesterase huyết tương giảm sớm hơn,
+
+96
+00:06:25,476 --> 00:06:27,560
+dễ đo hơn, nhưng kém đặc hiệu.
+
+97
+00:06:27,760 --> 00:06:31,892
+Khi không dùng oxime, men hồng cầu hồi phục chậm, khoảng 1% mỗi ngày,
+
+98
+00:06:31,742 --> 00:06:36,798
+mất 35 đến 100 ngày. Cả hai đều có thể giảm giả: men huyết tương giảm trong bệnh gan,
+
+99
+00:06:36,648 --> 00:06:39,510
+suy dinh dưỡng, thai kỳ và thiếu men di truyền.
+
+100
+00:06:39,710 --> 00:06:45,115
+Giá trị tiên lượng của men huyết tương lúc nhập viện kém và phụ thuộc hoạt chất. Trong
+
+101
+00:06:44,965 --> 00:06:47,192
+nghiên cứu của Eddleston năm 2008,
+
+102
+00:06:47,042 --> 00:06:52,325
+diện tích dưới đường cong là 0,77 với dimethoate nhưng chỉ 0,60 với chlorpyrifos. Vì
+
+103
+00:06:52,175 --> 00:06:55,930
+vậy không nên dùng một ngưỡng chung cho mọi phospho hữu cơ.
+
+104
+00:06:56,130 --> 00:07:00,483
+Goldfrank kết luận cả hai chỉ là dấu ấn phơi nhiễm. Hãy lấy mẫu trước điều trị,
+
+105
+00:07:00,333 --> 00:07:04,047
+trong ống không chứa fluoride, nhưng không chờ kết quả để điều trị,
+
+106
+00:07:03,897 --> 00:07:06,920
+và không dùng hoạt độ men để quyết định cho xuất viện.
+
+107
+00:07:08,370 --> 00:07:11,131
+Bẫy thứ nhất: co đồng tử là dấu hằng định nhất,
+
+108
+00:07:10,981 --> 00:07:13,853
+nhưng không có co đồng tử không loại trừ ngộ độc,
+
+109
+00:07:13,703 --> 00:07:16,520
+vì kích thích nicotinic có thể làm giãn đồng tử.
+
+110
+00:07:16,720 --> 00:07:21,501
+Bẫy thứ hai: nhịp nhanh. Nhịp nhanh có thể do nicotinic, thiếu oxy, giảm thể tích,
+
+111
+00:07:21,351 --> 00:07:26,470
+hít sặc hay kích động, và nó không phải lý do để loại trừ ngộ độc hay để ngừng atropine.
+
+112
+00:07:26,670 --> 00:07:27,471
+Bẫy thứ ba:
+
+113
+00:07:27,321 --> 00:07:32,090
+test atropine. Goldfrank khuyến cáo không dùng atropine liều nhỏ để chẩn đoán;
+
+114
+00:07:31,940 --> 00:07:34,340
+quyết định điều trị dựa vào bệnh cảnh.
+
+115
+00:07:34,540 --> 00:07:38,184
+Bẫy thứ tư: men còn khá chưa chắc là nhẹ. Với dimethoate,
+
+116
+00:07:38,034 --> 00:07:43,516
+người bệnh có thể hôn mê sâu dù men hồng cầu còn trên 10 đến 20%. Mô hình trên động vật
+
+117
+00:07:43,366 --> 00:07:47,010
+gợi ý dung môi trong chế phẩm cũng góp phần vào độc tính.
+
+118
+00:07:48,460 --> 00:07:52,335
+Tình huống. Một phụ nữ 28 tuổi được đưa vào sau một giờ,
+
+119
+00:07:52,185 --> 00:07:58,188
+bên cạnh có chai thuốc trừ sâu không rõ nhãn. Chị lơ mơ, vã mồ hôi, đồng tử 1 mi li mét,
+
+120
+00:07:58,038 --> 00:08:03,110
+giật bó cơ ở ngực. Mạch 122, huyết áp 160 trên 95, phổi có ran ẩm hai đáy.
+
+121
+00:08:03,310 --> 00:08:05,300
+Câu hỏi: nhận định nào đúng?
+
+122
+00:08:05,500 --> 00:08:08,210
+Quý vị có thể tạm dừng video để suy nghĩ.
+
+123
+00:08:16,810 --> 00:08:19,043
+Đáp án: đây là bệnh cảnh cholinergic,
+
+124
+00:08:18,893 --> 00:08:22,870
+nhịp nhanh và tăng huyết áp do kích thích nicotinic ở hạch giao cảm,
+
+125
+00:08:22,720 --> 00:08:27,711
+và cần dùng atropine ngay. Mạch nhanh không loại trừ ngộ độc. Ran phổi do tăng tiết là
+
+126
+00:08:27,561 --> 00:08:32,552
+chỉ định atropine. Không chờ kết quả men và không làm test atropine để chẩn đoán. Phần
+
+127
+00:08:32,402 --> 00:08:34,410
+hai sẽ trả lời câu hỏi tiếp theo:
+
+128
+00:08:34,260 --> 00:08:36,380
+dùng bao nhiêu và tới đâu thì dừng.
+
+129
+00:08:37,830 --> 00:08:45,323
+Tóm lại phần một. Ngộ độc phospho hữu cơ không đồng nhất: tử vong với chlorpyrifos 8%,
+
+130
+00:08:45,173 --> 00:08:48,140
+fenthion 16,2%, dimethoate 23,1%.
+
+131
+00:08:48,340 --> 00:08:51,246
+Lão hoá men quyết định oxime còn tác dụng hay không:
+
+132
+00:08:51,096 --> 00:08:55,326
+nhóm dimethyl lão hoá trong vài giờ, nhóm diethyl trong khoảng một ngày rưỡi,
+
+133
+00:08:55,176 --> 00:08:56,810
+còn carbamate không lão hoá.
+
+134
+00:08:57,010 --> 00:08:59,815
+Thụ thể nào, thuốc nấy: muscarinic dùng atropine,
+
+135
+00:08:59,665 --> 00:09:02,146
+khớp nối thần kinh cơ cần oxime và thở máy,
+
+136
+00:09:01,996 --> 00:09:05,560
+thần kinh trung ương cần benzodiazepine và kiểm soát đường thở.
+
+137
+00:09:05,760 --> 00:09:10,639
+Nhớ ba thời điểm nguy hiểm: cơn cấp, hội chứng trung gian từ 24 đến 96 giờ,
+
+138
+00:09:10,489 --> 00:09:13,350
+và bệnh thần kinh muộn sau một đến ba tuần.
+
+139
+00:09:13,550 --> 00:09:17,174
+Men cholinesterase là dấu ấn phơi nhiễm: không chờ kết quả,
+
+140
+00:09:17,024 --> 00:09:21,061
+không dùng để cho xuất viện. Ở phần hai, chúng ta bàn về atropine:
+
+141
+00:09:20,911 --> 00:09:26,420
+nhân đôi liều tới đích tim phổi. Cảm ơn quý đồng nghiệp đã theo dõi Thư Viện Y Khoa Online.
