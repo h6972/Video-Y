@@ -1,0 +1,23 @@
+1
+00:00:00,700 --> 00:00:06,908
+Người bệnh hôn mê vì hạ đường huyết. Bạn chọn glucose 50% hay glucose 10%?
+
+2
+00:00:08,358 --> 00:00:12,559
+Trong thử nghiệm của Moore, thời gian hồi phục như nhau, trung vị 8 phút.
+
+3
+00:00:12,759 --> 00:00:19,729
+Nhưng G10 chỉ cần trung vị 10 g, so với 25 g của G50.
+
+4
+00:00:19,929 --> 00:00:24,792
+Glucose sau điều trị thấp hơn, 6,2 so với 9,4,
+
+5
+00:00:24,642 --> 00:00:33,502
+và G10 ít hại tĩnh mạch hơn. JBDS dùng 100 mi li lít G20 hoặc 200 mi li lít G10 trong
+
+6
+00:00:33,352 --> 00:00:38,523
+15 phút. Xem trọn bài giảng ở link trong bio nhé!

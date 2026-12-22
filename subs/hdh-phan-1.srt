@@ -1,0 +1,467 @@
+1
+00:00:04,900 --> 00:00:08,572
+Thưa quý đồng nghiệp, chào mừng quý vị đến với loạt bài Hạ đường huyết cấp cứu,
+
+2
+00:00:08,422 --> 00:00:10,890
+chuyên đề thứ hai của seri Rối loạn đường huyết cấp.
+
+3
+00:00:11,090 --> 00:00:15,737
+Hạ đường huyết là biến chứng của điều trị hơn là của bệnh. Người bệnh điển hình ở phòng
+
+4
+00:00:15,587 --> 00:00:18,322
+cấp cứu không phải người trẻ đái tháo đường típ 1,
+
+5
+00:00:18,172 --> 00:00:21,320
+mà là người cao tuổi típ 2 dùng insulin hoặc sulfonylurea.
+
+6
+00:00:21,520 --> 00:00:25,270
+Phần một trả lời ba câu hỏi: hạ đường huyết được định nghĩa thế nào,
+
+7
+00:00:25,120 --> 00:00:27,229
+cơ thể tự vệ ra sao khi glucose giảm,
+
+8
+00:00:27,079 --> 00:00:32,470
+và vì sao một cơn hạ đường huyết không chỉ là chuyện của não mà còn là một stress tim mạch thực sự.
+
+9
+00:00:32,670 --> 00:00:36,803
+Phần hai bàn về nguyên nhân và chẩn đoán, phần ba về xử trí cơn hạ và ngộ độc,
+
+10
+00:00:36,653 --> 00:00:40,020
+phần bốn về hạ đường huyết trong hồi sức và áp dụng tại giường.
+
+11
+00:00:41,470 --> 00:00:45,262
+Không có một ngưỡng glucose duy nhất đúng cho mọi người,
+
+12
+00:00:45,112 --> 00:00:50,920
+nên các hướng dẫn dùng hai cách tiếp cận. Ở người đái tháo đường, ADA 2026 chia ba mức:
+
+13
+00:00:50,770 --> 00:00:55,213
+mức 1 là glucose dưới 3,9 nhưng từ 3,0 trở lên; mức 2 là dưới 3,0;
+
+14
+00:00:55,063 --> 00:00:58,075
+mức 3 là biến cố nặng cần người khác hỗ trợ,
+
+15
+00:00:57,925 --> 00:01:02,887
+bất kể glucose bao nhiêu. Ngưỡng 3,0 xuất phát từ tuyên bố chung của IHSG,
+
+16
+00:01:02,737 --> 00:01:07,180
+vì trong ACCORD và NICE-SUGAR, glucose rất thấp liên quan tử vong.
+
+17
+00:01:07,380 --> 00:01:10,432
+Trong bệnh viện, JBDS của Anh chọn cách thực dụng hơn:
+
+18
+00:01:10,282 --> 00:01:14,570
+mọi người lớn đái tháo đường có glucose dưới 4,0 đều được xử trí như cấp cứu.
+
+19
+00:01:14,770 --> 00:01:19,897
+Phác đồ Bộ Y tế 2014 dùng ba ngưỡng: dưới 3,9, nặng khi dưới 2,8,
+
+20
+00:01:19,747 --> 00:01:27,400
+và tiềm tàng khi dưới 3,1. Ngưỡng 2,8 khác với ngưỡng 3,0 đã được thống nhất quốc tế sau năm 2016.
+
+21
+00:01:27,600 --> 00:01:32,091
+Ở người không đái tháo đường, chỉ đánh giá khi có đủ tam chứng Whipple:
+
+22
+00:01:31,941 --> 00:01:34,904
+triệu chứng phù hợp, glucose huyết tương thấp,
+
+23
+00:01:34,754 --> 00:01:38,817
+và triệu chứng hết khi glucose được nâng lên. Còn trong hồi sức,
+
+24
+00:01:38,667 --> 00:01:42,730
+NICE-SUGAR chia hạ vừa 2,3 đến 3,9, và hạ nặng từ 2,2 trở xuống.
+
+25
+00:01:44,180 --> 00:01:46,184
+Khẩu hiệu của JBDS là bốn là sàn:
+
+26
+00:01:46,034 --> 00:01:51,070
+mọi người lớn đái tháo đường nằm viện có glucose dưới 4,0, có hay không có triệu chứng,
+
+27
+00:01:50,920 --> 00:01:55,733
+đều được xử trí như cấp cứu. Chọn 4,0 thay cho 3,9 không phải vì khác biệt sinh lý,
+
+28
+00:01:55,583 --> 00:01:57,530
+mà vì dễ nhớ cho nhân viên y tế.
+
+29
+00:01:57,730 --> 00:02:00,863
+Điểm mới đáng chú ý là vùng hạ đường huyết sắp xảy ra:
+
+30
+00:02:00,713 --> 00:02:06,830
+glucose 4,0 đến 6,0 ở người dùng insulin hoặc thuốc kích thích tiết insulin. Một chỉ số đơn lẻ chưa đáng lo,
+
+31
+00:02:06,680 --> 00:02:10,200
+nhưng một mẫu hình lặp lại dưới 6,0 báo trước cơn hạ sắp tới.
+
+32
+00:02:10,400 --> 00:02:15,168
+Khi đó JBDS khuyên cân nhắc can thiệp: cho bữa phụ, thêm glucose vào dịch truyền,
+
+33
+00:02:15,018 --> 00:02:20,470
+đo lại sớm hơn và giảm liều thuốc. Người nhịn ăn chờ thủ thuật thì ưu tiên glucose tĩnh mạch.
+
+34
+00:02:20,670 --> 00:02:24,698
+Nói cách khác, mục tiêu của bệnh phòng không phải xử trí cơn hạ cho tốt,
+
+35
+00:02:24,548 --> 00:02:26,260
+mà là không để cơn hạ xảy ra.
+
+36
+00:02:27,710 --> 00:02:28,967
+Trong bệnh viện,
+
+37
+00:02:28,817 --> 00:02:34,917
+số liệu chi tiết nhất đến từ Anh. Kiểm toán quốc gia năm 2019 ghi nhận 18,4% người đái
+
+38
+00:02:34,767 --> 00:02:38,238
+tháo đường nằm viện có ít nhất một cơn dưới 4,0,
+
+39
+00:02:38,088 --> 00:02:42,320
+7,0% có cơn dưới 3,0, và 1,4% cần điều trị bằng đường tiêm.
+
+40
+00:02:42,520 --> 00:02:47,398
+Cơn dưới 3,0 hay tái phát, ở 39% người típ 2 và 45% người típ 1. Ở Hoa Kỳ,
+
+41
+00:02:47,248 --> 00:02:52,510
+phần lớn người có cơn đang dùng insulin nền, với đỉnh từ nửa đêm đến 6 giờ sáng.
+
+42
+00:02:52,710 --> 00:02:54,431
+Con số đáng suy nghĩ nhất:
+
+43
+00:02:54,281 --> 00:02:59,689
+84% người có cơn nặng dưới 2,2 đã có một cơn dưới 3,9 trước đó trong cùng đợt nằm viện.
+
+44
+00:02:59,539 --> 00:03:02,288
+Hầu hết các cơn nặng có tín hiệu báo trước,
+
+45
+00:03:02,138 --> 00:03:03,980
+nếu hệ thống biết lắng nghe.
+
+46
+00:03:05,430 --> 00:03:08,313
+Cơ thể có một chuỗi phòng vệ xếp theo ngưỡng,
+
+47
+00:03:08,163 --> 00:03:13,414
+và điều quan trọng là các tuyến này được kích hoạt ở mức glucose cao hơn mức gây rối
+
+48
+00:03:13,264 --> 00:03:16,572
+loạn nhận thức. Tuyến thứ nhất là giảm tiết insulin,
+
+49
+00:03:16,422 --> 00:03:18,940
+bắt đầu ở khoảng 4,5 mi li mol mỗi lít.
+
+50
+00:03:19,140 --> 00:03:24,410
+Tuyến thứ hai là tăng glucagon, khi glucose vừa xuống dưới khoảng sinh lý, khoảng 3,8.
+
+51
+00:03:24,610 --> 00:03:26,186
+Tuyến thứ ba là adrenalin,
+
+52
+00:03:26,036 --> 00:03:32,107
+trở nên thiết yếu khi đáp ứng glucagon bị mất. Cortisol và hormone tăng trưởng ít vai trò trong đáp ứng cấp,
+
+53
+00:03:31,957 --> 00:03:34,520
+nhưng quan trọng khi hạ đường huyết kéo dài.
+
+54
+00:03:34,720 --> 00:03:39,030
+Tuyến cuối cùng là hành vi: triệu chứng xuất hiện ở khoảng 3,0 và thúc người bệnh ăn.
+
+55
+00:03:39,230 --> 00:03:43,919
+Ở glucose từ 3,0 trở xuống, tiết insulin nội sinh gần như bị ức chế hoàn toàn:
+
+56
+00:03:43,769 --> 00:03:46,538
+insulin dưới 3 mi cờ rô đơn vị mỗi mi li lít,
+
+57
+00:03:46,388 --> 00:03:52,415
+C-peptid dưới 0,2 na nô mol mỗi lít. Nếu đo được insulin hoặc C-peptid cao hơn khi glucose đang thấp,
+
+58
+00:03:52,265 --> 00:03:57,420
+insulin đang được tiết ra không thích hợp. Đó là cơ sở của mẫu máu tới hạn ở phần hai.
+
+59
+00:03:58,870 --> 00:04:03,166
+Triệu chứng chia hai nhóm. Nhóm thần kinh tự chủ xuất hiện ở khoảng 3,3,
+
+60
+00:04:03,016 --> 00:04:08,119
+gồm triệu chứng adrenergic như hồi hộp, run, lo âu, và cholinergic như vã mồ hôi, đói,
+
+61
+00:04:07,969 --> 00:04:12,956
+buồn nôn. Nhóm thiếu glucose thần kinh xuất hiện ở khoảng 2,8 trở xuống, gồm lú lẫn,
+
+62
+00:04:12,806 --> 00:04:15,490
+ngủ gà, thay đổi hành vi, co giật và hôn mê.
+
+63
+00:04:15,690 --> 00:04:19,522
+Ở glucose từ 36 mi li gam mỗi đề xi lít trở xuống,
+
+64
+00:04:19,372 --> 00:04:22,320
+20% người bệnh hôn mê và 2,5% co giật.
+
+65
+00:04:22,520 --> 00:04:26,978
+Hạ đường huyết còn có thể gây khiếm khuyết khu trú như mất ngôn ngữ, liệt nửa người,
+
+66
+00:04:26,828 --> 00:04:31,286
+giống đột quỵ hoàn toàn. Vì vậy đo glucose là bước bắt buộc trong đánh giá mọi người
+
+67
+00:04:31,136 --> 00:04:34,056
+bệnh nghi đột quỵ. Ở người già yếu hay sa sút trí tuệ,
+
+68
+00:04:33,906 --> 00:04:36,620
+biểu hiện thường kín đáo và dễ nhầm với bệnh khác.
+
+69
+00:04:38,070 --> 00:04:40,288
+Ở người típ 1 và típ 2 giai đoạn muộn,
+
+70
+00:04:40,138 --> 00:04:44,642
+cả ba tuyến phòng vệ đều hỏng. Insulin không giảm được vì là insulin ngoại sinh;
+
+71
+00:04:44,492 --> 00:04:45,785
+đáp ứng glucagon mất;
+
+72
+00:04:45,635 --> 00:04:50,357
+còn đáp ứng adrenalin bị dịch xuống ngưỡng glucose thấp hơn sau mỗi cơn hạ trước đó,
+
+73
+00:04:50,207 --> 00:04:55,310
+sau gắng sức hay trong giấc ngủ. Tình trạng này gọi là suy tự chủ liên quan hạ đường huyết.
+
+74
+00:04:55,510 --> 00:04:58,937
+Biểu hiện lâm sàng của nó là suy giảm nhận biết hạ đường huyết,
+
+75
+00:04:58,787 --> 00:05:01,486
+liên quan nguy cơ hạ nặng cao gấp khoảng bốn lần,
+
+76
+00:05:01,336 --> 00:05:05,960
+số liệu chủ yếu ở người típ 1. Người có glucose dưới 3,0 mà không có triệu chứng gợi ý
+
+77
+00:05:05,810 --> 00:05:07,260
+đã có suy giảm nhận biết.
+
+78
+00:05:07,460 --> 00:05:11,532
+ADA khuyến cáo sàng lọc bằng bộ câu hỏi chuẩn hoá, hoặc đơn giản bằng câu hỏi:
+
+79
+00:05:11,382 --> 00:05:14,650
+ông bà có luôn cảm nhận được khi đường huyết xuống thấp không?
+
+80
+00:05:14,850 --> 00:05:17,885
+Điều đáng chú ý là tình trạng này có thể đảo ngược một phần:
+
+81
+00:05:17,735 --> 00:05:21,828
+tránh hạ đường huyết hoàn toàn trong vài tuần, bằng cách tạm nới mục tiêu glucose,
+
+82
+00:05:21,678 --> 00:05:24,280
+giúp phục hồi đáp ứng điều hoà ngược ở nhiều người.
+
+83
+00:05:25,730 --> 00:05:30,699
+Hạ đường huyết sâu và kéo dài có thể gây tổn thương não vĩnh viễn. Nhưng nó còn là một
+
+84
+00:05:30,549 --> 00:05:34,174
+stress tim mạch thực sự. Kích hoạt giao cảm làm tăng nhịp tim;
+
+85
+00:05:34,024 --> 00:05:35,743
+kali huyết tương giảm nhanh,
+
+86
+00:05:35,593 --> 00:05:41,178
+kết hợp với catecholamin gây QTc kéo dài và sóng U. Các rối loạn nhịp được ghi nhận gồm rung nhĩ,
+
+87
+00:05:41,028 --> 00:05:43,700
+nhịp nhanh thất, và nhịp chậm khi hạ kéo dài.
+
+88
+00:05:43,900 --> 00:05:48,339
+Hạ đường huyết còn khởi phát phản ứng viêm, tăng hoạt hoá tiểu cầu và yếu tố tám;
+
+89
+00:05:48,189 --> 00:05:51,410
+ở người típ 2 các thay đổi này kéo dài nhiều ngày sau cơn.
+
+90
+00:05:51,610 --> 00:05:54,310
+Trong ADVANCE trên 11 140 người típ 2,
+
+91
+00:05:54,160 --> 00:06:00,082
+người từng hạ đường huyết nặng có nguy cơ biến cố mạch máu lớn với tỷ số nguy cơ 2,88,
+
+92
+00:05:59,932 --> 00:06:03,169
+vi mạch 1,81 và tử vong tim mạch 2,68. Dù vậy,
+
+93
+00:06:03,019 --> 00:06:08,270
+IHSG lưu ý hạ đường huyết có thể chỉ là dấu chỉ điểm của người bệnh yếu hơn.
+
+94
+00:06:08,470 --> 00:06:09,576
+Một điểm thực hành:
+
+95
+00:06:09,426 --> 00:06:13,904
+tăng đường huyết dội ngược sau điều trị quá tay lại làm tổn thương nội mạc và hoạt hoá
+
+96
+00:06:13,754 --> 00:06:17,980
+đông máu mạnh hơn bản thân cơn hạ. Đó là lý do sinh lý để không điều trị quá tay.
+
+97
+00:06:19,430 --> 00:06:23,723
+Tình huống. Một người đái tháo đường típ 2 nằm viện vì viêm phổi,
+
+98
+00:06:23,573 --> 00:06:29,141
+dùng insulin nền buổi tối và đang ăn kém. Glucose 6 giờ sáng hai ngày liền là 4,6 rồi
+
+99
+00:06:28,991 --> 00:06:31,500
+4,3. Người bệnh không có triệu chứng.
+
+100
+00:06:31,700 --> 00:06:34,650
+Câu hỏi: nhận định và xử trí nào phù hợp nhất?
+
+101
+00:06:34,850 --> 00:06:37,480
+Quý vị có thể tạm dừng video để suy nghĩ.
+
+102
+00:06:46,080 --> 00:06:49,157
+Đáp án là phương án thứ hai. Glucose chưa dưới 4,0,
+
+103
+00:06:49,007 --> 00:06:54,035
+nhưng một mẫu hình lặp lại trong vùng 4,0 đến 6,0 ở người dùng insulin là tín hiệu hạ
+
+104
+00:06:53,885 --> 00:06:55,355
+đường huyết sắp xảy ra,
+
+105
+00:06:55,205 --> 00:07:00,233
+nhất là khi người bệnh ăn kém và cơn hạ hay xảy ra từ nửa đêm đến sáng. Can thiệp sớm
+
+106
+00:07:00,083 --> 00:07:01,783
+bằng giảm liều insulin nền,
+
+107
+00:07:01,633 --> 00:07:07,350
+cho bữa phụ và đo glucose ban đêm. Ngừng hẳn insulin hay tiêm glucose dự phòng đều không phù hợp.
+
+108
+00:07:08,800 --> 00:07:12,284
+Tóm lại phần một. Hạ đường huyết có ba mức: dưới 3,9, dưới 3,0,
+
+109
+00:07:12,134 --> 00:07:15,830
+và mức cần người khác hỗ trợ; trong bệnh viện, dưới 4,0 là cấp cứu.
+
+110
+00:07:16,030 --> 00:07:19,899
+Glucose 4,0 đến 6,0 lặp lại ở người dùng insulin là vùng sắp hạ,
+
+111
+00:07:19,749 --> 00:07:21,700
+cần can thiệp trước khi có cơn.
+
+112
+00:07:21,900 --> 00:07:26,659
+Cơ thể phòng vệ theo thứ tự giảm insulin, glucagon, adrenalin rồi triệu chứng;
+
+113
+00:07:26,509 --> 00:07:31,090
+khi glucose từ 3,0 trở xuống, insulin nội sinh gần như bị ức chế hoàn toàn.
+
+114
+00:07:31,290 --> 00:07:35,920
+Không có triệu chứng không loại trừ hạ đường huyết, và luôn đo glucose khi nghi đột quỵ.
+
+115
+00:07:36,120 --> 00:07:38,573
+Cuối cùng, hạ đường huyết là stress tim mạch,
+
+116
+00:07:38,423 --> 00:07:41,847
+và điều trị quá tay cũng có hại. Phần hai sẽ bàn về nguyên nhân,
+
+117
+00:07:41,697 --> 00:07:46,350
+mẫu máu tới hạn và chẩn đoán. Cảm ơn quý đồng nghiệp đã theo dõi Thư Viện Y Khoa Online.

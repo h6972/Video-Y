@@ -1,0 +1,667 @@
+1
+00:00:04,900 --> 00:00:06,114
+Thưa quý đồng nghiệp,
+
+2
+00:00:05,964 --> 00:00:09,610
+chào mừng quý vị đến với phần ba của loạt bài Hạ đường huyết cấp cứu.
+
+3
+00:00:09,810 --> 00:00:12,108
+Mục tiêu của xử trí cơn hạ rất đơn giản:
+
+4
+00:00:11,958 --> 00:00:16,725
+đưa glucose về mức an toàn nhanh nhất bằng đường an toàn nhất mà người bệnh dùng được,
+
+5
+00:00:16,575 --> 00:00:20,268
+rồi giữ cho cơn không quay lại. Phần này bắt đầu với glucose uống,
+
+6
+00:00:20,118 --> 00:00:22,040
+bao nhiêu gram và đo lại khi nào.
+
+7
+00:00:22,240 --> 00:00:24,765
+Sau đó là câu hỏi đã kéo dài mười lăm năm:
+
+8
+00:00:24,615 --> 00:00:28,724
+glucose tĩnh mạch nên dùng nồng độ nào và bao nhiêu gram; rồi vai trò,
+
+9
+00:00:28,574 --> 00:00:32,230
+giới hạn của glucagon, và những việc phải làm sau khi hết cơn.
+
+10
+00:00:32,430 --> 00:00:37,225
+Nửa sau dành cho nhóm nguy hiểm nhất, cơn hạ kéo dài: vòng xoắn của sulfonylurea,
+
+11
+00:00:37,075 --> 00:00:39,060
+octreotide, và quá liều insulin.
+
+12
+00:00:40,510 --> 00:00:47,445
+Glucose nguyên chất hấp thu nhanh và là lựa chọn ưu tiên ở người còn tỉnh. Chất béo làm chậm đáp ứng,
+
+13
+00:00:47,295 --> 00:00:50,132
+đạm làm tăng tiết insulin, nên sô-cô-la,
+
+14
+00:00:49,982 --> 00:00:55,171
+kem hay sữa không phải lựa chọn đầu tiên. Về liều, JBDS tổng hợp: với 15 g,
+
+15
+00:00:55,021 --> 00:00:59,000
+32 đến 63% các cơn hết sau một lần; với 20 g, 55 đến 89%.
+
+16
+00:00:59,200 --> 00:01:03,299
+Dùng dưới 10 g thì 57% người bệnh vẫn còn hạ khi đo lại,
+
+17
+00:01:03,149 --> 00:01:07,672
+so với 30% khi dùng 10 đến 20 g. Mặt trái là điều trị quá tay:
+
+18
+00:01:07,522 --> 00:01:13,032
+trong một nghiên cứu ở người típ 1, 73% các cơn được điều trị bằng hơn 20 g,
+
+19
+00:01:12,882 --> 00:01:14,160
+trung bình 32 g.
+
+20
+00:01:14,360 --> 00:01:17,086
+Về thời điểm đo lại, ở liều 20 g,
+
+21
+00:01:16,936 --> 00:01:21,378
+55% đạt mục tiêu ở phút thứ 5 so với 89% ở phút thứ 10,
+
+22
+00:01:21,228 --> 00:01:24,110
+nên đo lại sớm nhất là sau 10 phút.
+
+23
+00:01:24,310 --> 00:01:30,777
+Các nguồn khác nhau về con số: ADA dùng 15 g, JBDS 15 đến 20 g, Endocrine Society 20 g,
+
+24
+00:01:30,627 --> 00:01:33,609
+bài tổng quan của Watson và Edlow 30 g,
+
+25
+00:01:33,459 --> 00:01:37,820
+còn phác đồ Bộ Y tế 10 đến 15 g và chưa có chu kỳ lặp lại.
+
+26
+00:01:38,020 --> 00:01:42,049
+Chuyên đề chọn 15 đến 20 g, tương đương 5 đến 7 viên dextrose,
+
+27
+00:01:41,899 --> 00:01:44,301
+150 đến 200 mi li lít nước trái cây,
+
+28
+00:01:44,151 --> 00:01:48,305
+hoặc 3 đến 4 thìa đầy đường hoà nước. Đo lại sau 10 đến 15 phút,
+
+29
+00:01:48,155 --> 00:01:52,810
+lặp lại tối đa ba lần. Người dùng acarbose chỉ dùng glucose nguyên chất.
+
+30
+00:01:54,260 --> 00:02:00,507
+Thử nghiệm ngẫu nhiên của Moore và Woollard ở tiền viện tại Anh năm 2005 trên 51 người:
+
+31
+00:02:00,357 --> 00:02:05,063
+nhân viên cấp cứu tiêm từng liều 5 g mỗi phút, bằng G10 hoặc G50,
+
+32
+00:02:04,913 --> 00:02:10,810
+tới khi tỉnh hoàn toàn hoặc đủ 25 g. Thời gian hồi phục như nhau, trung vị 8 phút.
+
+33
+00:02:11,010 --> 00:02:17,695
+Nhưng tổng liều G10 cần dùng thấp hơn rõ, trung vị 10 so với 25 g;
+
+34
+00:02:17,545 --> 00:02:23,240
+chỉ 12% nhóm G10 phải dùng tới 25 g so với 65% nhóm G50.
+
+35
+00:02:23,440 --> 00:02:26,168
+Glucose sau điều trị cũng thấp hơn,
+
+36
+00:02:26,018 --> 00:02:31,178
+6,2 so với 9,4. Tái phát trong 24 giờ là 18% ở cả hai nhóm. Bài học:
+
+37
+00:02:31,028 --> 00:02:33,830
+đa số người bệnh không cần tới 25 g.
+
+38
+00:02:34,030 --> 00:02:37,754
+Vấn đề lớn hơn của G50 là an toàn mạch máu:
+
+39
+00:02:37,604 --> 00:02:42,991
+áp lực thẩm thấu 2 522 so với 506 mi li ốt mol mỗi lít của G10,
+
+40
+00:02:42,841 --> 00:02:45,651
+làm tăng nguy cơ viêm tĩnh mạch,
+
+41
+00:02:45,501 --> 00:02:51,220
+thoát mạch và hoại tử da. Vì vậy JBDS ưu tiên glucose 10% hoặc 20%.
+
+42
+00:02:51,420 --> 00:02:55,490
+Tổng quan của Hurtubise năm 2021 cho kết quả cùng chiều:
+
+43
+00:02:55,340 --> 00:02:59,060
+hết triệu chứng 95,9% với D10 so với 88,8% với D50,
+
+44
+00:02:58,910 --> 00:03:05,010
+đổi lại cần liều bổ sung nhiều hơn. Thử nghiệm của Verma năm 2024 trên 204 người cũng
+
+45
+00:03:04,860 --> 00:03:11,030
+cùng chiều nhưng có lỗi phương pháp. JBDS thừa nhận chưa có thử nghiệm chất lượng cao,
+
+46
+00:03:10,880 --> 00:03:12,640
+nên bằng chứng còn yếu.
+
+47
+00:03:14,090 --> 00:03:19,476
+Khuyến cáo của JBDS: 100 mi li lít G20 với tốc độ 400 mi li lít mỗi giờ,
+
+48
+00:03:19,326 --> 00:03:25,875
+hoặc 200 mi li lít G10 với tốc độ 800 mi li lít mỗi giờ, trong 15 phút. Có bơm thì dùng,
+
+49
+00:03:25,725 --> 00:03:32,057
+nhưng không trì hoãn điều trị vì chờ bơm. Liều cố định theo thể tích và nồng độ để kê
+
+50
+00:03:31,907 --> 00:03:34,020
+đơn đơn giản trong cấp cứu.
+
+51
+00:03:34,220 --> 00:03:38,141
+Một chi tiết kỹ thuật hay bị bỏ qua là khoảng chết của dây:
+
+52
+00:03:37,991 --> 00:03:42,998
+một chai 100 mi li lít G20 thực tế chỉ truyền vào người khoảng 75 mi li lít,
+
+53
+00:03:42,848 --> 00:03:45,490
+tức khoảng 15 g, nên phải treo cả chai.
+
+54
+00:03:45,690 --> 00:03:49,749
+G20 có thể truyền ngắn qua tĩnh mạch ngoại vi lớn trong cấp cứu,
+
+55
+00:03:49,599 --> 00:03:54,941
+nhưng nếu cần truyền tiếp thì chuyển sang đường trung tâm. G10 truyền ngoại vi quá 24
+
+56
+00:03:54,791 --> 00:03:58,605
+giờ thì đổi vị trí. Y lệnh phải ghi cả thể tích lẫn nồng độ,
+
+57
+00:03:58,455 --> 00:04:00,560
+để không truyền hết một túi lớn.
+
+58
+00:04:00,760 --> 00:04:05,412
+Sau 10 phút đo lại; còn dưới 4,0 thì lặp lại liều. Khi hạ dai dẳng,
+
+59
+00:04:05,262 --> 00:04:07,630
+truyền G10 100 mi li lít mỗi giờ.
+
+60
+00:04:07,830 --> 00:04:13,989
+Phác đồ Bộ Y tế 2014 dùng 10 đến 25 g G50, hoặc 50 đến 100 mi li lít G30,
+
+61
+00:04:13,839 --> 00:04:22,220
+tiêm trong 1 đến 3 phút. Đây là khác biệt lớn nhất với hướng dẫn quốc tế. Ở nơi chỉ có G30 hoặc G50,
+
+62
+00:04:22,070 --> 00:04:25,512
+chuyên đề đề xuất dùng liều 15 đến 20 g,
+
+63
+00:04:25,362 --> 00:04:29,710
+tiêm chậm qua tĩnh mạch lớn và theo dõi thoát mạch.
+
+64
+00:04:31,160 --> 00:04:35,373
+Glucagon huy động glycogen ở gan, nên chỉ hiệu quả khi gan còn dự trữ;
+
+65
+00:04:35,223 --> 00:04:40,830
+đồng thời nó kích thích tiết insulin. Hai đặc điểm này quyết định tất cả. Ở người nghiện rượu,
+
+66
+00:04:40,680 --> 00:04:44,487
+bệnh gan, suy dinh dưỡng hay nhịn đói kéo dài, glycogen đã cạn,
+
+67
+00:04:44,337 --> 00:04:47,970
+nên ưu tiên glucose tĩnh mạch. Ở người ngộ độc sulfonylurea,
+
+68
+00:04:47,820 --> 00:04:52,440
+glucagon kích thích tiết thêm insulin, nên Watson và Hall cho rằng nên tránh.
+
+69
+00:04:52,640 --> 00:04:54,211
+So với glucose tĩnh mạch,
+
+70
+00:04:54,061 --> 00:05:00,350
+glucagon tiêm bắp hồi phục chậm hơn khoảng 10 đến 20 phút và thất bại nhiều hơn. Mũi thứ hai gần như vô ích:
+
+71
+00:05:00,200 --> 00:05:05,296
+chỉ 1% người không đáp ứng mũi đầu sẽ đáp ứng mũi hai. Vì vậy JBDS chỉ dùng 1 mi li gam
+
+72
+00:05:05,146 --> 00:05:07,228
+tiêm bắp khi chưa có đường truyền,
+
+73
+00:05:07,078 --> 00:05:09,900
+tiếp tục tìm đường truyền, và chỉ tiêm một lần.
+
+74
+00:05:10,100 --> 00:05:11,302
+Ngoài bệnh viện,
+
+75
+00:05:11,152 --> 00:05:16,957
+thử nghiệm bắt chéo của Rickels năm 2016 trên 75 người típ 1 cho thấy glucagon xịt mũi
+
+76
+00:05:16,807 --> 00:05:19,324
+3 mi li gam không thua kém tiêm bắp:
+
+77
+00:05:19,174 --> 00:05:21,231
+thành công 98,7% so với 100%,
+
+78
+00:05:21,081 --> 00:05:26,689
+thời gian 16 so với 13 phút. Giá trị của nó là người nhà dùng được mà không cần pha
+
+79
+00:05:26,539 --> 00:05:32,015
+thuốc. ADA khuyến cáo kê glucagon cho mọi người dùng insulin hoặc có nguy cơ cao,
+
+80
+00:05:31,865 --> 00:05:32,410
+mức A.
+
+81
+00:05:32,610 --> 00:05:36,389
+Glucagon gây buồn nôn, nôn, và vì lấy glycogen từ gan,
+
+82
+00:05:36,239 --> 00:05:41,160
+sau khi hồi phục người bệnh cần bữa phụ 40 g carbohydrate thay vì 20 g.
+
+83
+00:05:42,610 --> 00:05:47,541
+Đáp ứng với glucose uống chỉ kéo dài dưới 2 giờ trong hạ đường huyết do insulin,
+
+84
+00:05:47,391 --> 00:05:51,127
+nên người bệnh cần ăn ngay. Khi glucose trên 4,0 và đã tỉnh,
+
+85
+00:05:50,977 --> 00:05:54,355
+cho bữa phụ khoảng 20 g carbohydrate tác dụng kéo dài,
+
+86
+00:05:54,205 --> 00:05:58,180
+như 2 cái bánh quy hay 1 lát bánh mì; 40 g nếu đã tiêm glucagon.
+
+87
+00:05:58,380 --> 00:06:02,345
+Sai lầm hay gặp nhất là bỏ mũi insulin kế tiếp. JBDS nhấn mạnh:
+
+88
+00:06:02,195 --> 00:06:04,646
+không bỏ mũi insulin nếu đến giờ tiêm,
+
+89
+00:06:04,496 --> 00:06:09,914
+và không xử trí một chỉ số tăng đơn lẻ bằng insulin nhanh tiêm ngay. Bỏ insulin ở người
+
+90
+00:06:09,764 --> 00:06:11,851
+típ 1 có thể dẫn tới toan ceton,
+
+91
+00:06:11,701 --> 00:06:16,090
+còn chuỗi hạ, bỏ insulin, tăng, tiêm ngay tạo ra dao động glucose lớn.
+
+92
+00:06:16,290 --> 00:06:21,524
+Với người đang truyền insulin tĩnh mạch, đo glucose mỗi 15 phút tới khi trên 4,0,
+
+93
+00:06:21,374 --> 00:06:23,971
+rồi truyền lại sau khi đã xem lại liều,
+
+94
+00:06:23,821 --> 00:06:27,800
+có thể kèm G10 100 mi li lít mỗi giờ hoặc hạ một bậc phác đồ.
+
+95
+00:06:28,000 --> 00:06:30,477
+Phác đồ đã gây cơn phải được xem lại:
+
+96
+00:06:30,327 --> 00:06:34,564
+ADA khuyến cáo xem lại ngay khi glucose dưới 3,9 trong bệnh viện,
+
+97
+00:06:34,414 --> 00:06:40,790
+và đánh giá lại kế hoạch điều trị sau mỗi cơn mức 2 hoặc 3. Theo dõi glucose ít nhất 24 đến 48 giờ.
+
+98
+00:06:42,240 --> 00:06:48,026
+Phần lớn các cơn hạ hết sau một liều glucose. Nhóm còn lại nguy hiểm chính vì cơn đầu đã hết:
+
+99
+00:06:47,876 --> 00:06:50,208
+người bệnh tỉnh, thầy thuốc yên tâm,
+
+100
+00:06:50,058 --> 00:06:55,298
+rồi vài giờ sau người bệnh lại hôn mê. Với insulin tác dụng kéo dài và sulfonylurea,
+
+101
+00:06:55,148 --> 00:06:59,480
+nguy cơ kéo dài 24 đến 36 giờ sau liều cuối, nhất là khi có suy thận.
+
+102
+00:06:59,680 --> 00:07:04,530
+Ngộ độc sulfonylurea còn có cơ chế riêng. Glucose tĩnh mạch nâng glucose máu,
+
+103
+00:07:04,380 --> 00:07:09,291
+nhưng chính glucose lại kích thích tế bào bê ta, đang bị sulfonylurea mở khoá,
+
+104
+00:07:09,141 --> 00:07:10,390
+tiết thêm insulin.
+
+105
+00:07:10,590 --> 00:07:14,011
+Thành một vòng xoắn: càng cho glucose, insulin càng tăng,
+
+106
+00:07:13,861 --> 00:07:16,020
+và cơn hạ tiếp theo càng dễ xảy ra.
+
+107
+00:07:16,220 --> 00:07:19,585
+Octreotide, chất tương tự somatostatin tác dụng dài,
+
+108
+00:07:19,435 --> 00:07:22,861
+gắn vào thụ thể somatostatin típ 2 trên tế bào bê ta,
+
+109
+00:07:22,711 --> 00:07:27,745
+ngăn calci đi vào tế bào và ức chế tiết insulin do sulfonylurea. Nói cách khác,
+
+110
+00:07:27,595 --> 00:07:31,330
+octreotide cắt đúng vòng xoắn mà glucose tĩnh mạch tạo ra.
+
+111
+00:07:32,780 --> 00:07:38,709
+Bằng chứng cho octreotide gồm một thử nghiệm nhỏ và các loạt ca. Thử nghiệm mù đôi của
+
+112
+00:07:38,559 --> 00:07:42,809
+Fasano năm 2008 trên 40 người hạ đường huyết do sulfonylurea:
+
+113
+00:07:42,659 --> 00:07:48,521
+thêm octreotide 75 mi cờ rô gam dưới da một liều làm glucose cao hơn trong 8 giờ đầu,
+
+114
+00:07:48,371 --> 00:07:54,166
+khác biệt trung bình 127 mi li gam mỗi đề xi lít ở giờ 4 đến 8. Nhưng tái phát gặp ở
+
+115
+00:07:54,016 --> 00:07:56,989
+45% nhóm octreotide so với 33% nhóm chứng,
+
+116
+00:07:56,839 --> 00:08:01,760
+và bài báo không báo giá trị p, nên chưa chứng minh được giảm tái phát.
+
+117
+00:08:01,960 --> 00:08:07,583
+Ở trẻ em, tổng quan của Glatstein gom 14 ca dùng octreotide sau khi dextrose thất bại;
+
+118
+00:08:07,433 --> 00:08:13,055
+một nửa tái phát trong 6 đến 17 giờ. Cũng cần nhớ một viên glipizid hay glibenclamid 5
+
+119
+00:08:12,905 --> 00:08:16,110
+mi li gam đã đủ gây hạ có triệu chứng ở trẻ nhỏ.
+
+120
+00:08:16,310 --> 00:08:20,244
+Không hội chuyên ngành nào có khuyến cáo phân mức cho octreotide,
+
+121
+00:08:20,094 --> 00:08:25,832
+và liều giữa các nguồn khác nhau đáng kể. Chuyên đề chọn 50 mi cờ rô gam tiêm dưới da mỗi 6 giờ,
+
+122
+00:08:25,682 --> 00:08:28,160
+tối đa 50 đến 100 mi cờ rô gam mỗi liều,
+
+123
+00:08:28,010 --> 00:08:32,992
+khi hạ do thuốc kích thích tiết insulin tái phát hoặc phải truyền glucose liên tục,
+
+124
+00:08:32,842 --> 00:08:37,940
+kéo dài ít nhất 24 giờ. Sau liều cuối, đo glucose mỗi 15 đến 60 phút trong tới 8 giờ.
+
+125
+00:08:38,140 --> 00:08:41,466
+Với quá liều insulin, octreotide không dùng thường quy,
+
+126
+00:08:41,316 --> 00:08:44,411
+vì thuốc ức chế cả glucagon và hormone tăng trưởng,
+
+127
+00:08:44,261 --> 00:08:47,010
+hai hormone đối kháng mà người bệnh đang cần.
+
+128
+00:08:48,460 --> 00:08:53,840
+Quá liều insulin khác ngộ độc sulfonylurea ở chỗ tế bào bê ta không tham gia;
+
+129
+00:08:53,690 --> 00:08:59,206
+vấn đề chỉ là một kho insulin dưới da giải phóng dần. Tổng quan của Johansen và
+
+130
+00:08:59,056 --> 00:09:01,312
+Christensen năm 2018 gom 45 ca,
+
+131
+00:09:01,162 --> 00:09:03,010
+liều trung vị 900 đơn vị.
+
+132
+00:09:03,210 --> 00:09:05,969
+Glucose truyền liên tục ở 93% các ca,
+
+133
+00:09:05,819 --> 00:09:11,964
+kéo dài trung vị 72 giờ. Thời gian nằm viện với glargine đơn độc là 120 giờ so với 54
+
+134
+00:09:11,814 --> 00:09:14,080
+giờ với insulin tác dụng ngắn.
+
+135
+00:09:14,280 --> 00:09:19,870
+Biến chứng thường gặp nhất là suy giảm ý thức, 73%, và hạ kali, 49%,
+
+136
+00:09:19,720 --> 00:09:22,030
+với trung vị thấp nhất 3,2.
+
+137
+00:09:22,230 --> 00:09:23,538
+Vì vậy theo dõi kali,
+
+138
+00:09:23,388 --> 00:09:28,337
+phosphat và magie phải đi song song với theo dõi glucose. Cắt bỏ mô tại chỗ tiêm có thể
+
+139
+00:09:28,187 --> 00:09:29,606
+cân nhắc ở ca cực nặng,
+
+140
+00:09:29,456 --> 00:09:31,702
+như insulin kéo dài trên 1 500 đơn vị,
+
+141
+00:09:31,552 --> 00:09:35,122
+khi có khối thâm nhiễm và hạ tái phát khó kiểm soát. Ngoài ra,
+
+142
+00:09:34,972 --> 00:09:39,756
+ở người nghiện rượu hay suy dinh dưỡng, cho thiamine cùng lúc hoặc ngay sau glucose,
+
+143
+00:09:39,606 --> 00:09:43,010
+nhưng không để thiamine làm chậm điều chỉnh hạ đường huyết.
+
+144
+00:09:44,460 --> 00:09:49,746
+Tình huống. Một phụ nữ 78 tuổi đái tháo đường típ 2 dùng glibenclamid,
+
+145
+00:09:49,596 --> 00:09:53,121
+tiêu chảy ba ngày, ăn kém, vào viện với GCS 9,
+
+146
+00:09:52,971 --> 00:09:58,184
+glucose 1,8 và tổn thương thận cấp trước thận. Sau 100 mi li lít G20,
+
+147
+00:09:58,034 --> 00:10:01,193
+glucose 6,5 và người bệnh tỉnh hoàn toàn;
+
+148
+00:10:01,043 --> 00:10:05,595
+được truyền G10 100 mi li lít mỗi giờ và bù dịch. Sau 3 giờ,
+
+149
+00:10:05,445 --> 00:10:08,310
+glucose xuống 3,2 dù đang truyền G10.
+
+150
+00:10:08,510 --> 00:10:11,060
+Câu hỏi: bước tiếp theo phù hợp nhất là gì?
+
+151
+00:10:11,260 --> 00:10:13,890
+Quý vị có thể tạm dừng video để suy nghĩ.
+
+152
+00:10:22,490 --> 00:10:24,524
+Đáp án là phương án thứ hai:
+
+153
+00:10:24,374 --> 00:10:30,312
+lặp lại G20 và bắt đầu octreotide 50 mi cờ rô gam dưới da mỗi 6 giờ. Glucose tĩnh mạch
+
+154
+00:10:30,162 --> 00:10:33,878
+đang kích thích tế bào bê ta bị sulfonylurea mở khoá,
+
+155
+00:10:33,728 --> 00:10:36,503
+nên octreotide là điều trị theo cơ chế;
+
+156
+00:10:36,353 --> 00:10:42,357
+glucagon không phải lựa chọn chính. Ngừng glibenclamid, theo dõi 36 giờ vì có suy thận,
+
+157
+00:10:42,207 --> 00:10:48,010
+và khi ra viện đổi sang thuốc ít gây hạ đường huyết, báo cho tuyến chăm sóc ban đầu.
+
+158
+00:10:49,460 --> 00:10:54,737
+Tóm lại phần ba. Người tỉnh dùng 15 đến 20 g glucose uống, đo lại sau 10 đến 15 phút,
+
+159
+00:10:54,587 --> 00:10:57,210
+tối đa ba lần, và tránh điều trị quá tay.
+
+160
+00:10:57,410 --> 00:11:05,156
+Người không uống được dùng 100 mi li lít G20 hoặc 200 mi li lít G10 trong 15 phút,
+
+161
+00:11:05,006 --> 00:11:08,120
+hạn chế G50 vì nguy cơ mạch máu.
+
+162
+00:11:08,320 --> 00:11:11,620
+Glucagon chỉ dùng khi chưa có đường truyền, một lần,
+
+163
+00:11:11,470 --> 00:11:14,710
+và tránh khi ngộ độc sulfonylurea hay cạn glycogen.
+
+164
+00:11:14,910 --> 00:11:21,060
+Hết cơn rồi thì không bỏ mũi insulin kế tiếp, xem lại phác đồ và theo dõi 24 đến 48 giờ.
+
+165
+00:11:21,260 --> 00:11:26,407
+Với sulfonylurea tái hạ, octreotide cắt vòng xoắn; với quá liều insulin, theo dõi kali,
+
+166
+00:11:26,257 --> 00:11:31,059
+phosphat và magie. Phần bốn sẽ bàn về hạ đường huyết trong hồi sức và áp dụng tại
+
+167
+00:11:30,909 --> 00:11:34,850
+giường. Cảm ơn quý đồng nghiệp đã theo dõi Thư Viện Y Khoa Online.

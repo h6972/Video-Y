@@ -1,0 +1,591 @@
+1
+00:00:04,900 --> 00:00:06,127
+Thưa quý đồng nghiệp,
+
+2
+00:00:05,977 --> 00:00:09,770
+chào mừng quý vị đến với phần cuối của loạt bài Hạ đường huyết cấp cứu.
+
+3
+00:00:09,970 --> 00:00:14,324
+Hạ đường huyết trong hồi sức có hai gương mặt. Gương mặt thứ nhất là do điều trị,
+
+4
+00:00:14,174 --> 00:00:18,268
+khi insulin truyền không còn cân xứng với nguồn glucose, vì nuôi ăn bị ngắt,
+
+5
+00:00:18,118 --> 00:00:22,731
+corticoid được giảm hay thận suy làm insulin tích luỹ. Gương mặt này phòng được. Gương
+
+6
+00:00:22,581 --> 00:00:24,806
+mặt thứ hai là hạ tự phát của bệnh nặng,
+
+7
+00:00:24,656 --> 00:00:29,010
+như nhiễm khuẩn huyết, suy gan, suy thận cấp, là tín hiệu buộc phải tìm bệnh nền.
+
+8
+00:00:29,210 --> 00:00:33,588
+Phần này trình bày tần suất, yếu tố nguy cơ, liên quan với tử vong và cách phòng;
+
+9
+00:00:33,438 --> 00:00:37,920
+rồi ghép mọi thứ thành một lưu đồ tại giường, kèm bảng quy đổi gram sang mi li lít.
+
+10
+00:00:38,120 --> 00:00:41,279
+Cuối cùng là đối chiếu với phác đồ Bộ Y tế 2014,
+
+11
+00:00:41,129 --> 00:00:44,350
+tám sai lầm thường gặp và một tình huống hồi sức.
+
+12
+00:00:45,800 --> 00:00:51,133
+Tần suất hạ đường huyết trong hồi sức phụ thuộc chủ yếu vào mục tiêu glucose.
+
+13
+00:00:50,983 --> 00:00:56,786
+NICE-SUGAR năm 2009 so sánh mục tiêu 4,5 đến 6,0 với mục tiêu từ 10,0 trở xuống trên
+
+14
+00:00:56,636 --> 00:00:59,815
+khoảng 6 000 người bệnh. Hạ đường huyết nặng,
+
+15
+00:00:59,665 --> 00:01:04,796
+từ 2,2 trở xuống, gặp ở 6,8% nhóm kiểm soát chặt so với 0,5% nhóm quy ước,
+
+16
+00:01:04,646 --> 00:01:05,940
+tỷ số chênh 14,7.
+
+17
+00:01:06,140 --> 00:01:12,930
+Tử vong 90 ngày cũng cao hơn ở nhóm kiểm soát chặt, 27,5% so với 24,9%.
+
+18
+00:01:13,130 --> 00:01:14,239
+Ngoài thử nghiệm,
+
+19
+00:01:14,089 --> 00:01:19,147
+Oh's ghi nhận hơn 29% người bệnh toan ceton được điều trị bằng insulin truyền tốc độ cố
+
+20
+00:01:18,997 --> 00:01:24,562
+định bị hạ đường huyết. Bài học này đã khiến hồi sức chuyển trọng tâm sang tránh hạ đường huyết;
+
+21
+00:01:24,412 --> 00:01:28,060
+mục tiêu glucose cụ thể được bàn ở chuyên đề kế tiếp của seri.
+
+22
+00:01:29,510 --> 00:01:34,663
+Krinsley và Grover phân tích 5 365 người bệnh ở một đơn vị hồi sức hỗn hợp. Các yếu tố
+
+23
+00:01:34,513 --> 00:01:37,631
+độc lập của hạ đường huyết nặng gồm đái tháo đường,
+
+24
+00:01:37,481 --> 00:01:39,085
+thở máy, sốc nhiễm khuẩn,
+
+25
+00:01:38,935 --> 00:01:44,845
+giai đoạn áp dụng kiểm soát chặt và điểm APACHE II. Krinsley cũng chỉ ra một nguyên nhân thực hành:
+
+26
+00:01:44,695 --> 00:01:47,870
+tiêm insulin regular dưới da lặp lại gây chồng liều.
+
+27
+00:01:48,070 --> 00:01:53,711
+Phân tích của NICE-SUGAR năm 2012 cho thấy yếu tố mạnh nhất là chính mục tiêu kiểm soát chặt,
+
+28
+00:01:53,561 --> 00:01:58,965
+với tỷ số chênh 24,19 cho hạ vừa. Các yếu tố khác gồm dùng insulin trước khi vào hồi sức,
+
+29
+00:01:58,815 --> 00:02:02,980
+nhiễm khuẩn huyết nặng, chấn thương, đái tháo đường và suy tim mạch.
+
+30
+00:02:03,180 --> 00:02:06,484
+Với hạ nặng, kiểm soát chặt có tỷ số chênh 16,39,
+
+31
+00:02:06,334 --> 00:02:11,570
+kèm dùng glucocorticoid trước đó và suy tim mạch; BMI cao lại là yếu tố bảo vệ.
+
+32
+00:02:13,020 --> 00:02:17,163
+Trong 6 026 người bệnh của NICE-SUGAR, sau hiệu chỉnh đầy đủ,
+
+33
+00:02:17,013 --> 00:02:21,810
+nguy cơ tử vong tăng với tỷ số nguy cơ 1,41 ở người hạ đường huyết vừa.
+
+34
+00:02:22,010 --> 00:02:26,810
+Và 2,10 ở người hạ nặng. Mối liên quan có dạng liều đáp ứng, tồn tại cả ở mức vừa;
+
+35
+00:02:26,660 --> 00:02:32,480
+khoảng thời gian trung vị từ cơn hạ đầu tiên tới tử vong là 7 ngày với hạ vừa và 8 ngày với hạ nặng.
+
+36
+00:02:32,680 --> 00:02:37,293
+Liên quan mạnh nhất ở người hạ nặng khi không dùng insulin, tỷ số nguy cơ 3,84,
+
+37
+00:02:37,143 --> 00:02:41,870
+tức là hạ đường huyết tự phát của bệnh nặng, và ở người tử vong do sốc giãn mạch.
+
+38
+00:02:42,070 --> 00:02:46,917
+Các nghiên cứu quan sát cho kết quả cùng chiều: theo Egi, ở người đang dùng insulin,
+
+39
+00:02:46,767 --> 00:02:52,453
+glucose dưới 54 mi li gam mỗi đề xi lít liên quan tử vong với tỷ số chênh hiệu chỉnh 2,00. Tuy vậy,
+
+40
+00:02:52,303 --> 00:02:57,430
+chính các tác giả NICE-SUGAR kết luận dữ liệu này không chứng minh được quan hệ nhân quả.
+
+41
+00:02:58,880 --> 00:03:02,120
+Câu hỏi then chốt là hạ đường huyết trực tiếp gây tử vong,
+
+42
+00:03:01,970 --> 00:03:05,210
+hay chỉ đánh dấu người bệnh nặng hơn. Theo hướng nhân quả,
+
+43
+00:03:05,060 --> 00:03:08,300
+mối liên quan tăng theo mức độ hạ, tồn tại sau hiệu chỉnh,
+
+44
+00:03:08,150 --> 00:03:12,562
+và có cơ chế sinh học hợp lý như đã nói ở phần một: kích hoạt giao cảm, hạ kali,
+
+45
+00:03:12,412 --> 00:03:14,160
+kéo dài QT, viêm và tăng đông.
+
+46
+00:03:14,360 --> 00:03:19,073
+Theo hướng dấu chỉ điểm, liên quan mạnh nhất ở người hạ nặng mà không dùng insulin,
+
+47
+00:03:18,923 --> 00:03:22,592
+và các yếu tố gây hạ như sốc nhiễm khuẩn, suy tim mạch, suy gan,
+
+48
+00:03:22,442 --> 00:03:28,530
+suy thận cũng chính là yếu tố tử vong. IHSG kết luận không thể tách bạch hoàn toàn bằng nghiên cứu quan sát.
+
+49
+00:03:28,730 --> 00:03:32,944
+Với thực hành, hai cách hiểu dẫn tới cùng một hành động. Nếu là nguyên nhân,
+
+50
+00:03:32,794 --> 00:03:36,526
+cần phòng nó. Nếu là dấu chỉ điểm, cần tìm bệnh nền mà nó báo hiệu,
+
+51
+00:03:36,376 --> 00:03:39,360
+nhất là khi cơn hạ xảy ra ở người không dùng insulin.
+
+52
+00:03:40,810 --> 00:03:45,133
+Phòng ngừa hiệu quả nhất là phòng theo hệ thống. Ở mức khoa phòng,
+
+53
+00:03:44,983 --> 00:03:48,989
+hộp cấp cứu hạ đường huyết là can thiệp đơn giản mà hiệu quả:
+
+54
+00:03:48,839 --> 00:03:54,237
+nâng tỉ lệ cơn được xử trí đúng từ 42% lên 82%. ADA khuyến cáo mọi hệ thống y tế có
+
+55
+00:03:54,087 --> 00:03:56,260
+giao thức xử trí hạ đường huyết.
+
+56
+00:03:56,460 --> 00:03:59,883
+Khoảng cách giữa hướng dẫn và thực hành còn lớn: ở Anh,
+
+57
+00:03:59,733 --> 00:04:03,810
+chỉ 23% người bệnh được đo lại glucose trong 20 phút sau điều trị.
+
+58
+00:04:04,010 --> 00:04:09,752
+Endocrine Society 2023 khuyến cáo chương trình giám sát glucose dựa trên bệnh án điện tử,
+
+59
+00:04:09,602 --> 00:04:12,579
+giúp phát hiện người nguy cơ và cảnh báo sớm;
+
+60
+00:04:12,429 --> 00:04:17,040
+các chương trình này làm giảm hạ đường huyết nặng với tỷ số chênh 0,11.
+
+61
+00:04:17,240 --> 00:04:18,774
+Hai tín hiệu tại giường:
+
+62
+00:04:18,624 --> 00:04:22,465
+glucose lúc đói dưới 5,6 dự báo hạ đường huyết trong 24 giờ tới,
+
+63
+00:04:22,315 --> 00:04:25,868
+là lúc giảm insulin nền; và khi nuôi ăn đường ruột bị ngắt,
+
+64
+00:04:25,718 --> 00:04:29,790
+truyền dextrose tĩnh mạch trong suốt thời gian insulin còn tác dụng.
+
+65
+00:04:31,240 --> 00:04:35,949
+Ghép tất cả thành một trình tự tại giường. Ngưỡng hành động là glucose dưới 4,0 theo JBDS,
+
+66
+00:04:35,799 --> 00:04:39,900
+có hay không có triệu chứng. Việc đầu tiên luôn là đánh giá đường thở, hô hấp,
+
+67
+00:04:39,750 --> 00:04:42,230
+tuần hoàn, ngừng insulin truyền nếu đang chạy,
+
+68
+00:04:42,080 --> 00:04:47,600
+và với người không đái tháo đường chưa rõ nguyên nhân thì lấy mẫu máu tới hạn nếu không làm chậm điều trị.
+
+69
+00:04:47,800 --> 00:04:53,028
+Nhánh A, tỉnh và nuốt được: 15 đến 20 g glucose uống, đo lại sau 10 đến 15 phút,
+
+70
+00:04:52,878 --> 00:04:54,424
+lặp lại tối đa ba lần;
+
+71
+00:04:54,274 --> 00:04:59,755
+sau 30 đến 45 phút vẫn dưới 4,0 thì chuyển glucagon hoặc glucose tĩnh mạch. Nhánh B,
+
+72
+00:04:59,605 --> 00:05:02,358
+lú lẫn còn nuốt: hợp tác thì như nhánh A,
+
+73
+00:05:02,208 --> 00:05:06,610
+không hợp tác thì 2 tuýp gel glucose 40% hoặc glucagon 1 mi li gam.
+
+74
+00:05:06,810 --> 00:05:10,784
+Nhánh C, hôn mê, co giật hoặc rất kích động: gọi hỗ trợ,
+
+75
+00:05:10,634 --> 00:05:14,540
+100 mi li lít G20 hoặc 200 mi li lít G10 trong 15 phút;
+
+76
+00:05:14,390 --> 00:05:20,140
+chưa có đường truyền thì glucagon tiêm bắp một lần. Nhánh D, nhịn ăn: như nhánh C,
+
+77
+00:05:19,990 --> 00:05:24,989
+rồi G10 100 mi li lít mỗi giờ tới khi ăn lại. Nhánh E, nuôi ăn qua ống:
+
+78
+00:05:24,839 --> 00:05:29,360
+carbohydrate qua ống, không bao giờ qua đường nuôi ăn tĩnh mạch.
+
+79
+00:05:29,560 --> 00:05:35,087
+Khi glucose trên 4,0 và đã tỉnh: bữa phụ 20 g, 40 g nếu đã dùng glucagon,
+
+80
+00:05:34,937 --> 00:05:38,990
+không bỏ mũi insulin kế tiếp, theo dõi 24 đến 48 giờ.
+
+81
+00:05:39,190 --> 00:05:45,925
+Với sulfonylurea, insulin kéo dài hoặc suy thận: tiếp tục G10, theo dõi ít nhất 24 giờ,
+
+82
+00:05:45,775 --> 00:05:49,180
+và cân nhắc octreotide khi do sulfonylurea.
+
+83
+00:05:50,630 --> 00:05:55,523
+Ở nhiều khoa tại Việt Nam, G20 không phải lúc nào cũng có,
+
+84
+00:05:55,373 --> 00:06:03,537
+trong khi G30 và G50 phổ biến. Bảng quy đổi này giúp giữ đúng liều dù dùng loại dịch nào. Với G10,
+
+85
+00:06:03,387 --> 00:06:07,708
+15, 20 và 25 g tương ứng 150, 200 và 250 mi li lít;
+
+86
+00:06:07,558 --> 00:06:11,470
+duy trì 100 mi li lít mỗi giờ là 10 g mỗi giờ.
+
+87
+00:06:11,670 --> 00:06:14,601
+Với G20, là 75, 100 và 125 mi li lít;
+
+88
+00:06:14,451 --> 00:06:21,740
+nhớ rằng chai 100 mi li lít thực tế chỉ truyền được khoảng 75 mi li lít do khoảng chết của dây.
+
+89
+00:06:21,940 --> 00:06:26,656
+Với G30, là 50, khoảng 67 và khoảng 83 mi li lít;
+
+90
+00:06:26,506 --> 00:06:30,570
+phác đồ Bộ Y tế dùng 50 đến 100 mi li lít.
+
+91
+00:06:30,770 --> 00:06:35,805
+Với G50, là 30, 40 và 50 mi li lít, chỉ dùng khi không có nồng độ thấp hơn,
+
+92
+00:06:35,655 --> 00:06:42,840
+tiêm chậm qua tĩnh mạch lớn và theo dõi thoát mạch. Quý vị nên kiểm tra lại theo chế phẩm sẵn có tại đơn vị.
+
+93
+00:06:44,290 --> 00:06:48,535
+Phác đồ Bộ Y tế 2014 và hướng dẫn quốc tế thống nhất ở nguyên tắc nền:
+
+94
+00:06:48,385 --> 00:06:52,454
+hạ đường huyết là cấp cứu, ngưỡng 3,9, ưu tiên đường uống khi tỉnh,
+
+95
+00:06:52,304 --> 00:06:56,548
+glucose tĩnh mạch khi không uống được, truyền duy trì tới khi ăn được;
+
+96
+00:06:56,398 --> 00:07:01,403
+lượng duy trì 5 đến 10 g mỗi giờ của Bộ Y tế cũng tương đương G10 100 mi li lít mỗi
+
+97
+00:07:01,253 --> 00:07:06,200
+giờ. Khác biệt nhỏ là Bộ Y tế chưa có ngưỡng 3,0 và dùng glucose uống 10 đến 15 g.
+
+98
+00:07:06,400 --> 00:07:10,115
+Khác biệt lớn nhất là glucose tĩnh mạch:
+
+99
+00:07:09,965 --> 00:07:14,570
+Bộ Y tế dùng G50 hoặc G30 tiêm trong 1 đến 3 phút,
+
+100
+00:07:14,420 --> 00:07:20,630
+còn JBDS ưu tiên G10 hoặc G20 truyền trong 15 phút với liều cố định.
+
+101
+00:07:20,830 --> 00:07:22,702
+Khác biệt thứ hai là glucagon:
+
+102
+00:07:22,552 --> 00:07:27,007
+Bộ Y tế coi phối hợp glucagon với glucose tĩnh mạch là tốt nhất ở thể nặng,
+
+103
+00:07:26,857 --> 00:07:31,140
+còn quốc tế chỉ dùng glucagon khi chưa có đường truyền và không lặp lại.
+
+104
+00:07:31,340 --> 00:07:34,366
+Khác biệt thứ ba là những nội dung Bộ Y tế chưa có:
+
+105
+00:07:34,216 --> 00:07:38,370
+hạ kéo dài do sulfonylurea và octreotide, thiamine ở người nghiện rượu,
+
+106
+00:07:38,220 --> 00:07:41,810
+và cách đánh giá hạ đường huyết ở người không đái tháo đường.
+
+107
+00:07:42,010 --> 00:07:42,701
+Cuối cùng,
+
+108
+00:07:42,551 --> 00:07:47,194
+hiệu ứng Somogyi có mục riêng trong phác đồ Bộ Y tế nhưng không xuất hiện trong các
+
+109
+00:07:47,044 --> 00:07:48,709
+hướng dẫn quốc tế hiện hành,
+
+110
+00:07:48,559 --> 00:07:53,418
+nên nên được xem như một khái niệm lịch sử và áp dụng thận trọng. Phần lớn khác biệt là
+
+111
+00:07:53,268 --> 00:07:54,988
+do phác đồ ban hành năm 2014,
+
+112
+00:07:54,838 --> 00:07:58,560
+trước phân độ ba mức, bản JBDS hiện hành và các dạng glucagon mới.
+
+113
+00:08:00,010 --> 00:08:03,577
+Tám sai lầm thường gặp. Một, chờ triệu chứng mới xử trí,
+
+114
+00:08:03,427 --> 00:08:08,335
+hoặc không đo glucose ở người rối loạn ý thức, say rượu hay nghi đột quỵ. Hai,
+
+115
+00:08:08,185 --> 00:08:13,460
+dùng G50 thường quy qua tĩnh mạch nhỏ, hoặc truyền hết túi G10 lớn vì không đặt bơm.
+
+116
+00:08:13,660 --> 00:08:18,548
+Ba, tiêm glucagon lặp lại, hoặc dùng glucagon cho người ngộ độc sulfonylurea,
+
+117
+00:08:18,398 --> 00:08:20,148
+nghiện rượu, suy gan. Bốn,
+
+118
+00:08:19,998 --> 00:08:24,210
+cho về sớm người hạ do sulfonylurea hoặc insulin tác dụng kéo dài.
+
+119
+00:08:24,410 --> 00:08:24,789
+Năm,
+
+120
+00:08:24,639 --> 00:08:29,882
+bỏ mũi insulin kế tiếp rồi xử trí tăng đường huyết dội ngược bằng insulin tiêm ngay. Sáu,
+
+121
+00:08:29,732 --> 00:08:32,000
+ngừng nuôi ăn mà không chỉnh insulin.
+
+122
+00:08:32,200 --> 00:08:35,876
+Bảy, không lấy mẫu máu tới hạn ở người không đái tháo đường. Và tám,
+
+123
+00:08:35,726 --> 00:08:37,950
+không đo lại glucose sau 10 đến 15 phút.
+
+124
+00:08:39,400 --> 00:08:44,601
+Tình huống cuối. Một nam giới 64 tuổi sốc nhiễm khuẩn do viêm phổi, đang thở máy,
+
+125
+00:08:44,451 --> 00:08:49,279
+dùng noradrenalin, hydrocortisone và insulin truyền tĩnh mạch theo phác đồ,
+
+126
+00:08:49,129 --> 00:08:53,395
+nuôi ăn qua ống liên tục. Nuôi ăn được ngừng 6 giờ để mở khí quản,
+
+127
+00:08:53,245 --> 00:08:56,700
+nhưng tốc độ insulin giữ nguyên. Glucose đo được 2,6.
+
+128
+00:08:56,900 --> 00:09:00,170
+Câu hỏi: xử trí ngay là gì, và nguyên nhân gốc là gì?
+
+129
+00:09:00,370 --> 00:09:03,080
+Quý vị có thể tạm dừng video để suy nghĩ.
+
+130
+00:09:11,680 --> 00:09:17,121
+Đáp án là phương án thứ hai. Ngừng insulin, truyền 100 mi li lít G20 trong 15 phút,
+
+131
+00:09:16,971 --> 00:09:22,158
+đo glucose mỗi 15 phút tới khi trên 4,0; rồi truyền lại insulin ở bậc thấp hơn,
+
+132
+00:09:22,008 --> 00:09:27,449
+kèm G10 100 mi li lít mỗi giờ cho tới khi nuôi ăn lại. Nguyên nhân là lỗi hệ thống:
+
+133
+00:09:27,299 --> 00:09:30,191
+ngừng nguồn glucose mà không chỉnh insulin,
+
+134
+00:09:30,041 --> 00:09:33,633
+trên một người có sẵn nhiều yếu tố nguy cơ là thở máy,
+
+135
+00:09:33,483 --> 00:09:39,881
+sốc nhiễm khuẩn và corticoid. Cách phòng hiệu quả nhất là giao thức gắn insulin với nguồn glucose:
+
+136
+00:09:39,731 --> 00:09:43,770
+mỗi khi ngừng nuôi ăn, hoặc giảm insulin, hoặc thêm dextrose.
+
+137
+00:09:45,220 --> 00:09:50,010
+Khép lại loạt bài với năm thông điệp. Một, trong bệnh viện, glucose dưới 4,0 là cấp cứu,
+
+138
+00:09:49,860 --> 00:09:54,650
+và 4,0 đến 6,0 lặp lại ở người dùng insulin là tín hiệu báo trước; đừng chờ triệu chứng.
+
+139
+00:09:54,850 --> 00:09:59,400
+Hai, ở người không đái tháo đường, mẫu máu tới hạn lấy trong cơn quyết định chẩn đoán.
+
+140
+00:09:59,600 --> 00:10:03,016
+Ba, người tỉnh dùng 15 đến 20 g glucose uống;
+
+141
+00:10:02,866 --> 00:10:07,951
+người không uống được dùng 100 mi li lít G20 hoặc 200 mi li lít G10;
+
+142
+00:10:07,801 --> 00:10:13,830
+luôn đo lại sau 10 đến 15 phút, và glucagon chỉ một lần khi chưa có đường truyền.
+
+143
+00:10:14,030 --> 00:10:19,861
+Bốn, với sulfonylurea và insulin kéo dài, theo dõi ít nhất 24 giờ, cân nhắc octreotide,
+
+144
+00:10:19,711 --> 00:10:23,060
+không cho về sớm và không bỏ mũi insulin kế tiếp.
+
+145
+00:10:23,260 --> 00:10:26,111
+Năm, trong hồi sức, gắn insulin với nguồn glucose,
+
+146
+00:10:25,961 --> 00:10:30,757
+và coi hạ đường huyết tự phát ở người bệnh nặng là tín hiệu tìm bệnh nền. Chuyên đề kế
+
+147
+00:10:30,607 --> 00:10:35,457
+tiếp của seri sẽ bàn về kiểm soát đường huyết ở người bệnh nặng. Cảm ơn quý đồng nghiệp
+
+148
+00:10:35,307 --> 00:10:38,320
+đã theo dõi trọn loạt bài của Thư Viện Y Khoa Online.

@@ -1,0 +1,58 @@
+[
+ {
+  "out": "thumbs/hdh-phan-1.png",
+  "hook": "BỐN<br>LÀ SÀN",
+  "line2": "Định nghĩa · phòng vệ · hậu quả",
+  "chips": [
+   "&lt; 3,9 cảnh báo",
+   "84% có cơn báo trước"
+  ],
+  "badge": "PHẦN 1/4",
+  "tag": "Định nghĩa",
+  "img": null,
+  "c": "teal",
+  "art": "<svg width=\"620\" height=\"560\" viewBox=\"0 0 620 560\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M310 40 C390 160 480 250 480 350 C480 450 400 520 310 520 C220 520 140 450 140 350 C140 250 230 160 310 40Z\" fill=\"rgba(248,113,113,.14)\" stroke=\"#fca5a5\" stroke-width=\"8\"/><circle cx=\"310\" cy=\"355\" r=\"105\" fill=\"#14b8a6\" stroke=\"#fff\" stroke-width=\"6\"/><text x=\"310\" y=\"382\" text-anchor=\"middle\" font-family=\"Arial\" font-weight=\"800\" font-size=\"80\" fill=\"#fff\">4,0</text><text x=\"310\" y=\"200\" text-anchor=\"middle\" font-family=\"Arial\" font-weight=\"800\" font-size=\"46\" fill=\"#fee2e2\">mmol/L</text></svg>"
+ },
+ {
+  "out": "thumbs/hdh-phan-2.png",
+  "hook": "LẤY MÁU<br>TRƯỚC ĐÃ",
+  "line2": "Nguyên nhân · mẫu máu tới hạn",
+  "chips": [
+   "C-peptid",
+   "6 bẫy chẩn đoán"
+  ],
+  "badge": "PHẦN 2/4",
+  "tag": "Chẩn đoán",
+  "img": null,
+  "c": "violet",
+  "art": "<svg width=\"620\" height=\"560\" viewBox=\"0 0 620 560\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M310 40 C390 160 480 250 480 350 C480 450 400 520 310 520 C220 520 140 450 140 350 C140 250 230 160 310 40Z\" fill=\"rgba(248,113,113,.14)\" stroke=\"#fca5a5\" stroke-width=\"8\"/><circle cx=\"310\" cy=\"355\" r=\"105\" fill=\"#8b5cf6\" stroke=\"#fff\" stroke-width=\"6\"/><text x=\"310\" y=\"382\" text-anchor=\"middle\" font-family=\"Arial\" font-weight=\"800\" font-size=\"80\" fill=\"#fff\">2,2</text><text x=\"310\" y=\"200\" text-anchor=\"middle\" font-family=\"Arial\" font-weight=\"800\" font-size=\"46\" fill=\"#fee2e2\">glucose</text></svg>"
+ },
+ {
+  "out": "thumbs/hdh-phan-3.png",
+  "hook": "G50<br>HAY G10?",
+  "line2": "Cơn hạ · kéo dài · ngộ độc",
+  "chips": [
+   "100 mL G20",
+   "Octreotide 50 μg"
+  ],
+  "badge": "PHẦN 3/4",
+  "tag": "Xử trí",
+  "img": null,
+  "c": "coral",
+  "art": "<svg width=\"620\" height=\"560\" viewBox=\"0 0 620 560\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M310 40 C390 160 480 250 480 350 C480 450 400 520 310 520 C220 520 140 450 140 350 C140 250 230 160 310 40Z\" fill=\"rgba(248,113,113,.14)\" stroke=\"#fca5a5\" stroke-width=\"8\"/><circle cx=\"310\" cy=\"355\" r=\"105\" fill=\"#f43f5e\" stroke=\"#fff\" stroke-width=\"6\"/><text x=\"310\" y=\"382\" text-anchor=\"middle\" font-family=\"Arial\" font-weight=\"800\" font-size=\"80\" fill=\"#fff\">G10</text><text x=\"310\" y=\"200\" text-anchor=\"middle\" font-family=\"Arial\" font-weight=\"800\" font-size=\"46\" fill=\"#fee2e2\">15 phút</text></svg>"
+ },
+ {
+  "out": "thumbs/hdh-phan-4.png",
+  "hook": "2,6 KHI<br>NGỪNG ĂN",
+  "line2": "Hồi sức · lưu đồ tại giường",
+  "chips": [
+   "NICE-SUGAR",
+   "8 sai lầm"
+  ],
+  "badge": "PHẦN 4/4",
+  "tag": "Hồi sức",
+  "img": null,
+  "c": "amber",
+  "art": "<svg width=\"620\" height=\"560\" viewBox=\"0 0 620 560\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M310 40 C390 160 480 250 480 350 C480 450 400 520 310 520 C220 520 140 450 140 350 C140 250 230 160 310 40Z\" fill=\"rgba(248,113,113,.14)\" stroke=\"#fca5a5\" stroke-width=\"8\"/><circle cx=\"310\" cy=\"355\" r=\"105\" fill=\"#f59e0b\" stroke=\"#fff\" stroke-width=\"6\"/><text x=\"310\" y=\"382\" text-anchor=\"middle\" font-family=\"Arial\" font-weight=\"800\" font-size=\"64\" fill=\"#fff\">6 giờ</text><text x=\"310\" y=\"200\" text-anchor=\"middle\" font-family=\"Arial\" font-weight=\"800\" font-size=\"46\" fill=\"#fee2e2\">nhịn ăn</text></svg>"
+ }
+]

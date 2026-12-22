@@ -1,0 +1,543 @@
+1
+00:00:04,900 --> 00:00:06,065
+Thưa quý đồng nghiệp,
+
+2
+00:00:05,915 --> 00:00:09,450
+chào mừng quý vị đến với phần hai của loạt bài Hạ đường huyết cấp cứu.
+
+3
+00:00:09,650 --> 00:00:13,839
+Phần này bắt đầu với người đái tháo đường: thuốc nào gây hạ, ai có nguy cơ cao,
+
+4
+00:00:13,689 --> 00:00:18,440
+và vì sao nhiều cơn hạ trong bệnh viện bắt nguồn từ cách hệ thống vận hành hơn là từ bệnh.
+
+5
+00:00:18,640 --> 00:00:22,904
+Sau đó là người không đái tháo đường, với cách phân loại theo bối cảnh và ceton,
+
+6
+00:00:22,754 --> 00:00:26,710
+và mẫu máu tới hạn, xét nghiệm quyết định chẩn đoán nếu được lấy đúng lúc.
+
+7
+00:00:26,910 --> 00:00:32,673
+Cuối phần là các bẫy chẩn đoán, năm nhánh xử trí của JBDS, và câu hỏi theo dõi bao lâu,
+
+8
+00:00:32,523 --> 00:00:33,060
+ở đâu.
+
+9
+00:00:34,510 --> 00:00:36,159
+Ở người đái tháo đường,
+
+10
+00:00:36,009 --> 00:00:41,437
+hạ đường huyết có ý nghĩa lâm sàng gần như chỉ xảy ra với ba nhóm thuốc: insulin,
+
+11
+00:00:41,287 --> 00:00:44,825
+sulfonylurea và meglitinid. Metformin, ức chế DPP-4,
+
+12
+00:00:44,675 --> 00:00:50,169
+ức chế SGLT2 hay đồng vận GLP-1 dùng đơn độc ít gây hạ. Vì vậy câu hỏi đầu tiên là
+
+13
+00:00:50,019 --> 00:00:52,124
+người bệnh đang dùng thuốc gì,
+
+14
+00:00:51,974 --> 00:00:54,600
+liều bao nhiêu, và có gì vừa thay đổi.
+
+15
+00:00:54,800 --> 00:00:58,088
+ADA xếp vào nhóm nguy cơ cao khi có một yếu tố chính:
+
+16
+00:00:57,938 --> 00:01:03,003
+cơn mức 2 hoặc 3 trong 3 đến 6 tháng gần đây, insulin tích cực, suy giảm nhận biết,
+
+17
+00:01:02,853 --> 00:01:07,030
+suy thận, sa sút trí tuệ, hay các yếu tố xã hội như thiếu thực phẩm.
+
+18
+00:01:07,230 --> 00:01:11,867
+JBDS bổ sung các yếu tố nội viện: suy gan nặng, suy thận kể cả lọc máu,
+
+19
+00:01:11,717 --> 00:01:15,785
+nhiễm khuẩn huyết, và các bệnh nội tiết như Addison, suy giáp,
+
+20
+00:01:15,635 --> 00:01:19,451
+suy tuyến yên. Trên khoa nội và ngoại ở Anh, tuổi trên 75,
+
+21
+00:01:19,301 --> 00:01:22,800
+natri dưới 125 và albumin thấp cũng là yếu tố dự báo.
+
+22
+00:01:23,000 --> 00:01:28,030
+Trong tất cả, tiền sử hạ đường huyết, nhất là mức 2 và 3, là yếu tố dự báo mạnh nhất.
+
+23
+00:01:29,480 --> 00:01:34,661
+Nhiều nguyên nhân hạ đường huyết trong bệnh viện bắt nguồn từ cách hệ thống vận hành.
+
+24
+00:01:34,511 --> 00:01:36,732
+Đứng đầu là sai sót kê đơn insulin:
+
+25
+00:01:36,582 --> 00:01:41,644
+viết tắt chữ U bị đọc thành số 0, nên 4 đơn vị thành 40; nhầm tên insulin với liều,
+
+26
+00:01:41,494 --> 00:01:43,657
+như Humalog Mix25 thành 25 đơn vị;
+
+27
+00:01:43,507 --> 00:01:49,220
+lạm dụng liều tiêm ngay. Cả nhầm phác đồ điều trị tăng kali với phác đồ kiểm soát đường huyết.
+
+28
+00:01:49,420 --> 00:01:53,715
+Nhóm thứ hai là mất cân bằng giữa insulin và nguồn glucose: bỏ hoặc trễ bữa,
+
+29
+00:01:53,565 --> 00:01:57,370
+nhịn ăn chờ thủ thuật, ngừng nuôi ăn qua ống hay nuôi ăn tĩnh mạch,
+
+30
+00:01:57,220 --> 00:01:59,170
+truyền insulin không kèm glucose.
+
+31
+00:01:59,370 --> 00:02:04,396
+Nhóm thứ ba là nhu cầu insulin giảm: ngừng hoặc giảm corticoid, hồi phục sau bệnh cấp,
+
+32
+00:02:04,246 --> 00:02:05,360
+vận động trở lại.
+
+33
+00:02:05,560 --> 00:02:07,877
+Và một nguyên nhân hay bị bỏ sót:
+
+34
+00:02:07,727 --> 00:02:13,655
+tương tác giữa sulfonylurea và kháng sinh. Fluoroquinolon, clarithromycin, cotrimoxazol,
+
+35
+00:02:13,505 --> 00:02:19,368
+metronidazol và fluconazol có thể làm tăng mạnh tác dụng của sulfonylurea. Khi kê kháng
+
+36
+00:02:19,218 --> 00:02:22,126
+sinh cho người cao tuổi dùng sulfonylurea,
+
+37
+00:02:21,976 --> 00:02:23,505
+nhất là khi suy thận,
+
+38
+00:02:23,355 --> 00:02:27,970
+cần cân nhắc giảm hoặc tạm ngừng sulfonylurea và đo glucose dày hơn.
+
+39
+00:02:29,420 --> 00:02:31,217
+Ở người không đái tháo đường,
+
+40
+00:02:31,067 --> 00:02:34,966
+Watson và Edlow đề xuất một cách phân loại hợp với tư duy cấp cứu:
+
+41
+00:02:34,816 --> 00:02:36,272
+trước hết hỏi bối cảnh,
+
+42
+00:02:36,122 --> 00:02:41,043
+rồi hỏi có ceton hay không. Insulin vừa đẩy glucose vào tế bào vừa ức chế tạo ceton,
+
+43
+00:02:40,893 --> 00:02:46,382
+nên hạ đường huyết do tăng insulin thường không có ceton. Nhóm phơi nhiễm ngoại sinh gồm rượu,
+
+44
+00:02:46,232 --> 00:02:50,414
+có ceton, và các thuốc kích thích tiết insulin, quinin, fluoroquinolon,
+
+45
+00:02:50,264 --> 00:02:54,390
+không có ceton. Mọi người say rượu ở cấp cứu đều phải được đo glucose.
+
+46
+00:02:54,590 --> 00:02:58,585
+Nhóm bệnh đi kèm gồm nhiễm khuẩn huyết, suy tạng, thiếu hormone và nhịn đói,
+
+47
+00:02:58,435 --> 00:03:02,937
+đều có ceton vì cơ thể thiếu nhiên liệu. Hạ đường huyết tự phát ở người bệnh nặng phải
+
+48
+00:03:02,787 --> 00:03:04,708
+được xem như dấu hiệu tìm bệnh nền;
+
+49
+00:03:04,558 --> 00:03:09,160
+trong nhiễm khuẩn huyết, nhớ tới suy thượng thận do etomidat hay xuất huyết thượng thận.
+
+50
+00:03:09,360 --> 00:03:14,069
+Ở người bề ngoài khoẻ mạnh, nghĩ tới u tiết insulin, hạ đường huyết sau nối vị – tràng,
+
+51
+00:03:13,919 --> 00:03:17,475
+u ngoài tế bào tiểu đảo, và luôn nghĩ tới hạ đường huyết giả tạo,
+
+52
+00:03:17,325 --> 00:03:22,453
+tức người bệnh tự dùng hoặc bị cho dùng insulin hay thuốc kích thích tiết insulin. Ở người già,
+
+53
+00:03:22,303 --> 00:03:25,440
+nguyên nhân có thể chỉ là uống nhầm thuốc của người khác.
+
+54
+00:03:26,890 --> 00:03:30,818
+Ở người không đái tháo đường có hạ đường huyết chưa rõ nguyên nhân,
+
+55
+00:03:30,668 --> 00:03:35,554
+thời điểm quan trọng nhất của toàn bộ quá trình chẩn đoán là vài phút trước khi tiêm
+
+56
+00:03:35,404 --> 00:03:40,459
+glucose. Endocrine Society khuyến cáo trong cơn tự phát lấy máu đo glucose huyết tương,
+
+57
+00:03:40,309 --> 00:03:43,335
+insulin, C-peptid, proinsulin, beta hydroxybutyrat,
+
+58
+00:03:43,185 --> 00:03:45,590
+và sàng lọc thuốc hạ glucose đường uống.
+
+59
+00:03:45,790 --> 00:03:50,660
+Sau đó tiêm tĩnh mạch 1,0 mi li gam glucagon và theo dõi đáp ứng glucose.
+
+60
+00:03:50,860 --> 00:03:55,376
+Lý do là lúc glucose đang thấp, các chỉ số này phản ánh đúng cơ chế gây bệnh;
+
+61
+00:03:55,226 --> 00:04:00,139
+sau khi glucose được nâng lên, chúng thay đổi và cơ hội chẩn đoán mất đi. Tất nhiên,
+
+62
+00:03:59,989 --> 00:04:02,690
+không được để việc lấy máu làm chậm điều trị.
+
+63
+00:04:02,890 --> 00:04:09,672
+Glatstein nhấn mạnh rằng chỉ dấu duy nhất phân biệt insulin ngoại sinh với sulfonylurea là C-peptid thấp,
+
+64
+00:04:09,522 --> 00:04:12,640
+nên mẫu máu phải có đủ cả insulin lẫn C-peptid.
+
+65
+00:04:14,090 --> 00:04:18,033
+Đơn vị ở đây: insulin tính bằng mi cờ rô đơn vị mỗi mi li lít,
+
+66
+00:04:17,883 --> 00:04:19,991
+C-peptid bằng na nô mol mỗi lít,
+
+67
+00:04:19,841 --> 00:04:25,191
+đáp ứng glucagon bằng mi li gam mỗi đề xi lít. Insulin cao kèm C-peptid thấp nghĩa là
+
+68
+00:04:25,041 --> 00:04:26,720
+insulin đến từ bên ngoài.
+
+69
+00:04:26,920 --> 00:04:31,646
+Insulin cao kèm C-peptid và proinsulin cao nghĩa là tế bào bê ta đang tiết;
+
+70
+00:04:31,496 --> 00:04:35,550
+lúc đó sàng lọc thuốc phân biệt sulfonylurea với u tiết insulin.
+
+71
+00:04:35,750 --> 00:04:41,858
+Insulin thấp, beta hydroxybutyrat thấp mà vẫn đáp ứng glucagon gợi ý cơ chế qua IGF,
+
+72
+00:04:41,708 --> 00:04:43,844
+như u ngoài tế bào tiểu đảo;
+
+73
+00:04:43,694 --> 00:04:49,944
+tỷ số IGF-2 trên IGF-1 từ 10 trở lên có giá trị chẩn đoán. Beta hydroxybutyrat thấp và
+
+74
+00:04:49,794 --> 00:04:57,250
+glucose tăng sau glucagon có nghĩa là insulin hoặc IGF đang ức chế tạo ceton và giữ glycogen trong gan.
+
+75
+00:04:57,450 --> 00:04:58,575
+Còn insulin thấp,
+
+76
+00:04:58,425 --> 00:05:03,510
+beta hydroxybutyrat cao và không đáp ứng glucagon là hạ đường huyết không qua insulin:
+
+77
+00:05:03,360 --> 00:05:05,920
+nhịn đói, rượu, suy gan hay thiếu hormone.
+
+78
+00:05:07,370 --> 00:05:09,779
+Có sáu bẫy chẩn đoán thường gặp. Thứ nhất,
+
+79
+00:05:09,629 --> 00:05:12,522
+không có triệu chứng không loại trừ hạ đường huyết,
+
+80
+00:05:12,372 --> 00:05:15,802
+ở người suy giảm nhận biết hay đang dùng chẹn bê ta. Thứ hai,
+
+81
+00:05:15,652 --> 00:05:20,320
+CGM có thể báo thấp giả do đè lên cảm biến khi ngủ, nên luôn đo xác nhận tại giường.
+
+82
+00:05:20,520 --> 00:05:24,503
+Thứ ba, người vốn kiểm soát kém có triệu chứng mà glucose trên 4,0:
+
+83
+00:05:24,353 --> 00:05:29,194
+JBDS ghi nhận không có bằng chứng ngưỡng bị dịch lên, nên chỉ cần bữa phụ. Thứ tư,
+
+84
+00:05:29,044 --> 00:05:30,223
+và nguy hiểm nhất:
+
+85
+00:05:30,073 --> 00:05:35,200
+cơn đầu đã hết nhưng tái phát sau vài giờ với sulfonylurea và insulin tác dụng kéo dài.
+
+86
+00:05:35,400 --> 00:05:39,812
+Thứ năm, người già biểu hiện kín đáo. Và thứ sáu, ở người không đái tháo đường,
+
+87
+00:05:39,662 --> 00:05:44,505
+làm thăm dò khi chưa có tam chứng Whipple vừa tốn kém vừa có thể gây hại. Hai chẩn đoán
+
+88
+00:05:44,355 --> 00:05:47,310
+phân biệt phải nhớ ở cấp cứu là say rượu và đột quỵ.
+
+89
+00:05:48,760 --> 00:05:52,471
+JBDS chia người bệnh thành năm nhánh theo tri giác và đường ăn,
+
+90
+00:05:52,321 --> 00:05:57,389
+và đây là khung xử trí sẽ dùng ở phần ba. Nhánh A là người tỉnh, định hướng, nuốt được:
+
+91
+00:05:57,239 --> 00:05:58,350
+cho glucose uống.
+
+92
+00:05:58,550 --> 00:06:02,793
+Nhánh B là người tỉnh nhưng lú lẫn, không hợp tác hay kích động, còn nuốt được:
+
+93
+00:06:02,643 --> 00:06:04,140
+gel glucose hoặc glucagon.
+
+94
+00:06:04,340 --> 00:06:08,810
+Nhánh C là người bất tỉnh, hôn mê, co giật hoặc rất hung hăng: glucose tĩnh mạch.
+
+95
+00:06:09,010 --> 00:06:11,262
+Nhánh D là người đang nhịn ăn hoàn toàn,
+
+96
+00:06:11,112 --> 00:06:14,994
+và nhánh E là người nuôi ăn qua ống hay nuôi ăn tĩnh mạch. Với nhánh E,
+
+97
+00:06:14,844 --> 00:06:18,200
+không bao giờ bơm thuốc điều trị qua đường nuôi ăn tĩnh mạch.
+
+98
+00:06:19,650 --> 00:06:25,613
+Thời gian theo dõi phụ thuộc trước hết vào thuốc gây hạ. Quá liều insulin tác dụng kéo
+
+99
+00:06:25,463 --> 00:06:28,992
+dài hoặc sulfonylurea cần theo dõi ít nhất 24 giờ;
+
+100
+00:06:28,842 --> 00:06:34,670
+JBDS lưu ý nguy cơ có thể kéo dài 24 đến 36 giờ sau liều cuối, nhất là khi suy thận.
+
+101
+00:06:34,870 --> 00:06:38,833
+Quá liều insulin tác dụng ngắn hoặc trung bình cần theo dõi 6 giờ,
+
+102
+00:06:38,683 --> 00:06:40,220
+và nhập viện nếu còn hạ.
+
+103
+00:06:40,420 --> 00:06:45,088
+Hall cho rằng người quá liều sulfonylurea không triệu chứng có thể theo dõi 12 giờ,
+
+104
+00:06:44,938 --> 00:06:49,660
+và nên tránh truyền dextrose dự phòng vì có thể làm chậm thời điểm khởi phát cơn hạ.
+
+105
+00:06:49,510 --> 00:06:50,966
+Khi các nguồn khác nhau,
+
+106
+00:06:50,816 --> 00:06:53,633
+cách an toàn là chọn mốc dài hơn khi có suy thận,
+
+107
+00:06:53,483 --> 00:06:55,810
+dạng phóng thích chậm hoặc đã có cơn hạ.
+
+108
+00:06:56,010 --> 00:06:59,073
+Với người bề ngoài khoẻ mạnh có hạ đường huyết tự phát,
+
+109
+00:06:58,923 --> 00:07:02,622
+Watson và Edlow chỉ cho về khi đủ tám tiêu chuẩn, gồm ăn uống được,
+
+110
+00:07:02,472 --> 00:07:06,701
+chức năng gan thận ở mức nền, có người hỗ trợ tin cậy và có hẹn tái khám sớm;
+
+111
+00:07:06,551 --> 00:07:07,760
+không thì nhập viện.
+
+112
+00:07:09,210 --> 00:07:13,824
+Tình huống. Một phụ nữ 32 tuổi, nhân viên y tế, không mắc đái tháo đường,
+
+113
+00:07:13,674 --> 00:07:18,654
+ba lần vào cấp cứu vì lú lẫn với glucose 2,2, hết triệu chứng sau tiêm glucose,
+
+114
+00:07:18,504 --> 00:07:21,222
+tức đã đủ tam chứng Whipple. Ở lần thứ tư,
+
+115
+00:07:21,072 --> 00:07:25,563
+thầy thuốc lấy mẫu máu tới hạn trước khi tiêm glucose: insulin rất cao,
+
+116
+00:07:25,413 --> 00:07:29,416
+C-peptid dưới 0,2, proinsulin dưới 5, beta hydroxybutyrat thấp,
+
+117
+00:07:29,266 --> 00:07:31,250
+sàng lọc sulfonylurea âm tính.
+
+118
+00:07:31,450 --> 00:07:34,640
+Câu hỏi: mẫu hình này phù hợp nhất với chẩn đoán nào?
+
+119
+00:07:34,840 --> 00:07:37,710
+Quý vị có thể tạm dừng video để suy nghĩ.
+
+120
+00:07:46,310 --> 00:07:47,995
+Đáp án là phương án thứ ba,
+
+121
+00:07:47,845 --> 00:07:52,656
+insulin ngoại sinh. Insulin cao nhưng C-peptid và proinsulin thấp nghĩa là insulin
+
+122
+00:07:52,506 --> 00:07:56,464
+không do tế bào bê ta tiết ra. Nếu C-peptid và proinsulin cũng cao,
+
+123
+00:07:56,314 --> 00:07:59,136
+sàng lọc thuốc âm tính sẽ gợi ý u tiết insulin,
+
+124
+00:07:58,986 --> 00:08:04,081
+còn dương tính gợi ý thuốc hạ glucose đường uống. Bài học là mẫu máu tới hạn chỉ có giá
+
+125
+00:08:03,931 --> 00:08:05,332
+trị nếu lấy trong cơn,
+
+126
+00:08:05,182 --> 00:08:10,050
+và hạ đường huyết giả tạo cần được tiếp cận tế nhị, ưu tiên an toàn của người bệnh.
+
+127
+00:08:11,500 --> 00:08:16,420
+Tóm lại phần hai. Ở người đái tháo đường, hạ đường huyết gần như chỉ do insulin,
+
+128
+00:08:16,270 --> 00:08:21,250
+sulfonylurea và meglitinid, và tiền sử hạ đường huyết là yếu tố dự báo mạnh nhất.
+
+129
+00:08:21,450 --> 00:08:25,294
+Nhiều cơn trong bệnh viện đến từ lỗi hệ thống: sai sót kê đơn,
+
+130
+00:08:25,144 --> 00:08:30,240
+insulin vẫn chạy khi nguồn glucose ngừng, và tương tác sulfonylurea với kháng sinh.
+
+131
+00:08:30,440 --> 00:08:33,599
+Ở người không đái tháo đường, hỏi bối cảnh rồi hỏi ceton,
+
+132
+00:08:33,449 --> 00:08:35,710
+và luôn nghĩ tới hạ đường huyết giả tạo.
+
+133
+00:08:35,910 --> 00:08:41,260
+Mẫu máu tới hạn phải lấy trong cơn; insulin cao kèm C-peptid thấp là insulin ngoại sinh.
+
+134
+00:08:41,460 --> 00:08:45,436
+Với sulfonylurea và insulin kéo dài, theo dõi ít nhất 24 giờ,
+
+135
+00:08:45,286 --> 00:08:49,010
+tới 36 giờ khi suy thận. Phần ba sẽ đi vào xử trí cơn hạ,
+
+136
+00:08:48,860 --> 00:08:54,090
+hạ kéo dài và ngộ độc. Cảm ơn quý đồng nghiệp đã theo dõi Thư Viện Y Khoa Online.

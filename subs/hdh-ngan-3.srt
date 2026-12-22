@@ -1,0 +1,27 @@
+1
+00:00:00,700 --> 00:00:05,730
+Tiêm glucagon rồi mà glucose vẫn thấp. Có nên tiêm mũi thứ hai?
+
+2
+00:00:07,180 --> 00:00:11,798
+Không. Chỉ 1% người không đáp ứng mũi đầu sẽ đáp ứng mũi hai.
+
+3
+00:00:11,998 --> 00:00:15,534
+Hãy chuyển sang glucose tĩnh mạch. Trong bệnh viện,
+
+4
+00:00:15,384 --> 00:00:19,452
+glucagon chỉ dùng khi chưa có đường truyền, và chỉ một lần.
+
+5
+00:00:19,652 --> 00:00:24,630
+Glucagon cần glycogen gan, nên kém hiệu quả ở người nghiện rượu, suy gan;
+
+6
+00:00:24,480 --> 00:00:26,614
+và nó kích thích tiết insulin,
+
+7
+00:00:26,464 --> 00:00:31,905
+nên nên tránh khi ngộ độc sulfonylurea. Xem trọn bài giảng ở link trong bio nhé!

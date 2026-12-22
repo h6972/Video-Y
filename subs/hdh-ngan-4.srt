@@ -1,0 +1,27 @@
+1
+00:00:00,700 --> 00:00:04,943
+Người không đái tháo đường mà hạ đường huyết. Trước khi tiêm glucose,
+
+2
+00:00:04,793 --> 00:00:06,485
+bạn lấy máu xét nghiệm gì?
+
+3
+00:00:07,935 --> 00:00:14,831
+Mẫu máu tới hạn: insulin, C-peptid, proinsulin, beta hydroxybutyrat và sàng lọc thuốc,
+
+4
+00:00:14,681 --> 00:00:20,479
+lấy khi glucose đang thấp. Sau khi glucose lên, cơ hội chẩn đoán mất đi.
+
+5
+00:00:20,679 --> 00:00:24,901
+Insulin cao mà C-peptid thấp nghĩa là insulin từ bên ngoài,
+
+6
+00:00:24,751 --> 00:00:28,145
+chứ không phải u tiết insulin hay sulfonylurea.
+
+7
+00:00:28,345 --> 00:00:34,494
+Nhưng không bao giờ để việc lấy máu làm chậm điều trị. Xem trọn bài giảng ở link trong bio nhé!
