@@ -94,16 +94,16 @@ Phần 2 loạt Viêm tụy cấp: từ "truyền thật nhiều" đến "vừa 
 
 ⏱️ Mốc thời gian:
 00:00 Mở đầu
-00:38 Từ "truyền thật nhiều" đến "vừa phải theo đích"
-01:30 WATERFALL 2022: tích cực so với vừa phải
-02:23 Dịch nền: Ringer lactate, ít mà đều
-03:20 Đích dịch và nhịp đánh giá lại
-04:14 WATERFALL không trả lời mọi câu hỏi ở hồi sức
-04:47 Giảm đau: đủ, sớm, đánh giá lại thường xuyên
-05:58 Ai vào hồi sức, hỗ trợ cơ quan ra sao
-07:04 24 giờ đầu trên một trang
-07:44 Tình huống: thêm dịch hay vận mạch?
-08:47 Ghi nhớ phần 2
+00:36 Từ "truyền thật nhiều" đến "vừa phải theo đích"
+01:28 WATERFALL 2022: tích cực so với vừa phải
+02:22 Dịch nền: Ringer lactate, ít mà đều
+03:21 Đích dịch và nhịp đánh giá lại
+04:15 WATERFALL không trả lời mọi câu hỏi ở hồi sức
+04:48 Giảm đau: đủ, sớm, đánh giá lại thường xuyên
+06:00 Ai vào hồi sức, hỗ trợ cơ quan ra sao
+07:05 24 giờ đầu trên một trang
+07:43 Tình huống: thêm dịch hay vận mạch?
+08:45 Ghi nhớ phần 2
 
 ⚠️ Video phục vụ mục đích giáo dục cho nhân viên y tế, không thay thế hướng dẫn chính thức và đánh giá lâm sàng. Tình huống trong video là ca minh hoạ. Nguồn: IAP/APA 2025 – hướng dẫn viêm tụy cấp; ACG 2024; SFAR 2022 (hồi sức); WSES 2019; Atlanta sửa đổi 2012; DBC 2012; UEG 2026 (giảm đau); AGA 2020 (hoại tử); ESPEN ICU 2023; WATERFALL 2022 (N Engl J Med); PANTER 2010; TENSION 2018; POINTER 2021; APEC 2020; PONCHO 2015; PYTHON 2014; Petrov 2010; Garg 2019; Boxhoorn 2020 (Lancet).
 
@@ -212,16 +212,16 @@ Phần 4 loạt Viêm tụy cấp: từ mổ mở sớm đến từng bậc, ho�
 
 ⏱️ Mốc thời gian:
 00:00 Mở đầu
-00:37 Từ mổ mở sớm đến từng bậc, hoãn, nội soi
-01:09 PANTER, TENSION, POINTER
-02:04 Step-up: nội khoa trước, rồi từng bậc
-03:11 Người làm hồi sức làm gì trong lúc chờ
-03:45 Viêm tụy do tăng triglycerid
-05:04 Các thể đặc biệt khác
-06:00 Đã bỏ: những thứ không nên làm
-06:43 Xuất viện và theo dõi lâu dài
-07:28 Tình huống: ngày 24, vẫn nhiễm khuẩn huyết
-08:40 Ghi nhớ toàn loạt
+00:35 Từ mổ mở sớm đến từng bậc, hoãn, nội soi
+01:07 PANTER, TENSION, POINTER
+02:02 Step-up: nội khoa trước, rồi từng bậc
+03:09 Người làm hồi sức làm gì trong lúc chờ
+03:43 Viêm tụy do tăng triglycerid
+05:00 Các thể đặc biệt khác
+05:56 Đã bỏ: những thứ không nên làm
+06:37 Xuất viện và theo dõi lâu dài
+07:23 Tình huống: ngày 24, vẫn nhiễm khuẩn huyết
+08:35 Ghi nhớ toàn loạt
 
 ⚠️ Video phục vụ mục đích giáo dục cho nhân viên y tế, không thay thế hướng dẫn chính thức và đánh giá lâm sàng. Tình huống trong video là ca minh hoạ. Nguồn: IAP/APA 2025 – hướng dẫn viêm tụy cấp; ACG 2024; SFAR 2022 (hồi sức); WSES 2019; Atlanta sửa đổi 2012; DBC 2012; UEG 2026 (giảm đau); AGA 2020 (hoại tử); ESPEN ICU 2023; WATERFALL 2022 (N Engl J Med); PANTER 2010; TENSION 2018; POINTER 2021; APEC 2020; PONCHO 2015; PYTHON 2014; Petrov 2010; Garg 2019; Boxhoorn 2020 (Lancet).
 
@@ -369,16 +369,16 @@ Phần 2 loạt Viêm tụy cấp: từ "truyền thật nhiều" đến "vừa 
 
 ⏱️ Nội dung:
 00:00 Mở đầu
-00:38 Từ "truyền thật nhiều" đến "vừa phải theo đích"
-01:30 WATERFALL 2022: tích cực so với vừa phải
-02:23 Dịch nền: Ringer lactate, ít mà đều
-03:20 Đích dịch và nhịp đánh giá lại
-04:14 WATERFALL không trả lời mọi câu hỏi ở hồi sức
-04:47 Giảm đau: đủ, sớm, đánh giá lại thường xuyên
-05:58 Ai vào hồi sức, hỗ trợ cơ quan ra sao
-07:04 24 giờ đầu trên một trang
-07:44 Tình huống: thêm dịch hay vận mạch?
-08:47 Ghi nhớ phần 2
+00:36 Từ "truyền thật nhiều" đến "vừa phải theo đích"
+01:28 WATERFALL 2022: tích cực so với vừa phải
+02:22 Dịch nền: Ringer lactate, ít mà đều
+03:21 Đích dịch và nhịp đánh giá lại
+04:15 WATERFALL không trả lời mọi câu hỏi ở hồi sức
+04:48 Giảm đau: đủ, sớm, đánh giá lại thường xuyên
+06:00 Ai vào hồi sức, hỗ trợ cơ quan ra sao
+07:05 24 giờ đầu trên một trang
+07:43 Tình huống: thêm dịch hay vận mạch?
+08:45 Ghi nhớ phần 2
 
 📖 Nguồn: IAP/APA 2025 – hướng dẫn viêm tụy cấp; ACG 2024; SFAR 2022 (hồi sức); WSES 2019; Atlanta sửa đổi 2012; DBC 2012; UEG 2026 (giảm đau); AGA 2020 (hoại tử); ESPEN ICU 2023; WATERFALL 2022 (N Engl J Med); PANTER 2010; TENSION 2018; POINTER 2021; APEC 2020; PONCHO 2015; PYTHON 2014; Petrov 2010; Garg 2019; Boxhoorn 2020 (Lancet).
 ⚠️ Video phục vụ mục đích giáo dục cho nhân viên y tế, không thay thế hướng dẫn chính thức và đánh giá lâm sàng.
@@ -461,16 +461,16 @@ Phần 4 loạt Viêm tụy cấp: từ mổ mở sớm đến từng bậc, ho�
 
 ⏱️ Nội dung:
 00:00 Mở đầu
-00:37 Từ mổ mở sớm đến từng bậc, hoãn, nội soi
-01:09 PANTER, TENSION, POINTER
-02:04 Step-up: nội khoa trước, rồi từng bậc
-03:11 Người làm hồi sức làm gì trong lúc chờ
-03:45 Viêm tụy do tăng triglycerid
-05:04 Các thể đặc biệt khác
-06:00 Đã bỏ: những thứ không nên làm
-06:43 Xuất viện và theo dõi lâu dài
-07:28 Tình huống: ngày 24, vẫn nhiễm khuẩn huyết
-08:40 Ghi nhớ toàn loạt
+00:35 Từ mổ mở sớm đến từng bậc, hoãn, nội soi
+01:07 PANTER, TENSION, POINTER
+02:02 Step-up: nội khoa trước, rồi từng bậc
+03:09 Người làm hồi sức làm gì trong lúc chờ
+03:43 Viêm tụy do tăng triglycerid
+05:00 Các thể đặc biệt khác
+05:56 Đã bỏ: những thứ không nên làm
+06:37 Xuất viện và theo dõi lâu dài
+07:23 Tình huống: ngày 24, vẫn nhiễm khuẩn huyết
+08:35 Ghi nhớ toàn loạt
 
 📖 Nguồn: IAP/APA 2025 – hướng dẫn viêm tụy cấp; ACG 2024; SFAR 2022 (hồi sức); WSES 2019; Atlanta sửa đổi 2012; DBC 2012; UEG 2026 (giảm đau); AGA 2020 (hoại tử); ESPEN ICU 2023; WATERFALL 2022 (N Engl J Med); PANTER 2010; TENSION 2018; POINTER 2021; APEC 2020; PONCHO 2015; PYTHON 2014; Petrov 2010; Garg 2019; Boxhoorn 2020 (Lancet).
 ⚠️ Video phục vụ mục đích giáo dục cho nhân viên y tế, không thay thế hướng dẫn chính thức và đánh giá lâm sàng.
