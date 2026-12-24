@@ -543,7 +543,7 @@
    "rail": "db",
    "chapter": "Những điều không làm",
    "title": "Đã bỏ: những thứ không nên làm",
-   "ref": "ban-goc 8.11 · IAP 2025 Q19–Q20, Q22–Q28, Q31, Q40, Q80 · WATERFALL · SFAR R2.1, R2.8, R2.10 · UEG 2026",
+   "ref": "IAP 2025 Q19–Q20, Q22–Q28, Q31, Q40, Q80 · WATERFALL · SFAR R2.1, R2.8, R2.10 · UEG 2026",
    "head": [
     "Biện pháp",
     "Vì sao bỏ"
@@ -629,7 +629,7 @@
     },
     {
      "t": "Đái tháo đường, suy tụy ngoại tiết",
-     "d": "HbA1c mỗi 12 tháng từ tháng 3–6 · elastase phân < 100 mg/g → men tụy",
+     "d": "HbA1c mỗi 12 tháng từ tháng 3–6 · elastase phân < 100 µg/g → men tụy",
      "at": 2,
      "c": "violet"
     },
@@ -643,7 +643,7 @@
    "lines": [
     "Người bệnh được xuất viện khi ổn định, ăn uống được, hết sốt, CRP hoặc bạch cầu cải thiện và chỉ cần rất ít thuốc giảm đau không opioid.",
     "Phòng tái phát theo nguyên nhân: cắt túi mật với viêm tụy do sỏi, bỏ rượu, giữ triglycerid dưới 500, điều trị cường cận giáp.",
-    "Sau một đợt viêm tụy, người bệnh có nguy cơ tiền đái tháo đường và đái tháo đường: tầm soát bằng đường huyết và HbA1c mỗi 12 tháng, bắt đầu 3 đến 6 tháng sau khi hồi phục. Suy tụy ngoại tiết gặp từ 2,5 đến 34%; nghi khi có phân mỡ hoặc suy dinh dưỡng, elastase phân dưới 100 mi li gam mỗi gam thì bổ sung men tụy.",
+    "Sau một đợt viêm tụy, người bệnh có nguy cơ tiền đái tháo đường và đái tháo đường: tầm soát bằng đường huyết và HbA1c mỗi 12 tháng, bắt đầu 3 đến 6 tháng sau khi hồi phục. Suy tụy ngoại tiết gặp từ 2,5 đến 34%; nghi khi có phân mỡ hoặc suy dinh dưỡng, elastase phân dưới 100 mi crô gam mỗi gam thì bổ sung men tụy.",
     "Khoảng 20% người bệnh còn đau dai dẳng hoặc tái phát sau ra viện. Hướng dẫn năm 2025 khuyến cáo mạnh theo dõi định kỳ sau xuất viện."
    ],
    "id": "s09"

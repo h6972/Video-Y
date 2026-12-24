@@ -85,7 +85,7 @@ def scenes(PAUSE):
                    "Và một lưu ý: tăng men tụy không kèm đau sau nội soi mật tụy không phải là viêm tụy sau thủ thuật."]},
 
         {"layout": "compare", "rail": "db", "chapter": "Những điều không làm", "title": "Đã bỏ: những thứ không nên làm",
-         "ref": "ban-goc 8.11 · IAP 2025 Q19–Q20, Q22–Q28, Q31, Q40, Q80 · WATERFALL · SFAR R2.1, R2.8, R2.10 · UEG 2026",
+         "ref": "IAP 2025 Q19–Q20, Q22–Q28, Q31, Q40, Q80 · WATERFALL · SFAR R2.1, R2.8, R2.10 · UEG 2026",
          "head": ["Biện pháp", "Vì sao bỏ"], "widths": "1.4fr 2fr",
          "rows": [{"cells": ["Dịch tích cực 3–5 mL/kg/giờ", "Không giảm thể nặng, tăng quá tải, tăng tổn thương thận cấp"], "at": 0, "c": "coral"},
                   {"cells": ["Kháng sinh dự phòng · probiotic", "Không giảm nhiễm trùng, tử vong · probiotic tăng tử vong"], "at": 0, "c": "amber"},
@@ -102,11 +102,11 @@ def scenes(PAUSE):
          "ref": "IAP 2025 Q82, Q84–Q91 · UEG 2026, 9.1 · iLATAM 2026, tr. 22",
          "items": [{"t": "Tiêu chuẩn xuất viện", "d": "ăn được, hết sốt, CRP hoặc bạch cầu cải thiện, cần rất ít giảm đau không opioid", "at": 0, "c": "teal"},
                    {"t": "Phòng tái phát theo nguyên nhân", "d": "cắt túi mật · bỏ rượu · TG < 500 · điều trị cường cận giáp", "at": 1, "c": "amber"},
-                   {"t": "Đái tháo đường, suy tụy ngoại tiết", "d": "HbA1c mỗi 12 tháng từ tháng 3–6 · elastase phân < 100 mg/g → men tụy", "at": 2, "c": "violet"},
+                   {"t": "Đái tháo đường, suy tụy ngoại tiết", "d": "HbA1c mỗi 12 tháng từ tháng 3–6 · elastase phân < 100 µg/g → men tụy", "at": 2, "c": "violet"},
                    {"t": "Khoảng 20% còn đau dai dẳng hoặc tái phát", "d": "theo dõi định kỳ (IAP mạnh, trung bình)", "at": 3, "c": "coral"}],
          "lines": ["Người bệnh được xuất viện khi ổn định, ăn uống được, hết sốt, CRP hoặc bạch cầu cải thiện và chỉ cần rất ít thuốc giảm đau không opioid.",
                    "Phòng tái phát theo nguyên nhân: cắt túi mật với viêm tụy do sỏi, bỏ rượu, giữ triglycerid dưới 500, điều trị cường cận giáp.",
-                   "Sau một đợt viêm tụy, người bệnh có nguy cơ tiền đái tháo đường và đái tháo đường: tầm soát bằng đường huyết và HbA1c mỗi 12 tháng, bắt đầu 3 đến 6 tháng sau khi hồi phục. Suy tụy ngoại tiết gặp từ 2,5 đến 34%; nghi khi có phân mỡ hoặc suy dinh dưỡng, elastase phân dưới 100 mi li gam mỗi gam thì bổ sung men tụy.",
+                   "Sau một đợt viêm tụy, người bệnh có nguy cơ tiền đái tháo đường và đái tháo đường: tầm soát bằng đường huyết và HbA1c mỗi 12 tháng, bắt đầu 3 đến 6 tháng sau khi hồi phục. Suy tụy ngoại tiết gặp từ 2,5 đến 34%; nghi khi có phân mỡ hoặc suy dinh dưỡng, elastase phân dưới 100 mi crô gam mỗi gam thì bổ sung men tụy.",
                    "Khoảng 20% người bệnh còn đau dai dẳng hoặc tái phát sau ra viện. Hướng dẫn năm 2025 khuyến cáo mạnh theo dõi định kỳ sau xuất viện."]},
 
         {"layout": "quiz", "rail": "can", "chapter": "Tình huống", "title": "Tình huống: ngày 24, vẫn nhiễm khuẩn huyết",

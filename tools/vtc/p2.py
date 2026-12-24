@@ -57,7 +57,7 @@ def scenes(PAUSE):
                    "Ở bệnh nhân nặng, theo dõi áp lực ổ bụng, vì cân bằng dịch dương tích luỹ là một nguyên nhân chính của tăng áp lực ổ bụng, ta sẽ bàn ở phần ba."]},
 
         {"layout": "box", "rail": "hs", "chapter": "Giới hạn bằng chứng", "title": "WATERFALL không trả lời mọi câu hỏi ở hồi sức",
-         "ref": "WATERFALL, tr. 990 · ban-goc mục 12",
+         "ref": "WATERFALL, tr. 990",
          "box": {"tag": "ÁP DỤNG THẬN TRỌNG", "t": "Thử nghiệm đã loại người suy tim NYHA II–IV, người đã có suy tạng lúc vào, rối loạn điện giải nặng", "at": 0, "c": "amber", "size": 34},
          "notes": [{"tag": "KHÔNG SỐC", "t": "Ít mà đều theo đích: 1,5 mL/kg/giờ", "at": 1, "c": "teal"},
                    {"tag": "SỐC", "t": "Hồi sức như sốc giảm thể tích, đánh giá đáp ứng từng bolus", "at": 2, "c": "coral"},
