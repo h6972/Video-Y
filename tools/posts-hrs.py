@@ -17,7 +17,7 @@ P = [
  dict(t="Có phải hội chứng gan thận?", hook="🩺 Xơ gan cổ trướng, creatinin tăng dần: hội chứng gan thận chỉ chiếm 15–20%. Vậy làm sao để không gán nhầm mà cũng không bỏ sót?",
       intro="Phần 1 loạt Hội chứng gan thận (đồng thuận ADQI–ICA 2024, KASL 2026, NEJM 2023): định nghĩa mới, lịch sử tiêu chuẩn 1996–2024, cơ chế, yếu tố thúc đẩy, bẫy creatinin, quy trình từ giờ 0 đến giờ 24 và phân biệt với giảm thể tích, hoại tử ống thận.",
       pts=["Khoảng một nửa suy thận cấp ở người xơ gan là do giảm thể tích", "Mốc đánh giá sau bù dịch: 24 giờ, không còn bắt buộc 48 giờ albumin", "Phải có cổ trướng; bệnh thận sẵn có không còn tự động loại trừ", "Mức lọc ước tính có thể cao hơn thật 10–20 mL/phút", "NGAL niệu ngày 3 (trung vị): 63 – 114 – 674 μg/g"],
-      q="❓ Viêm phúc mạc tự phát, đã kháng sinh và albumin; giờ 24 creatinin 2,1 → 2,2, cặn sạch: truyền thêm một ngày albumin hay chẩn đoán ngay? Đáp án trong video 😉",
+      q="❓ Xơ gan cổ trướng, viêm phúc mạc tự phát, không sốc, đã kháng sinh và albumin; giờ 24 creatinin 2,1 → 2,2, cặn sạch, siêu âm thận bình thường: truyền thêm một ngày albumin hay chẩn đoán ngay? Đáp án trong video 😉",
       tt="Creatinin tăng ở người xơ gan: đa số không phải hội chứng gan thận 🩺 Phần 1: chẩn đoán ở giờ 24", yt="Hội chứng gan thận Phần 1: Chẩn đoán HRS-AKI theo ADQI–ICA 2024, mốc 24 giờ",
       tags="hội chứng gan thận, hepatorenal syndrome, HRS-AKI, xơ gan, cổ trướng, suy thận cấp, ADQI ICA 2024, KASL 2026, NGAL, hoại tử ống thận, creatinin, hồi sức, bài giảng y khoa, Thư Viện Y Khoa Online"),
  dict(t="Albumin, terlipressin, noradrenalin", hook="💊 Thuốc cứu được quả thận cũng có thể làm ngập lá phổi: tử vong do hô hấp 11% so với 2% trong CONFIRM.",

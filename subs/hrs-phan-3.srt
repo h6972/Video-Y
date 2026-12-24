@@ -1,0 +1,595 @@
+1
+00:00:04,900 --> 00:00:06,150
+Thưa quý đồng nghiệp,
+
+2
+00:00:06,000 --> 00:00:10,498
+đây là phần cuối của loạt bài Hội chứng gan thận. Giả sử thuốc co mạch đã thất bại,
+
+3
+00:00:10,348 --> 00:00:13,850
+creatinin tiếp tục tăng, và gia đình hỏi: có lọc máu được không?
+
+4
+00:00:14,050 --> 00:00:17,156
+Câu hỏi thật sự là lọc máu để đi tới đâu: tới ghép gan,
+
+5
+00:00:17,006 --> 00:00:21,080
+tới lúc yếu tố thúc đẩy được giải quyết, hay chỉ kéo dài những ngày cuối.
+
+6
+00:00:21,280 --> 00:00:24,190
+Phần này bàn về lọc máu, ghép gan, cách phòng ngừa,
+
+7
+00:00:24,040 --> 00:00:26,950
+và những điều mà các hướng dẫn còn chưa thống nhất.
+
+8
+00:00:28,400 --> 00:00:34,091
+Trước hết là chỉ định. Không có mức creatinin nào tự nó là lý do để lọc máu. Lý do là tăng kali,
+
+9
+00:00:33,941 --> 00:00:37,670
+toan chuyển hoá nặng hoặc rối loạn natri không kiểm soát được.
+
+10
+00:00:37,870 --> 00:00:40,919
+Là quá tải thể tích không đáp ứng với lợi tiểu,
+
+11
+00:00:40,769 --> 00:00:46,716
+và triệu chứng của urê máu cao. Đồng thuận 2024 gợi ý cân nhắc sớm khi quá tải kháng lợi tiểu,
+
+12
+00:00:46,566 --> 00:00:49,060
+hoặc khi bệnh não kéo dài nghi do urê.
+
+13
+00:00:49,260 --> 00:00:50,909
+Khi huyết động không ổn định,
+
+14
+00:00:50,759 --> 00:00:55,716
+ưu tiên lọc máu liên tục. Phương thức này được dung nạp tốt hơn và điều chỉnh natri chậm hơn,
+
+15
+00:00:55,566 --> 00:00:58,610
+điều rất quan trọng ở người xơ gan vốn hay hạ natri máu.
+
+16
+00:01:00,060 --> 00:01:02,797
+Ở người không phải ứng viên ghép gan,
+
+17
+00:01:02,647 --> 00:01:09,650
+các hội không thống nhất. Nhóm ADQI năm 2012 và Hội Tiêu hoá Hoa Kỳ năm 2022 khuyên không lọc máu.
+
+18
+00:01:09,850 --> 00:01:12,898
+Hội gan châu Âu không dành riêng lọc máu cho ứng viên ghép,
+
+19
+00:01:12,748 --> 00:01:17,123
+mà quyết định theo độ nặng của từng người. Hội gan Hoa Kỳ cho phép thử lọc máu có thời
+
+20
+00:01:16,973 --> 00:01:18,400
+hạn ở người được chọn lọc.
+
+21
+00:01:18,600 --> 00:01:20,809
+Đồng thuận 2024 chọn lối cá thể hoá,
+
+22
+00:01:20,659 --> 00:01:25,442
+và nhấn mạnh phải bàn mục tiêu điều trị từ sớm. Khi các chuyên gia còn khác nhau,
+
+23
+00:01:25,292 --> 00:01:28,645
+điều quan trọng là quyết định được đưa ra cùng gia đình,
+
+24
+00:01:28,495 --> 00:01:30,590
+và có lý do rõ ràng trong bệnh án.
+
+25
+00:01:32,040 --> 00:01:37,602
+Số liệu để nói chuyện với gia đình đến từ một nghiên cứu trên 472 người xơ gan bắt đầu
+
+26
+00:01:37,452 --> 00:01:39,805
+lọc máu. Trong nhóm không chờ ghép,
+
+27
+00:01:39,655 --> 00:01:41,630
+chỉ 15% còn sống sau 6 tháng.
+
+28
+00:01:41,830 --> 00:01:46,540
+Trung vị sống là 21 ngày ở hội chứng gan thận và 12 ngày ở hoại tử ống thận,
+
+29
+00:01:46,390 --> 00:01:48,700
+không khác nhau có ý nghĩa thống kê.
+
+30
+00:01:48,900 --> 00:01:49,780
+Trong khi đó,
+
+31
+00:01:49,630 --> 00:01:55,173
+48% người ở danh sách chờ đã được ghép gan. Nghĩa là khi đã phải lọc máu mà không có đường ghép,
+
+32
+00:01:55,023 --> 00:01:59,891
+phân biệt hội chứng gan thận hay hoại tử ống thận không còn làm đổi tiên lượng. Điều
+
+33
+00:01:59,741 --> 00:02:02,250
+làm đổi tiên lượng là có lối ra hay không.
+
+34
+00:02:03,700 --> 00:02:07,702
+Từ đó, chúng tôi đề xuất một cách làm. Khi đã có chỉ định lọc máu,
+
+35
+00:02:07,552 --> 00:02:10,970
+hỏi có đường ghép gan không. Nếu có, lọc máu là cầu nối.
+
+36
+00:02:11,170 --> 00:02:14,242
+Nếu không ghép được nhưng còn yếu tố có thể đảo ngược,
+
+37
+00:02:14,092 --> 00:02:16,406
+như nhiễm khuẩn đang đáp ứng kháng sinh,
+
+38
+00:02:16,256 --> 00:02:21,060
+thì thử lọc máu có thời hạn. Hẹn trước với gia đình các mốc dừng: tạng không hồi phục,
+
+39
+00:02:20,910 --> 00:02:24,739
+hoặc vận mạch phải tăng dần. Số ngày do khoa và gia đình thống nhất,
+
+40
+00:02:24,589 --> 00:02:26,200
+chưa hướng dẫn nào ấn định.
+
+41
+00:02:26,400 --> 00:02:27,583
+Nếu không có cả hai,
+
+42
+00:02:27,433 --> 00:02:31,248
+tiên lượng rất xấu. Hãy bàn thẳng với gia đình về giảm nhẹ triệu chứng,
+
+43
+00:02:31,098 --> 00:02:33,830
+hoặc một đợt thử lọc máu có thời hạn thật rõ ràng.
+
+44
+00:02:34,030 --> 00:02:37,508
+Chăm sóc giảm nhẹ nên bắt đầu song song với điều trị tích cực,
+
+45
+00:02:37,358 --> 00:02:42,500
+không phải đợi tới khi mọi thứ thất bại. Hiện dưới 5% người xơ gan được tiếp cận dịch vụ này.
+
+46
+00:02:43,950 --> 00:02:49,175
+Ghép gan là điều trị tốt nhất cho hội chứng gan thận. Hãy liên hệ trung tâm ghép ngay trong ngày chẩn đoán,
+
+47
+00:02:49,025 --> 00:02:50,740
+không đợi thuốc co mạch thất bại.
+
+48
+00:02:50,940 --> 00:02:55,807
+Lọc máu quá 14 ngày trước ghép làm giảm khả năng hồi phục thận. Một dữ kiện khác,
+
+49
+00:02:55,657 --> 00:02:57,437
+không tách theo mốc 14 ngày:
+
+50
+00:02:57,287 --> 00:03:01,338
+trong hơn 2100 người ghép gan có lọc máu tối đa 90 ngày trước ghép,
+
+51
+00:03:01,188 --> 00:03:03,260
+9% không hồi phục chức năng thận.
+
+52
+00:03:03,460 --> 00:03:08,470
+Ghép gan và thận cùng lúc dành cho người có mức lọc từ 25 mi li lít mỗi phút trở xuống,
+
+53
+00:03:08,320 --> 00:03:09,755
+kéo dài ít nhất 6 tuần,
+
+54
+00:03:09,605 --> 00:03:13,889
+theo chính sách của Hoa Kỳ. Với người chỉ ghép gan mà thận không hồi phục,
+
+55
+00:03:13,739 --> 00:03:16,570
+có lưới an toàn ưu tiên ghép thận trong năm đầu.
+
+56
+00:03:16,770 --> 00:03:20,631
+Có một nghịch lý: thuốc co mạch hạ creatinin nên hạ luôn điểm MELD,
+
+57
+00:03:20,481 --> 00:03:25,228
+và người bệnh có thể mất ưu tiên ghép. Một số nước giữ lại creatinin đỉnh hoặc cộng
+
+58
+00:03:25,078 --> 00:03:27,831
+điểm. Hãy trao đổi điều này với trung tâm ghép,
+
+59
+00:03:27,681 --> 00:03:29,880
+đừng vì điểm số mà trì hoãn điều trị.
+
+60
+00:03:31,330 --> 00:03:34,709
+TIPS, tức là thông nối cửa chủ trong gan qua tĩnh mạch cảnh,
+
+61
+00:03:34,559 --> 00:03:39,230
+có cơ chế rất hấp dẫn vì đánh thẳng vào tăng áp lực cửa. Nhưng để điều trị hội chứng
+
+62
+00:03:39,080 --> 00:03:41,167
+gan thận cấp thì chưa đủ bằng chứng,
+
+63
+00:03:41,017 --> 00:03:43,320
+và thử nghiệm Liver-HERO đang tiến hành.
+
+64
+00:03:43,520 --> 00:03:46,580
+Hội gan Hàn Quốc cho phép cân nhắc ở người được chọn lọc;
+
+65
+00:03:46,430 --> 00:03:49,030
+hội gan và hội tiêu hoá Hoa Kỳ không khuyến cáo.
+
+66
+00:03:49,230 --> 00:03:52,718
+Ngược lại, khi đặt TIPS vì cổ trướng kháng trị,
+
+67
+00:03:52,568 --> 00:03:56,980
+tỷ lệ mắc hội chứng gan thận về sau thấp hơn, 9% so với 24%.
+
+68
+00:03:57,180 --> 00:04:03,250
+Các hệ thống hỗ trợ gan ngoài cơ thể như MARS và Prometheus không cải thiện sống còn 28 ngày.
+
+69
+00:04:04,700 --> 00:04:08,500
+Bây giờ là phần đáng đầu tư nhất: phòng ngừa. Năm 1999,
+
+70
+00:04:08,350 --> 00:04:14,075
+thử nghiệm của Sort thêm albumin vào kháng sinh ở người viêm phúc mạc nhiễm khuẩn tự
+
+71
+00:04:13,925 --> 00:04:16,530
+phát. Suy thận giảm từ 33% xuống 10%.
+
+72
+00:04:16,730 --> 00:04:20,880
+Tử vong sau 3 tháng giảm từ 41% xuống 22%.
+
+73
+00:04:21,080 --> 00:04:25,867
+Liều là 1,5 gam mỗi ký trong 6 giờ đầu, và 1 gam mỗi ký vào ngày thứ ba,
+
+74
+00:04:25,717 --> 00:04:31,471
+xem lại thể tích trước mỗi liều. Lợi ích rõ nhất khi bilirubin từ 4 mi li gam mỗi đề xi
+
+75
+00:04:31,321 --> 00:04:34,498
+lít hoặc đã suy thận. Với các nhiễm khuẩn khác,
+
+76
+00:04:34,348 --> 00:04:36,430
+không dùng albumin thường quy.
+
+77
+00:04:37,880 --> 00:04:39,162
+Năm việc cụ thể. Một:
+
+78
+00:04:39,012 --> 00:04:42,829
+viêm phúc mạc nhiễm khuẩn tự phát thì luôn có kháng sinh và albumin,
+
+79
+00:04:42,679 --> 00:04:45,310
+với điều kiện xem lại thể tích trước mỗi liều.
+
+80
+00:04:45,510 --> 00:04:45,889
+Hai:
+
+81
+00:04:45,739 --> 00:04:51,727
+chọc tháo trên 5 lít thì bù 6 đến 8 gam albumin cho mỗi lít dịch đã rút. Ở người suy gan cấp trên mạn,
+
+82
+00:04:51,577 --> 00:04:52,700
+bù dù rút ít hơn.
+
+83
+00:04:52,900 --> 00:04:53,214
+Ba:
+
+84
+00:04:53,064 --> 00:04:58,090
+xuất huyết do giãn tĩnh mạch thì dùng kháng sinh dự phòng 5 đến 7 ngày và ngừng lợi tiểu.
+
+85
+00:04:58,290 --> 00:05:01,164
+Bốn: tránh thuốc chống viêm không steroid,
+
+86
+00:05:01,014 --> 00:05:05,640
+ức chế men chuyển và aminoglycosid. Xem lại đơn thuốc ở mỗi lần khám.
+
+87
+00:05:05,840 --> 00:05:06,219
+Năm:
+
+88
+00:05:06,069 --> 00:05:11,084
+cân nhắc kháng sinh dự phòng viêm phúc mạc ở người có protein dịch cổ trướng thấp kèm
+
+89
+00:05:10,934 --> 00:05:12,630
+suy gan hoặc suy thận nặng.
+
+90
+00:05:14,080 --> 00:05:19,990
+Đây là 8 lít dịch cổ trướng rút ra trong một lần chọc tháo. Câu hỏi đặt ra là phải bù bao nhiêu albumin.
+
+91
+00:05:20,190 --> 00:05:25,000
+Bù 6 đến 8 gam albumin cho mỗi lít đã rút, tính trên toàn bộ 8 lít,
+
+92
+00:05:24,850 --> 00:05:27,643
+tức là 48 đến 64 gam. Với albumin 20%,
+
+93
+00:05:27,493 --> 00:05:33,832
+đó là 240 đến 320 mi li lít. Đồng thuận 2024 lại viết là tính cho mỗi lít vượt quá 5 lít;
+
+94
+00:05:33,682 --> 00:05:38,840
+loạt bài này theo cách tính của hội gan Hàn Quốc và Hội Tiêu hoá Hoa Kỳ.
+
+95
+00:05:39,040 --> 00:05:39,931
+Nếu không bù,
+
+96
+00:05:39,781 --> 00:05:45,286
+khoảng 15% người bệnh sẽ bị hội chứng gan thận. Đó là lý do albumin là một phần của thủ thuật,
+
+97
+00:05:45,136 --> 00:05:46,710
+không phải việc làm thêm.
+
+98
+00:05:48,160 --> 00:05:51,991
+Người bệnh ra viện chưa phải là đã yên. Người bị suy thận nặng, kéo dài,
+
+99
+00:05:51,841 --> 00:05:55,110
+có lọc máu hoặc xơ gan mất bù cần được khám lại trong 7 ngày.
+
+100
+00:05:55,310 --> 00:05:59,159
+Những người còn lại trong 30 ngày. Mỗi lần khám đều xem lại lợi tiểu,
+
+101
+00:05:59,009 --> 00:06:00,660
+chẹn beta và thuốc giảm đau.
+
+102
+00:06:00,860 --> 00:06:06,610
+Ở mốc 90 ngày, đánh giá bệnh thận mạn bằng creatinin, albumin niệu và cystatin C nếu có.
+
+103
+00:06:06,810 --> 00:06:08,042
+Trong 6 tháng đầu,
+
+104
+00:06:07,892 --> 00:06:13,030
+đo creatinin mỗi 2 đến 4 tuần. Gần một nửa số người xuất viện sau suy thận cấp phải
+
+105
+00:06:12,880 --> 00:06:14,712
+nhập viện lại trong 3 tháng,
+
+106
+00:06:14,562 --> 00:06:19,520
+và trong CONFIRM, 17% người đã đảo ngược bị tái phát. Tái phát thì điều trị lại.
+
+107
+00:06:20,970 --> 00:06:24,101
+Bốn điều chưa ngã ngũ. Thứ nhất, 24 hay 48 giờ:
+
+108
+00:06:23,951 --> 00:06:29,556
+chưa có thử nghiệm so sánh trực tiếp. Mốc 24 giờ giúp điều trị sớm, nhưng dễ gán nhầm,
+
+109
+00:06:29,406 --> 00:06:31,840
+nên phải xem lại chẩn đoán mỗi ngày.
+
+110
+00:06:32,040 --> 00:06:36,124
+Thứ hai, mọi thử nghiệm thuốc co mạch đều tuyển người theo tiêu chuẩn cũ,
+
+111
+00:06:35,974 --> 00:06:40,436
+với creatinin cao hơn. Lợi ích khi điều trị ở creatinin thấp là suy luận hợp lý,
+
+112
+00:06:40,286 --> 00:06:42,430
+chưa phải là điều đã được chứng minh.
+
+113
+00:06:42,630 --> 00:06:43,162
+Thứ ba,
+
+114
+00:06:43,012 --> 00:06:47,805
+thuốc nào trong suy gan cấp trên mạn. Một thử nghiệm nhãn mở nghiêng về terlipressin,
+
+115
+00:06:47,655 --> 00:06:50,700
+nhưng cảnh báo hô hấp nặng nhất cũng nằm ở nhóm độ 3.
+
+116
+00:06:50,900 --> 00:06:51,418
+Thứ tư,
+
+117
+00:06:51,268 --> 00:06:55,834
+đảo ngược hội chứng gan thận là kết cục thay thế. Tử vong không thay đổi. Vì vậy mỗi
+
+118
+00:06:55,684 --> 00:06:58,095
+đơn thuốc co mạch nên đi cùng một kế hoạch:
+
+119
+00:06:57,945 --> 00:07:00,250
+ghép gan, hoặc mục tiêu chăm sóc rõ ràng.
+
+120
+00:07:01,700 --> 00:07:06,490
+Năm sai lầm thường gặp. Một: truyền albumin hai ngày cho mọi người có creatinin tăng.
+
+121
+00:07:06,690 --> 00:07:09,880
+Hai: kết luận hội chứng gan thận khi chưa chọc dịch màng bụng.
+
+122
+00:07:10,080 --> 00:07:13,750
+Ba: dùng terlipressin khi ét pê ô hai đã 88%.
+
+123
+00:07:13,950 --> 00:07:14,349
+Bốn:
+
+124
+00:07:14,199 --> 00:07:19,760
+giữ nguyên một liều cả tuần dù creatinin không giảm. Mỗi 24 giờ phải có một quyết định:
+
+125
+00:07:19,610 --> 00:07:25,048
+giảm chưa tới 25% thì tăng, nếu không có lý do cấm tăng; giảm đủ thì giữ; có biến cố,
+
+126
+00:07:24,898 --> 00:07:28,220
+hoặc 48 giờ ở liều tối đa không đáp ứng, thì ngừng.
+
+127
+00:07:28,420 --> 00:07:32,170
+Năm: bắt đầu lọc máu mà chưa bàn với gia đình khi nào sẽ dừng.
+
+128
+00:07:33,620 --> 00:07:37,257
+Tình huống cuối. Người bệnh xơ gan cổ trướng, nặng 60 ký,
+
+129
+00:07:37,107 --> 00:07:41,601
+viêm phúc mạc nhiễm khuẩn tự phát, bilirubin 5 mi li gam mỗi đề xi lít,
+
+130
+00:07:41,451 --> 00:07:46,250
+creatinin 1,0. Đã bắt đầu kháng sinh. Ét pê ô hai 97%, không có dấu quá tải.
+
+131
+00:07:46,450 --> 00:07:48,600
+Câu hỏi: dùng albumin thế nào?
+
+132
+00:07:48,800 --> 00:07:51,510
+Quý vị có thể tạm dừng video để suy nghĩ.
+
+133
+00:08:00,110 --> 00:08:03,744
+Đáp án: 90 gam trong ngày đầu, bắt đầu trong 6 giờ đầu,
+
+134
+00:08:03,594 --> 00:08:08,938
+và 60 gam vào ngày thứ ba. Tính từ 1,5 gam và 1 gam mỗi ký, nhân 60. Với loại 20%,
+
+135
+00:08:08,788 --> 00:08:10,648
+đó là 450 và 300 mi li lít,
+
+136
+00:08:10,498 --> 00:08:16,222
+nên phải xem lại thể tích trước mỗi liều. Creatinin bình thường không phải lý do bỏ qua:
+
+137
+00:08:16,072 --> 00:08:22,366
+bilirubin từ 4 trở lên thuộc nhóm được lợi nhiều nhất. Và ở đây ta truyền albumin để bảo vệ thận,
+
+138
+00:08:22,216 --> 00:08:24,710
+không phải để sửa con số albumin máu.
+
+139
+00:08:26,160 --> 00:08:29,310
+Tóm lại cả loạt bài. Một: đánh giá lại ở giờ 24,
+
+140
+00:08:29,160 --> 00:08:32,310
+không cần chờ đủ hai ngày albumin mới chẩn đoán.
+
+141
+00:08:32,510 --> 00:08:36,227
+Hai: xem thể tích và ét pê ô hai trước mọi quyết định,
+
+142
+00:08:36,077 --> 00:08:39,860
+vì cả albumin lẫn terlipressin đều có thể gây phù phổi.
+
+143
+00:08:40,060 --> 00:08:42,861
+Ba: terlipressin truyền liên tục là lựa chọn đầu,
+
+144
+00:08:42,711 --> 00:08:45,782
+noradrenalin là lựa chọn thứ hai. Thuốc cứu được thận,
+
+145
+00:08:45,632 --> 00:08:47,730
+nhưng chưa chứng minh cứu được mạng.
+
+146
+00:08:47,930 --> 00:08:52,240
+Bốn: gọi trung tâm ghép ngay ngày đầu, và nếu lọc máu thì phải biết trước mốc dừng.
+
+147
+00:08:52,440 --> 00:08:56,728
+Năm: albumin đúng chỗ, trong viêm phúc mạc tự phát và chọc tháo lượng lớn,
+
+148
+00:08:56,578 --> 00:09:01,538
+là cách phòng ngừa có bằng chứng tốt. Cảm ơn quý đồng nghiệp đã theo dõi trọn loạt bài
+
+149
+00:09:01,388 --> 00:09:04,110
+Hội chứng gan thận của Thư Viện Y Khoa Online.

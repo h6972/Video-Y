@@ -1,0 +1,555 @@
+1
+00:00:04,900 --> 00:00:06,140
+Thưa quý đồng nghiệp,
+
+2
+00:00:05,990 --> 00:00:11,278
+chào mừng quý vị đến với loạt bài Hội chứng gan thận gồm ba phần. Tình huống mở đầu rất quen thuộc:
+
+3
+00:00:11,128 --> 00:00:15,690
+một người xơ gan cổ trướng nằm viện, nước tiểu ít dần, creatinin nhích lên từng ngày.
+
+4
+00:00:15,890 --> 00:00:20,277
+Nhiều người nghĩ ngay tới hội chứng gan thận. Nhưng phần lớn người xơ gan có creatinin
+
+5
+00:00:20,127 --> 00:00:21,903
+tăng lại không mắc hội chứng này,
+
+6
+00:00:21,753 --> 00:00:24,120
+và đi thẳng tới thuốc co mạch có thể gây hại.
+
+7
+00:00:24,320 --> 00:00:25,145
+Năm 2024,
+
+8
+00:00:24,995 --> 00:00:31,520
+đồng thuận chung của nhóm ADQI và Câu lạc bộ cổ trướng quốc tế đã đổi cách chẩn đoán:
+
+9
+00:00:31,370 --> 00:00:35,270
+mốc đánh giá sau bù dịch rút từ 48 giờ còn 24 giờ.
+
+10
+00:00:35,470 --> 00:00:40,548
+Phần một trả lời câu hỏi có phải hội chứng gan thận hay không. Phần hai bàn về albumin,
+
+11
+00:00:40,398 --> 00:00:43,891
+terlipressin và noradrenalin. Phần ba là lọc máu, ghép gan,
+
+12
+00:00:43,741 --> 00:00:46,100
+phòng ngừa và những điều còn tranh cãi.
+
+13
+00:00:47,550 --> 00:00:52,005
+Trong số người xơ gan bị tổn thương thận cấp, khoảng một nửa là do giảm thể tích:
+
+14
+00:00:51,855 --> 00:00:55,300
+tiêu chảy vì lactulose, lợi tiểu quá mức, xuất huyết tiêu hoá.
+
+15
+00:00:55,500 --> 00:00:57,793
+Khoảng 30% có nguyên nhân tại thận,
+
+16
+00:00:57,643 --> 00:01:01,650
+chủ yếu là hoại tử ống thận cấp sau sốc hoặc do thuốc độc thận.
+
+17
+00:01:01,850 --> 00:01:06,960
+Hội chứng gan thận chỉ chiếm 15 đến 20%. Dưới 1% là do tắc nghẽn.
+
+18
+00:01:07,160 --> 00:01:10,841
+Tỷ lệ nhỏ, nhưng tiên lượng xấu: thể cấp nặng, tên cũ là típ 1,
+
+19
+00:01:10,691 --> 00:01:16,165
+nếu không điều trị thì trung vị sống chỉ khoảng một tháng. Vì vậy ta phải tránh cả hai sai lầm,
+
+20
+00:01:16,015 --> 00:01:17,230
+gán nhầm và bỏ sót.
+
+21
+00:01:18,680 --> 00:01:23,542
+Định nghĩa hiện hành có bốn ý. Người bệnh xơ gan có cổ trướng. Có tổn thương thận cấp.
+
+22
+00:01:23,392 --> 00:01:27,487
+Creatinin hoặc nước tiểu không cải thiện sau 24 giờ hồi sức thể tích đủ,
+
+23
+00:01:27,337 --> 00:01:33,130
+nếu lâm sàng có chỉ định bù. Và không có bằng chứng mạnh cho một nguyên nhân khác là nguyên nhân chính.
+
+24
+00:01:33,330 --> 00:01:37,400
+Cổ trướng là điều kiện tiên quyết. Không có cổ trướng thì hãy tìm nguyên nhân khác.
+
+25
+00:01:37,600 --> 00:01:42,203
+Điểm mới quan trọng là chữ nguyên nhân chính. Một người đái tháo đường có bệnh thận mạn
+
+26
+00:01:42,053 --> 00:01:45,223
+và protein niệu vẫn có thể bị hội chứng gan thận chồng lên,
+
+27
+00:01:45,073 --> 00:01:47,270
+không còn bị loại trừ tự động như trước.
+
+28
+00:01:47,470 --> 00:01:52,985
+Tên gọi cũng đổi. Típ 1 và típ 2 được thay bằng HRS-AKI cho thể cấp,
+
+29
+00:01:52,835 --> 00:01:59,060
+HRS-AKD khi chưa đủ tiêu chuẩn cấp và dưới 90 ngày, HRS-CKD khi trên 90 ngày.
+
+30
+00:02:00,510 --> 00:02:01,296
+Năm 1996,
+
+31
+00:02:01,146 --> 00:02:07,304
+bộ tiêu chuẩn đầu tiên chia típ 1 và típ 2. Típ 1 đòi creatinin tăng gấp đôi lên trên
+
+32
+00:02:07,154 --> 00:02:10,980
+2,5 mi li gam mỗi đề xi lít trong chưa tới hai tuần.
+
+33
+00:02:11,180 --> 00:02:15,068
+Năm 2007, nhiễm khuẩn chưa gây sốc không còn loại trừ chẩn đoán,
+
+34
+00:02:14,918 --> 00:02:18,690
+để người bệnh được điều trị ngay khi còn đang dùng kháng sinh.
+
+35
+00:02:18,890 --> 00:02:21,111
+Năm 2015, ngưỡng cố định bị bỏ,
+
+36
+00:02:20,961 --> 00:02:26,857
+vì creatinin 1,5 ở người xơ gan đã tương ứng mức lọc chỉ khoảng 30 mi li lít mỗi phút.
+
+37
+00:02:26,707 --> 00:02:29,062
+Chờ tới 2,5 là quá muộn. Tuy vậy,
+
+38
+00:02:28,912 --> 00:02:31,200
+bộ này vẫn đòi hai ngày albumin.
+
+39
+00:02:31,400 --> 00:02:33,851
+Năm 2024, đồng thuận bỏ nốt yêu cầu đó,
+
+40
+00:02:33,701 --> 00:02:37,096
+vì hai ngày albumin cho mọi người vừa làm trễ điều trị,
+
+41
+00:02:36,946 --> 00:02:40,990
+vừa gây quá tải dịch. Lượng nước tiểu được đưa trở lại tiêu chuẩn.
+
+42
+00:02:42,440 --> 00:02:47,958
+Mọi thứ bắt đầu ở gan. Tăng áp lực tĩnh mạch cửa làm phóng thích nitric oxide và các chất giãn mạch,
+
+43
+00:02:47,808 --> 00:02:50,750
+động mạch tạng giãn ra và giữ lại một lượng lớn máu.
+
+44
+00:02:50,950 --> 00:02:52,833
+Thể tích động mạch hiệu dụng giảm,
+
+45
+00:02:52,683 --> 00:02:57,165
+dù người bệnh phù và bụng đầy nước. Cơ thể phản ứng như đang mất máu: hoạt hoá renin,
+
+46
+00:02:57,015 --> 00:03:01,600
+giao cảm và vasopressin. Lúc đầu tim tăng cung lượng để bù; khi tim không theo kịp nữa,
+
+47
+00:03:01,450 --> 00:03:03,180
+áp lực tưới máu thận sụp xuống.
+
+48
+00:03:03,380 --> 00:03:08,577
+Trục thứ hai là viêm. Vi khuẩn và mảnh vỡ của chúng đi từ ruột vào máu. 78% người mắc
+
+49
+00:03:08,427 --> 00:03:12,794
+hội chứng gan thận có nhiễm khuẩn hoặc hội chứng đáp ứng viêm hệ thống,
+
+50
+00:03:12,644 --> 00:03:15,050
+so với 14% ở nhóm tăng urê trước thận.
+
+51
+00:03:15,250 --> 00:03:19,720
+Kết quả là mạch thận co lại và mức lọc giảm. Lúc đầu chủ yếu là rối loạn chức năng.
+
+52
+00:03:19,570 --> 00:03:22,998
+Nhưng thiếu máu và viêm kéo dài sẽ dẫn tới tổn thương ống thận,
+
+53
+00:03:22,848 --> 00:03:25,080
+và hai tình trạng có thể chồng lên nhau.
+
+54
+00:03:26,530 --> 00:03:29,235
+Trong các đợt suy thận cấp ở người xơ gan,
+
+55
+00:03:29,085 --> 00:03:32,641
+chỉ 1,8% không tìm thấy yếu tố khởi phát. Nói cách khác,
+
+56
+00:03:32,491 --> 00:03:38,481
+chưa tìm thấy thường là chưa tìm đủ. Đứng đầu là nhiễm khuẩn. Viêm phúc mạc nhiễm khuẩn tự phát,
+
+57
+00:03:38,331 --> 00:03:42,800
+nếu không dùng albumin, có tới 30% tiến triển thành hội chứng gan thận.
+
+58
+00:03:43,000 --> 00:03:47,870
+Thứ hai là chọc tháo cổ trướng lượng lớn mà không bù albumin, khoảng 15%.
+
+59
+00:03:48,070 --> 00:03:51,900
+Thứ ba là mất dịch: xuất huyết tiêu hoá, tiêu chảy, lợi tiểu quá mức.
+
+60
+00:03:52,100 --> 00:03:57,056
+Thứ tư là thuốc. Thận của người xơ gan phải dựa vào prostaglandin tại chỗ để giữ mạch mở;
+
+61
+00:03:56,906 --> 00:04:00,890
+một liều thuốc chống viêm không steroid có thể phá vỡ cơ chế bù trừ đó.
+
+62
+00:04:02,340 --> 00:04:03,630
+Trước khi chẩn đoán,
+
+63
+00:04:03,480 --> 00:04:07,736
+phải đọc đúng creatinin. Người xơ gan teo cơ và gan tổng hợp ít creatin,
+
+64
+00:04:07,586 --> 00:04:09,276
+nên creatinin thấp giả tạo,
+
+65
+00:04:09,126 --> 00:04:13,210
+và mức lọc ước tính cao hơn thật khoảng 10 đến 20 mi li lít mỗi phút.
+
+66
+00:04:13,410 --> 00:04:19,684
+Tổn thương thận cấp được xác định khi creatinin tăng từ 0,3 mi li gam mỗi đề xi lít trong 48 giờ,
+
+67
+00:04:19,534 --> 00:04:21,578
+hoặc tăng từ 50% trong 7 ngày,
+
+68
+00:04:21,428 --> 00:04:26,440
+và hoặc nước tiểu không quá 0,5 mi li lít mỗi ký mỗi giờ trong ít nhất 6 giờ.
+
+69
+00:04:26,640 --> 00:04:31,983
+Hãy so với nền của chính người bệnh. Creatinin 1,2 ở người có nền 0,6 đã là tăng gấp đôi,
+
+70
+00:04:31,833 --> 00:04:37,409
+dù tờ kết quả không in đậm. Việc đầu tiên là tìm lại kết quả xét nghiệm trong ba tháng trước,
+
+71
+00:04:37,259 --> 00:04:39,510
+không có thì chấp nhận tới 12 tháng.
+
+72
+00:04:40,960 --> 00:04:45,132
+Đặt ba bộ tiêu chuẩn cạnh nhau. Khác biệt thứ nhất là lượng nước tiểu:
+
+73
+00:04:44,982 --> 00:04:47,430
+bộ 2015 không dùng, hai bộ mới đều dùng.
+
+74
+00:04:47,630 --> 00:04:53,878
+Khác biệt lớn nhất là bù thể tích. Năm 2015, mọi người đều nhận albumin 1 gam mỗi ký,
+
+75
+00:04:53,728 --> 00:04:55,599
+tối đa 100 gam một ngày,
+
+76
+00:04:55,449 --> 00:05:01,768
+trong hai ngày. Đồng thuận 2024 chỉ bù khi có chỉ định và đánh giá lại sau 24 giờ. Hội
+
+77
+00:05:01,618 --> 00:05:05,140
+gan Hàn Quốc năm 2026 giữ mốc một đến hai ngày.
+
+78
+00:05:05,340 --> 00:05:08,259
+Khác biệt thứ ba là protein niệu và hồng cầu niệu,
+
+79
+00:05:08,109 --> 00:05:10,530
+nay không còn tự động loại trừ chẩn đoán.
+
+80
+00:05:10,730 --> 00:05:15,531
+Loạt bài này theo mốc 24 giờ. Cái giá phải biết trước là có thể gán nhầm người giảm thể
+
+81
+00:05:15,381 --> 00:05:20,128
+tích hồi phục chậm hoặc hoại tử ống thận. Chưa có thử nghiệm nào so trực tiếp hai mốc,
+
+82
+00:05:19,978 --> 00:05:22,320
+nên chẩn đoán phải được xem lại mỗi ngày.
+
+83
+00:05:23,770 --> 00:05:26,599
+Quy trình ngày đầu như sau. Giờ 0, gỡ nguyên nhân:
+
+84
+00:05:26,449 --> 00:05:30,993
+ngừng lợi tiểu và mọi thuốc độc thận. Chọc dịch màng bụng chẩn đoán cho mọi người,
+
+85
+00:05:30,843 --> 00:05:35,280
+cấy máu, xét nghiệm nước tiểu, siêu âm thận. Đừng đợi có đau bụng mới chọc dịch.
+
+86
+00:05:35,480 --> 00:05:37,939
+Cùng lúc, xếp loại thể tích: thiếu,
+
+87
+00:05:37,789 --> 00:05:43,479
+đủ hay thừa. Khám lâm sàng đơn thuần sai nhiều. Trong một nghiên cứu siêu âm ở những
+
+88
+00:05:43,329 --> 00:05:45,260
+người được cho là đã bù đủ,
+
+89
+00:05:45,110 --> 00:05:48,030
+21% thực ra quá tải và 28% còn thiếu dịch.
+
+90
+00:05:48,230 --> 00:05:51,980
+Thiếu dịch thì bù theo nguyên nhân. Đủ hoặc quá tải thì không bù.
+
+91
+00:05:52,180 --> 00:05:53,697
+Giờ 24, xem lại creatinin,
+
+92
+00:05:53,547 --> 00:05:58,113
+nước tiểu và thể tích. Cải thiện thì tiếp tục điều trị nguyên nhân. Không cải thiện,
+
+93
+00:05:57,963 --> 00:06:00,163
+và không có nguyên nhân chính nào khác,
+
+94
+00:06:00,013 --> 00:06:03,370
+thì chẩn đoán hội chứng gan thận được đặt ra ngay trong ngày.
+
+95
+00:06:04,820 --> 00:06:09,775
+Câu hỏi khó nhất là hội chứng gan thận hay hoại tử ống thận. Giảm thể tích cải thiện sau bù;
+
+96
+00:06:09,625 --> 00:06:11,290
+hai tình trạng kia thì không.
+
+97
+00:06:11,490 --> 00:06:17,026
+Phân suất thải natri rất thấp gợi ý ống thận còn khoẻ. Nhưng ngưỡng 1% quen dùng không
+
+98
+00:06:16,876 --> 00:06:18,467
+giúp gì ở người xơ gan,
+
+99
+00:06:18,317 --> 00:06:22,600
+vì gần như ai cũng dưới mức đó; ngưỡng có ý nghĩa là 0,1 đến 0,2%.
+
+100
+00:06:22,800 --> 00:06:26,350
+Trụ hạt màu nâu bùn nghiêng về hoại tử ống thận. Ở người vàng da,
+
+101
+00:06:26,200 --> 00:06:28,390
+cặn bị nhuộm màu nên phải đọc cẩn thận.
+
+102
+00:06:28,590 --> 00:06:33,490
+Nếu làm được, NGAL niệu ngày thứ ba khác nhau rõ: trung vị 63 ở giảm thể tích,
+
+103
+00:06:33,340 --> 00:06:38,788
+114 ở hội chứng gan thận và 674 ở hoại tử ống thận. Ngưỡng thay đổi theo bộ xét nghiệm,
+
+104
+00:06:38,638 --> 00:06:42,441
+và các nhóm vẫn chồng lấp. Không xét nghiệm nào đủ một mình,
+
+105
+00:06:42,291 --> 00:06:44,390
+và hai bệnh có thể cùng tồn tại.
+
+106
+00:06:45,840 --> 00:06:50,205
+Hai hình ảnh cần nhớ. Bên trái là phim chụp cắt lớp của một người xơ gan có cổ trướng,
+
+107
+00:06:50,055 --> 00:06:52,950
+điều kiện phải có trước khi nghĩ tới hội chứng gan thận.
+
+108
+00:06:53,150 --> 00:06:57,558
+Bên phải là cặn nước tiểu với nhiều loại trụ. Trụ hạt màu nâu bùn và trụ tế bào ống
+
+109
+00:06:57,408 --> 00:06:59,457
+thận nghiêng về hoại tử ống thận cấp;
+
+110
+00:06:59,307 --> 00:07:02,740
+trong hội chứng gan thận, cặn thường sạch hoặc chỉ có trụ trong.
+
+111
+00:07:02,940 --> 00:07:06,282
+Hai bẫy khi đọc cặn: bilirubin nhuộm vàng làm trụ khó nhận,
+
+112
+00:07:06,132 --> 00:07:08,770
+và hồng cầu niệu có thể chỉ do ống thông tiểu.
+
+113
+00:07:10,220 --> 00:07:17,618
+Phân biệt đúng còn để biết tiên lượng. Trong nghiên cứu của Huelin trên 320 đợt suy thận cấp ở người xơ gan,
+
+114
+00:07:17,468 --> 00:07:22,450
+tử vong 28 ngày là 17% khi do giảm thể tích và 23% ở hội chứng gan thận.
+
+115
+00:07:22,650 --> 00:07:25,000
+Ở hoại tử ống thận, con số là 64%.
+
+116
+00:07:26,200 --> 00:07:32,396
+Mức độ suy thận cũng quan trọng. Chỉ cần creatinin đỉnh vượt 1,5 mi li gam mỗi đề xi lít,
+
+117
+00:07:32,246 --> 00:07:34,298
+tức từ giai đoạn 1A sang 1B,
+
+118
+00:07:34,148 --> 00:07:39,868
+tỷ lệ sống không ghép ở ngày 90 đã giảm từ 84% xuống 58%. Đó là lý do ta không chờ
+
+119
+00:07:39,718 --> 00:07:42,110
+creatinin tăng cao mới hành động.
+
+120
+00:07:43,560 --> 00:07:46,919
+Tình huống. Người đàn ông 52 tuổi, xơ gan cổ trướng,
+
+121
+00:07:46,769 --> 00:07:51,240
+vào viện vì viêm phúc mạc nhiễm khuẩn tự phát. Huyết áp trung bình 66,
+
+122
+00:07:51,090 --> 00:07:55,992
+không dùng thuốc độc thận. Creatinin tăng từ 0,9 lên 2,1. Đã dùng kháng sinh,
+
+123
+00:07:55,842 --> 00:08:00,497
+albumin và ngừng lợi tiểu. Sau 24 giờ, creatinin 2,2, cặn nước tiểu sạch,
+
+124
+00:08:00,347 --> 00:08:05,620
+phân suất thải natri 0,1%, siêu âm thận bình thường, siêu âm phổi không có đường B.
+
+125
+00:08:05,820 --> 00:08:07,810
+Câu hỏi: bước tiếp theo là gì?
+
+126
+00:08:08,010 --> 00:08:10,720
+Quý vị có thể tạm dừng video để suy nghĩ.
+
+127
+00:08:19,320 --> 00:08:25,379
+Đáp án là chẩn đoán hội chứng gan thận và chuẩn bị thuốc co mạch ngay. Creatinin đã tăng 2,3 lần so với nền,
+
+128
+00:08:25,229 --> 00:08:29,646
+tức giai đoạn 2. Người bệnh đã được hồi sức đủ, không cải thiện, không có sốc,
+
+129
+00:08:29,496 --> 00:08:34,351
+thuốc độc thận hay dấu hiệu tổn thương ống thận. Chờ thêm một ngày albumin chỉ làm trễ
+
+130
+00:08:34,201 --> 00:08:38,509
+điều trị. Creatinin trên 2 tự nó cũng không phải chỉ định lọc máu. Cùng lúc,
+
+131
+00:08:38,359 --> 00:08:42,010
+hãy gọi cho trung tâm ghép gan. Ta sẽ theo ca này sang phần hai.
+
+132
+00:08:43,460 --> 00:08:48,418
+Tóm lại phần một. Đa số người xơ gan có creatinin tăng không mắc hội chứng gan thận;
+
+133
+00:08:48,268 --> 00:08:50,250
+khoảng một nửa là giảm thể tích.
+
+134
+00:08:50,450 --> 00:08:55,080
+Phải có cổ trướng mới nghĩ tới chẩn đoán này, còn bệnh thận sẵn có thì không loại trừ.
+
+135
+00:08:55,280 --> 00:08:59,990
+Chọc dịch màng bụng chẩn đoán ngay ở giờ 0, cho mọi người bệnh có tổn thương thận cấp.
+
+136
+00:09:00,190 --> 00:09:03,940
+Đánh giá lại ở giờ 24, không chờ cho đủ hai ngày albumin.
+
+137
+00:09:04,140 --> 00:09:09,503
+Và luôn so với creatinin nền của chính người bệnh. Ở phần hai, chúng ta bàn về ba thuốc:
+
+138
+00:09:09,353 --> 00:09:13,471
+albumin, terlipressin và noradrenalin, dùng cho ai, liều bao nhiêu,
+
+139
+00:09:13,321 --> 00:09:18,210
+và khi nào phải dừng. Cảm ơn quý đồng nghiệp đã theo dõi Thư Viện Y Khoa Online.
