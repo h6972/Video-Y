@@ -14,7 +14,7 @@ HT_TT = "#viemcanmachoaitu #nhiemtrung #hoisuc #icu #ykhoa #bacsi #hoccungbacsi 
 P = [
  dict(t="Bệnh sinh và nhận diện sớm", hook="🦵 Đau cẳng chân dữ dội mà da chỉ hơi đỏ: một nửa số ca viêm cân mạc hoại tử bị chẩn đoán nhầm ở lần khám đầu.",
       intro="Phần 1 loạt Viêm cân mạc hoại tử (WSES 2022, WSES/SIS-E 2018, IDSA 2014, Hua 2023): ba trục phân loại, bệnh sinh độc tố và huyết khối vi mạch, cơ địa và tác nhân, ba tín hiệu buộc gọi phẫu thuật, giá trị và giới hạn của thang LRINEC, hình ảnh học, lưu đồ tiếp cận và finger test.",
-      pts=["Khoảng 50% bị chẩn đoán nhầm ban đầu, 40% không sốt", "Tử vong gộp 23,5%; 26% khi có sốc (INFECT)", "LRINEC ≥ 6: độ nhạy chỉ 68,2% – điểm thấp không loại trừ", "Ba tín hiệu: đau không tương xứng, nhiễm độc toàn thân, lan dù đã dùng kháng sinh", "Thám sát phẫu thuật là tiêu chuẩn vàng; hình ảnh không được làm chậm mổ (1A)"],
+      pts=["Khoảng 50% bị chẩn đoán nhầm ban đầu, chỉ 40% có sốt", "Tử vong gộp 23,5%; 26% khi có sốc (INFECT)", "LRINEC ≥ 6: độ nhạy chỉ 68,2% – điểm thấp không loại trừ", "Ba tín hiệu: đau không tương xứng, nhiễm độc toàn thân, lan dù đã dùng kháng sinh", "Thám sát phẫu thuật là tiêu chuẩn vàng; hình ảnh không được làm chậm mổ (1A)"],
       q="❓ Nam 42 tuổi đau cẳng chân sau va chạm, viêm họng, uống ibuprofen, HA 92/58, LRINEC 8: việc cần làm ngay là gì? Đáp án trong video 😉",
       tt="Đau quá mức mà da gần bình thường? 🦵 Phần 1: bệnh sinh, ba tín hiệu, LRINEC", yt="Viêm cân mạc hoại tử Phần 1: Bệnh sinh, nhận diện sớm, LRINEC và giới hạn (2026)",
       tags="viêm cân mạc hoại tử, necrotizing fasciitis, NSTI, nhiễm trùng mô mềm hoại tử, LRINEC, liên cầu nhóm A, finger test, WSES 2022, IDSA 2014, hồi sức, bài giảng y khoa, Thư Viện Y Khoa Online"),

@@ -18,7 +18,7 @@ Mốc thời gian lấy từ video thật (giọng Adam). TikTok không cho bấ
 Phần 1 loạt Viêm cân mạc hoại tử (WSES 2022, WSES/SIS-E 2018, IDSA 2014, Hua 2023): ba trục phân loại, bệnh sinh độc tố và huyết khối vi mạch, cơ địa và tác nhân, ba tín hiệu buộc gọi phẫu thuật, giá trị và giới hạn của thang LRINEC, hình ảnh học, lưu đồ tiếp cận và finger test.
 
 📌 Trong video:
-✔️ Khoảng 50% bị chẩn đoán nhầm ban đầu, 40% không sốt
+✔️ Khoảng 50% bị chẩn đoán nhầm ban đầu, chỉ 40% có sốt
 ✔️ Tử vong gộp 23,5%; 26% khi có sốc (INFECT)
 ✔️ LRINEC ≥ 6: độ nhạy chỉ 68,2% – điểm thấp không loại trừ
 ✔️ Ba tín hiệu: đau không tương xứng, nhiễm độc toàn thân, lan dù đã dùng kháng sinh
