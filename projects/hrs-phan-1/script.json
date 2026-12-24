@@ -1,0 +1,869 @@
+{
+ "title": "Hội chứng gan thận – Phần 1: Có phải hội chứng gan thận?",
+ "theme": "benh-hoc",
+ "tts": "vieneu",
+ "vieneu": {
+  "voice": "Adam"
+ },
+ "voice": "vi-VN-NamMinhNeural",
+ "rate": "-8%",
+ "series": "THƯ VIỆN Y KHOA ONLINE",
+ "subtitle": "Bệnh học Hồi sức cấp cứu",
+ "part": "Hội chứng gan thận · Phần 1/3",
+ "source_short": "Nguồn: ADQI–ICA 2024 · KASL 2026 · AGA 2022, 2024 · AASLD 2021 · EASL 2018, 2023 · NEJM 2023",
+ "sign": "Thư Viện Y Khoa Online",
+ "lexicon": {
+  "Liver-HERO": "li vơ hi rô",
+  "Allegretti": "a lê grét ti",
+  "Child-Pugh": "chai pút",
+  "μg/kg/phút": "mi crô gam mỗi ký mỗi phút",
+  "mL/kg/giờ": "mi li lít mỗi ký mỗi giờ",
+  "ADQI–ICA": "a đê quy ai, i xê a",
+  "Cavallin": "ca va lin",
+  "HRS-AKI": "hát rờ ét, a ca i",
+  "HRS-AKD": "hát rờ ét, a ca đê",
+  "HRS-CKD": "hát rờ ét, xê ca đê",
+  "CONFIRM": "con phơm",
+  "REVERSE": "ri vớt",
+  "mL/phút": "mi li lít mỗi phút",
+  "ATTIRE": "ờ tai ơ",
+  "B-line": "bi lai",
+  "mg/giờ": "mi li gam mỗi giờ",
+  "AASLD": "a a ét eo đê",
+  "Arora": "a rô ra",
+  "NSAID": "thuốc chống viêm không steroid",
+  "mg/dL": "mi li gam mỗi đề xi lít",
+  "ADQI": "a đê quy ai",
+  "KASL": "ca xồ",
+  "EASL": "i a xồ",
+  "ACLF": "a xê eo ép",
+  "MELD": "meo",
+  "Sort": "xo",
+  "TIPS": "típ",
+  "NGAL": "en gan",
+  "FENa": "phân suất thải natri",
+  "SpO₂": "ét pê ô hai",
+  "SIRS": "xơ",
+  "g/dL": "gam mỗi đề xi lít",
+  "g/kg": "gam mỗi ký",
+  "μg/g": "mi crô gam mỗi gam",
+  "mmHg": "mi li mét thuỷ ngân",
+  "ICA": "i xê a",
+  "AGA": "a gờ a",
+  "g/L": "gam mỗi lít",
+  "Hb": "hê mô glô bin",
+  "mL": "mi li lít"
+ },
+ "brand": {
+  "next": "Phần 2: Albumin, terlipressin, noradrenalin"
+ },
+ "rail": [
+  {
+   "k": "dn",
+   "t": "Định nghĩa, cơ chế"
+  },
+  {
+   "k": "cd",
+   "t": "Chẩn đoán giờ 24"
+  },
+  {
+   "k": "alb",
+   "t": "Dịch và albumin"
+  },
+  {
+   "k": "cm",
+   "t": "Thuốc co mạch"
+  },
+  {
+   "k": "loc",
+   "t": "Lọc máu, ghép gan"
+  },
+  {
+   "k": "pn",
+   "t": "Phòng ngừa, theo dõi"
+  }
+ ],
+ "scenes": [
+  {
+   "layout": "title",
+   "chapter": "Mở đầu",
+   "kicker": "HỘI CHỨNG GAN THẬN · PHẦN 1/3",
+   "title": "Creatinin tăng<br>ở người xơ gan",
+   "subtitle": "Có phải hội chứng gan thận?",
+   "badges": [
+    {
+     "t": "Mốc mới: 24 giờ",
+     "c": "teal",
+     "at": 2
+    },
+    {
+     "t": "Có cổ trướng",
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "t": "Tìm nguyên nhân trước",
+     "c": "coral",
+     "at": 1
+    }
+   ],
+   "note": "Đồng thuận ADQI–ICA 2024 · KASL 2026<br>AASLD 2021 · ICA 2015 · NEJM 2023",
+   "note_at": 2,
+   "lines": [
+    "Thưa quý đồng nghiệp, chào mừng quý vị đến với loạt bài Hội chứng gan thận gồm ba phần. Tình huống mở đầu rất quen thuộc: một người xơ gan cổ trướng nằm viện, nước tiểu ít dần, creatinin nhích lên từng ngày.",
+    "Nhiều người nghĩ ngay tới hội chứng gan thận. Nhưng phần lớn người xơ gan có creatinin tăng lại không mắc hội chứng này, và đi thẳng tới thuốc co mạch có thể gây hại.",
+    "Năm 2024, đồng thuận chung của nhóm ADQI và Câu lạc bộ cổ trướng quốc tế đã đổi cách chẩn đoán: mốc đánh giá sau bù dịch rút từ 48 giờ còn 24 giờ.",
+    "Phần một trả lời câu hỏi có phải hội chứng gan thận hay không. Phần hai bàn về albumin, terlipressin và noradrenalin. Phần ba là lọc máu, ghép gan, phòng ngừa và những điều còn tranh cãi."
+   ],
+   "id": "s01"
+  },
+  {
+   "layout": "stats",
+   "rail": "dn",
+   "chapter": "Tần suất",
+   "title": "Hội chứng gan thận chỉ là một phần nhỏ",
+   "ref": "Nadim & Garcia-Tsao, N Engl J Med 2023 · Ginès 2018 (tiên lượng)",
+   "tiles": [
+    {
+     "tag": "GIẢM THỂ TÍCH",
+     "v": 50,
+     "pre": "~",
+     "suf": "%",
+     "l": "Khoảng một nửa số ca",
+     "d": "tiêu chảy, lợi tiểu, xuất huyết",
+     "c": "teal",
+     "at": 0
+    },
+    {
+     "tag": "TẠI THẬN",
+     "v": 30,
+     "pre": "~",
+     "suf": "%",
+     "l": "Hoại tử ống thận, bệnh cầu thận",
+     "d": "sau sốc, thuốc độc thận",
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "tag": "GAN THẬN",
+     "v": 20,
+     "pre": "15–",
+     "suf": "%",
+     "l": "Hội chứng gan thận",
+     "d": "tắc nghẽn: dưới 1%",
+     "c": "coral",
+     "at": 2
+    }
+   ],
+   "cols": 3,
+   "note": {
+    "t": "Thể cấp nặng, không điều trị: trung vị sống khoảng 1 tháng",
+    "at": 3,
+    "c": "violet"
+   },
+   "lines": [
+    "Trong số người xơ gan bị tổn thương thận cấp, khoảng một nửa là do giảm thể tích: tiêu chảy vì lactulose, lợi tiểu quá mức, xuất huyết tiêu hoá.",
+    "Khoảng 30% có nguyên nhân tại thận, chủ yếu là hoại tử ống thận cấp sau sốc hoặc do thuốc độc thận.",
+    "Hội chứng gan thận chỉ chiếm 15 đến 20%. Dưới 1% là do tắc nghẽn.",
+    "Tỷ lệ nhỏ, nhưng tiên lượng xấu: thể cấp nặng, tên cũ là típ 1, nếu không điều trị thì trung vị sống chỉ khoảng một tháng. Vì vậy ta phải tránh cả hai sai lầm, gán nhầm và bỏ sót."
+   ],
+   "id": "s02"
+  },
+  {
+   "layout": "box",
+   "rail": "dn",
+   "chapter": "Định nghĩa",
+   "title": "Hội chứng gan thận cấp là gì?",
+   "ref": "ADQI–ICA 2024, tr. 13, 16, 70 · NEJM 2023, tr. 737",
+   "box": {
+    "tag": "HRS-AKI · ADQI–ICA 2024",
+    "t": "Xơ gan <b>có cổ trướng</b> + tổn thương thận cấp + <b>không cải thiện sau 24 giờ</b> hồi sức thể tích đủ (khi có chỉ định) + không có bằng chứng mạnh cho <b>nguyên nhân chính khác</b>",
+    "at": 0,
+    "c": "coral",
+    "size": 32
+   },
+   "notes": [
+    {
+     "tag": "ĐIỀU KIỆN TIÊN QUYẾT",
+     "t": "Không cổ trướng: tìm nguyên nhân khác",
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "tag": "KHÔNG CÒN LOẠI TRỪ CỨNG",
+     "t": "Bệnh thận sẵn có, protein niệu có thể chồng lên",
+     "at": 2,
+     "c": "teal"
+    },
+    {
+     "tag": "TÊN MỚI",
+     "t": "HRS-AKI · HRS-AKD (< 90 ngày) · HRS-CKD (> 90 ngày)",
+     "at": 3,
+     "c": "violet"
+    }
+   ],
+   "lines": [
+    "Định nghĩa hiện hành có bốn ý. Người bệnh xơ gan có cổ trướng. Có tổn thương thận cấp. Creatinin hoặc nước tiểu không cải thiện sau 24 giờ hồi sức thể tích đủ, nếu lâm sàng có chỉ định bù. Và không có bằng chứng mạnh cho một nguyên nhân khác là nguyên nhân chính.",
+    "Cổ trướng là điều kiện tiên quyết. Không có cổ trướng thì hãy tìm nguyên nhân khác.",
+    "Điểm mới quan trọng là chữ nguyên nhân chính. Một người đái tháo đường có bệnh thận mạn và protein niệu vẫn có thể bị hội chứng gan thận chồng lên, không còn bị loại trừ tự động như trước.",
+    "Tên gọi cũng đổi. Típ 1 và típ 2 được thay bằng HRS-AKI cho thể cấp, HRS-AKD khi chưa đủ tiêu chuẩn cấp và dưới 90 ngày, HRS-CKD khi trên 90 ngày."
+   ],
+   "id": "s03"
+  },
+  {
+   "layout": "timeline",
+   "rail": "dn",
+   "chapter": "Lịch sử định nghĩa",
+   "title": "Mỗi lần sửa định nghĩa là để điều trị sớm hơn",
+   "ref": "Arroyo 1996 · Salerno 2007 · ICA 2015 · ADQI–ICA 2024",
+   "events": [
+    {
+     "year": "1996",
+     "t": "Típ 1, típ 2",
+     "d": "típ 1: creatinin tăng gấp đôi, trên 2,5 mg/dL trong < 2 tuần",
+     "at": 0,
+     "c": "blue"
+    },
+    {
+     "year": "2007",
+     "t": "Nhiễm khuẩn không còn loại trừ",
+     "d": "nếu chưa sốc · albumin thay nước muối",
+     "at": 1,
+     "c": "violet"
+    },
+    {
+     "year": "2015",
+     "t": "Bỏ ngưỡng 2,5 mg/dL",
+     "d": "theo mức tăng so với nền · albumin 2 ngày",
+     "at": 2,
+     "c": "amber"
+    },
+    {
+     "year": "2024",
+     "t": "Mốc 24 giờ",
+     "d": "nước tiểu trở lại · chồng bệnh thận sẵn có",
+     "at": 3,
+     "c": "coral"
+    }
+   ],
+   "note": {
+    "t": "Creatinin 1,5 mg/dL ở người xơ gan ≈ mức lọc khoảng 30 mL/phút",
+    "at": 2,
+    "c": "teal"
+   },
+   "lines": [
+    "Năm 1996, bộ tiêu chuẩn đầu tiên chia típ 1 và típ 2. Típ 1 đòi creatinin tăng gấp đôi lên trên 2,5 mi li gam mỗi đề xi lít trong chưa tới hai tuần.",
+    "Năm 2007, nhiễm khuẩn chưa gây sốc không còn loại trừ chẩn đoán, để người bệnh được điều trị ngay khi còn đang dùng kháng sinh.",
+    "Năm 2015, ngưỡng cố định bị bỏ, vì creatinin 1,5 ở người xơ gan đã tương ứng mức lọc chỉ khoảng 30 mi li lít mỗi phút. Chờ tới 2,5 là quá muộn. Tuy vậy, bộ này vẫn đòi hai ngày albumin.",
+    "Năm 2024, đồng thuận bỏ nốt yêu cầu đó, vì hai ngày albumin cho mọi người vừa làm trễ điều trị, vừa gây quá tải dịch. Lượng nước tiểu được đưa trở lại tiêu chuẩn."
+   ],
+   "id": "s04"
+  },
+  {
+   "layout": "pathway",
+   "rail": "dn",
+   "chapter": "Cơ chế",
+   "title": "Quả thận bị bỏ đói máu, chưa hẳn đã hỏng",
+   "ref": "Ginès 2018 · Angeli 2019 · Simonetto 2020 · ADQI–ICA 2024 · vẽ lại, không phải hình gốc",
+   "steps": [
+    {
+     "n": "GAN",
+     "t": "Tăng áp lực cửa",
+     "d": "nitric oxide → giãn động mạch tạng",
+     "at": 0,
+     "c": "amber"
+    },
+    {
+     "n": "TUẦN HOÀN",
+     "t": "Thể tích hiệu dụng giảm",
+     "d": "renin, giao cảm, vasopressin hoạt hoá",
+     "at": 1,
+     "c": "blue"
+    },
+    {
+     "n": "VIÊM",
+     "t": "Vi khuẩn chuyển vị từ ruột",
+     "d": "78% có nhiễm khuẩn hoặc SIRS",
+     "at": 2,
+     "c": "violet"
+    },
+    {
+     "n": "THẬN",
+     "t": "Co mạch thận, giảm lọc",
+     "d": "kéo dài → tổn thương ống thận",
+     "at": 3,
+     "c": "coral"
+    }
+   ],
+   "lines": [
+    "Mọi thứ bắt đầu ở gan. Tăng áp lực tĩnh mạch cửa làm phóng thích nitric oxide và các chất giãn mạch, động mạch tạng giãn ra và giữ lại một lượng lớn máu.",
+    "Thể tích động mạch hiệu dụng giảm, dù người bệnh phù và bụng đầy nước. Cơ thể phản ứng như đang mất máu: hoạt hoá renin, giao cảm và vasopressin. Lúc đầu tim tăng cung lượng để bù; khi tim không theo kịp nữa, áp lực tưới máu thận sụp xuống.",
+    "Trục thứ hai là viêm. Vi khuẩn và mảnh vỡ của chúng đi từ ruột vào máu. 78% người mắc hội chứng gan thận có nhiễm khuẩn hoặc hội chứng đáp ứng viêm hệ thống, so với 14% ở nhóm tăng urê trước thận.",
+    "Kết quả là mạch thận co lại và mức lọc giảm. Lúc đầu chủ yếu là rối loạn chức năng. Nhưng thiếu máu và viêm kéo dài sẽ dẫn tới tổn thương ống thận, và hai tình trạng có thể chồng lên nhau."
+   ],
+   "id": "s05"
+  },
+  {
+   "layout": "cards",
+   "rail": "dn",
+   "chapter": "Yếu tố thúc đẩy",
+   "title": "Hầu như luôn có yếu tố thúc đẩy",
+   "ref": "Ginès 2018 · Simonetto 2020 · ADQI–ICA 2024, tr. 71–72",
+   "cards": [
+    {
+     "tag": "NHIỄM KHUẨN",
+     "t": "Viêm phúc mạc tự phát",
+     "d": "không dùng albumin: tới 30% thành hội chứng gan thận",
+     "c": "coral",
+     "at": 0
+    },
+    {
+     "tag": "CHỌC THÁO",
+     "t": "Lượng lớn, không bù albumin",
+     "d": "khoảng 15%",
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "tag": "MẤT DỊCH",
+     "t": "Xuất huyết, tiêu chảy, lợi tiểu",
+     "d": "nhớ lactulose quá liều",
+     "c": "blue",
+     "at": 2
+    },
+    {
+     "tag": "THUỐC",
+     "t": "NSAID, ức chế men chuyển, aminoglycosid",
+     "d": "ngừng ngay ở giờ 0",
+     "c": "violet",
+     "at": 3
+    }
+   ],
+   "lines": [
+    "Trong các đợt suy thận cấp ở người xơ gan, chỉ 1,8% không tìm thấy yếu tố khởi phát. Nói cách khác, chưa tìm thấy thường là chưa tìm đủ. Đứng đầu là nhiễm khuẩn. Viêm phúc mạc nhiễm khuẩn tự phát, nếu không dùng albumin, có tới 30% tiến triển thành hội chứng gan thận.",
+    "Thứ hai là chọc tháo cổ trướng lượng lớn mà không bù albumin, khoảng 15%.",
+    "Thứ ba là mất dịch: xuất huyết tiêu hoá, tiêu chảy, lợi tiểu quá mức.",
+    "Thứ tư là thuốc. Thận của người xơ gan phải dựa vào prostaglandin tại chỗ để giữ mạch mở; một liều thuốc chống viêm không steroid có thể phá vỡ cơ chế bù trừ đó."
+   ],
+   "id": "s06"
+  },
+  {
+   "layout": "box",
+   "rail": "cd",
+   "chapter": "Bẫy creatinin",
+   "title": "Creatinin \"bình thường\" chưa chắc là thận tốt",
+   "ref": "NEJM 2023 · ADQI–ICA 2024, tr. 10 · AKI: tổn thương thận cấp",
+   "box": {
+    "tag": "TIÊU CHUẨN TỔN THƯƠNG THẬN CẤP",
+    "t": "Creatinin tăng <b>≥ 0,3 mg/dL trong 48 giờ</b> hoặc <b>≥ 50% trong 7 ngày</b>, và/hoặc nước tiểu <b>≤ 0,5 mL/kg/giờ trong ≥ 6 giờ</b>",
+    "at": 1,
+    "c": "teal",
+    "size": 34
+   },
+   "notes": [
+    {
+     "tag": "VÌ SAO ĐÁNH LỪA",
+     "t": "Teo cơ, gan giảm tổng hợp creatin",
+     "at": 0,
+     "c": "amber"
+    },
+    {
+     "tag": "MỨC LỌC ƯỚC TÍNH",
+     "t": "Cao hơn thật khoảng 10–20 mL/phút",
+     "at": 0,
+     "c": "coral"
+    },
+    {
+     "tag": "SO VỚI AI?",
+     "t": "Với creatinin nền của chính người bệnh",
+     "at": 2,
+     "c": "blue"
+    }
+   ],
+   "lines": [
+    "Trước khi chẩn đoán, phải đọc đúng creatinin. Người xơ gan teo cơ và gan tổng hợp ít creatin, nên creatinin thấp giả tạo, và mức lọc ước tính cao hơn thật khoảng 10 đến 20 mi li lít mỗi phút.",
+    "Tổn thương thận cấp được xác định khi creatinin tăng từ 0,3 mi li gam mỗi đề xi lít trong 48 giờ, hoặc tăng từ 50% trong 7 ngày, và hoặc nước tiểu không quá 0,5 mi li lít mỗi ký mỗi giờ trong ít nhất 6 giờ.",
+    "Hãy so với nền của chính người bệnh. Creatinin 1,2 ở người có nền 0,6 đã là tăng gấp đôi, dù tờ kết quả không in đậm. Việc đầu tiên là tìm lại kết quả xét nghiệm trong ba tháng trước, không có thì chấp nhận tới 12 tháng."
+   ],
+   "id": "s07"
+  },
+  {
+   "layout": "compare",
+   "rail": "cd",
+   "chapter": "So sánh tiêu chuẩn",
+   "title": "Ba bộ tiêu chuẩn, khác nhau ở đâu?",
+   "ref": "ICA 2015, tr. 5 · ADQI–ICA 2024, Table 1 · KASL 2026, Table 8 · vẽ lại",
+   "head": [
+    "Tiêu chí",
+    "ICA 2015",
+    "ADQI–ICA 2024",
+    "KASL 2026"
+   ],
+   "widths": "0.9fr 1.4fr 1.4fr 1.4fr",
+   "rows": [
+    {
+     "cells": [
+      "Nước tiểu",
+      "Không dùng",
+      "Có dùng",
+      "Có dùng"
+     ],
+     "at": 0,
+     "c": "blue"
+    },
+    {
+     "cells": [
+      "Bù thể tích",
+      "Albumin 1 g/kg (≤ 100 g/ngày), 2 ngày, cho mọi người",
+      "24 giờ, khi có chỉ định",
+      "1–2 ngày, albumin hoặc tinh thể"
+     ],
+     "at": 1,
+     "c": "coral",
+     "hl": true
+    },
+    {
+     "cells": [
+      "Protein niệu, hồng cầu niệu",
+      "Loại trừ (&gt; 500 mg/ngày, &gt; 50 hồng cầu/vi trường)",
+      "Không tự loại trừ",
+      "Loại trừ nguyên nhân khác"
+     ],
+     "at": 2,
+     "c": "violet"
+    },
+    {
+     "cells": [
+      "Hệ quả",
+      "Điều trị muộn hơn",
+      "Sớm hơn, dễ gán nhầm hơn",
+      "Linh hoạt 1 hoặc 2 ngày"
+     ],
+     "at": 3,
+     "c": "teal"
+    }
+   ],
+   "lines": [
+    "Đặt ba bộ tiêu chuẩn cạnh nhau. Khác biệt thứ nhất là lượng nước tiểu: bộ 2015 không dùng, hai bộ mới đều dùng.",
+    "Khác biệt lớn nhất là bù thể tích. Năm 2015, mọi người đều nhận albumin 1 gam mỗi ký, tối đa 100 gam một ngày, trong hai ngày. Đồng thuận 2024 chỉ bù khi có chỉ định và đánh giá lại sau 24 giờ. Hội gan Hàn Quốc năm 2026 giữ mốc một đến hai ngày.",
+    "Khác biệt thứ ba là protein niệu và hồng cầu niệu, nay không còn tự động loại trừ chẩn đoán.",
+    "Loạt bài này theo mốc 24 giờ. Cái giá phải biết trước là có thể gán nhầm người giảm thể tích hồi phục chậm hoặc hoại tử ống thận. Chưa có thử nghiệm nào so trực tiếp hai mốc, nên chẩn đoán phải được xem lại mỗi ngày."
+   ],
+   "id": "s08"
+  },
+  {
+   "layout": "flow",
+   "rail": "cd",
+   "chapter": "Giờ 0 đến giờ 24",
+   "title": "Từ giờ 0 đến giờ 24",
+   "ref": "Tổng hợp từ ADQI–ICA 2024, AGA 2022 · không phải hình gốc",
+   "nodes": [
+    {
+     "id": "a",
+     "t": "Giờ 0: gỡ nguyên nhân",
+     "d": "ngừng lợi tiểu, thuốc độc thận · chọc dịch màng bụng, cấy",
+     "x": 250,
+     "y": 200,
+     "w": 400,
+     "h": 170,
+     "c": "blue",
+     "at": 0
+    },
+    {
+     "id": "b",
+     "t": "Xếp loại thể tích",
+     "d": "khám + siêu âm tim, phổi",
+     "x": 250,
+     "y": 500,
+     "w": 400,
+     "h": 130,
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "id": "c",
+     "t": "Thiếu: bù theo nguyên nhân",
+     "d": "đủ hoặc quá tải: không bù",
+     "x": 760,
+     "y": 500,
+     "w": 400,
+     "h": 150,
+     "c": "teal",
+     "at": 2
+    },
+    {
+     "id": "d",
+     "t": "Giờ 24: đánh giá lại",
+     "d": "creatinin, nước tiểu, thể tích",
+     "x": 760,
+     "y": 200,
+     "w": 400,
+     "h": 130,
+     "c": "violet",
+     "at": 3
+    },
+    {
+     "id": "e",
+     "t": "Cải thiện",
+     "d": "tiếp tục trị nguyên nhân",
+     "x": 1260,
+     "y": 500,
+     "w": 360,
+     "h": 130,
+     "c": "green",
+     "at": 3
+    },
+    {
+     "id": "f",
+     "t": "Không: HRS-AKI",
+     "d": "nếu không có nguyên nhân chính khác",
+     "x": 1260,
+     "y": 200,
+     "w": 360,
+     "h": 150,
+     "c": "coral",
+     "at": 3
+    }
+   ],
+   "edges": [
+    {
+     "a": "a",
+     "b": "b",
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "a": "b",
+     "b": "c",
+     "c": "teal",
+     "at": 2
+    },
+    {
+     "a": "c",
+     "b": "d",
+     "c": "violet",
+     "at": 3
+    },
+    {
+     "a": "d",
+     "b": "f",
+     "c": "coral",
+     "at": 3
+    },
+    {
+     "a": "d",
+     "b": "e",
+     "c": "green",
+     "at": 3
+    }
+   ],
+   "lines": [
+    "Quy trình ngày đầu như sau. Giờ 0, gỡ nguyên nhân: ngừng lợi tiểu và mọi thuốc độc thận. Chọc dịch màng bụng chẩn đoán cho mọi người, cấy máu, xét nghiệm nước tiểu, siêu âm thận. Đừng đợi có đau bụng mới chọc dịch.",
+    "Cùng lúc, xếp loại thể tích: thiếu, đủ hay thừa. Khám lâm sàng đơn thuần sai nhiều. Trong một nghiên cứu siêu âm ở những người được cho là đã bù đủ, 21% thực ra quá tải và 28% còn thiếu dịch.",
+    "Thiếu dịch thì bù theo nguyên nhân. Đủ hoặc quá tải thì không bù.",
+    "Giờ 24, xem lại creatinin, nước tiểu và thể tích. Cải thiện thì tiếp tục điều trị nguyên nhân. Không cải thiện, và không có nguyên nhân chính nào khác, thì chẩn đoán hội chứng gan thận được đặt ra ngay trong ngày."
+   ],
+   "id": "s09"
+  },
+  {
+   "layout": "compare",
+   "rail": "cd",
+   "chapter": "Phân biệt",
+   "title": "Giảm thể tích, gan thận hay hoại tử ống thận?",
+   "ref": "ADQI–ICA 2024, tr. 25–26 · Huelin 2019 · NEJM 2023",
+   "head": [
+    "Đặc điểm",
+    "Giảm thể tích",
+    "Gan thận",
+    "Hoại tử ống thận"
+   ],
+   "widths": "1.1fr 1.2fr 1.3fr 1.3fr",
+   "rows": [
+    {
+     "cells": [
+      "Bối cảnh",
+      "Tiêu chảy, lợi tiểu, xuất huyết",
+      "Cổ trướng, vừa nhiễm khuẩn",
+      "Sốc, thuốc độc thận"
+     ],
+     "at": 0,
+     "c": "blue"
+    },
+    {
+     "cells": [
+      "Sau bù 24 giờ",
+      "Cải thiện",
+      "Không",
+      "Không"
+     ],
+     "at": 0,
+     "c": "teal"
+    },
+    {
+     "cells": [
+      "Phân suất thải natri",
+      "Thấp",
+      "Rất thấp, dưới 0,1–0,2%",
+      "Cao hơn"
+     ],
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "cells": [
+      "Cặn nước tiểu",
+      "Ít giúp phân biệt",
+      "Sạch hoặc trụ trong",
+      "Trụ hạt nâu bùn"
+     ],
+     "at": 2,
+     "c": "violet"
+    },
+    {
+     "cells": [
+      "NGAL niệu ngày 3",
+      "63 μg/g",
+      "114 μg/g",
+      "674 μg/g"
+     ],
+     "at": 3,
+     "c": "coral",
+     "hl": true
+    }
+   ],
+   "lines": [
+    "Câu hỏi khó nhất là hội chứng gan thận hay hoại tử ống thận. Giảm thể tích cải thiện sau bù; hai tình trạng kia thì không.",
+    "Phân suất thải natri rất thấp gợi ý ống thận còn khoẻ. Nhưng ngưỡng 1% quen dùng không giúp gì ở người xơ gan, vì gần như ai cũng dưới mức đó; ngưỡng có ý nghĩa là 0,1 đến 0,2%.",
+    "Trụ hạt màu nâu bùn nghiêng về hoại tử ống thận. Ở người vàng da, cặn bị nhuộm màu nên phải đọc cẩn thận.",
+    "Nếu làm được, NGAL niệu ngày thứ ba khác nhau rõ: trung vị 63 ở giảm thể tích, 114 ở hội chứng gan thận và 674 ở hoại tử ống thận. Ngưỡng thay đổi theo bộ xét nghiệm, và các nhóm vẫn chồng lấp. Không xét nghiệm nào đủ một mình, và hai bệnh có thể cùng tồn tại."
+   ],
+   "id": "s10"
+  },
+  {
+   "layout": "media",
+   "rail": "cd",
+   "chapter": "Hình ảnh",
+   "title": "Cổ trướng trên CT và trụ hạt nâu bùn",
+   "ref": "NEJM 2023 · ADQI–ICA 2024, tr. 25–26 · Ginès & Schrier 2009",
+   "panels": [
+    {
+     "src": "../../media/hrs/raw/ct-ascites.png",
+     "ar": 1.18,
+     "flex": 1.25,
+     "at": 0,
+     "cap": "CT: xơ gan có cổ trướng",
+     "marks": [
+      {
+       "type": "arrow",
+       "x": 17,
+       "y": 28,
+       "dx": 4,
+       "dy": -17,
+       "t": "Cổ trướng",
+       "c": "teal",
+       "at": 0
+      }
+     ],
+     "credit": "Ảnh: James Heilman, MD · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "src": "../../media/hrs/raw/casts.jpg",
+     "ar": 1.68,
+     "flex": 1.4,
+     "at": 1,
+     "cap": "a: ống thận · b: hạt · c: bạch cầu · d: hồng cầu",
+     "marks": [
+      {
+       "type": "label",
+       "x": 76,
+       "y": 44,
+       "t": "Trụ hạt nâu bùn",
+       "c": "coral",
+       "at": 1
+      }
+     ],
+     "credit": "Ảnh: Mohsenin V. · CC BY 4.0 · Wikimedia Commons"
+    }
+   ],
+   "notes": [
+    {
+     "tag": "CỔ TRƯỚNG",
+     "t": "Điều kiện tiên quyết",
+     "at": 0,
+     "c": "teal"
+    },
+    {
+     "tag": "TRỤ HẠT NÂU BÙN",
+     "t": "Nghiêng về hoại tử ống thận",
+     "at": 1,
+     "c": "coral"
+    },
+    {
+     "tag": "BẪY",
+     "t": "Vàng da nhuộm màu cặn · hồng cầu do ống thông",
+     "at": 2,
+     "c": "amber"
+    }
+   ],
+   "notes_w": 340,
+   "lines": [
+    "Hai hình ảnh cần nhớ. Bên trái là phim chụp cắt lớp của một người xơ gan có cổ trướng, điều kiện phải có trước khi nghĩ tới hội chứng gan thận.",
+    "Bên phải là cặn nước tiểu với nhiều loại trụ. Trụ hạt màu nâu bùn và trụ tế bào ống thận nghiêng về hoại tử ống thận cấp; trong hội chứng gan thận, cặn thường sạch hoặc chỉ có trụ trong.",
+    "Hai bẫy khi đọc cặn: bilirubin nhuộm vàng làm trụ khó nhận, và hồng cầu niệu có thể chỉ do ống thông tiểu."
+   ],
+   "id": "s11"
+  },
+  {
+   "layout": "bars",
+   "rail": "cd",
+   "chapter": "Tiên lượng",
+   "title": "Phân biệt đúng để biết tiên lượng",
+   "ref": "Huelin, Hepatology 2019 · Ginès 2018, tr. 2",
+   "groups": [
+    {
+     "t": "Giảm thể tích",
+     "d": "",
+     "at": 0,
+     "c": "teal",
+     "bars": [
+      {
+       "k": "Tử vong 28 ngày",
+       "v": 17,
+       "lab": "17%"
+      }
+     ]
+    },
+    {
+     "t": "Hội chứng gan thận cấp",
+     "d": "",
+     "at": 0,
+     "c": "amber",
+     "bars": [
+      {
+       "k": "Tử vong 28 ngày",
+       "v": 23,
+       "lab": "23%"
+      }
+     ]
+    },
+    {
+     "t": "Hoại tử ống thận",
+     "d": "",
+     "at": 1,
+     "c": "coral",
+     "hl": true,
+     "bars": [
+      {
+       "k": "Tử vong 28 ngày",
+       "v": 64,
+       "lab": "64%"
+      }
+     ]
+    }
+   ],
+   "max": 80,
+   "notes": [
+    {
+     "t": "Theo giai đoạn: 1A 17%, 1B 28%, giai đoạn 2 39%, giai đoạn 3 42%",
+     "c": "teal",
+     "at": 0
+    },
+    {
+     "t": "Mốc tách 1A và 1B: creatinin đỉnh 1,5 mg/dL",
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "t": "Sống không ghép ngày 90: 84% ở 1A, 58% ở 1B",
+     "c": "violet",
+     "at": 2
+    }
+   ],
+   "notes_w": 380,
+   "lines": [
+    "Phân biệt đúng còn để biết tiên lượng. Trong nghiên cứu của Huelin trên 320 đợt suy thận cấp ở người xơ gan, tử vong 28 ngày là 17% khi do giảm thể tích và 23% ở hội chứng gan thận.",
+    "Ở hoại tử ống thận, con số là 64%.",
+    "Mức độ suy thận cũng quan trọng. Chỉ cần creatinin đỉnh vượt 1,5 mi li gam mỗi đề xi lít, tức từ giai đoạn 1A sang 1B, tỷ lệ sống không ghép ở ngày 90 đã giảm từ 84% xuống 58%. Đó là lý do ta không chờ creatinin tăng cao mới hành động."
+   ],
+   "id": "s12"
+  },
+  {
+   "layout": "quiz",
+   "rail": "cd",
+   "chapter": "Tình huống",
+   "title": "Tình huống: giờ thứ 24",
+   "ref": "Ca giả định · áp dụng ADQI–ICA 2024, Table 1",
+   "case": "Nam 52 tuổi, xơ gan cổ trướng, viêm phúc mạc tự phát, huyết áp trung bình 66 mmHg, không thuốc độc thận. Creatinin nền 0,9 → 2,1 mg/dL. Đã kháng sinh, albumin, ngừng lợi tiểu. Giờ 24: creatinin 2,2; cặn sạch; FENa 0,1%; siêu âm thận bình thường, phổi không đường B.",
+   "case_at": 0,
+   "q": "Bước tiếp theo?",
+   "q_at": 1,
+   "options": [
+    "Truyền albumin thêm 24 giờ cho đủ hai ngày rồi mới kết luận",
+    "Chẩn đoán hội chứng gan thận, chuẩn bị thuốc co mạch ngay",
+    "Lọc máu ngay vì creatinin trên 2",
+    "Chờ creatinin trên 2,5 mg/dL"
+   ],
+   "answer": 1,
+   "answer_at": 3,
+   "explain": "Đã hồi sức đủ, không cải thiện sau 24 giờ, không có nguyên nhân chính khác.",
+   "countdown": {
+    "after": 2,
+    "s": 8
+   },
+   "lines": [
+    "Tình huống. Người đàn ông 52 tuổi, xơ gan cổ trướng, vào viện vì viêm phúc mạc nhiễm khuẩn tự phát. Huyết áp trung bình 66, không dùng thuốc độc thận. Creatinin tăng từ 0,9 lên 2,1. Đã dùng kháng sinh, albumin và ngừng lợi tiểu. Sau 24 giờ, creatinin 2,2, cặn nước tiểu sạch, phân suất thải natri 0,1%, siêu âm thận bình thường, siêu âm phổi không có đường B.",
+    "Câu hỏi: bước tiếp theo là gì?",
+    "Quý vị có thể tạm dừng video để suy nghĩ.",
+    "Đáp án là chẩn đoán hội chứng gan thận và chuẩn bị thuốc co mạch ngay. Creatinin đã tăng 2,3 lần so với nền, tức giai đoạn 2. Người bệnh đã được hồi sức đủ, không cải thiện, không có sốc, thuốc độc thận hay dấu hiệu tổn thương ống thận. Chờ thêm một ngày albumin chỉ làm trễ điều trị. Creatinin trên 2 tự nó cũng không phải chỉ định lọc máu. Cùng lúc, hãy gọi cho trung tâm ghép gan. Ta sẽ theo ca này sang phần hai."
+   ],
+   "id": "s13"
+  },
+  {
+   "layout": "summary",
+   "rail": "cd",
+   "chapter": "Tổng kết",
+   "title": "Ghi nhớ phần 1",
+   "dense": true,
+   "items": [
+    {
+     "t": "Đa số không phải hội chứng gan thận",
+     "d": "khoảng 50% là giảm thể tích",
+     "at": 0,
+     "c": "teal"
+    },
+    {
+     "t": "Phải có cổ trướng",
+     "d": "bệnh thận sẵn có không loại trừ",
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "t": "Chọc dịch màng bụng ở giờ 0",
+     "d": "cho mọi người bệnh, không đợi đau bụng",
+     "at": 2,
+     "c": "coral"
+    },
+    {
+     "t": "Đánh giá lại ở giờ 24",
+     "d": "không chờ đủ hai ngày albumin",
+     "at": 3,
+     "c": "violet"
+    },
+    {
+     "t": "So với creatinin nền",
+     "d": "creatinin bình thường vẫn có thể là suy thận",
+     "at": 4,
+     "c": "blue"
+    }
+   ],
+   "lines": [
+    "Tóm lại phần một. Đa số người xơ gan có creatinin tăng không mắc hội chứng gan thận; khoảng một nửa là giảm thể tích.",
+    "Phải có cổ trướng mới nghĩ tới chẩn đoán này, còn bệnh thận sẵn có thì không loại trừ.",
+    "Chọc dịch màng bụng chẩn đoán ngay ở giờ 0, cho mọi người bệnh có tổn thương thận cấp.",
+    "Đánh giá lại ở giờ 24, không chờ cho đủ hai ngày albumin.",
+    "Và luôn so với creatinin nền của chính người bệnh. Ở phần hai, chúng ta bàn về ba thuốc: albumin, terlipressin và noradrenalin, dùng cho ai, liều bao nhiêu, và khi nào phải dừng. Cảm ơn quý đồng nghiệp đã theo dõi Thư Viện Y Khoa Online."
+   ],
+   "id": "s14"
+  }
+ ]
+}

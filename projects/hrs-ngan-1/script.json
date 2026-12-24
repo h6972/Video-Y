@@ -1,0 +1,106 @@
+{
+ "title": "Hội chứng gan thận – video ngắn 1",
+ "theme": "benh-hoc",
+ "tts": "vieneu",
+ "vieneu": {
+  "voice": "Mỹ Duyên",
+  "tempo": 1.15
+ },
+ "voice": "vi-VN-NamMinhNeural",
+ "rate": "-8%",
+ "series": "THƯ VIỆN Y KHOA ONLINE",
+ "subtitle": "Bệnh học Hồi sức cấp cứu",
+ "part": "Hội chứng gan thận · Video ngắn",
+ "source_short": "Nguồn: ADQI–ICA 2024 · KASL 2026 · AGA 2022, 2024 · AASLD 2021 · EASL 2018, 2023 · NEJM 2023",
+ "sign": "Thư Viện Y Khoa Online",
+ "lexicon": {
+  "Liver-HERO": "li vơ hi rô",
+  "Allegretti": "a lê grét ti",
+  "Child-Pugh": "chai pút",
+  "μg/kg/phút": "mi crô gam mỗi ký mỗi phút",
+  "mL/kg/giờ": "mi li lít mỗi ký mỗi giờ",
+  "ADQI–ICA": "a đê quy ai, i xê a",
+  "Cavallin": "ca va lin",
+  "HRS-AKI": "hát rờ ét, a ca i",
+  "HRS-AKD": "hát rờ ét, a ca đê",
+  "HRS-CKD": "hát rờ ét, xê ca đê",
+  "CONFIRM": "con phơm",
+  "REVERSE": "ri vớt",
+  "mL/phút": "mi li lít mỗi phút",
+  "ATTIRE": "ờ tai ơ",
+  "B-line": "bi lai",
+  "mg/giờ": "mi li gam mỗi giờ",
+  "AASLD": "a a ét eo đê",
+  "Arora": "a rô ra",
+  "NSAID": "thuốc chống viêm không steroid",
+  "mg/dL": "mi li gam mỗi đề xi lít",
+  "ADQI": "a đê quy ai",
+  "KASL": "ca xồ",
+  "EASL": "i a xồ",
+  "ACLF": "a xê eo ép",
+  "MELD": "meo",
+  "Sort": "xo",
+  "TIPS": "típ",
+  "NGAL": "en gan",
+  "FENa": "phân suất thải natri",
+  "SpO₂": "ét pê ô hai",
+  "SIRS": "xơ",
+  "g/dL": "gam mỗi đề xi lít",
+  "g/kg": "gam mỗi ký",
+  "μg/g": "mi crô gam mỗi gam",
+  "mmHg": "mi li mét thuỷ ngân",
+  "ICA": "i xê a",
+  "AGA": "a gờ a",
+  "g/L": "gam mỗi lít",
+  "Hb": "hê mô glô bin",
+  "mL": "mi li lít"
+ },
+ "brand": {
+  "intro": false,
+  "outro_s": 3.5,
+  "next": "Trọn bài giảng: link ở bio · bình luận ghim"
+ },
+ "format": "vertical",
+ "scenes": [
+  {
+   "layout": "hook",
+   "kicker": "HỘI CHỨNG GAN THẬN",
+   "hook": "Xơ gan,<br>creatinin tăng:<br>albumin 2 ngày?",
+   "sub": "Thói quen cũ, tiêu chuẩn mới",
+   "c": "amber",
+   "lines": [
+    "Xơ gan cổ trướng, creatinin tăng. Bạn có truyền albumin đủ hai ngày cho mọi người không?"
+   ],
+   "id": "s01"
+  },
+  {
+   "layout": "quiz",
+   "chapter": "Giờ thứ 24",
+   "title": "Bước tiếp theo?",
+   "ref": "ADQI–ICA 2024, Table 1 · ca giả định",
+   "case": "Xơ gan cổ trướng, viêm phúc mạc tự phát, không sốc, không thuốc độc thận. Creatinin nền 0,9 → 2,1. Đã kháng sinh, albumin. Giờ 24: 2,2, cặn sạch, siêu âm thận bình thường.",
+   "case_at": 0,
+   "q": "Làm gì tiếp?",
+   "q_at": 0,
+   "options": [
+    "Thêm một ngày albumin",
+    "Chẩn đoán hội chứng gan thận ngay",
+    "Lọc máu ngay",
+    "Chờ creatinin > 2,5"
+   ],
+   "answer": 1,
+   "answer_at": 2,
+   "countdown": {
+    "after": 1,
+    "s": 5
+   },
+   "explain": "Bù đủ 24 giờ không cải thiện · không có nguyên nhân chính khác",
+   "lines": [
+    "Xơ gan cổ trướng, viêm phúc mạc tự phát, không sốc, không thuốc độc thận. Đã kháng sinh và albumin. Sau 24 giờ, creatinin vẫn 2,2, nền là 0,9; cặn nước tiểu sạch, siêu âm thận bình thường.",
+    "Bạn chọn đi.",
+    "Đáp án: chẩn đoán hội chứng gan thận ngay, vì đã bù đủ mà không cải thiện, và không có nguyên nhân chính nào khác. Đồng thuận năm 2024 đánh giá lại sau 24 giờ, và chỉ bù dịch khi có chỉ định. Chờ đủ hai ngày albumin làm trễ điều trị và dễ quá tải. Xem trọn bài giảng ở link trong bio nhé!"
+   ],
+   "id": "s02"
+  }
+ ]
+}

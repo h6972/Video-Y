@@ -1,0 +1,44 @@
+[
+ {
+  "out": "thumbs/hrs-phan-1.png",
+  "hook": "GAN THẬN<br>HAY KHÔNG?",
+  "line2": "Xơ gan, creatinin tăng",
+  "chips": [
+   "Mốc mới: 24 giờ",
+   "15–20% số ca"
+  ],
+  "badge": "PHẦN 1/3",
+  "tag": "Chẩn đoán",
+  "img": null,
+  "c": "coral",
+  "art": "<svg width=\"620\" height=\"560\" viewBox=\"0 0 620 560\" xmlns=\"http://www.w3.org/2000/svg\"><g transform=\"translate(150,130)\"><path d=\"M190 40 C80 10 10 110 20 220 C30 340 120 400 200 370 C255 348 240 290 215 260 C195 235 195 195 220 170 C260 130 260 60 190 40 Z\" fill=\"rgba(190,18,60,.18)\" stroke=\"#fda4af\" stroke-width=\"9\" stroke-linejoin=\"round\"/><path d=\"M215 215 H330 V400\" fill=\"none\" stroke=\"#fcd34d\" stroke-width=\"13\" stroke-linecap=\"round\"/></g><circle cx=\"480\" cy=\"150\" r=\"100\" fill=\"#e11d48\" stroke=\"#fff\" stroke-width=\"6\"/><text x=\"480\" y=\"168\" text-anchor=\"middle\" font-family=\"Inter, Arial\" font-weight=\"800\" font-size=\"50\" fill=\"#fff\">24 giờ</text></svg>"
+ },
+ {
+  "out": "thumbs/hrs-phan-2.png",
+  "hook": "CỨU THẬN,<br>HẠI PHỔI?",
+  "line2": "Terlipressin · noradrenalin",
+  "chips": [
+   "Truyền 2 → 12 mg/24 giờ",
+   "SpO₂ trước tiên"
+  ],
+  "badge": "PHẦN 2/3",
+  "tag": "Điều trị",
+  "img": null,
+  "c": "amber",
+  "art": "<svg width=\"620\" height=\"560\" viewBox=\"0 0 620 560\" xmlns=\"http://www.w3.org/2000/svg\"><g transform=\"translate(150,130)\"><path d=\"M190 40 C80 10 10 110 20 220 C30 340 120 400 200 370 C255 348 240 290 215 260 C195 235 195 195 220 170 C260 130 260 60 190 40 Z\" fill=\"rgba(190,18,60,.18)\" stroke=\"#fda4af\" stroke-width=\"9\" stroke-linejoin=\"round\"/><path d=\"M215 215 H330 V400\" fill=\"none\" stroke=\"#fcd34d\" stroke-width=\"13\" stroke-linecap=\"round\"/></g><circle cx=\"480\" cy=\"150\" r=\"100\" fill=\"#f59e0b\" stroke=\"#fff\" stroke-width=\"6\"/><text x=\"480\" y=\"171\" text-anchor=\"middle\" font-family=\"Inter, Arial\" font-weight=\"800\" font-size=\"60\" fill=\"#fff\">SpO₂</text></svg>"
+ },
+ {
+  "out": "thumbs/hrs-phan-3.png",
+  "hook": "LỌC MÁU<br>ĐỂ LÀM GÌ?",
+  "line2": "Ghép gan · phòng ngừa",
+  "chips": [
+   "Hẹn trước mốc dừng",
+   "Albumin: 10% vs 33%"
+  ],
+  "badge": "PHẦN 3/3",
+  "tag": "Lọc máu",
+  "img": null,
+  "c": "teal",
+  "art": "<svg width=\"620\" height=\"560\" viewBox=\"0 0 620 560\" xmlns=\"http://www.w3.org/2000/svg\"><g transform=\"translate(150,130)\"><path d=\"M190 40 C80 10 10 110 20 220 C30 340 120 400 200 370 C255 348 240 290 215 260 C195 235 195 195 220 170 C260 130 260 60 190 40 Z\" fill=\"rgba(190,18,60,.18)\" stroke=\"#fda4af\" stroke-width=\"9\" stroke-linejoin=\"round\"/><path d=\"M215 215 H330 V400\" fill=\"none\" stroke=\"#fcd34d\" stroke-width=\"13\" stroke-linecap=\"round\"/></g><circle cx=\"480\" cy=\"150\" r=\"100\" fill=\"#14b8a6\" stroke=\"#fff\" stroke-width=\"6\"/><text x=\"480\" y=\"169\" text-anchor=\"middle\" font-family=\"Inter, Arial\" font-weight=\"800\" font-size=\"46\" fill=\"#fff\">Ghép?</text></svg>"
+ }
+]

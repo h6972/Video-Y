@@ -1,0 +1,146 @@
+{
+ "title": "Hội chứng gan thận – video ngắn 3",
+ "theme": "benh-hoc",
+ "tts": "vieneu",
+ "vieneu": {
+  "voice": "Mỹ Duyên",
+  "tempo": 1.15
+ },
+ "voice": "vi-VN-NamMinhNeural",
+ "rate": "-8%",
+ "series": "THƯ VIỆN Y KHOA ONLINE",
+ "subtitle": "Bệnh học Hồi sức cấp cứu",
+ "part": "Hội chứng gan thận · Video ngắn",
+ "source_short": "Nguồn: ADQI–ICA 2024 · KASL 2026 · AGA 2022, 2024 · AASLD 2021 · EASL 2018, 2023 · NEJM 2023",
+ "sign": "Thư Viện Y Khoa Online",
+ "lexicon": {
+  "Liver-HERO": "li vơ hi rô",
+  "Allegretti": "a lê grét ti",
+  "Child-Pugh": "chai pút",
+  "μg/kg/phút": "mi crô gam mỗi ký mỗi phút",
+  "mL/kg/giờ": "mi li lít mỗi ký mỗi giờ",
+  "ADQI–ICA": "a đê quy ai, i xê a",
+  "Cavallin": "ca va lin",
+  "HRS-AKI": "hát rờ ét, a ca i",
+  "HRS-AKD": "hát rờ ét, a ca đê",
+  "HRS-CKD": "hát rờ ét, xê ca đê",
+  "CONFIRM": "con phơm",
+  "REVERSE": "ri vớt",
+  "mL/phút": "mi li lít mỗi phút",
+  "ATTIRE": "ờ tai ơ",
+  "B-line": "bi lai",
+  "mg/giờ": "mi li gam mỗi giờ",
+  "AASLD": "a a ét eo đê",
+  "Arora": "a rô ra",
+  "NSAID": "thuốc chống viêm không steroid",
+  "mg/dL": "mi li gam mỗi đề xi lít",
+  "ADQI": "a đê quy ai",
+  "KASL": "ca xồ",
+  "EASL": "i a xồ",
+  "ACLF": "a xê eo ép",
+  "MELD": "meo",
+  "Sort": "xo",
+  "TIPS": "típ",
+  "NGAL": "en gan",
+  "FENa": "phân suất thải natri",
+  "SpO₂": "ét pê ô hai",
+  "SIRS": "xơ",
+  "g/dL": "gam mỗi đề xi lít",
+  "g/kg": "gam mỗi ký",
+  "μg/g": "mi crô gam mỗi gam",
+  "mmHg": "mi li mét thuỷ ngân",
+  "ICA": "i xê a",
+  "AGA": "a gờ a",
+  "g/L": "gam mỗi lít",
+  "Hb": "hê mô glô bin",
+  "mL": "mi li lít"
+ },
+ "brand": {
+  "intro": false,
+  "outro_s": 3.5,
+  "next": "Trọn bài giảng: link ở bio · bình luận ghim"
+ },
+ "format": "vertical",
+ "scenes": [
+  {
+   "layout": "hook",
+   "kicker": "THỬ NGHIỆM CONFIRM",
+   "hook": "Cứu được thận,<br>có cứu được<br>mạng?",
+   "sub": "Terlipressin so với giả dược",
+   "c": "violet",
+   "lines": [
+    "Một thuốc cứu được quả thận. Vậy nó có cứu được người bệnh không?"
+   ],
+   "id": "s01"
+  },
+  {
+   "layout": "bars",
+   "chapter": "CONFIRM 2021",
+   "title": "Terlipressin trong hội chứng gan thận",
+   "ref": "CONFIRM, NEJM 2021, n = 300",
+   "groups": [
+    {
+     "t": "Đảo ngược",
+     "d": "",
+     "at": 0,
+     "c": "teal",
+     "bars": [
+      {
+       "k": "Terlipressin",
+       "v": 32,
+       "lab": "32%"
+      },
+      {
+       "k": "Giả dược",
+       "v": 17,
+       "lab": "17%"
+      }
+     ]
+    },
+    {
+     "t": "Tử vong ngày 90",
+     "d": "",
+     "at": 1,
+     "c": "amber",
+     "bars": [
+      {
+       "k": "Terlipressin",
+       "v": 51,
+       "lab": "51%"
+      },
+      {
+       "k": "Giả dược",
+       "v": 45,
+       "lab": "45%"
+      }
+     ]
+    },
+    {
+     "t": "Tử vong hô hấp",
+     "d": "",
+     "at": 2,
+     "c": "coral",
+     "bars": [
+      {
+       "k": "Terlipressin",
+       "v": 11,
+       "lab": "11%"
+      },
+      {
+       "k": "Giả dược",
+       "v": 2,
+       "lab": "2%"
+      }
+     ]
+    }
+   ],
+   "max": 72,
+   "lines": [
+    "Thử nghiệm CONFIRM, 300 người bị hội chứng gan thận. Terlipressin đảo ngược được 32%, giả dược 17%.",
+    "Nhưng tử vong sau 90 ngày là 51% so với 45%, không giảm.",
+    "Còn tử vong do hô hấp là 11% so với 2%. Vậy dùng để làm gì? Theo người soạn, để đưa người bệnh tới ghép gan, hoặc qua được đợt nhiễm khuẩn, xuất huyết. Chọn đúng người, theo dõi sát phổi. Xem trọn bài giảng ở link trong bio nhé!"
+   ],
+   "id": "s02"
+  }
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "title": "Hội chứng gan thận – video ngắn 2",
+ "theme": "benh-hoc",
+ "tts": "vieneu",
+ "vieneu": {
+  "voice": "Mỹ Duyên",
+  "tempo": 1.15
+ },
+ "voice": "vi-VN-NamMinhNeural",
+ "rate": "-8%",
+ "series": "THƯ VIỆN Y KHOA ONLINE",
+ "subtitle": "Bệnh học Hồi sức cấp cứu",
+ "part": "Hội chứng gan thận · Video ngắn",
+ "source_short": "Nguồn: ADQI–ICA 2024 · KASL 2026 · AGA 2022, 2024 · AASLD 2021 · EASL 2018, 2023 · NEJM 2023",
+ "sign": "Thư Viện Y Khoa Online",
+ "lexicon": {
+  "Liver-HERO": "li vơ hi rô",
+  "Allegretti": "a lê grét ti",
+  "Child-Pugh": "chai pút",
+  "μg/kg/phút": "mi crô gam mỗi ký mỗi phút",
+  "mL/kg/giờ": "mi li lít mỗi ký mỗi giờ",
+  "ADQI–ICA": "a đê quy ai, i xê a",
+  "Cavallin": "ca va lin",
+  "HRS-AKI": "hát rờ ét, a ca i",
+  "HRS-AKD": "hát rờ ét, a ca đê",
+  "HRS-CKD": "hát rờ ét, xê ca đê",
+  "CONFIRM": "con phơm",
+  "REVERSE": "ri vớt",
+  "mL/phút": "mi li lít mỗi phút",
+  "ATTIRE": "ờ tai ơ",
+  "B-line": "bi lai",
+  "mg/giờ": "mi li gam mỗi giờ",
+  "AASLD": "a a ét eo đê",
+  "Arora": "a rô ra",
+  "NSAID": "thuốc chống viêm không steroid",
+  "mg/dL": "mi li gam mỗi đề xi lít",
+  "ADQI": "a đê quy ai",
+  "KASL": "ca xồ",
+  "EASL": "i a xồ",
+  "ACLF": "a xê eo ép",
+  "MELD": "meo",
+  "Sort": "xo",
+  "TIPS": "típ",
+  "NGAL": "en gan",
+  "FENa": "phân suất thải natri",
+  "SpO₂": "ét pê ô hai",
+  "SIRS": "xơ",
+  "g/dL": "gam mỗi đề xi lít",
+  "g/kg": "gam mỗi ký",
+  "μg/g": "mi crô gam mỗi gam",
+  "mmHg": "mi li mét thuỷ ngân",
+  "ICA": "i xê a",
+  "AGA": "a gờ a",
+  "g/L": "gam mỗi lít",
+  "Hb": "hê mô glô bin",
+  "mL": "mi li lít"
+ },
+ "brand": {
+  "intro": false,
+  "outro_s": 3.5,
+  "next": "Trọn bài giảng: link ở bio · bình luận ghim"
+ },
+ "format": "vertical",
+ "scenes": [
+  {
+   "layout": "hook",
+   "kicker": "HỘI CHỨNG GAN THẬN",
+   "hook": "Terlipressin:<br>3 thứ phải xem<br>trước khi dùng",
+   "sub": "Thuốc cứu thận, có thể hại phổi",
+   "c": "coral",
+   "lines": [
+    "Terlipressin cứu được thận, nhưng cũng có thể làm ngập phổi. Trước khi dùng, bạn phải xem ba thứ."
+   ],
+   "id": "s01"
+  },
+  {
+   "layout": "list",
+   "chapter": "Bảng kiểm",
+   "title": "Trước khi mở lọ",
+   "ref": "AGA 2024, 2022 · Nadim 2024",
+   "items": [
+    {
+     "t": "SpO₂ < 90%",
+     "d": "không dùng",
+     "at": 0,
+     "c": "coral"
+    },
+    {
+     "t": "Quá tải dịch",
+     "d": "xử lý trước, ngừng albumin",
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "t": "Thiếu máu cục bộ",
+     "d": "tim, ruột, chi, bệnh mạch máu nặng: không dùng",
+     "at": 2,
+     "c": "violet"
+    }
+   ],
+   "lines": [
+    "Một: ét pê ô hai. Dưới 90%, hoặc khó thở đang nặng lên, thì không dùng.",
+    "Hai: thể tích. Đang quá tải thì ngừng albumin và xử lý quá tải trước.",
+    "Ba: thiếu máu cục bộ. Đau ngực, đau bụng nghi mạc treo, đầu chi tím lạnh, hoặc có bệnh mạch máu nặng thì không dùng. Nhớ ghi điện tâm đồ trước. Riêng suy gan cấp trên mạn độ 3, có hướng dẫn ghi thận trọng, có tổng quan ghi chống chỉ định. Xem trọn bài giảng ở link trong bio nhé!"
+   ],
+   "id": "s02"
+  }
+ ]
+}

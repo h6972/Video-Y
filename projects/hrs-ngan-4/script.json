@@ -1,0 +1,127 @@
+{
+ "title": "Hội chứng gan thận – video ngắn 4",
+ "theme": "benh-hoc",
+ "tts": "vieneu",
+ "vieneu": {
+  "voice": "Mỹ Duyên",
+  "tempo": 1.15
+ },
+ "voice": "vi-VN-NamMinhNeural",
+ "rate": "-8%",
+ "series": "THƯ VIỆN Y KHOA ONLINE",
+ "subtitle": "Bệnh học Hồi sức cấp cứu",
+ "part": "Hội chứng gan thận · Video ngắn",
+ "source_short": "Nguồn: ADQI–ICA 2024 · KASL 2026 · AGA 2022, 2024 · AASLD 2021 · EASL 2018, 2023 · NEJM 2023",
+ "sign": "Thư Viện Y Khoa Online",
+ "lexicon": {
+  "Liver-HERO": "li vơ hi rô",
+  "Allegretti": "a lê grét ti",
+  "Child-Pugh": "chai pút",
+  "μg/kg/phút": "mi crô gam mỗi ký mỗi phút",
+  "mL/kg/giờ": "mi li lít mỗi ký mỗi giờ",
+  "ADQI–ICA": "a đê quy ai, i xê a",
+  "Cavallin": "ca va lin",
+  "HRS-AKI": "hát rờ ét, a ca i",
+  "HRS-AKD": "hát rờ ét, a ca đê",
+  "HRS-CKD": "hát rờ ét, xê ca đê",
+  "CONFIRM": "con phơm",
+  "REVERSE": "ri vớt",
+  "mL/phút": "mi li lít mỗi phút",
+  "ATTIRE": "ờ tai ơ",
+  "B-line": "bi lai",
+  "mg/giờ": "mi li gam mỗi giờ",
+  "AASLD": "a a ét eo đê",
+  "Arora": "a rô ra",
+  "NSAID": "thuốc chống viêm không steroid",
+  "mg/dL": "mi li gam mỗi đề xi lít",
+  "ADQI": "a đê quy ai",
+  "KASL": "ca xồ",
+  "EASL": "i a xồ",
+  "ACLF": "a xê eo ép",
+  "MELD": "meo",
+  "Sort": "xo",
+  "TIPS": "típ",
+  "NGAL": "en gan",
+  "FENa": "phân suất thải natri",
+  "SpO₂": "ét pê ô hai",
+  "SIRS": "xơ",
+  "g/dL": "gam mỗi đề xi lít",
+  "g/kg": "gam mỗi ký",
+  "μg/g": "mi crô gam mỗi gam",
+  "mmHg": "mi li mét thuỷ ngân",
+  "ICA": "i xê a",
+  "AGA": "a gờ a",
+  "g/L": "gam mỗi lít",
+  "Hb": "hê mô glô bin",
+  "mL": "mi li lít"
+ },
+ "brand": {
+  "intro": false,
+  "outro_s": 3.5,
+  "next": "Trọn bài giảng: link ở bio · bình luận ghim"
+ },
+ "format": "vertical",
+ "scenes": [
+  {
+   "layout": "hook",
+   "kicker": "XƠ GAN",
+   "hook": "Albumin<br>cứu thận<br>trong bệnh này",
+   "sub": "Bệnh nào? Bạn đoán thử",
+   "c": "teal",
+   "lines": [
+    "Có một bệnh mà truyền albumin vừa cứu thận, vừa giảm tử vong. Bạn đoán ra chưa?"
+   ],
+   "id": "s01"
+  },
+  {
+   "layout": "bars",
+   "chapter": "Sort 1999",
+   "title": "Kháng sinh có thêm albumin",
+   "ref": "Sort, NEJM 1999 · ADQI–ICA 2024",
+   "groups": [
+    {
+     "t": "Suy thận",
+     "d": "",
+     "at": 0,
+     "c": "teal",
+     "bars": [
+      {
+       "k": "Có albumin",
+       "v": 10,
+       "lab": "10%"
+      },
+      {
+       "k": "Không",
+       "v": 33,
+       "lab": "33%"
+      }
+     ]
+    },
+    {
+     "t": "Tử vong 3 tháng",
+     "d": "",
+     "at": 1,
+     "c": "blue",
+     "bars": [
+      {
+       "k": "Có albumin",
+       "v": 22,
+       "lab": "22%"
+      },
+      {
+       "k": "Không",
+       "v": 41,
+       "lab": "41%"
+      }
+     ]
+    }
+   ],
+   "max": 58,
+   "lines": [
+    "Đó là viêm phúc mạc nhiễm khuẩn tự phát ở người xơ gan. Thêm albumin vào kháng sinh, suy thận giảm từ 33% xuống 10%.",
+    "Tử vong sau 3 tháng giảm từ 41% xuống 22%. Liều là 1,5 gam mỗi ký ngày đầu, và 1 gam mỗi ký ngày thứ ba. Nhớ xem lại thể tích trước mỗi liều, vì quá tải cũng nguy hiểm. Xem trọn bài giảng ở link trong bio nhé!"
+   ],
+   "id": "s02"
+  }
+ ]
+}
