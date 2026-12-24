@@ -1,0 +1,589 @@
+{
+ "title": "Catheter tĩnh mạch cảnh trong dưới siêu âm – cảnh thử",
+ "theme": "thu-thuat",
+ "tts": "vieneu",
+ "vieneu": {
+  "voice": "Adam"
+ },
+ "voice": "vi-VN-NamMinhNeural",
+ "rate": "-8%",
+ "series": "THƯ VIỆN Y KHOA ONLINE",
+ "subtitle": "Thủ thuật hồi sức",
+ "part": "Cảnh thử",
+ "source_short": "Irwin & Rippe 2024 · Roberts & Hedges 2026 · Critical Care Ultrasound 2015 · Giải phẫu ngực: BodyParts3D © DBCLS, CC BY 4.0 (đã chỉnh sửa)",
+ "sign": "Thư Viện Y Khoa Online",
+ "head": 0.5,
+ "tail": 0.7,
+ "music": false,
+ "display": [
+  [
+   "bốn mươi lăm độ",
+   "45°"
+  ],
+  [
+   "mười tám xăng ti mét",
+   "18 cm"
+  ],
+  [
+   "mười lăm đến mười bảy xăng ti mét",
+   "15–17 cm"
+  ]
+ ],
+ "lexicon": {
+  "catheter": "ca tê tơ",
+  "Catheter": "Ca tê tơ"
+ },
+ "scenes": [
+  {
+   "id": "s1",
+   "layout": "proc",
+   "chapter": "Bước 1 · Nhận diện mạch máu",
+   "title": "Ấn đầu dò: tĩnh mạch xẹp, động mạch không xẹp",
+   "start0": {
+    "cam": "dau",
+    "lift": 1,
+    "d": -4,
+    "nd": 0
+   },
+   "keys": [
+    {
+     "at": 0,
+     "plus": 0.6,
+     "lift": 0,
+     "d": 1.6
+    },
+    {
+     "at": "L2",
+     "press": 1,
+     "d": 1.3
+    },
+    {
+     "at": "L2+2.9",
+     "press": 0,
+     "d": 1.0
+    },
+    {
+     "at": "L1",
+     "cam": [
+      7.6,
+      4.0,
+      9.4,
+      -0.75,
+      -1.3,
+      0.1
+     ],
+     "d": 3
+    }
+   ],
+   "names": "L1",
+   "labels": [
+    {
+     "t": "Tĩnh mạch cảnh trong",
+     "p": [
+      0.2,
+      -1.5,
+      -4.6
+     ],
+     "at": "L1",
+     "dx": 70,
+     "dy": 44,
+     "c": "blue"
+    },
+    {
+     "t": "Động mạch cảnh",
+     "p": [
+      -1.42,
+      -2.05,
+      -4.3
+     ],
+     "at": "L1+1.2",
+     "dx": -30,
+     "dy": -120,
+     "anc": "middle",
+     "c": "coral"
+    }
+   ],
+   "notes": [
+    {
+     "tag": "HƯỚNG NHÌN",
+     "t": "Cổ bên phải, nhìn từ đầu giường xuống chân",
+     "c": "blue",
+     "at": 0.8
+    },
+    {
+     "tag": "PHÂN BIỆT",
+     "t": "Ấn nhẹ: tĩnh mạch xẹp, động mạch vẫn tròn và đập",
+     "c": "green",
+     "at": "L2"
+    }
+   ],
+   "lines": [
+    "Đây là vùng cổ bên phải, nhìn từ phía đầu giường.",
+    "Tĩnh mạch cảnh trong thường nằm nông hơn và ở phía ngoài động mạch cảnh.",
+    "Ấn nhẹ đầu dò, tĩnh mạch xẹp lại, còn động mạch vẫn tròn và đập."
+   ],
+   "keyx": []
+  },
+  {
+   "id": "s2",
+   "layout": "proc",
+   "chapter": "Bước 2 · Chọc kim",
+   "title": "Mặt cắt siêu âm phải đi theo đầu kim",
+   "start0": {
+    "cam": "ben",
+    "d": -0.9
+   },
+   "keys": [
+    {
+     "at": 0,
+     "plus": 0.4,
+     "d": 1.6,
+     "cam": "ben"
+    },
+    {
+     "at": "L0",
+     "plus": 0.2,
+     "d": 2.2,
+     "nd": 1
+    },
+    {
+     "at": "L1",
+     "d": 1.0,
+     "follow": 1
+    },
+    {
+     "at": "L2-0.9",
+     "cam": "bom",
+     "d": 1.6
+    }
+   ],
+   "names": 0,
+   "names_out": "L1",
+   "dot": "L1+0.6",
+   "lines3": [
+    {
+     "a": [
+      0,
+      0.02,
+      -1.1
+     ],
+     "b": [
+      0,
+      0.02,
+      0
+     ],
+     "at": "L0+1.6",
+     "out": "L1-0.3"
+    },
+    {
+     "a": [
+      0,
+      0,
+      0
+     ],
+     "b": [
+      0,
+      -1.1,
+      0
+     ],
+     "at": "L0+2.6",
+     "out": "L1-0.3"
+    }
+   ],
+   "labels": [
+    {
+     "t": "45°",
+     "p": [
+      0,
+      -0.12,
+      -0.95
+     ],
+     "at": "L0+0.9",
+     "out": "L1-0.3",
+     "dx": -90,
+     "dy": 60,
+     "c": "amber"
+    },
+    {
+     "t": "Hai đoạn bằng nhau",
+     "p": [
+      0,
+      -0.55,
+      0
+     ],
+     "at": "L0+2.6",
+     "out": "L1-0.3",
+     "dx": 120,
+     "dy": 36,
+     "c": "amber"
+    },
+    {
+     "t": "Đầu kim",
+     "p": "tip",
+     "at": "L1+0.6",
+     "dx": 90,
+     "dy": 120,
+     "c": "green"
+    }
+   ],
+   "hud": [
+    {
+     "k": "d",
+     "at": "L1"
+    }
+   ],
+   "notes": [
+    {
+     "tag": "ĐIỂM VÀO KIM",
+     "t": "Cách đầu dò một đoạn bằng độ sâu thành trước tĩnh mạch",
+     "c": "amber",
+     "at": "L0"
+    },
+    {
+     "tag": "KỸ THUẬT",
+     "t": "Nghiêng tìm đầu kim, rồi trượt đầu dò theo từng chút",
+     "c": "green",
+     "at": "L1"
+    },
+    {
+     "tag": "LƯU Ý",
+     "t": "Khi sốc, máu động mạch cũng có thể sẫm và không đập",
+     "c": "coral",
+     "at": "L2+2"
+    }
+   ],
+   "lines": [
+    "Kim vào da góc bốn mươi lăm độ, cách đầu dò một đoạn bằng độ sâu của tĩnh mạch.",
+    "Nghiêng đầu dò tìm đầu kim, rồi cho mặt cắt đi theo đầu kim đến khi vào lòng tĩnh mạch.",
+    "Máu trào vào bơm tiêm và không đập. Nhưng khi sốc, dấu hiệu này chưa loại trừ động mạch."
+   ],
+   "keyx": [
+    {
+     "at": "L0+0.4",
+     "v": {
+      "d": 0
+     },
+     "s": 1.8
+    },
+    {
+     "at": "L1-0.6",
+     "v": {
+      "d": 0.5
+     },
+     "s": 1.6
+    },
+    {
+     "at": "L1+1.2",
+     "v": {
+      "d": 1.12
+     },
+     "s": 2.6
+    },
+    {
+     "at": "L1+3.8",
+     "v": {
+      "d": 1.52
+     },
+     "s": 0.9
+    },
+    {
+     "at": "L2",
+     "v": {
+      "blood": 1
+     },
+     "s": 2.2
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "layout": "proc",
+   "chapter": "Lỗi hay gặp",
+   "title": "Chấm sáng trên màn hình chưa chắc là đầu kim",
+   "start0": {
+    "cam": "ben",
+    "d": 0.55
+   },
+   "keys": [
+    {
+     "at": "L1",
+     "cam": "xuyen",
+     "d": 1.8
+    }
+   ],
+   "names": false,
+   "dot": "L0+1.4",
+   "labels": [
+    {
+     "t": "Thành sau",
+     "p": [
+      0,
+      -1.94,
+      0.1
+     ],
+     "at": "L1",
+     "dx": -120,
+     "dy": 70,
+     "c": "blue"
+    },
+    {
+     "t": "Đầu kim đã xuyên qua",
+     "p": "tip",
+     "at": "L1+0.5",
+     "dx": 60,
+     "dy": 70,
+     "c": "coral"
+    }
+   ],
+   "hud": [
+    {
+     "k": "d",
+     "at": "L0"
+    }
+   ],
+   "notes": [
+    {
+     "tag": "BẪY",
+     "t": "Đầu dò đứng yên chỉ cắt ngang thân kim",
+     "c": "coral",
+     "at": "L0"
+    },
+    {
+     "tag": "XỬ TRÍ",
+     "t": "Mất đầu kim: dừng lại, tìm thấy rồi mới đi tiếp",
+     "c": "green",
+     "at": "L2"
+    }
+   ],
+   "lines": [
+    "Nếu đầu dò đứng yên, chấm sáng trên màn hình chỉ là thân kim.",
+    "Trong khi đó, đầu kim đã xuyên qua thành sau tĩnh mạch.",
+    "Vì vậy, khi mất đầu kim, hãy dừng lại và tìm lại đầu kim trước khi đi tiếp."
+   ],
+   "keyx": [
+    {
+     "at": "L0+0.2",
+     "v": {
+      "d": 1.1
+     },
+     "s": 1.6
+    },
+    {
+     "at": "L0+2.0",
+     "v": {
+      "d": 2.32
+     },
+     "s": 2.6
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "layout": "proc",
+   "chapter": "Bước 3 · Luồn dây dẫn",
+   "title": "Dây dẫn quá sâu sẽ chạm thất phải",
+   "start0": {
+    "cam": "ben",
+    "d": 1.52,
+    "lift": 1,
+    "blood": 1
+   },
+   "keys": [
+    {
+     "at": 0,
+     "plus": 0.2,
+     "d": 1.0,
+     "syr": 1
+    },
+    {
+     "at": "L0",
+     "ang": 30,
+     "d": 1.3
+    },
+    {
+     "at": "L0+1.2",
+     "wire": 5,
+     "d": 1.6
+    },
+    {
+     "at": "L1-1.2",
+     "cam": "rong",
+     "wide": 1,
+     "d": 2.4
+    },
+    {
+     "at": "L1",
+     "wire": 18,
+     "d": 2.6
+    },
+    {
+     "at": "L1+3.0",
+     "wire": 31.4,
+     "d": 1.9,
+     "cam": "tim"
+    },
+    {
+     "at": "L2+1.0",
+     "wire": 17,
+     "d": 1.8
+    }
+   ],
+   "names": false,
+   "pane": [
+    {
+     "k": "ecg",
+     "at": 0
+    }
+   ],
+   "hud": [
+    {
+     "k": "wire",
+     "at": "L0+1.2"
+    }
+   ],
+   "labels": [
+    {
+     "t": "Thất phải",
+     "p": [
+      -6.6,
+      3.6,
+      24.0
+     ],
+     "at": "L1+3.6",
+     "dx": 90,
+     "dy": -30,
+     "c": "coral"
+    },
+    {
+     "t": "Tĩnh mạch chủ trên",
+     "p": [
+      -1.4,
+      -1.0,
+      13.8
+     ],
+     "at": "L1",
+     "out": "L1+3.2",
+     "dx": -50,
+     "dy": 130,
+     "c": "blue"
+    }
+   ],
+   "notes": [
+    {
+     "tag": "THAO TÁC",
+     "t": "Hạ thấp góc kim, dây phải đi nhẹ tay",
+     "c": "blue",
+     "at": "L0"
+    },
+    {
+     "tag": "GIỚI HẠN",
+     "t": "Khoảng 18 cm tính từ da",
+     "c": "amber",
+     "at": "L1"
+    },
+    {
+     "tag": "XỬ TRÍ",
+     "t": "Ngoại tâm thu tăng: rút dây đến khi nhịp trở về ban đầu",
+     "c": "coral",
+     "at": "L2"
+    }
+   ],
+   "lines": [
+    "Hạ thấp góc kim rồi luồn dây dẫn, dây phải đi nhẹ tay.",
+    "Không nên đưa dây sâu quá mười tám xăng ti mét tính từ da, vì dây có thể chạm thất phải.",
+    "Thấy ngoại tâm thu thất tăng lên thì rút dây lại, đến khi nhịp trở về như ban đầu."
+   ],
+   "keyx": []
+  },
+  {
+   "id": "s5",
+   "layout": "proc",
+   "chapter": "Bước 4 · Kiểm tra dây, nong, đặt catheter",
+   "title": "Thấy dây trong lòng tĩnh mạch rồi mới nong",
+   "start0": {
+    "cam": "gan",
+    "d": 1.52,
+    "ang": 30,
+    "nd": 0,
+    "wire": 17,
+    "lift": 0,
+    "cp": 1.7,
+    "spin": 1,
+    "syr": 1,
+    "back": 6
+   },
+   "keys": [
+    {
+     "at": "L1-0.6",
+     "cam": "rong",
+     "wide": 1,
+     "d": 2.4
+    },
+    {
+     "at": "L1",
+     "cath": 15,
+     "d": 3.4
+    },
+    {
+     "at": "L1+3.6",
+     "wire": 0,
+     "d": 1.8
+    }
+   ],
+   "pane": [
+    {
+     "k": "doc",
+     "at": 0
+    }
+   ],
+   "names": "L0+0.6",
+   "hud": [
+    {
+     "k": "cath",
+     "at": "L1"
+    }
+   ],
+   "labels": [
+    {
+     "t": "Dây dẫn",
+     "p": [
+      0,
+      -1.55,
+      2.6
+     ],
+     "at": "L0+0.6",
+     "out": "L1-0.9",
+     "dx": 60,
+     "dy": 110
+    },
+    {
+     "t": "Đầu catheter",
+     "p": "cath",
+     "at": "L1+3.0",
+     "dx": 50,
+     "dy": 130,
+     "c": "teal"
+    }
+   ],
+   "notes": [
+    {
+     "tag": "AN TOÀN",
+     "t": "Mặt cắt dọc: dây nằm gọn trong lòng tĩnh mạch",
+     "c": "green",
+     "at": "L0"
+    },
+    {
+     "tag": "BÊN PHẢI",
+     "t": "Catheter 15–17 cm, đầu ở tĩnh mạch chủ trên; chụp X-quang kiểm tra",
+     "c": "teal",
+     "at": "L1"
+    }
+   ],
+   "lines": [
+    "Trước khi nong, xem lại bằng mặt cắt dọc, dây phải nằm trong lòng tĩnh mạch.",
+    "Ở bên phải, đưa catheter vào khoảng mười lăm đến mười bảy xăng ti mét, để đầu catheter nằm trong tĩnh mạch chủ trên."
+   ],
+   "keyx": []
+  }
+ ]
+}

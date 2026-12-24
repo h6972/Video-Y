@@ -1,0 +1,228 @@
+{
+ "title": "Catheter cảnh trong – video ngắn 2: Dây đã ra! Vì sao phải hô to",
+ "format": "vertical",
+ "theme": "thu-thuat",
+ "tts": "vieneu",
+ "vieneu": {
+  "voice": "Mỹ Duyên",
+  "tempo": 1.15
+ },
+ "voice": "vi-VN-NamMinhNeural",
+ "rate": "-8%",
+ "series": "THƯ VIỆN Y KHOA ONLINE",
+ "subtitle": "Thủ thuật hồi sức",
+ "part": "Catheter cảnh trong · Video ngắn",
+ "source_short": "Giải phẫu ngực: BodyParts3D © DBCLS, CC BY 4.0 (đã chỉnh sửa)",
+ "sign": "Thư Viện Y Khoa Online",
+ "lexicon": {
+  "catheter": "ca tê tơ",
+  "Catheter": "Ca tê tơ",
+  "bio": "bai ô",
+  "video": "vi đê ô"
+ },
+ "display": [
+  [
+   "bảy lăm trên bốn mươi",
+   "75/40"
+  ]
+ ],
+ "brand": {
+  "intro": false,
+  "outro_s": 3.5,
+  "next": "Trọn bài giảng: link ở bio · bình luận ghim"
+ },
+ "scenes": [
+  {
+   "layout": "reel",
+   "chapter": "",
+   "title": "",
+   "kicker": "CATHETER CẢNH TRONG",
+   "bg": "../../media/thu-thuat/nen-ngan-2.jpg",
+   "card": 1,
+   "card_h": 610,
+   "align": "center",
+   "beats": [
+    {
+     "t": "Đặt catheter xong",
+     "at": 0
+    },
+    {
+     "t": "Dây dẫn đâu rồi?",
+     "at": 1.2,
+     "c": "coral",
+     "big": 1
+    },
+    {
+     "t": "<span style='font-size:33px;font-weight:600;color:var(--mut);letter-spacing:0'>Association of Anaesthetists 2025</span>",
+     "at": 1.5
+    }
+   ],
+   "lines": [
+    "Đặt catheter xong, không ai thấy dây dẫn đâu. Dây có thể đang nằm lại trong lòng mạch người bệnh."
+   ],
+   "id": "s01"
+  },
+  {
+   "layout": "proc",
+   "chapter": "Trước khi đẩy",
+   "title": "Cầm được đuôi dây rồi mới đẩy",
+   "full": true,
+   "start0": {
+    "d": 1.52,
+    "ang": 30,
+    "nd": 0,
+    "syr": 1,
+    "back": 6,
+    "cam": [
+     51,
+     16,
+     2.5,
+     0,
+     7.6,
+     2.5
+    ],
+    "wire": 17,
+    "lift": 1,
+    "cp": 1.7,
+    "spin": 1,
+    "skin": 1,
+    "cath": -18
+   },
+   "keys": [
+    {
+     "at": 0,
+     "plus": 0.2,
+     "cath": -1.2,
+     "d": 2.0
+    },
+    {
+     "at": "L0+2.2",
+     "wire": 13,
+     "d": 2.2
+    }
+   ],
+   "names": 0.6,
+   "pane": [
+    {
+     "k": "doc",
+     "at": 0
+    }
+   ],
+   "labels": [
+    {
+     "t": "Đuôi dây",
+     "p": "tail",
+     "at": "L0+3.4",
+     "dx": 90,
+     "dy": 70,
+     "c": "amber",
+     "ring": 1
+    }
+   ],
+   "notes": [
+    {
+     "tag": "LÙI DÂY",
+     "t": "Đến khi đuôi dây ló khỏi đốc nòng xa",
+     "c": "amber",
+     "at": 0
+    },
+    {
+     "tag": "CHƯA THẤY DÂY",
+     "t": "Thì chưa đẩy catheter",
+     "c": "coral",
+     "at": "L1"
+    }
+   ],
+   "lines": [
+    "Muốn không mất dây, trước khi đẩy catheter qua da, lùi dây ra đến khi đuôi dây ló khỏi đốc nòng xa.",
+    "Chưa thấy và chưa cầm được đuôi dây thì chưa đẩy catheter."
+   ],
+   "id": "s02"
+  },
+  {
+   "layout": "proc",
+   "chapter": "Rút dây",
+   "title": "Giơ dây lên, hô to: “Dây đã ra!”",
+   "full": true,
+   "start0": {
+    "d": 1.52,
+    "ang": 30,
+    "nd": 0,
+    "syr": 1,
+    "back": 6,
+    "cam": [
+     51,
+     16,
+     4.5,
+     0,
+     8.0,
+     4.5
+    ],
+    "wire": 13,
+    "lift": 1,
+    "cp": 1.7,
+    "spin": 1,
+    "skin": 1,
+    "cath": -1.2
+   },
+   "keys": [
+    {
+     "at": 0,
+     "plus": 0.2,
+     "cath": 15,
+     "d": 2.6
+    },
+    {
+     "at": "L0+2.6",
+     "wire": -29,
+     "d": 2.8
+    }
+   ],
+   "names": 0.6,
+   "pane": [
+    {
+     "k": "doc",
+     "at": 0
+    }
+   ],
+   "labels": [
+    {
+     "t": "Dây đã ra!",
+     "p": "wire",
+     "at": "L1",
+     "out": "L2-0.2",
+     "dx": 70,
+     "dy": 90,
+     "c": "green",
+     "ring": 1
+    }
+   ],
+   "notes": [
+    {
+     "tag": "TAY GIỮ DÂY",
+     "t": "Đẩy catheter vào, rồi rút dây ra",
+     "c": "teal",
+     "at": 0
+    },
+    {
+     "tag": "NHẮC LẠI",
+     "t": "Người phụ nhắc lại và ghi vào hồ sơ",
+     "c": "green",
+     "at": "L1"
+    },
+    {
+     "tag": "DÂY KẸT",
+     "t": "Rút cả dây lẫn catheter, không giật",
+     "c": "coral",
+     "at": "L2"
+    }
+   ],
+   "lines": [
+    "Đẩy catheter vào, tay vẫn giữ đuôi dây, rồi rút dây ra.",
+    "Giơ dây lên cho cả ê kíp cùng thấy và hô to: dây đã ra! Người phụ nhắc lại và ghi vào hồ sơ.",
+    "Nếu dây kẹt, đừng giật, hãy rút cả dây lẫn catheter. Xem trọn bài giảng ở link trong bio nhé!"
+   ],
+   "id": "s03"
+  }
+ ]
+}

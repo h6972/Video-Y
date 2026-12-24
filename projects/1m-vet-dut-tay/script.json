@@ -1,0 +1,157 @@
+{
+  "title": "Vết đứt tay tự lành như thế nào?",
+  "format": "vertical",
+  "theme": "anh-ai",
+  "gsap": true,
+  "tts": "vieneu",
+  "vieneu": {
+    "voice": "Adam",
+    "tempo": 1.05
+  },
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+0%",
+  "head": 0.2,
+  "tail": 0.45,
+  "scenes": [
+    {
+      "id": "c01",
+      "layout": "photo",
+      "lines": [
+        "Bạn có bao giờ thắc mắc, vì sao một vết đứt tay tự lành mà chẳng cần làm gì?"
+      ],
+      "nhan": "",
+      "chuyen_dong": "zoom-in",
+      "image": "img/c01.jpg"
+    },
+    {
+      "id": "c02",
+      "layout": "photo",
+      "lines": [
+        "Da bị rách, vi khuẩn có thể tràn vào. Vậy mà chỉ vài tuần sau, nó gần như biến mất."
+      ],
+      "nhan": "",
+      "chuyen_dong": "pan-left",
+      "image": "img/c02.jpg"
+    },
+    {
+      "id": "c03",
+      "layout": "photo",
+      "lines": [
+        "Ngay trong vài giây đầu, các mạch máu nhỏ quanh vết cắt co thắt lại để bớt chảy máu."
+      ],
+      "nhan": "CO MẠCH",
+      "chuyen_dong": "zoom-in",
+      "image": "img/c03.jpg"
+    },
+    {
+      "id": "c04",
+      "layout": "photo",
+      "lines": [
+        "Tiểu cầu, những mảnh tế bào nhỏ trong máu, lập tức bám vào chỗ rách và dính chặt vào nhau."
+      ],
+      "nhan": "TIỂU CẦU",
+      "chuyen_dong": "drift-up",
+      "image": "img/c04.jpg"
+    },
+    {
+      "id": "c05",
+      "layout": "photo",
+      "lines": [
+        "Rồi một loại protein tên là fibrin dệt thành tấm lưới, giữ chặt hồng cầu lại."
+      ],
+      "nhan": "FIBRIN",
+      "chuyen_dong": "zoom-in",
+      "image": "img/c05.jpg"
+    },
+    {
+      "id": "c06",
+      "layout": "photo",
+      "lines": [
+        "Chỉ sau vài phút, cục máu đông đã bịt kín vết thương."
+      ],
+      "nhan": "CỤC MÁU ĐÔNG",
+      "chuyen_dong": "zoom-out",
+      "image": "img/c06.jpg"
+    },
+    {
+      "id": "c07",
+      "layout": "photo",
+      "lines": [
+        "Trong vài giờ tiếp theo, bạch cầu kéo đến, nuốt vi khuẩn và dọn dẹp tế bào chết."
+      ],
+      "nhan": "BẠCH CẦU",
+      "chuyen_dong": "pan-right",
+      "image": "img/c07.jpg"
+    },
+    {
+      "id": "c08",
+      "layout": "photo",
+      "lines": [
+        "Vì vậy vết thương hơi đỏ, hơi ấm, sưng nhẹ. Đó không phải dấu hiệu xấu, mà là cơ thể đang làm việc."
+      ],
+      "nhan": "",
+      "chuyen_dong": "zoom-in",
+      "image": "img/c08.jpg"
+    },
+    {
+      "id": "c09",
+      "layout": "photo",
+      "lines": [
+        "Chỉ một đến hai ngày sau, tế bào da ở hai mép bắt đầu bò vào, phủ kín bề mặt."
+      ],
+      "nhan": "TẾ BÀO BIỂU BÌ",
+      "chuyen_dong": "pan-left",
+      "image": "img/c09.jpg"
+    },
+    {
+      "id": "c10",
+      "layout": "photo",
+      "lines": [
+        "Bên dưới, nguyên bào sợi dệt nên collagen, cùng những mạch máu mới nuôi vùng da đang lành."
+      ],
+      "nhan": "COLLAGEN",
+      "chuyen_dong": "drift-up",
+      "image": "img/c10.jpg"
+    },
+    {
+      "id": "c11",
+      "layout": "photo",
+      "lines": [
+        "Lớp máu khô phía trên trở thành vảy, như một tấm khiên bảo vệ."
+      ],
+      "nhan": "VẢY",
+      "chuyen_dong": "zoom-out",
+      "image": "img/c11.jpg"
+    },
+    {
+      "id": "c12",
+      "layout": "photo",
+      "lines": [
+        "Trong nhiều tháng sau đó, collagen tiếp tục được sắp xếp lại cho chắc hơn."
+      ],
+      "nhan": "TÁI CẤU TRÚC",
+      "chuyen_dong": "pan-right",
+      "image": "img/c12.jpg"
+    },
+    {
+      "id": "c13",
+      "layout": "photo",
+      "lines": [
+        "Nhưng mô sẹo chỉ bền bằng khoảng tám mươi phần trăm làn da ban đầu."
+      ],
+      "nhan": "≈ 80%",
+      "chuyen_dong": "zoom-in",
+      "image": "img/c13.jpg"
+    },
+    {
+      "id": "c14",
+      "layout": "photo",
+      "lines": [
+        "Nên lần sau, đừng cạy vảy. Bên dưới nó, cả một đội quân đang âm thầm vá lại làn da cho bạn."
+      ],
+      "nhan": "",
+      "chuyen_dong": "zoom-out",
+      "image": "img/c14.jpg"
+    }
+  ]
+}

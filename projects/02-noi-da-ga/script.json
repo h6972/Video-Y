@@ -1,0 +1,172 @@
+{
+  "title": "Vì sao bạn nổi da gà?",
+  "format": "vertical",
+  "theme": "anh-ai",
+  "gsap": true,
+  "tts": "vieneu",
+  "vieneu": {
+    "voice": "Adam",
+    "tempo": 1.05
+  },
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+0%",
+  "head": 0.2,
+  "tail": 0.45,
+  "scenes": [
+    {
+      "id": "c01",
+      "layout": "photo",
+      "lines": [
+        "Một bài hát chạm đúng khoảnh khắc, và cánh tay bạn bỗng nổi da gà."
+      ],
+      "nhan": "",
+      "chuyen_dong": "zoom-in",
+      "image": "img/c01.jpg"
+    },
+    {
+      "id": "c02",
+      "layout": "photo",
+      "lines": [
+        "Đó là một phản xạ mà cơ thể giữ lại từ tổ tiên rất xa xưa."
+      ],
+      "nhan": "",
+      "chuyen_dong": "pan-left",
+      "image": "img/c02.jpg"
+    },
+    {
+      "id": "c03",
+      "layout": "photo",
+      "lines": [
+        "Bên dưới mỗi sợi lông là một nang lông nằm sâu trong da."
+      ],
+      "nhan": "NANG LÔNG",
+      "chuyen_dong": "zoom-in",
+      "image": "img/c03.jpg"
+    },
+    {
+      "id": "c04",
+      "layout": "photo",
+      "lines": [
+        "Bám vào nang lông là một bó cơ cực nhỏ, gọi là cơ dựng lông."
+      ],
+      "nhan": "CƠ DỰNG LÔNG",
+      "chuyen_dong": "drift-up",
+      "image": "img/c04.jpg"
+    },
+    {
+      "id": "c05",
+      "layout": "photo",
+      "lines": [
+        "Khi bạn lạnh hoặc sợ, hệ thần kinh giao cảm gửi tín hiệu xuống cơ này."
+      ],
+      "nhan": "THẦN KINH GIAO CẢM",
+      "chuyen_dong": "zoom-in",
+      "image": "img/c05.jpg"
+    },
+    {
+      "id": "c06",
+      "layout": "photo",
+      "lines": [
+        "Cơ co lại, kéo sợi lông dựng đứng và đẩy da quanh đó nhô lên thành một nốt nhỏ."
+      ],
+      "nhan": "",
+      "chuyen_dong": "zoom-out",
+      "image": "img/c06.jpg"
+    },
+    {
+      "id": "c07",
+      "layout": "photo",
+      "lines": [
+        "Ở loài vật nhiều lông, lông dựng lên giữ lại một lớp không khí ấm sát da."
+      ],
+      "nhan": "LỚP KHÍ GIỮ ẤM",
+      "chuyen_dong": "pan-right",
+      "image": "img/c07.jpg"
+    },
+    {
+      "id": "c08",
+      "layout": "photo",
+      "lines": [
+        "Còn khi gặp nguy hiểm, mèo xù lông để trông to lớn hơn trước đối thủ."
+      ],
+      "nhan": "",
+      "chuyen_dong": "zoom-in",
+      "image": "img/c08.jpg"
+    },
+    {
+      "id": "c09",
+      "layout": "photo",
+      "lines": [
+        "Con người gần như đã mất lớp lông dày, nên phản xạ này không còn giúp giữ ấm bao nhiêu."
+      ],
+      "nhan": "",
+      "chuyen_dong": "drift-up",
+      "image": "img/c09.jpg"
+    },
+    {
+      "id": "c10",
+      "layout": "photo",
+      "lines": [
+        "Vậy tại sao nghe một bài hát hay, bạn cũng nổi da gà?"
+      ],
+      "nhan": "",
+      "chuyen_dong": "zoom-in",
+      "image": "img/c10.jpg"
+    },
+    {
+      "id": "c11",
+      "layout": "photo",
+      "lines": [
+        "Ảnh chụp não cho thấy, đúng lúc cao trào, não tiết ra dopamine, chất gắn với cảm giác sung sướng."
+      ],
+      "nhan": "DOPAMINE",
+      "chuyen_dong": "zoom-in",
+      "image": "img/c11.jpg"
+    },
+    {
+      "id": "c12",
+      "layout": "photo",
+      "lines": [
+        "Năm 2020, các nhà khoa học còn phát hiện ở chuột: chính cơ dựng lông giữ dây thần kinh nằm sát tế bào gốc của nang lông."
+      ],
+      "nhan": "TẾ BÀO GỐC",
+      "chuyen_dong": "pan-left",
+      "image": "img/c12.jpg"
+    },
+    {
+      "id": "c13",
+      "layout": "photo",
+      "lines": [
+        "Khi lạnh kéo dài, tín hiệu thần kinh ấy đánh thức tế bào gốc, giúp lông mọc lại."
+      ],
+      "nhan": "",
+      "chuyen_dong": "drift-up",
+      "image": "img/c13.jpg"
+    },
+    {
+      "id": "c14",
+      "layout": "photo",
+      "lines": [
+        "Nên lần tới nổi da gà, hãy nhớ: đó là cả nghìn bó cơ tí hon vừa đồng loạt co lại."
+      ],
+      "nhan": "",
+      "chuyen_dong": "zoom-out",
+      "image": "img/c14.jpg"
+    },
+    {
+      "id": "c15",
+      "layout": "photo",
+      "lines": [
+        "Theo dõi Bí Ẩn Cơ Thể để khám phá thêm những bí mật bên trong bạn."
+      ],
+      "nhan": "",
+      "chuyen_dong": "zoom-out",
+      "image": "img/c15.jpg",
+      "endcard": {
+        "tag": "Mỗi video, một bí mật bên trong bạn",
+        "cta": "Theo dõi để xem tiếp"
+      },
+      "hold": 4.5
+    }
+  ]
+}

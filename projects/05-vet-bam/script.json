@@ -1,0 +1,162 @@
+{
+  "title": "Vì sao vết bầm đổi màu?",
+  "format": "vertical",
+  "theme": "anh-ai",
+  "gsap": true,
+  "tts": "vieneu",
+  "vieneu": {
+    "voice": "Adam",
+    "tempo": 1.05
+  },
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+0%",
+  "head": 0.2,
+  "tail": 0.45,
+  "scenes": [
+    {
+      "id": "c01",
+      "layout": "photo",
+      "lines": [
+        "Vết bầm trên da bạn đổi từ tím, sang xanh lá, rồi sang vàng. Vì sao vậy?"
+      ],
+      "nhan": "",
+      "chuyen_dong": "zoom-in",
+      "image": "img/c01.jpg"
+    },
+    {
+      "id": "c02",
+      "layout": "photo",
+      "lines": [
+        "Bên dưới lớp da ấy là một nhà máy hóa chất nhỏ đang làm việc."
+      ],
+      "nhan": "",
+      "chuyen_dong": "zoom-in",
+      "image": "img/c02.jpg"
+    },
+    {
+      "id": "c03",
+      "layout": "photo",
+      "lines": [
+        "Cú va đập làm vỡ những mạch máu nhỏ ngay dưới da."
+      ],
+      "nhan": "MAO MẠCH",
+      "chuyen_dong": "zoom-out",
+      "image": "img/c03.jpg"
+    },
+    {
+      "id": "c04",
+      "layout": "photo",
+      "lines": [
+        "Hồng cầu tràn ra mô xung quanh, nên lúc đầu vết bầm đỏ, rồi tím thẫm."
+      ],
+      "nhan": "HỒNG CẦU",
+      "chuyen_dong": "drift-up",
+      "image": "img/c04.jpg"
+    },
+    {
+      "id": "c05",
+      "layout": "photo",
+      "lines": [
+        "Rồi đội dọn dẹp kéo đến: đại thực bào, tế bào chuyên đi nuốt rác."
+      ],
+      "nhan": "ĐẠI THỰC BÀO",
+      "chuyen_dong": "pan-right",
+      "image": "img/c05.jpg"
+    },
+    {
+      "id": "c06",
+      "layout": "photo",
+      "lines": [
+        "Chúng nuốt từng hồng cầu, rồi tháo rời hemoglobin, chất tạo nên màu đỏ."
+      ],
+      "nhan": "HEMOGLOBIN",
+      "chuyen_dong": "zoom-in",
+      "image": "img/c06.jpg"
+    },
+    {
+      "id": "c07",
+      "layout": "photo",
+      "lines": [
+        "Một enzym cắt nhân heme, biến nó thành biliverdin, sắc tố màu xanh lá."
+      ],
+      "nhan": "BILIVERDIN",
+      "chuyen_dong": "zoom-in",
+      "image": "img/c07.jpg"
+    },
+    {
+      "id": "c08",
+      "layout": "photo",
+      "lines": [
+        "Lạ hơn nữa: phản ứng này còn nhả ra một lượng cực nhỏ khí CO."
+      ],
+      "nhan": "KHÍ CO",
+      "chuyen_dong": "drift-up",
+      "image": "img/c08.jpg"
+    },
+    {
+      "id": "c09",
+      "layout": "photo",
+      "lines": [
+        "Biliverdin tiếp tục thành bilirubin màu vàng, chính sắc tố gây vàng da."
+      ],
+      "nhan": "BILIRUBIN",
+      "chuyen_dong": "zoom-out",
+      "image": "img/c09.jpg"
+    },
+    {
+      "id": "c10",
+      "layout": "photo",
+      "lines": [
+        "Còn sắt thì không bỏ phí: nó được cất vào hemosiderin, màu vàng nâu."
+      ],
+      "nhan": "HEMOSIDERIN",
+      "chuyen_dong": "zoom-in",
+      "image": "img/c10.jpg"
+    },
+    {
+      "id": "c11",
+      "layout": "photo",
+      "lines": [
+        "Sau vài ngày đến vài tuần, sắc tố được dọn sạch, da trở lại như cũ."
+      ],
+      "nhan": "",
+      "chuyen_dong": "zoom-out",
+      "image": "img/c11.jpg"
+    },
+    {
+      "id": "c12",
+      "layout": "photo",
+      "lines": [
+        "Nhưng thứ tự màu không cố định, nên không thể đoán tuổi vết bầm qua màu."
+      ],
+      "nhan": "KHÔNG ĐOÁN TUỔI QUA MÀU",
+      "chuyen_dong": "pan-left",
+      "image": "img/c12.jpg"
+    },
+    {
+      "id": "c13",
+      "layout": "photo",
+      "lines": [
+        "Vậy mỗi vết bầm là một cầu vồng nhỏ, cho thấy cơ thể đang tự chữa lành."
+      ],
+      "nhan": "",
+      "chuyen_dong": "zoom-out",
+      "image": "img/c13.jpg"
+    },
+    {
+      "id": "c14",
+      "layout": "photo",
+      "lines": [
+        "Theo dõi Bí Ẩn Cơ Thể để khám phá thêm những bí mật bên trong bạn."
+      ],
+      "nhan": "",
+      "chuyen_dong": "zoom-out",
+      "image": "img/c14.jpg",
+      "endcard": {
+        "tag": "Mỗi video, một bí mật bên trong bạn",
+        "cta": "Theo dõi để xem tiếp"
+      },
+      "hold": 4.5
+    }
+  ]
+}

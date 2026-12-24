@@ -1,0 +1,28 @@
+@font-face{font-family:AnhAiLora;src:url('../../fonts/Lora-Var.ttf');font-weight:400 700}
+body[data-theme="anh-ai"] #stage{background:#100c0b}
+body[data-theme="anh-ai"] :is(#top,#foot,#prog,#subs,#bg,#grid){display:none!important}
+body[data-theme="anh-ai"] .scene{inset:0!important;isolation:isolate}
+body[data-theme="anh-ai"] .scene>.hdr{display:none}
+body[data-theme="anh-ai"] .scene>.body{inset:0!important}
+.ai-photo{position:absolute;inset:0;overflow:hidden;background:#100c0b}
+.ai-camera{position:absolute;inset:0;transform-origin:center;will-change:transform}
+.ai-camera img{width:100%;height:100%;object-fit:cover;display:block}
+.ai-shade{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 42%,transparent 30%,rgba(0,0,0,.42) 100%),linear-gradient(transparent 60%,rgba(8,6,5,.65) 82%,rgba(8,6,5,.8))}
+.ai-label{position:absolute;inset:0;color:#f4ead6}
+.ai-label svg{position:absolute;inset:0;width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:1.5}
+.ai-label-text{position:absolute;left:10%;top:34%;font:500 25px Inter,sans-serif;letter-spacing:5px;text-transform:uppercase;max-width:80%}
+.ai-karaoke{position:absolute;top:72%;left:9%;width:82%;text-align:center;color:#fff3df;font:400 42px/1.55 AnhAiLora,Inter,serif;text-transform:uppercase;text-shadow:0 2px 12px #000}
+.ai-word{display:inline-block;opacity:.25}
+.ai-logo{position:absolute;bottom:5%;width:100%;text-align:center;font:500 19px Inter,sans-serif;letter-spacing:5px;color:#f4ead6;opacity:.7}
+
+.ai-endcard{position:absolute;inset:0;color:#f4ead6;text-align:center}
+.ai-end-dim{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,rgba(16,12,11,.55),rgba(8,6,5,.92) 75%)}
+.ai-end-logo{position:absolute;top:40%;width:100%;font:600 64px/1.2 AnhAiLora,serif;letter-spacing:9px;text-transform:uppercase}
+.ai-end-line{position:absolute;top:47.5%;left:35%;width:30%;height:1.5px;background:#d9b77e;transform-origin:center}
+.ai-end-tag{position:absolute;top:50%;left:10%;width:80%;font:400 34px/1.4 AnhAiLora,serif;font-style:italic;color:#e9dcc2}
+.ai-end-cta{position:absolute;top:60%;width:100%;font:500 24px Inter,sans-serif;letter-spacing:6px;text-transform:uppercase;color:#d9b77e}
+.ai-karaoke-end{display:none}
+.ai-endcard~.ai-logo{display:none}
+html.anh-ai-overlay,html.anh-ai-overlay body,html.anh-ai-overlay body[data-theme="anh-ai"] #stage,html.anh-ai-overlay .ai-photo{background:transparent!important}
+html.anh-ai-overlay .ai-camera{visibility:hidden}
+html.anh-ai-overlay .ai-shade{background:linear-gradient(transparent 60%,rgba(8,6,5,.65) 82%,rgba(8,6,5,.8))}

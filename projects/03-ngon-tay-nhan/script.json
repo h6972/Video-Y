@@ -1,0 +1,162 @@
+{
+  "title": "Vì sao ngón tay nhăn nheo khi ngâm nước?",
+  "format": "vertical",
+  "theme": "anh-ai",
+  "gsap": true,
+  "tts": "vieneu",
+  "vieneu": {
+    "voice": "Adam",
+    "tempo": 1.05
+  },
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+0%",
+  "head": 0.2,
+  "tail": 0.45,
+  "scenes": [
+    {
+      "id": "c01",
+      "layout": "photo",
+      "lines": [
+        "Ngâm mình trong bồn tắm một lúc, đầu ngón tay bạn nhăn nheo như quả mận khô."
+      ],
+      "nhan": "",
+      "chuyen_dong": "zoom-in",
+      "image": "img/c01.jpg"
+    },
+    {
+      "id": "c02",
+      "layout": "photo",
+      "lines": [
+        "Nhiều người nghĩ da ngấm nước nên phồng lên. Nhưng không phải vậy."
+      ],
+      "nhan": "",
+      "chuyen_dong": "pan-left",
+      "image": "img/c02.jpg"
+    },
+    {
+      "id": "c03",
+      "layout": "photo",
+      "lines": [
+        "Bằng chứng: ngón tay bị tổn thương dây thần kinh ngâm nước ấm nửa tiếng vẫn phẳng lì."
+      ],
+      "nhan": "",
+      "chuyen_dong": "zoom-in",
+      "image": "img/c03.jpg"
+    },
+    {
+      "id": "c04",
+      "layout": "photo",
+      "lines": [
+        "Vì nếp nhăn là việc làm chủ động của hệ thần kinh giao cảm."
+      ],
+      "nhan": "THẦN KINH GIAO CẢM",
+      "chuyen_dong": "drift-up",
+      "image": "img/c04.jpg"
+    },
+    {
+      "id": "c05",
+      "layout": "photo",
+      "lines": [
+        "Một giả thuyết: nước thấm qua lỗ tuyến mồ hôi, làm đổi muối khoáng dưới da và báo cho thần kinh."
+      ],
+      "nhan": "TUYẾN MỒ HÔI",
+      "chuyen_dong": "zoom-in",
+      "image": "img/c05.jpg"
+    },
+    {
+      "id": "c06",
+      "layout": "photo",
+      "lines": [
+        "Thần kinh ra lệnh cho các mạch máu nhỏ ở đầu ngón tay co lại."
+      ],
+      "nhan": "CO MẠCH",
+      "chuyen_dong": "zoom-out",
+      "image": "img/c06.jpg"
+    },
+    {
+      "id": "c07",
+      "layout": "photo",
+      "lines": [
+        "Phần thịt đầu ngón xẹp bớt, lớp da bên trên bị thừa ra và gấp lại thành những rãnh nhăn."
+      ],
+      "nhan": "",
+      "chuyen_dong": "drift-up",
+      "image": "img/c07.jpg"
+    },
+    {
+      "id": "c08",
+      "layout": "photo",
+      "lines": [
+        "Bác sĩ còn dùng nó làm xét nghiệm: ngâm tay vào nước 40 độ trong 30 phút, chỗ không nhăn báo hiệu thần kinh có vấn đề."
+      ],
+      "nhan": "",
+      "chuyen_dong": "pan-right",
+      "image": "img/c08.jpg"
+    },
+    {
+      "id": "c09",
+      "layout": "photo",
+      "lines": [
+        "Nhưng vì sao cơ thể lại phải bày ra trò này?"
+      ],
+      "nhan": "",
+      "chuyen_dong": "zoom-in",
+      "image": "img/c09.jpg"
+    },
+    {
+      "id": "c10",
+      "layout": "photo",
+      "lines": [
+        "Có giả thuyết cho rằng rãnh nhăn giống rãnh lốp xe, giúp nước thoát ra để tay bám chắc hơn."
+      ],
+      "nhan": "",
+      "chuyen_dong": "pan-left",
+      "image": "img/c10.jpg"
+    },
+    {
+      "id": "c11",
+      "layout": "photo",
+      "lines": [
+        "Năm 2013, người có ngón tay nhăn nhặt bi dưới nước nhanh hơn 12%, còn với đồ khô thì không khác gì."
+      ],
+      "nhan": "",
+      "chuyen_dong": "zoom-out",
+      "image": "img/c11.jpg"
+    },
+    {
+      "id": "c12",
+      "layout": "photo",
+      "lines": [
+        "Nhưng năm 2014, một nhóm khác làm lại với 40 người và không thấy lợi ích nào."
+      ],
+      "nhan": "",
+      "chuyen_dong": "pan-right",
+      "image": "img/c12.jpg"
+    },
+    {
+      "id": "c13",
+      "layout": "photo",
+      "lines": [
+        "Nên đến nay, những nếp nhăn ấy vẫn là một bí ẩn nhỏ ngay trên đầu ngón tay bạn."
+      ],
+      "nhan": "",
+      "chuyen_dong": "zoom-in",
+      "image": "img/c13.jpg"
+    },
+    {
+      "id": "c14",
+      "layout": "photo",
+      "lines": [
+        "Theo dõi Bí Ẩn Cơ Thể để khám phá thêm những bí mật bên trong bạn."
+      ],
+      "nhan": "",
+      "chuyen_dong": "zoom-out",
+      "image": "img/c14.jpg",
+      "endcard": {
+        "tag": "Mỗi video, một bí mật bên trong bạn",
+        "cta": "Theo dõi để xem tiếp"
+      },
+      "hold": 4.5
+    }
+  ]
+}

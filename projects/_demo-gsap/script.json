@@ -1,0 +1,46 @@
+{
+  "title": "Khỏe hơn từ việc nhỏ",
+  "format": "vertical",
+  "tts": "edge",
+  "gsap": true,
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+0%",
+  "syl_per_sec": 5,
+  "series": "SỐNG KHỎE MỖI NGÀY",
+  "subtitle": "Một thay đổi nhỏ",
+  "part": "GSAP · bản minh họa",
+  "sign": "Video-Y · GSAP offline",
+  "scenes": [
+    {
+      "id": "nhip",
+      "layout": "hook",
+      "kicker": "01 / BẮT ĐẦU NHẸ NHÀNG",
+      "title": "Khỏe từ việc nhỏ",
+      "lines": [
+        "Khỏe hơn từ việc nhỏ."
+      ],
+      "hold": 4
+    },
+    {
+      "id": "buoc",
+      "layout": "hook",
+      "kicker": "02 / MỖI BƯỚC ĐỀU CÓ Ý NGHĨA",
+      "title": "Thêm một bước",
+      "lines": [
+        "Đứng dậy, đi vài bước.",
+        "Bắt đầu thật nhẹ nhàng."
+      ],
+      "hold": 6
+    },
+    {
+      "id": "deu",
+      "layout": "hook",
+      "kicker": "03 / CHỌN MỘT VIỆC HÔM NAY",
+      "title": "Nhẹ nhàng, đều đặn",
+      "lines": [
+        "Uống nước, vận động, nghỉ ngơi."
+      ],
+      "hold": 5
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "title": "Why do bruises change color?",
+  "format": "vertical",
+  "theme": "anh-ai",
+  "gsap": true,
+  "tts": "kokoro",
+  "vieneu": {
+    "voice": "Adam",
+    "tempo": 1.05
+  },
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+0%",
+  "head": 0.2,
+  "tail": 0.45,
+  "kokoro": {
+    "voice": "am_michael",
+    "speed": 1.0,
+    "lang": "en-us"
+  },
+  "logo": "THE HIDDEN BODY",
+  "lang": "en",
+  "scenes": [
+    {
+      "id": "c01",
+      "layout": "photo",
+      "chuyen_dong": "zoom-in",
+      "image": "img/c01.jpg",
+      "lines": [
+        "Your bruise turns purple, then green, then yellow. But why?"
+      ],
+      "nhan": "",
+      "target_dur": 4.12
+    },
+    {
+      "id": "c02",
+      "layout": "photo",
+      "chuyen_dong": "zoom-in",
+      "image": "img/c02.jpg",
+      "lines": [
+        "Under your skin, a chemical factory awakens."
+      ],
+      "nhan": "",
+      "target_dur": 3.211
+    },
+    {
+      "id": "c03",
+      "layout": "photo",
+      "chuyen_dong": "zoom-out",
+      "image": "img/c03.jpg",
+      "lines": [
+        "The impact breaks tiny vessels under the skin."
+      ],
+      "nhan": "CAPILLARIES",
+      "target_dur": 2.677
+    },
+    {
+      "id": "c04",
+      "layout": "photo",
+      "chuyen_dong": "drift-up",
+      "image": "img/c04.jpg",
+      "lines": [
+        "Red cells spill into the tissue: first red, then deep purple."
+      ],
+      "nhan": "RED CELLS",
+      "target_dur": 3.589
+    },
+    {
+      "id": "c05",
+      "layout": "photo",
+      "chuyen_dong": "pan-right",
+      "image": "img/c05.jpg",
+      "lines": [
+        "Then the cleanup crew arrives: macrophages."
+      ],
+      "nhan": "MACROPHAGES",
+      "target_dur": 3.204
+    },
+    {
+      "id": "c06",
+      "layout": "photo",
+      "chuyen_dong": "zoom-in",
+      "image": "img/c06.jpg",
+      "lines": [
+        "They swallow red cells and break down hemoglobin, the red pigment."
+      ],
+      "nhan": "HEMOGLOBIN",
+      "target_dur": 4.035
+    },
+    {
+      "id": "c07",
+      "layout": "photo",
+      "chuyen_dong": "zoom-in",
+      "image": "img/c07.jpg",
+      "lines": [
+        "An enzyme cuts open the heme, making green biliverdin."
+      ],
+      "nhan": "BILIVERDIN",
+      "target_dur": 4.204
+    },
+    {
+      "id": "c08",
+      "layout": "photo",
+      "chuyen_dong": "drift-up",
+      "image": "img/c08.jpg",
+      "lines": [
+        "Strangely, it makes a trace of carbon monoxide."
+      ],
+      "nhan": "CARBON MONOXIDE",
+      "target_dur": 3.213
+    },
+    {
+      "id": "c09",
+      "layout": "photo",
+      "chuyen_dong": "zoom-out",
+      "image": "img/c09.jpg",
+      "lines": [
+        "Then it turns into yellow bilirubin, the jaundice pigment."
+      ],
+      "nhan": "BILIRUBIN",
+      "target_dur": 3.974
+    },
+    {
+      "id": "c10",
+      "layout": "photo",
+      "chuyen_dong": "zoom-in",
+      "image": "img/c10.jpg",
+      "lines": [
+        "And the iron is saved, stored as golden-brown hemosiderin."
+      ],
+      "nhan": "HEMOSIDERIN",
+      "target_dur": 3.899
+    },
+    {
+      "id": "c11",
+      "layout": "photo",
+      "chuyen_dong": "zoom-out",
+      "image": "img/c11.jpg",
+      "lines": [
+        "Within days or weeks, the pigments clear and the skin heals."
+      ],
+      "nhan": "",
+      "target_dur": 3.498
+    },
+    {
+      "id": "c12",
+      "layout": "photo",
+      "chuyen_dong": "pan-left",
+      "image": "img/c12.jpg",
+      "lines": [
+        "But colors vary, so color can't reveal a bruise's true age."
+      ],
+      "nhan": "COLOR CAN'T TELL AGE",
+      "target_dur": 3.891
+    },
+    {
+      "id": "c13",
+      "layout": "photo",
+      "chuyen_dong": "zoom-out",
+      "image": "img/c13.jpg",
+      "lines": [
+        "So every bruise is a little rainbow, your body quietly healing."
+      ],
+      "nhan": "",
+      "target_dur": 4.05
+    },
+    {
+      "id": "c14",
+      "layout": "photo",
+      "chuyen_dong": "zoom-out",
+      "image": "img/c14.jpg",
+      "hold": 4.5,
+      "lines": [
+        "Follow The Hidden Body for more secrets inside you."
+      ],
+      "nhan": "",
+      "endcard": {
+        "tag": "One secret inside you, every video",
+        "cta": "Follow for more"
+      },
+      "target_dur": 3.518
+    }
+  ]
+}

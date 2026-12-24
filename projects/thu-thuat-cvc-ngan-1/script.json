@@ -1,0 +1,214 @@
+{
+ "title": "Catheter cảnh trong – video ngắn 1: Máu không đập: đã chắc là tĩnh mạch chưa?",
+ "format": "vertical",
+ "theme": "thu-thuat",
+ "tts": "vieneu",
+ "vieneu": {
+  "voice": "Mỹ Duyên",
+  "tempo": 1.15
+ },
+ "voice": "vi-VN-NamMinhNeural",
+ "rate": "-8%",
+ "series": "THƯ VIỆN Y KHOA ONLINE",
+ "subtitle": "Thủ thuật hồi sức",
+ "part": "Catheter cảnh trong · Video ngắn",
+ "source_short": "Mô phỏng 3D và siêu âm: Thư Viện Y Khoa Online",
+ "sign": "Thư Viện Y Khoa Online",
+ "lexicon": {
+  "catheter": "ca tê tơ",
+  "Catheter": "Ca tê tơ",
+  "bio": "bai ô",
+  "video": "vi đê ô"
+ },
+ "display": [
+  [
+   "bảy lăm trên bốn mươi",
+   "75/40"
+  ]
+ ],
+ "brand": {
+  "intro": false,
+  "outro_s": 3.5,
+  "next": "Trọn bài giảng: link ở bio · bình luận ghim"
+ },
+ "scenes": [
+  {
+   "layout": "reel",
+   "chapter": "",
+   "title": "",
+   "kicker": "CATHETER CẢNH TRONG",
+   "bg": "../../media/thu-thuat/nen-ngan-1.jpg",
+   "card": 1,
+   "card_h": 610,
+   "align": "center",
+   "beats": [
+    {
+     "t": "Máu sẫm, không đập",
+     "at": 0
+    },
+    {
+     "t": "Nong được chưa?",
+     "at": "L0+4.5",
+     "c": "amber",
+     "big": 1
+    },
+    {
+     "t": "<span style='font-size:33px;font-weight:600;color:var(--mut);letter-spacing:0'>Roberts & Hedges 2026 · ASA 2020</span>",
+     "at": 1
+    }
+   ],
+   "lines": [
+    "Huyết áp bảy lăm trên bốn mươi. Máu trong bơm tiêm sẫm, không đập, dây vào rất êm. Nong được chưa?"
+   ],
+   "id": "s01"
+  },
+  {
+   "layout": "proc",
+   "chapter": "Chưa được",
+   "title": "Dây đang nằm trong động mạch",
+   "art": true,
+   "full": true,
+   "start0": {
+    "d": 1.52,
+    "ang": 30,
+    "nd": 0,
+    "syr": 1,
+    "back": 6,
+    "cam": "gan",
+    "wire": 15,
+    "cath": -30,
+    "hr": 1,
+    "lift": 0,
+    "cp": 0.45
+   },
+   "keys": [
+    {
+     "at": "L1",
+     "cp": 3.4,
+     "d": 4
+    }
+   ],
+   "names": 0.4,
+   "labels": [
+    {
+     "t": "Qua tĩnh mạch",
+     "p": [
+      -0.02,
+      -1.55,
+      0.55
+     ],
+     "at": 0.8,
+     "dx": 110,
+     "dy": -120,
+     "c": "amber"
+    },
+    {
+     "t": "rồi vào động mạch",
+     "p": [
+      -0.12,
+      -2.33,
+      2.0
+     ],
+     "at": "L1+1",
+     "dx": -60,
+     "dy": 80,
+     "c": "coral"
+    }
+   ],
+   "notes": [
+    {
+     "tag": "KHÔNG ĐỦ",
+     "t": "Khi sốc, máu động mạch cũng có thể sẫm và không đập",
+     "c": "coral",
+     "at": 0
+    },
+    {
+     "tag": "TRƯỢT ĐẦU DÒ",
+     "t": "Dây rời tĩnh mạch, chui vào động mạch cảnh",
+     "c": "coral",
+     "at": "L1"
+    }
+   ],
+   "lines": [
+    "Chưa. Khi tụt huyết áp nặng, máu động mạch cũng có thể sẫm và không phụt thành nhịp.",
+    "Trượt đầu dò dọc theo dây. Ở ca mô phỏng này, dây chỉ đi ngang qua tĩnh mạch, rồi chui vào động mạch cảnh."
+   ],
+   "id": "s02"
+  },
+  {
+   "layout": "proc",
+   "chapter": "Hình cần thấy",
+   "title": "Dây trong tĩnh mạch mới nong",
+   "full": true,
+   "start0": {
+    "d": 1.52,
+    "ang": 30,
+    "nd": 0,
+    "syr": 1,
+    "back": 6,
+    "cam": "gan",
+    "wire": 17,
+    "cath": -30,
+    "lift": 0,
+    "cp": 1.2
+   },
+   "keys": [
+    {
+     "at": 0,
+     "plus": 0.3,
+     "cp": 2.6,
+     "d": 2.4
+    },
+    {
+     "at": "L0+4.2",
+     "spin": 1,
+     "cp": 1.7,
+     "d": 1.2
+    }
+   ],
+   "pane": [
+    {
+     "k": "ngang",
+     "at": 0
+    },
+    {
+     "k": "doc",
+     "at": "L0+5"
+    }
+   ],
+   "names": 0.4,
+   "labels": [
+    {
+     "t": "Dây dẫn",
+     "p": [
+      0,
+      -1.55,
+      2.4
+     ],
+     "at": 0.8,
+     "dx": 60,
+     "dy": 110
+    }
+   ],
+   "notes": [
+    {
+     "tag": "CẢ NGANG LẪN DỌC",
+     "t": "Dây nằm trong lòng tĩnh mạch",
+     "c": "green",
+     "at": 0
+    },
+    {
+     "tag": "CHƯA RÕ",
+     "t": "Đo áp lực hoặc xem dạng sóng",
+     "c": "amber",
+     "at": "L1"
+    }
+   ],
+   "lines": [
+    "Đây mới là hình cần thấy: dây nằm trong lòng tĩnh mạch, cả ở mặt cắt ngang lẫn mặt cắt dọc.",
+    "Nếu chưa rõ, hãy đo áp lực hoặc xem dạng sóng. Chắc chắn là tĩnh mạch rồi mới nong. Xem trọn bài giảng ở link trong bio nhé!"
+   ],
+   "id": "s03"
+  }
+ ]
+}

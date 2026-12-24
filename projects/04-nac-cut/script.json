@@ -1,0 +1,162 @@
+{
+  "title": "Vì sao bạn bị nấc cụt?",
+  "format": "vertical",
+  "theme": "anh-ai",
+  "gsap": true,
+  "tts": "vieneu",
+  "vieneu": {
+    "voice": "Adam",
+    "tempo": 1.05
+  },
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+0%",
+  "head": 0.2,
+  "tail": 0.45,
+  "scenes": [
+    {
+      "id": "c01",
+      "layout": "photo",
+      "lines": [
+        "Hức! Một tiếng nấc bật ra, và bạn không cách nào ngăn nó lại."
+      ],
+      "nhan": "",
+      "chuyen_dong": "zoom-in",
+      "image": "img/c01.jpg"
+    },
+    {
+      "id": "c02",
+      "layout": "photo",
+      "lines": [
+        "Tiếng hức ấy là điểm cuối của một phản xạ chạy từ bụng lên não, rồi quay ngược xuống."
+      ],
+      "nhan": "",
+      "chuyen_dong": "drift-up",
+      "image": "img/c02.jpg"
+    },
+    {
+      "id": "c03",
+      "layout": "photo",
+      "lines": [
+        "Thủ phạm quen thuộc: ăn quá nhanh, uống nước có ga, dạ dày căng phồng."
+      ],
+      "nhan": "DẠ DÀY CĂNG",
+      "chuyen_dong": "zoom-in",
+      "image": "img/c03.jpg"
+    },
+    {
+      "id": "c04",
+      "layout": "photo",
+      "lines": [
+        "Dạ dày căng kích thích dây thần kinh phế vị, gửi tín hiệu thẳng lên não."
+      ],
+      "nhan": "DÂY THẦN KINH X",
+      "chuyen_dong": "drift-up",
+      "image": "img/c04.jpg"
+    },
+    {
+      "id": "c05",
+      "layout": "photo",
+      "lines": [
+        "Ở thân não, một vùng được cho là trung tâm nấc liền bóp cò."
+      ],
+      "nhan": "TRUNG TÂM NẤC",
+      "chuyen_dong": "zoom-in",
+      "image": "img/c05.jpg"
+    },
+    {
+      "id": "c06",
+      "layout": "photo",
+      "lines": [
+        "Lệnh phóng xuống theo dây thần kinh hoành, chạy dọc cổ và ngực."
+      ],
+      "nhan": "DÂY THẦN KINH HOÀNH",
+      "chuyen_dong": "pan-right",
+      "image": "img/c06.jpg"
+    },
+    {
+      "id": "c07",
+      "layout": "photo",
+      "lines": [
+        "Cơ hoành co giật đột ngột, kéo không khí ùa mạnh vào phổi."
+      ],
+      "nhan": "CƠ HOÀNH",
+      "chuyen_dong": "zoom-out",
+      "image": "img/c07.jpg"
+    },
+    {
+      "id": "c08",
+      "layout": "photo",
+      "lines": [
+        "Chỉ khoảng 35 phần nghìn giây sau, thanh môn đóng sập lại."
+      ],
+      "nhan": "THANH MÔN",
+      "chuyen_dong": "zoom-in",
+      "image": "img/c08.jpg"
+    },
+    {
+      "id": "c09",
+      "layout": "photo",
+      "lines": [
+        "Luồng khí đập vào dây thanh đang khép, và tạo ra tiếng hức."
+      ],
+      "nhan": "",
+      "chuyen_dong": "zoom-out",
+      "image": "img/c09.jpg"
+    },
+    {
+      "id": "c10",
+      "layout": "photo",
+      "lines": [
+        "Lạ hơn nữa: thai nhi trong bụng mẹ cũng nấc, nhiều nhất ở ba tháng cuối."
+      ],
+      "nhan": "",
+      "chuyen_dong": "drift-up",
+      "image": "img/c10.jpg"
+    },
+    {
+      "id": "c11",
+      "layout": "photo",
+      "lines": [
+        "Các nhà khoa học cho rằng đó có thể là cách tập luyện cơ thở trước khi chào đời."
+      ],
+      "nhan": "TẬP CƠ THỞ",
+      "chuyen_dong": "zoom-in",
+      "image": "img/c11.jpg"
+    },
+    {
+      "id": "c12",
+      "layout": "photo",
+      "lines": [
+        "Nín thở làm CO2 trong máu tăng, có thể giúp cắt cơn. Nhưng nấc quá 48 giờ thì nên đi khám."
+      ],
+      "nhan": "QUÁ 48 GIỜ → ĐI KHÁM",
+      "chuyen_dong": "pan-left",
+      "image": "img/c12.jpg"
+    },
+    {
+      "id": "c13",
+      "layout": "photo",
+      "lines": [
+        "Vậy lần tới khi nấc, hãy nhớ: đó là phản xạ bạn đã luyện từ trước khi chào đời."
+      ],
+      "nhan": "",
+      "chuyen_dong": "zoom-out",
+      "image": "img/c13.jpg"
+    },
+    {
+      "id": "c14",
+      "layout": "photo",
+      "lines": [
+        "Theo dõi Bí Ẩn Cơ Thể để khám phá thêm những bí mật bên trong bạn."
+      ],
+      "nhan": "",
+      "chuyen_dong": "zoom-out",
+      "image": "img/c14.jpg",
+      "endcard": {
+        "tag": "Mỗi video, một bí mật bên trong bạn",
+        "cta": "Theo dõi để xem tiếp"
+      },
+      "hold": 4.5
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+/* THỦ THUẬT: khung trái mô hình 3D cắt lớp, khung phải siêu âm / điện tim mô phỏng đồng bộ */
+:root{--bg:#070d14;--card:rgba(148,190,220,.06);--card2:rgba(148,190,220,.12);--line:rgba(160,200,230,.18);
+ --tx:#f1f6fa;--mut:#a9b8c6;--dim:#6d7f90;--teal:#2dd4bf;--coral:#fb7185;--amber:#fbbf24;--green:#4ade80;--blue:#5cb8f5;--violet:#a78bfa}
+#bg{background:radial-gradient(1000px 700px at 28% 45%,rgba(60,110,150,.20),transparent 62%)}
+#grid{display:none}
+#series b{color:var(--teal)} .kick{color:var(--teal)}
+.ttp{position:absolute;top:0;height:692px;border-radius:20px;overflow:hidden;border:1.5px solid var(--line);background:#05090f}
+.tt3{left:0;width:1104px;background:radial-gradient(700px 520px at 50% 45%,#18293a,#0a121b 75%)}
+.tt3 canvas,.tt3 svg{position:absolute;left:0;top:0}
+.ttr{left:1124px;width:652px}
+.tth{position:absolute;left:18px;right:18px;top:12px;display:flex;justify-content:space-between;align-items:center;font-size:20px;font-weight:700;color:var(--tx)}
+.tth i{font-style:normal;font-size:16px;font-weight:700;color:var(--amber);border:1.5px solid rgba(251,191,36,.5);border-radius:7px;padding:2px 9px}
+.ttr canvas{position:absolute;left:14px;top:54px;border-radius:10px}
+.ttn{position:absolute;left:14px;right:14px;top:538px;height:140px}
+.ttn .card{position:absolute;inset:0;padding:14px 22px;display:flex;flex-direction:column;justify-content:center;background:#0d1721}
+.ttn .t{font-size:27px;font-weight:700;line-height:1.3;margin-top:6px}
+.ttl3{font-family:Inter;font-size:23px;font-weight:800;fill:#fff;paint-order:stroke;stroke:#060c13;stroke-width:7px;stroke-linejoin:round}
+.tthud{position:absolute;left:20px;bottom:18px;display:flex;gap:12px}
+.tthud div{background:rgba(5,10,16,.86);border:1.5px solid var(--line);border-radius:12px;padding:8px 16px;font-size:20px;font-weight:600;color:var(--mut);opacity:0}
+.tthud b{font-size:30px;color:var(--tx);font-variant-numeric:tabular-nums;margin-left:8px}
+.tthud .hot{border-color:var(--coral)} .tthud .hot b{color:var(--coral)}
+.ttbad{position:absolute;right:18px;top:16px;font-size:20px;font-weight:800;padding:7px 15px;border-radius:9px;background:var(--c);color:#0a0f16;opacity:0}
+.xqn{position:absolute;left:1124px;width:652px;top:0;height:692px;display:flex;flex-direction:column;gap:14px}
+.xqn .card{flex:1;padding:14px 24px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.xqn .t{font-size:27px;font-weight:700;line-height:1.32;margin-top:8px}
+.l-compare .td{font-size:31px;font-weight:700;line-height:1.3} .l-compare .th{font-size:27px}
+.l-cards .cgrid .tagc{align-self:flex-start}
+/* khung dọc 1080×1920: 3D ở trên, siêu âm và ghi chú ở dưới */
+body[data-format=vertical] .tt3{width:1104px;height:556px;zoom:.877}
+body[data-format=vertical] .tt3 canvas,body[data-format=vertical] .tt3 svg{top:-68px}
+body[data-format=vertical] .ttl3{font-size:36px;stroke-width:9px}
+body[data-format=vertical] .tthud div{font-size:28px} body[data-format=vertical] .tthud b{font-size:40px}
+body[data-format=vertical] .ttr{left:0;top:502px;width:968px;height:458px}
+body[data-format=vertical] .ttr canvas{left:10px;top:52px;width:528px;height:396px}
+body[data-format=vertical] .tth{right:auto;width:516px;font-size:23px}
+body[data-format=vertical] .ttn{left:552px;right:12px;top:14px;height:432px}
+body[data-format=vertical] .ttn .tagc{font-size:24px} body[data-format=vertical] .ttn .t{font-size:38px;line-height:1.28;margin-top:12px}

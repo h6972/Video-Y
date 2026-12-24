@@ -1,6 +1,7 @@
 """Tính thời lượng từng câu/cảnh từ kịch bản (hoặc từ file MP3 thật nếu có) và
 ghép vào template HTML -> video.html. Xuất thêm SSML cho Microsoft TTS."""
 import json, re, os, sys, subprocess
+from urllib.parse import quote
 from xml.sax.saxutils import escape
 
 D = os.path.abspath(sys.argv[1])  # thư mục dự án video
@@ -8,7 +9,7 @@ S = json.load(open(os.path.join(D, "script.json"), encoding="utf-8"))
 
 SYL_PER_SEC = S.get("syl_per_sec", 4.0)      # tốc độ đọc ước tính khi chưa có audio thật
 LINE_GAP = 0.35
-HEAD, TAIL = 0.7, 0.9
+HEAD, TAIL = S.get("head", 0.7), S.get("tail", 0.9)  # video ngắn: đặt nhỏ trong script.json
 
 SUB = [
     ("từ hai trăm chín mươi nghìn đến sáu trăm năm mươi nghìn", "290.000–650.000"),
@@ -109,6 +110,39 @@ if th and th != "guideline":
     tdir = os.path.join(os.path.dirname(os.path.abspath(__file__)), "themes", th)
     rd = lambda f: open(os.path.join(tdir, f), encoding="utf-8").read() if os.path.exists(os.path.join(tdir, f)) else ""
     tpl = tpl.replace("/*__THEME_CSS__*/", rd("theme.css")).replace("/*__THEME_JS__*/", rd("layouts.js"))
+# Theme có mô hình 3D: nạp three.js cục bộ (engine/vendor/three-0.188.0), không cần mạng.
+if re.search(r"\bTHREE\.|\bT=THREE\b", tpl):
+    _vd = os.path.join(os.path.dirname(os.path.abspath(__file__)), "vendor")
+    _js3 = [os.path.join(_vd, "three-0.188.0", "three.iife.js")] + ([os.path.join(_vd, "bodyparts3d", "nguc.js")] if "BP3D" in tpl else [])
+    S["webgl"] = True
+    json.dump(S, open(os.path.join(D, "timeline.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    tpl = tpl.replace("<script>", "".join(f'<script src="{quote(os.path.relpath(x, D).replace(os.sep, "/"), safe="/")}"></script>\n' for x in _js3) + "<script>", 1)
+# Chỉ biến đổi khung render khi dự án/theme thực sự đăng ký GSAP.
+if S.get("gsap") is True or re.search(r"\bGSAP_SCENES\b", tpl):
+    engine_dir = os.path.dirname(os.path.abspath(__file__))
+    scripts = []
+    for name in ("gsap", "SplitText", "DrawSVGPlugin", "MorphSVGPlugin",
+                 "MotionPathPlugin", "CustomEase", "TextPlugin"):
+        path = os.path.join(engine_dir, "vendor", "gsap-3.15.0", name + ".min.js")
+        if not os.path.isfile(path):
+            raise FileNotFoundError(path)
+        try:
+            src = quote(os.path.relpath(path, D).replace(os.sep, "/"), safe="/")
+        except ValueError:  # Windows: dự án nằm trên ổ đĩa khác engine
+            from pathlib import Path
+            src = Path(path).as_uri()
+        scripts.append(f'<script src="{src}"></script>')
+    tpl = tpl.replace("<script>", "\n".join(scripts) + "\n<script>", 1)
+    hook = "    el.style.display='block';"
+    ready = "if(!location.search.includes('capture'))"
+    if hook not in tpl or ready not in tpl or "window.FONTS_READY=" not in tpl:
+        raise ValueError("Template GSAP cần dùng khung render/FONTS_READY của engine/lecture.html")
+    tpl = tpl.replace(hook, hook + "\n    window.VIDEO_GSAP.seek(S,lt);", 1)
+    bridge = open(os.path.join(engine_dir, "gsap-bridge.js"), encoding="utf-8").read()
+    tpl = tpl.replace(ready, bridge + "\n" + ready, 1)
+    # Preview cũng chờ tách chữ/tạo timeline xong rồi mới chạy vòng render cũ.
+    tpl = tpl.replace("if(!location.search.includes('capture')){", "if(!location.search.includes('capture')) window.FONTS_READY.then(()=>{", 1)
+    tpl = tpl.replace("requestAnimationFrame(loop)})();}", "requestAnimationFrame(loop)})();});", 1)
 open(os.path.join(D, "video.html"), "w", encoding="utf-8").write(
     tpl.replace("/*__TIMELINE__*/null", json.dumps(S, ensure_ascii=False)))
 

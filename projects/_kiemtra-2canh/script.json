@@ -1,0 +1,37 @@
+{
+  "title": "Vết đứt tay tự lành như thế nào?",
+  "format": "vertical",
+  "theme": "anh-ai",
+  "gsap": true,
+  "tts": "vieneu",
+  "vieneu": {
+    "voice": "Adam",
+    "tempo": 1.05
+  },
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+0%",
+  "head": 0.2,
+  "tail": 0.45,
+  "scenes": [
+    {
+      "id": "c01",
+      "layout": "photo",
+      "lines": [
+        "Bạn có bao giờ thắc mắc, vì sao một vết đứt tay tự lành mà chẳng cần làm gì?"
+      ],
+      "nhan": "",
+      "chuyen_dong": "zoom-in",
+      "image": "img/c01.jpg"
+    },
+    {
+      "id": "c02",
+      "layout": "photo",
+      "lines": [
+        "Da bị rách, vi khuẩn có thể tràn vào. Vậy mà chỉ vài tuần sau, nó gần như biến mất. ??y l? l?i ki?m tra thay ??i. Th? l?n hai."
+      ],
+      "nhan": "",
+      "chuyen_dong": "pan-left",
+      "image": "img/c02.jpg"
+    }
+  ]
+}

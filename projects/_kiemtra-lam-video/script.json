@@ -1,0 +1,52 @@
+{
+  "title": "Vì sao bạn nổi da gà?",
+  "format": "vertical",
+  "theme": "anh-ai",
+  "gsap": true,
+  "tts": "vieneu",
+  "vieneu": {
+    "voice": "Adam",
+    "tempo": 1.05
+  },
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+0%",
+  "head": 0.2,
+  "tail": 0.45,
+  "scenes": [
+    {
+      "id": "c01",
+      "layout": "photo",
+      "lines": [
+        "Một bài hát chạm đúng khoảnh khắc, và cánh tay bạn bỗng nổi da gà."
+      ],
+      "nhan": "",
+      "chuyen_dong": "zoom-in",
+      "image": "img/c01.jpg"
+    },
+    {
+      "id": "c02",
+      "layout": "photo",
+      "lines": [
+        "Đó là một phản xạ mà cơ thể giữ lại từ tổ tiên rất xa xưa."
+      ],
+      "nhan": "",
+      "chuyen_dong": "pan-left",
+      "image": "img/c02.jpg"
+    },
+    {
+      "id": "c15",
+      "layout": "photo",
+      "lines": [
+        "Theo dõi Bí Ẩn Cơ Thể để khám phá thêm những bí mật bên trong bạn."
+      ],
+      "nhan": "",
+      "chuyen_dong": "zoom-out",
+      "image": "img/c15.jpg",
+      "endcard": {
+        "tag": "Mỗi video, một bí mật bên trong bạn",
+        "cta": "Theo dõi để xem tiếp"
+      },
+      "hold": 4.5
+    }
+  ]
+}

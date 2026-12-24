@@ -1,0 +1,515 @@
+1
+00:00:04,900 --> 00:00:06,108
+Thưa quý đồng nghiệp,
+
+2
+00:00:05,958 --> 00:00:10,090
+chào mừng quý vị đến với loạt bài thủ thuật hồi sức của Thư Viện Y Khoa Online.
+
+3
+00:00:10,290 --> 00:00:14,424
+Bài đầu tiên là đặt catheter tĩnh mạch cảnh trong bên phải dưới siêu âm,
+
+4
+00:00:14,274 --> 00:00:16,360
+có mô phỏng ba chiều cho từng bước.
+
+5
+00:00:17,810 --> 00:00:20,649
+Người bệnh nam, 58 tuổi, sốc nhiễm khuẩn,
+
+6
+00:00:20,499 --> 00:00:25,960
+huyết áp 75/40. Noradrenaline đang chạy qua tĩnh mạch ngoại vi và phải tăng liều.
+
+7
+00:00:26,160 --> 00:00:29,510
+Anh ấy cần một đường truyền trung tâm, đặt nhanh mà vẫn an toàn.
+
+8
+00:00:29,710 --> 00:00:34,371
+Hãy giữ trong đầu một câu hỏi cho cả bài: làm sao biết chắc kim đang ở trong tĩnh mạch,
+
+9
+00:00:34,221 --> 00:00:35,460
+không phải động mạch?
+
+10
+00:00:36,910 --> 00:00:41,282
+Trước hết, có thật sự cần không? Lý do thường gặp là huyết động nguy kịch, lọc máu cấp,
+
+11
+00:00:41,132 --> 00:00:42,980
+tạo nhịp, hoặc theo dõi huyết động.
+
+12
+00:00:43,180 --> 00:00:46,776
+Tĩnh mạch cảnh trong bên phải đi gần như thẳng vào tĩnh mạch chủ trên,
+
+13
+00:00:46,626 --> 00:00:48,450
+và ép trực tiếp được khi chảy máu.
+
+14
+00:00:48,650 --> 00:00:54,080
+Trong thử nghiệm 3SITES, tràn khí phải dẫn lưu gặp ở 0,5% số lần đặt,
+
+15
+00:00:53,930 --> 00:00:55,840
+so với 1,5% ở dưới đòn.
+
+16
+00:00:56,040 --> 00:00:58,830
+Nhưng nếu chỉ xét nhiễm khuẩn ở khoa hồi sức,
+
+17
+00:00:58,680 --> 00:01:04,110
+hướng dẫn SHEA 2022 lại ưu tiên dưới đòn. Chọn đường nào là cân nhắc trên từng người bệnh.
+
+18
+00:01:05,560 --> 00:01:08,119
+Trước khi rửa tay, có bốn điều phải hỏi. Một,
+
+19
+00:01:07,969 --> 00:01:12,830
+bên này có dùng được không? Tránh bên có huyết khối, nhiễm trùng hoặc biến dạng vùng cổ.
+
+20
+00:01:13,030 --> 00:01:13,376
+Hai,
+
+21
+00:01:13,226 --> 00:01:17,389
+có rối loạn đông máu không? Đây không phải chống chỉ định tuyệt đối. Các hướng dẫn
+
+22
+00:01:17,239 --> 00:01:19,054
+không thống nhất một ngưỡng chung,
+
+23
+00:01:18,904 --> 00:01:20,620
+nên hãy theo quy trình của khoa.
+
+24
+00:01:20,820 --> 00:01:25,121
+Ba, ai là người chọc? Khi đông máu xấu, cần người có kinh nghiệm, dùng siêu âm,
+
+25
+00:01:24,971 --> 00:01:26,330
+và chọn vị trí ép được.
+
+26
+00:01:26,530 --> 00:01:29,910
+Bốn, đã giải thích và xin đồng ý chưa? Còn trong cấp cứu,
+
+27
+00:01:29,760 --> 00:01:32,120
+đừng để thủ tục làm chậm việc cứu mạng.
+
+28
+00:01:33,570 --> 00:01:35,724
+Cho người bệnh nằm đầu thấp khoảng 15°,
+
+29
+00:01:35,574 --> 00:01:38,961
+để tĩnh mạch căng lên. Tránh tư thế này khi tăng áp lực nội sọ,
+
+30
+00:01:38,811 --> 00:01:40,760
+hoặc khi người bệnh không nằm được.
+
+31
+00:01:40,960 --> 00:01:42,268
+Đây là vùng cổ bên phải,
+
+32
+00:01:42,118 --> 00:01:46,950
+nhìn từ phía đầu giường. Tĩnh mạch cảnh trong thường nằm nông hơn và ở phía ngoài động mạch cảnh.
+
+33
+00:01:47,150 --> 00:01:50,774
+Nhưng nếu xoay đầu quá nhiều, tĩnh mạch sẽ nằm đè lên động mạch,
+
+34
+00:01:50,624 --> 00:01:54,900
+và kim xuyên thành sau là vào động mạch. Vì vậy chỉ xoay nhẹ, không quá 40°.
+
+35
+00:01:55,100 --> 00:01:58,852
+Quét cả hai bên cổ rồi ấn nhẹ đầu dò. Tĩnh mạch bình thường xẹp hết,
+
+36
+00:01:58,702 --> 00:02:03,090
+còn động mạch vẫn tròn và đập. Tĩnh mạch không xẹp thì phải nghĩ tới huyết khối.
+
+37
+00:02:04,540 --> 00:02:06,948
+Nhân tiện, đưa đầu dò xuống ngực trước,
+
+38
+00:02:06,798 --> 00:02:10,770
+xem dấu phổi trượt ở hai bên. Đây là mốc để so sánh sau thủ thuật.
+
+39
+00:02:12,220 --> 00:02:15,901
+Bước hai là vô khuẩn. Rửa tay, đội mũ, đeo khẩu trang, mặc áo choàng,
+
+40
+00:02:15,751 --> 00:02:18,050
+mang găng vô khuẩn, và phủ săng toàn thân.
+
+41
+00:02:18,250 --> 00:02:22,000
+Sát khuẩn da bằng chlorhexidine pha cồn, nồng độ ít nhất 2%,
+
+42
+00:02:21,850 --> 00:02:25,120
+rồi chờ da khô hẳn. Đây là bước hay bị làm vội nhất.
+
+43
+00:02:25,320 --> 00:02:28,350
+Đầu dò được bọc bao vô khuẩn, dùng gel vô khuẩn.
+
+44
+00:02:28,550 --> 00:02:33,306
+Một người đứng ngoài giữ bảng kiểm. Thấy sai bước nào, người ấy có quyền dừng thủ thuật,
+
+45
+00:02:33,156 --> 00:02:34,300
+bất kể ai đang làm.
+
+46
+00:02:35,750 --> 00:02:40,300
+Kim vào da góc 45°, cách đầu dò một đoạn bằng độ sâu của tĩnh mạch.
+
+47
+00:02:40,500 --> 00:02:45,212
+Nghiêng đầu dò tìm đầu kim, một chấm sáng. Đẩy kim một chút, trượt đầu dò theo một chút,
+
+48
+00:02:45,062 --> 00:02:47,130
+sao cho mặt cắt luôn đi cùng đầu kim.
+
+49
+00:02:47,330 --> 00:02:49,960
+Thành trước tĩnh mạch lõm xuống theo đầu kim,
+
+50
+00:02:49,810 --> 00:02:52,440
+rồi bật trở lại. Lúc đó kim đã vào lòng mạch.
+
+51
+00:02:52,640 --> 00:02:55,990
+Máu trào vào bơm tiêm, sẫm và không đập. Nhưng khi đang sốc,
+
+52
+00:02:55,840 --> 00:02:58,230
+dấu hiệu này chưa loại trừ được động mạch.
+
+53
+00:02:59,680 --> 00:03:04,230
+Đây là cái bẫy hay gặp. Nếu đầu dò đứng yên, chấm sáng trên màn hình chỉ là thân kim.
+
+54
+00:03:04,430 --> 00:03:07,780
+Trong khi đó, đầu kim đã xuyên qua thành sau tĩnh mạch.
+
+55
+00:03:07,980 --> 00:03:12,290
+Vì vậy, khi mất đầu kim, hãy dừng tay. Tìm lại được đầu kim rồi mới đi tiếp.
+
+56
+00:03:13,740 --> 00:03:18,290
+Tháo bơm tiêm và bịt ngay đốc kim bằng ngón tay, để khí không bị hút vào tĩnh mạch.
+
+57
+00:03:18,490 --> 00:03:22,818
+Hạ thấp góc kim rồi luồn dây dẫn. Dây phải đi nhẹ tay. Gặp cản thì dừng,
+
+58
+00:03:22,668 --> 00:03:23,920
+tuyệt đối không ép.
+
+59
+00:03:24,120 --> 00:03:29,630
+Không đưa dây sâu quá 18 cm tính từ da, vì sâu hơn, dây có thể chạm thất phải.
+
+60
+00:03:29,830 --> 00:03:33,770
+Mắt nhìn monitor. Thấy ngoại tâm thu thất tăng lên thì rút dây lại,
+
+61
+00:03:33,620 --> 00:03:35,580
+đến khi nhịp trở về như ban đầu.
+
+62
+00:03:37,030 --> 00:03:42,397
+Trở lại người bệnh của chúng ta. Huyết áp 75/40, máu trong bơm tiêm sẫm, không đập,
+
+63
+00:03:42,247 --> 00:03:43,340
+dây vào rất êm.
+
+64
+00:03:43,540 --> 00:03:44,730
+Nong được chưa?
+
+65
+00:03:44,930 --> 00:03:47,960
+Quý vị có thể tạm dừng video để suy nghĩ.
+
+66
+00:03:56,560 --> 00:03:59,736
+Câu trả lời là chưa. Khi tụt huyết áp nặng và thiếu oxy,
+
+67
+00:03:59,586 --> 00:04:04,384
+máu động mạch cũng có thể sẫm và không phụt thành nhịp. Kim nhỏ vào nhầm động mạch thì
+
+68
+00:04:04,234 --> 00:04:06,870
+còn ép được. Đã nong rồi thì hậu quả khác hẳn.
+
+69
+00:04:08,320 --> 00:04:13,350
+Hiệp hội Gây mê Hoa Kỳ khuyên không dựa vào màu máu hay việc máu không đập để xác nhận tĩnh mạch.
+
+70
+00:04:13,550 --> 00:04:16,197
+Hãy trượt đầu dò dọc theo dây. Ở ca mô phỏng này,
+
+71
+00:04:16,047 --> 00:04:20,120
+dây chỉ đi ngang qua tĩnh mạch rồi chui vào động mạch cảnh. Nếu nong lúc này,
+
+72
+00:04:19,970 --> 00:04:21,700
+ta sẽ nong thẳng vào động mạch.
+
+73
+00:04:23,150 --> 00:04:28,100
+Còn đây là hình ta muốn thấy. Ở mặt cắt ngang, chấm sáng luôn nằm trong lòng tĩnh mạch.
+
+74
+00:04:28,300 --> 00:04:32,290
+Xoay đầu dò sang mặt cắt dọc, cả đoạn dây nằm gọn trong lòng tĩnh mạch.
+
+75
+00:04:32,490 --> 00:04:33,525
+Nếu vẫn chưa rõ,
+
+76
+00:04:33,375 --> 00:04:39,280
+hãy đo áp lực hoặc xem dạng sóng qua kim hay một catheter nhỏ. Chắc chắn là tĩnh mạch rồi mới được nong.
+
+77
+00:04:40,730 --> 00:04:43,588
+Bây giờ mới nong. Rạch da ngay tại chỗ dây đi vào,
+
+78
+00:04:43,438 --> 00:04:46,080
+lưỡi dao quay ra xa dây để không cắt phải dây.
+
+79
+00:04:46,280 --> 00:04:51,230
+Luồn que nong theo dây, vừa xoay vừa đẩy theo hướng của dây. Tay kia luôn giữ đuôi dây.
+
+80
+00:04:51,430 --> 00:04:56,200
+Que nong chỉ cần vào lòng mạch vài cm. Việc của nó là mở đường qua da và mô dưới da,
+
+81
+00:04:56,050 --> 00:04:57,740
+không phải đi hết chiều dài.
+
+82
+00:04:57,940 --> 00:05:02,447
+Thỉnh thoảng kéo thử dây ra vào. Dây phải trượt tự do trong que nong. Nếu dây kẹt,
+
+83
+00:05:02,297 --> 00:05:05,050
+có thể dây đã gập, hãy dừng lại và đừng đẩy thêm.
+
+84
+00:05:05,250 --> 00:05:08,680
+Rút que nong, giữ dây tại chỗ và ép nhẹ lên chỗ chọc.
+
+85
+00:05:10,130 --> 00:05:13,748
+Luồn catheter vào dây. Trước khi đẩy qua da, lùi dây ra,
+
+86
+00:05:13,598 --> 00:05:16,040
+đến khi đuôi dây ló khỏi đốc nòng xa.
+
+87
+00:05:16,240 --> 00:05:21,990
+Đây là chỗ dây hay bị bỏ quên trong lòng mạch. Chưa thấy và chưa cầm được đuôi dây thì chưa đẩy catheter.
+
+88
+00:05:22,190 --> 00:05:26,494
+Giữ đuôi dây và đẩy catheter vào. Với bên phải, độ sâu khoảng 15 cm,
+
+89
+00:05:26,344 --> 00:05:29,060
+rồi chỉnh theo người bệnh và phim X-quang.
+
+90
+00:05:29,260 --> 00:05:32,420
+Rút dây ra, giơ lên cho cả ê kíp cùng thấy, và hô to:
+
+91
+00:05:32,270 --> 00:05:35,090
+dây đã ra! Người phụ nhắc lại và ghi vào hồ sơ.
+
+92
+00:05:35,290 --> 00:05:39,040
+Nếu dây kẹt, đừng giật. Rút cả dây lẫn catheter ra cùng một lúc.
+
+93
+00:05:40,490 --> 00:05:44,325
+Trước khi dùng, hút ra máu và bơm rửa từng nòng, cố định catheter,
+
+94
+00:05:44,175 --> 00:05:46,000
+rồi dán băng có chlorhexidine.
+
+95
+00:05:46,200 --> 00:05:50,510
+Siêu âm lại ngực trước. Đây là màng phổi còn trượt qua lại, như lúc trước thủ thuật.
+
+96
+00:05:50,710 --> 00:05:53,772
+Còn nếu màng phổi đứng yên thế này, trước có mà nay mất,
+
+97
+00:05:53,622 --> 00:05:56,060
+thì đó là gợi ý mạnh của tràn khí màng phổi.
+
+98
+00:05:57,510 --> 00:06:02,457
+Chụp X-quang ngực để xem đầu catheter. Vị trí mong muốn là đoạn dưới tĩnh mạch chủ trên,
+
+99
+00:06:02,307 --> 00:06:03,820
+gần chỗ nối với nhĩ phải.
+
+100
+00:06:04,020 --> 00:06:07,770
+Trên phim, chỗ nối này nằm khoảng 4 cm dưới carina.
+
+101
+00:06:07,970 --> 00:06:13,674
+Nhưng phim chụp nằm có thể bỏ sót tới một nửa số ca tràn khí. Phim bình thường mà người bệnh vẫn khó thở,
+
+102
+00:06:13,524 --> 00:06:14,520
+hãy siêu âm lại.
+
+103
+00:06:15,970 --> 00:06:19,546
+Biến chứng thứ nhất là vào động mạch. Nếu mới chọc bằng kim nhỏ,
+
+104
+00:06:19,396 --> 00:06:23,080
+rút kim và ép trực tiếp 10 phút, lâu hơn nếu có rối loạn đông máu.
+
+105
+00:06:23,280 --> 00:06:27,964
+Nhưng nếu đã đưa que nong hoặc catheter cỡ lớn, từ 6 Fr trở lên, vào động mạch,
+
+106
+00:06:27,814 --> 00:06:28,710
+thì đừng rút.
+
+107
+00:06:28,910 --> 00:06:33,060
+Để nguyên tại chỗ, khóa lại, và gọi ngoại mạch máu hoặc can thiệp mạch ngay.
+
+108
+00:06:33,260 --> 00:06:37,540
+Phản xạ của chúng ta là rút ra rồi ép. Chính phản xạ này có thể gây đột quỵ,
+
+109
+00:06:37,390 --> 00:06:39,170
+hoặc máu tụ chèn ép đường thở.
+
+110
+00:06:40,620 --> 00:06:45,038
+Biến chứng thứ hai là khí vào tĩnh mạch. Khí có thể bị hút qua đốc kim để hở,
+
+111
+00:06:44,888 --> 00:06:47,810
+qua nòng chưa khóa, và cả sau khi đã rút catheter.
+
+112
+00:06:48,010 --> 00:06:51,089
+Người bệnh khó thở, tụt oxy, hoặc trụy mạch đột ngột,
+
+113
+00:06:50,939 --> 00:06:53,520
+vì khí theo dòng máu về đọng trong tim phải.
+
+114
+00:06:53,720 --> 00:06:58,670
+Khóa ngay đường vào, cho thở oxy 100%, đặt người bệnh đầu thấp, nghiêng trái.
+
+115
+00:06:58,870 --> 00:07:03,865
+Nếu còn catheter, thử hút khí ra qua catheter. Phòng vẫn là chính: nằm đầu thấp,
+
+116
+00:07:03,715 --> 00:07:05,500
+bịt đốc kim, khóa mọi nòng.
+
+117
+00:07:06,950 --> 00:07:10,900
+Mỗi ngày đi buồng, hãy hỏi: còn cần catheter này không? Hết cần thì rút,
+
+118
+00:07:10,750 --> 00:07:12,220
+nhưng không thay định kỳ.
+
+119
+00:07:12,420 --> 00:07:16,862
+Chà đầu nối ít nhất 5 giây trước mỗi lần dùng. Băng trong thay tối đa 7 ngày,
+
+120
+00:07:16,712 --> 00:07:19,370
+băng gạc 2 ngày, bẩn hoặc bong thì thay ngay.
+
+121
+00:07:19,570 --> 00:07:24,360
+Catheter đặt lúc cấp cứu mà không bảo đảm vô khuẩn thì thay trong vòng 48 giờ.
+
+122
+00:07:24,560 --> 00:07:27,910
+Khi rút, cho người bệnh nằm đầu thấp và dán băng kín khí.
+
+123
+00:07:29,360 --> 00:07:31,270
+Xin tóm lại ba điều cần nhớ.
+
+124
+00:07:31,470 --> 00:07:36,420
+Một, thấy dây dẫn trong lòng tĩnh mạch rồi mới nong. Máu sẫm và không đập là chưa đủ.
+
+125
+00:07:36,620 --> 00:07:40,050
+Hai, tay luôn giữ dây, và kết thúc phải hô to: dây đã ra.
+
+126
+00:07:40,250 --> 00:07:44,480
+Ba, nếu ống lớn lỡ vào động mạch, hãy để nguyên tại chỗ và gọi mạch máu.
+
+127
+00:07:44,680 --> 00:07:46,075
+Đây là nội dung học tập,
+
+128
+00:07:45,925 --> 00:07:50,331
+khi thực hành xin theo quy trình của đơn vị và có người hướng dẫn. Thư Viện Y Khoa
+
+129
+00:07:50,181 --> 00:07:52,510
+Online cảm ơn quý đồng nghiệp đã theo dõi.
