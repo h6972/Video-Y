@@ -1,0 +1,527 @@
+1
+00:00:04,900 --> 00:00:07,697
+Thưa quý đồng nghiệp, một người viêm phúc mạc,
+
+2
+00:00:07,547 --> 00:00:12,647
+tiểu cầu giảm từ 190 xuống 46 trong ba ngày. Fibrinogen vẫn bình thường. Có người nói:
+
+3
+00:00:12,497 --> 00:00:16,330
+fibrinogen bình thường thì không phải đông máu nội mạch lan toả.
+
+4
+00:00:16,530 --> 00:00:20,239
+Câu nói đó sai, và cái sai này làm ta chậm. Trong nhiễm khuẩn huyết,
+
+5
+00:00:20,089 --> 00:00:22,280
+fibrinogen thường bình thường hoặc cao.
+
+6
+00:00:22,480 --> 00:00:26,682
+Phần ba của loạt bài sẽ đi qua cách chấm điểm mỗi ngày, khi nào truyền máu,
+
+7
+00:00:26,532 --> 00:00:30,950
+khi nào dùng heparin, và vì sao điều trị quan trọng nhất lại là đi tìm ổ nhiễm.
+
+8
+00:00:32,400 --> 00:00:34,791
+Hãy hình dung một chiếc xe. Chân ga bị kẹt:
+
+9
+00:00:34,641 --> 00:00:37,866
+vi khuẩn làm bạch cầu đơn nhân và nội mô phô bày yếu tố mô,
+
+10
+00:00:37,716 --> 00:00:39,430
+thrombin được tạo ra liên tục.
+
+11
+00:00:39,630 --> 00:00:43,780
+Phanh hỏng: antithrombin và protein C bị tiêu thụ và giảm tổng hợp.
+
+12
+00:00:43,980 --> 00:00:47,125
+Và không ai dọn đường: chất ức chế PAI-1 tăng kéo dài,
+
+13
+00:00:46,975 --> 00:00:49,010
+làm hệ tiêu sợi huyết gần như tắt.
+
+14
+00:00:49,210 --> 00:00:54,717
+Hậu quả là vi huyết khối làm suy tạng, chứ không phải chảy máu ồ ạt. Theo một tổng quan,
+
+15
+00:00:54,567 --> 00:00:59,040
+ở DIC do nhiễm khuẩn, suy tạng gặp khoảng 70%, chảy máu chỉ khoảng 15%.
+
+16
+00:01:00,490 --> 00:01:03,060
+Hình bên trái, chụp bằng kính hiển vi điện tử,
+
+17
+00:01:02,910 --> 00:01:08,320
+là lưới mà bạch cầu trung tính tung ra để bẫy vi khuẩn. Lưới này cũng khuếch đại quá trình đông máu.
+
+18
+00:01:08,520 --> 00:01:11,280
+Bên phải là phết máu của một người bệnh DIC:
+
+19
+00:01:11,130 --> 00:01:13,950
+có nhiều mảnh vỡ hồng cầu và rất ít tiểu cầu.
+
+20
+00:01:14,150 --> 00:01:18,060
+Lưu ý, nếu mảnh vỡ rất nhiều mà thời gian đông máu gần bình thường,
+
+21
+00:01:17,910 --> 00:01:21,820
+đừng dừng ở DIC. Phải nghĩ tới một bệnh khác, ta sẽ bàn ở phần bốn.
+
+22
+00:01:23,270 --> 00:01:28,776
+Năm 2025, Hội Huyết khối và Cầm máu Quốc tế chia DIC làm ba giai đoạn. Tiền DIC,
+
+23
+00:01:28,626 --> 00:01:32,860
+khi chỉ có yếu tố nguy cơ và xét nghiệm thay đổi rất kín đáo.
+
+24
+00:01:33,060 --> 00:01:36,551
+Giai đoạn sớm, cơ thể còn bù, chủ yếu thấy trên xét nghiệm. SIC,
+
+25
+00:01:36,401 --> 00:01:39,370
+tức rối loạn đông máu do nhiễm khuẩn huyết, nằm ở đây.
+
+26
+00:01:39,570 --> 00:01:42,029
+Và overt DIC, giai đoạn muộn, đã mất bù,
+
+27
+00:01:41,879 --> 00:01:44,799
+có chảy máu hoặc suy tạng. Lý do sửa định nghĩa:
+
+28
+00:01:44,649 --> 00:01:48,840
+trước đây nhiều người chỉ coi giai đoạn cuối là DIC, nên nhận ra muộn.
+
+29
+00:01:50,290 --> 00:01:54,423
+Chấm SIC khi tiểu cầu dưới 150. Thang có ba mục: tiểu cầu, INR,
+
+30
+00:01:54,273 --> 00:01:59,480
+và điểm SOFA của bốn cơ quan hô hấp, tim mạch, gan, thận. Mỗi mục tối đa 2 điểm.
+
+31
+00:01:59,680 --> 00:02:04,567
+Thử một người bệnh: tiểu cầu 120 được 1 điểm, INR 1,3 được 1 điểm,
+
+32
+00:02:04,417 --> 00:02:07,510
+SOFA từ 2 trở lên được 2 điểm. Tổng là 4.
+
+33
+00:02:07,710 --> 00:02:10,668
+Dương tính chưa? Chưa. Tổng phải từ 4 trở lên,
+
+34
+00:02:10,518 --> 00:02:16,100
+và riêng tiểu cầu cộng INR phải lớn hơn 2. Ở đây mới bằng 2. Đây là chỗ rất hay chấm sai.
+
+35
+00:02:16,300 --> 00:02:17,768
+Không phải SIC hôm nay,
+
+36
+00:02:17,618 --> 00:02:21,952
+nhưng ngày mai phải chấm lại. Thang này không cần D-dimer hay fibrinogen,
+
+37
+00:02:21,802 --> 00:02:24,130
+nên bệnh viện tuyến nào cũng làm được.
+
+38
+00:02:25,580 --> 00:02:27,018
+Khi SIC dương tính,
+
+39
+00:02:26,868 --> 00:02:33,660
+làm thêm D-dimer và fibrinogen rồi chấm overt DIC. Điều kiện bắt buộc là phải có bệnh nền gây DIC,
+
+40
+00:02:33,510 --> 00:02:35,490
+ở đây là nhiễm khuẩn huyết.
+
+41
+00:02:35,690 --> 00:02:40,302
+Ví dụ: tiểu cầu 84, 1 điểm. D-dimer gấp 8 lần giới hạn trên,
+
+42
+00:02:40,152 --> 00:02:46,400
+3 điểm. Bản 2025 đã cho ngưỡng rõ: trên 3 lần được 2 điểm, trên 7 lần được 3 điểm.
+
+43
+00:02:46,600 --> 00:02:52,110
+Thời gian prothrombin dài thêm 5 giây, 1 điểm. Fibrinogen 3,2 gam mỗi lít, 0 điểm.
+
+44
+00:02:52,310 --> 00:02:53,981
+Tổng 5 điểm, dương tính,
+
+45
+00:02:53,831 --> 00:02:59,367
+dù fibrinogen hoàn toàn bình thường. Fibrinogen là chất phản ứng viêm nên trong nhiễm
+
+46
+00:02:59,217 --> 00:03:03,740
+khuẩn nó thường tăng. Độ nhạy của fibrinogen thấp với DIC chỉ là 28%.
+
+47
+00:03:05,190 --> 00:03:10,940
+Đặt ba thang cạnh nhau để thấy khác biệt. Về tiểu cầu, SIC cho điểm từ dưới 150,
+
+48
+00:03:10,790 --> 00:03:15,420
+overt DIC từ dưới 100. Thang Nhật còn cho điểm theo tốc độ giảm:
+
+49
+00:03:15,270 --> 00:03:18,220
+giảm hơn một nửa trong 24 giờ là 3 điểm.
+
+50
+00:03:18,420 --> 00:03:20,204
+Về đông máu, SIC dùng INR,
+
+51
+00:03:20,054 --> 00:03:24,227
+hai thang kia dùng thời gian prothrombin. SIC không cần D-dimer,
+
+52
+00:03:24,077 --> 00:03:30,010
+vì trong nhiễm khuẩn huyết hệ tiêu sợi huyết bị tắt nên D-dimer không song hành với độ nặng.
+
+53
+00:03:30,210 --> 00:03:35,679
+SIC có thêm SOFA để xác nhận suy tạng, nhưng chỉ tối đa 2 điểm. Trong thực hành,
+
+54
+00:03:35,529 --> 00:03:40,600
+hãy dùng một thang mỗi ngày là SIC, và một thang để xác định là overt DIC.
+
+55
+00:03:42,050 --> 00:03:47,833
+Cùng 296 người bệnh: SIC dương tính ở 56%, thang Nhật Bản sửa đổi 43%,
+
+56
+00:03:47,683 --> 00:03:52,662
+overt DIC chỉ 23%. Vì vậy khi đọc một bài báo ghi tỷ lệ DIC,
+
+57
+00:03:52,512 --> 00:03:55,720
+câu hỏi đầu tiên là họ dùng thang nào.
+
+58
+00:03:55,920 --> 00:03:57,104
+SIC bắt sớm:
+
+59
+00:03:56,954 --> 00:04:03,910
+gần 94% ca tiến tới overt DIC trong ngày 2 đến 4 đã có SIC dương tính từ trước.
+
+60
+00:04:04,110 --> 00:04:07,963
+Nhưng các thang này sai ở người xơ gan, đang dùng thuốc kháng vitamin K,
+
+61
+00:04:07,813 --> 00:04:12,231
+hay suy tuỷ. Và chấm dương tính không có nghĩa là phải dùng thuốc chống đông. Nó có
+
+62
+00:04:12,081 --> 00:04:13,620
+nghĩa là phải đi tìm lý do.
+
+63
+00:04:15,070 --> 00:04:19,918
+Đá tảng của điều trị DIC là điều trị bệnh nền. Khi tiểu cầu vẫn giảm sau vài ngày,
+
+64
+00:04:19,768 --> 00:04:23,700
+câu hỏi đầu tiên không phải là truyền gì, mà là ổ nhiễm còn ở đâu.
+
+65
+00:04:23,900 --> 00:04:27,970
+Tìm áp xe tồn dư, bục miệng nối, catheter nhiễm khuẩn, tắc đường mật.
+
+66
+00:04:28,170 --> 00:04:31,227
+Cùng lúc đó, sửa tưới máu, hạ thân nhiệt, toan nặng,
+
+67
+00:04:31,077 --> 00:04:37,040
+hạ calci. Bù vitamin K khi nghi thiếu. Nhiều trường hợp DIC tự hồi phục khi nguyên nhân được giải quyết.
+
+68
+00:04:38,490 --> 00:04:43,318
+Truyền máu theo người bệnh, không theo tờ xét nghiệm. Khi đang chảy máu:
+
+69
+00:04:43,168 --> 00:04:48,842
+truyền tiểu cầu nếu dưới 50. Huyết tương tươi 15 mL/kg nếu thời gian đông máu dài hơn
+
+70
+00:04:48,692 --> 00:04:53,520
+1,5 lần. Nếu fibrinogen vẫn dưới 1,5 gam mỗi lít thì bù thêm fibrinogen.
+
+71
+00:04:53,720 --> 00:04:56,590
+Trước thủ thuật xâm lấn, cân nhắc theo cùng ngưỡng đó.
+
+72
+00:04:56,790 --> 00:04:59,438
+Còn khi không chảy máu, không làm thủ thuật:
+
+73
+00:04:59,288 --> 00:05:01,993
+chỉ truyền tiểu cầu khi xuống dưới 10 đến 20,
+
+74
+00:05:01,843 --> 00:05:04,492
+cao hơn nếu nguy cơ chảy máu lớn như vừa mổ,
+
+75
+00:05:04,342 --> 00:05:09,659
+và không truyền huyết tương chỉ để sửa INR. INR dài không cho biết người bệnh sắp chảy máu,
+
+76
+00:05:09,509 --> 00:05:12,100
+còn thể tích truyền vào thì dễ gây quá tải.
+
+77
+00:05:12,300 --> 00:05:16,930
+Tranexamic acid nói chung không dùng, vì hệ tiêu sợi huyết vốn đã bị tắt.
+
+78
+00:05:18,380 --> 00:05:25,010
+Riêng đặt catheter tĩnh mạch trung tâm đã có thử nghiệm PACER. Ở người có tiểu cầu từ 10 đến 50,
+
+79
+00:05:24,860 --> 00:05:29,330
+bỏ truyền tiểu cầu dự phòng làm chảy máu tăng từ 4,8% lên 11,9%.
+
+80
+00:05:29,530 --> 00:05:34,901
+Tuy nhiên ở phân nhóm nằm hồi sức, biến cố rất ít, 4 trên 81 so với 3 trên 80,
+
+81
+00:05:34,751 --> 00:05:36,240
+nên chưa rõ lợi ích.
+
+82
+00:05:36,440 --> 00:05:39,022
+Thử nghiệm này lại loại những người có INR cao,
+
+83
+00:05:38,872 --> 00:05:42,075
+nên khó áp thẳng cho người bệnh DIC. Vì vậy hãy cá thể hoá,
+
+84
+00:05:41,925 --> 00:05:46,059
+và cân nhắc truyền khi tiểu cầu dưới 30. Điều luôn đúng là siêu âm dẫn đường,
+
+85
+00:05:45,909 --> 00:05:48,750
+chọn vị trí ép được, và để người có kinh nghiệm làm.
+
+86
+00:05:50,200 --> 00:05:53,272
+Về heparin, hãy hỏi hai câu. Một: đang chảy máu,
+
+87
+00:05:53,122 --> 00:05:57,533
+hoặc sắp làm thủ thuật không? Nếu có thì hoãn, dùng ép hơi ngắt quãng,
+
+88
+00:05:57,383 --> 00:05:58,750
+và xem lại mỗi ngày.
+
+89
+00:05:58,950 --> 00:06:02,392
+Hai: có huyết khối lớn, có thiếu máu đầu chi không? Nếu có,
+
+90
+00:06:02,242 --> 00:06:05,740
+xét heparin liều điều trị sau khi cân nhắc nguy cơ chảy máu.
+
+91
+00:06:05,940 --> 00:06:07,354
+Nếu cả hai đều không,
+
+92
+00:06:07,204 --> 00:06:12,593
+người bệnh vẫn cần heparin liều dự phòng. INR dài không bảo vệ khỏi huyết khối. Ưu tiên
+
+93
+00:06:12,443 --> 00:06:14,580
+heparin trọng lượng phân tử thấp,
+
+94
+00:06:14,430 --> 00:06:19,939
+ví dụ enoxaparin 40 mi li gam tiêm dưới da mỗi ngày. Khi độ thanh thải creatinin dưới 30,
+
+95
+00:06:19,789 --> 00:06:23,010
+giảm còn 30 mi li gam hoặc đổi sang heparin thường.
+
+96
+00:06:23,210 --> 00:06:26,088
+Tiểu cầu dưới 50 là chống chỉ định tương đối,
+
+97
+00:06:25,938 --> 00:06:31,180
+và không dùng khi nghi giảm tiểu cầu do heparin. Còn heparin để chữa DIC khi chưa có
+
+98
+00:06:31,030 --> 00:06:33,120
+huyết khối thì chưa đủ chứng cứ.
+
+99
+00:06:34,570 --> 00:06:35,912
+Nếu phanh hỏng,
+
+100
+00:06:35,762 --> 00:06:43,703
+sao không lắp phanh mới? Người ta đã thử. Antithrombin trong thử nghiệm KyberSept trên 2314 người:
+
+101
+00:06:43,553 --> 00:06:47,360
+tử vong 38,9% so với 38,7%, chảy máu lại tăng.
+
+102
+00:06:47,560 --> 00:06:54,590
+Thrombomodulin trong thử nghiệm SCARLET: 26,8% so với 29,4%, khác biệt không có ý nghĩa.
+
+103
+00:06:54,790 --> 00:06:58,354
+Các hội Nhật Bản vẫn ủng hộ hai thuốc này khi có DIC thật sự,
+
+104
+00:06:58,204 --> 00:07:03,168
+dựa trên các thử nghiệm nhỏ và phân tích dưới nhóm. Hướng dẫn Anh thì không khuyến cáo
+
+105
+00:07:03,018 --> 00:07:07,926
+antithrombin. Chưa có thử nghiệm lớn nào chọn người bệnh bằng thang SIC. Loạt bài này
+
+106
+00:07:07,776 --> 00:07:09,885
+không dùng thường quy hai thuốc đó,
+
+107
+00:07:09,735 --> 00:07:12,460
+trừ ban xuất huyết tối cấp, sẽ nói ở phần bốn.
+
+108
+00:07:13,910 --> 00:07:22,300
+Có một bài học đáng nhớ. Năm 2001, protein C hoạt hoá giảm tử vong từ 30,8% xuống 24,7%.
+
+109
+00:07:22,500 --> 00:07:25,690
+Thuốc đi vào các hướng dẫn, có nơi xếp khuyến cáo mức A.
+
+110
+00:07:25,890 --> 00:07:32,130
+Mười năm sau, thử nghiệm lặp lại ở người bệnh sốc cho kết quả 26,4% so với 24,2%,
+
+111
+00:07:31,980 --> 00:07:36,040
+không có lợi. Thuốc bị rút khỏi thị trường năm 2011.
+
+112
+00:07:36,240 --> 00:07:38,870
+Một hướng dẫn chỉ đúng với năm mà nó được viết.
+
+113
+00:07:40,320 --> 00:07:46,822
+Trở lại người bệnh đầu bài. Nam 58 tuổi, 60 ký, thủng đại tràng. Tiểu cầu 190, 124,
+
+114
+00:07:46,672 --> 00:07:51,949
+rồi 46. INR 1,2, rồi 1,35, rồi 1,7. Ngày thứ ba, D-dimer gấp 9 lần,
+
+115
+00:07:51,799 --> 00:07:58,531
+thời gian prothrombin dài thêm 6 giây, fibrinogen 2,1. Phim cắt lớp thấy áp xe tồn dư,
+
+116
+00:07:58,381 --> 00:08:00,980
+phẫu thuật viên chuẩn bị mổ lại.
+
+117
+00:08:01,180 --> 00:08:02,450
+Nhận định nào đúng?
+
+118
+00:08:02,650 --> 00:08:05,440
+Quý vị có thể tạm dừng video để suy nghĩ.
+
+119
+00:08:14,040 --> 00:08:19,345
+Đáp án là C. Ngày 2, tổng là 4 điểm nhưng tiểu cầu cộng INR mới bằng 2,
+
+120
+00:08:19,195 --> 00:08:25,516
+chưa phải SIC. Ngày 3, tiểu cầu 2 điểm, D-dimer 3 điểm, PT 2 điểm, fibrinogen 0 điểm:
+
+121
+00:08:25,366 --> 00:08:26,750
+overt DIC 7 điểm.
+
+122
+00:08:26,950 --> 00:08:32,252
+Điều trị ở đây là mổ dẫn lưu ổ áp xe, không chờ đông máu bình thường. Tiểu cầu 46,
+
+123
+00:08:32,102 --> 00:08:37,341
+sắp mổ, nên truyền tiểu cầu. Huyết tương nếu thời gian đông máu dài trên 1,5 lần:
+
+124
+00:08:37,191 --> 00:08:41,613
+15 mL/kg là 900 mi li lít, coi chừng quá tải. Hoãn heparin quanh mổ,
+
+125
+00:08:41,463 --> 00:08:44,000
+cầm máu ổn thì dùng lại liều dự phòng.
+
+126
+00:08:45,450 --> 00:08:52,080
+Tóm lại. Tiểu cầu dưới 150 thì chấm SIC mỗi ngày. Fibrinogen bình thường không loại trừ được DIC.
+
+127
+00:08:52,280 --> 00:08:54,830
+Tiểu cầu tiếp tục giảm thì đi tìm ổ nhiễm.
+
+128
+00:08:55,030 --> 00:08:59,180
+Truyền máu theo chảy máu và thủ thuật. Không chảy máu thì vẫn dự phòng huyết khối.
+
+129
+00:08:59,380 --> 00:09:04,503
+Nhưng không phải mọi giảm tiểu cầu đều là DIC. Phần bốn sẽ bàn hai bệnh không được bỏ sót,
+
+130
+00:09:04,353 --> 00:09:09,089
+và một cấp cứu tính bằng giờ: ban xuất huyết tối cấp. Nội dung này dùng để học tập,
+
+131
+00:09:08,939 --> 00:09:13,730
+không thay thế phác đồ tại đơn vị và phán đoán lâm sàng của quý đồng nghiệp. Hẹn gặp
+
+132
+00:09:13,580 --> 00:09:15,830
+lại quý vị tại Thư Viện Y Khoa Online.

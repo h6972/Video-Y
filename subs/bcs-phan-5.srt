@@ -1,0 +1,495 @@
+1
+00:00:04,900 --> 00:00:08,872
+Thưa quý đồng nghiệp, đây là phần cuối của loạt bài. Người bệnh đã qua sốc,
+
+2
+00:00:08,722 --> 00:00:13,050
+vận mạch đã ngừng. Nhưng họ chưa tỉnh, da bắt đầu vàng, và không cai được máy thở.
+
+3
+00:00:13,250 --> 00:00:17,400
+Đó không phải là vận rủi. Mỗi dấu hiệu có một danh sách nguyên nhân sửa được.
+
+4
+00:00:17,600 --> 00:00:20,755
+Ta sẽ đi lần lượt qua não, gan, ruột, thượng thận, cơ,
+
+5
+00:00:20,605 --> 00:00:24,150
+và kết thúc ở một tờ giấy hay bị viết vội nhất: giấy ra viện.
+
+6
+00:00:25,600 --> 00:00:29,119
+Bệnh não do nhiễm khuẩn huyết gặp ở khoảng một nửa số người bệnh,
+
+7
+00:00:28,969 --> 00:00:33,110
+từ sảng nhẹ tới hôn mê. Hôn mê sâu thì nguy cơ tử vong cao hơn khoảng ba lần.
+
+8
+00:00:33,310 --> 00:00:38,590
+Điều đáng làm nhất là tìm yếu tố sửa được: đường huyết quá thấp hoặc quá cao, ứ CO₂,
+
+9
+00:00:38,440 --> 00:00:41,460
+natri cao, và hai thuốc, midazolam và cefepime.
+
+10
+00:00:41,660 --> 00:00:43,362
+Dấu thần kinh khu trú, co giật,
+
+11
+00:00:43,212 --> 00:00:46,917
+cứng gáy thường không phải của bệnh não nhiễm khuẩn đơn thuần. Khi gặp,
+
+12
+00:00:46,767 --> 00:00:49,170
+phải tìm nhồi máu, xuất huyết, viêm màng não.
+
+13
+00:00:50,620 --> 00:00:51,795
+Người bệnh chưa tỉnh,
+
+14
+00:00:51,645 --> 00:00:56,725
+bước đầu tiên là ngừng thuốc an thần rồi khám lại. Bảng kiểm CAM-ICU âm tính chưa loại trừ được sảng,
+
+15
+00:00:56,575 --> 00:00:59,410
+vì trong thực hành thường quy độ nhạy chưa tới một nửa.
+
+16
+00:00:59,610 --> 00:01:04,240
+Chụp cắt lớp não khi có dấu khu trú, co giật mới, hoặc hôn mê không giải thích được.
+
+17
+00:01:04,440 --> 00:01:06,485
+Điện não đồ khi co giật, giật cơ,
+
+18
+00:01:06,335 --> 00:01:11,310
+hoặc chưa tỉnh sau 48 giờ ngừng an thần. Có người co giật mà không hề giật tay chân.
+
+19
+00:01:11,510 --> 00:01:15,980
+Cộng hưởng từ khi có dấu thân não hoặc bệnh não kéo dài. Và luôn rà lại tờ thuốc.
+
+20
+00:01:17,430 --> 00:01:21,820
+Một chẩn đoán hay bị bỏ quên là ngộ độc thần kinh do cefepime. Ba mảnh ghép:
+
+21
+00:01:21,670 --> 00:01:26,060
+dùng thuốc được khoảng 4 ngày, có suy thận, và người bệnh lơ mơ kèm giật cơ.
+
+22
+00:01:26,260 --> 00:01:32,806
+Rối loạn ý thức gặp ở 93%, giật cơ 37%, và 28% có co giật không biểu hiện vận động,
+
+23
+00:01:32,656 --> 00:01:34,810
+chỉ thấy trên điện não đồ.
+
+24
+00:01:35,010 --> 00:01:37,834
+Nghi thì làm điện não đồ, đo nồng độ thuốc nếu có,
+
+25
+00:01:37,684 --> 00:01:42,434
+giảm liều hoặc đổi kháng sinh khác. Thường cải thiện sau khoảng 3 ngày. Phòng ngừa đơn
+
+26
+00:01:42,284 --> 00:01:44,520
+giản là chỉnh liều theo chức năng thận.
+
+27
+00:01:45,970 --> 00:01:49,488
+Thận và phổi đã có loạt bài riêng, ở đây chỉ nhắc ba điều. Một,
+
+28
+00:01:49,338 --> 00:01:53,658
+thiểu niệu không phải lúc nào cũng là thiếu dịch. Nếu tĩnh mạch chủ dưới giãn,
+
+29
+00:01:53,508 --> 00:01:57,080
+thất phải suy, thì thận đang bị ứ máu, truyền thêm chỉ nặng hơn.
+
+30
+00:01:57,280 --> 00:01:59,239
+Hai, lọc máu khi có chỉ định,
+
+31
+00:01:59,089 --> 00:02:04,667
+không lọc sớm chỉ vì đang sốc. Lọc hấp phụ nội độc tố để chữa sốc thì cả hướng dẫn Nhật
+
+32
+00:02:04,517 --> 00:02:07,350
+Bản và hướng dẫn 2026 đều gợi ý không dùng.
+
+33
+00:02:07,550 --> 00:02:10,613
+Ba, khi đã qua sốc, hãy chủ động rút dịch: lợi tiểu trước,
+
+34
+00:02:10,463 --> 00:02:14,580
+siêu lọc khi lợi tiểu không đủ. Đây là việc nhỏ giúp phổi, thận, và cả quả tim.
+
+35
+00:02:16,030 --> 00:02:20,575
+Da vàng. Trước khi gọi là ứ mật do nhiễm khuẩn, phải loại tắc mật và viêm đường mật,
+
+36
+00:02:20,425 --> 00:02:24,604
+vì đó có thể chính là ổ nhiễm. Siêu âm trước, rồi cắt lớp hoặc cộng hưởng từ,
+
+37
+00:02:24,454 --> 00:02:25,860
+có tắc thì dẫn lưu ngay.
+
+38
+00:02:26,060 --> 00:02:31,090
+Loại được rồi, còn hai kiểu chính. Men gan tăng vọt trên 20 lần là viêm gan thiếu oxy,
+
+39
+00:02:30,940 --> 00:02:35,574
+do giảm dòng máu và ứ huyết từ tim phải. Bilirubin tăng, phosphatase kiềm tăng,
+
+40
+00:02:35,424 --> 00:02:37,730
+không có tắc, là ứ mật do nhiễm khuẩn.
+
+41
+00:02:37,930 --> 00:02:39,482
+Cả hai đều tiên lượng nặng,
+
+42
+00:02:39,332 --> 00:02:43,895
+và không có thuốc đặc hiệu. Việc cần làm là phục hồi tưới máu, cho ăn đường ruột sớm,
+
+43
+00:02:43,745 --> 00:02:45,920
+và chỉnh liều những thuốc thải qua gan.
+
+44
+00:02:47,370 --> 00:02:50,778
+Ruột cũng là một tạng có thể suy. Độ một chỉ thoáng qua,
+
+45
+00:02:50,628 --> 00:02:53,978
+ví dụ giảm nhu động lúc sốc sớm. Khi huyết động tạm ổn,
+
+46
+00:02:53,828 --> 00:02:57,760
+vẫn cho ăn qua đường ruột trong 24 đến 48 giờ, bắt đầu lượng nhỏ.
+
+47
+00:02:57,960 --> 00:03:02,724
+Độ hai, ứ dạ dày, tiêu chảy, cần thuốc tăng nhu động. Độ ba, can thiệp rồi mà không khá,
+
+48
+00:03:02,574 --> 00:03:04,350
+phải tìm bệnh ổ bụng bị bỏ sót.
+
+49
+00:03:04,550 --> 00:03:09,443
+Độ bốn là đe doạ tính mạng. Hội chứng khoang bụng là khi áp lực ổ bụng trên 20 mmHg,
+
+50
+00:03:09,293 --> 00:03:13,961
+đo ít nhất hai lần, kèm suy tạng mới. Hãy nghĩ tới nó khi thiểu niệu, bụng căng,
+
+51
+00:03:13,811 --> 00:03:18,704
+áp lực đường thở tăng sau khi truyền nhiều dịch. Còn lactate tăng trở lại kèm chướng
+
+52
+00:03:18,554 --> 00:03:20,850
+bụng thì phải nghĩ tới thiếu máu ruột.
+
+53
+00:03:22,300 --> 00:03:28,235
+Dự phòng loét do stress có đáng không? Thử nghiệm REVISE trên hơn 4800 người thở máy
+
+54
+00:03:28,085 --> 00:03:32,850
+cho thấy pantoprazole giảm chảy máu tiêu hoá trên từ 3,5% xuống 1%.
+
+55
+00:03:33,050 --> 00:03:35,920
+Tử vong không khác, viêm phổi thở máy cũng không tăng.
+
+56
+00:03:36,120 --> 00:03:39,554
+Hướng dẫn 2026 gợi ý dùng khi có yếu tố nguy cơ chảy máu,
+
+57
+00:03:39,404 --> 00:03:45,373
+trong đó có sốc và rối loạn đông máu. Liều là 40 mi li gam tĩnh mạch mỗi ngày. Và điều hay quên nhất:
+
+58
+00:03:45,223 --> 00:03:48,830
+hết nguy cơ thì ngừng, đừng để thuốc theo người bệnh về nhà.
+
+59
+00:03:50,280 --> 00:03:54,878
+Sốc nhiễm khuẩn còn cần vận mạch thì gợi ý hydrocortisone 200 mi li gam mỗi ngày,
+
+60
+00:03:54,728 --> 00:03:59,271
+chia 50 mi li gam mỗi 6 giờ hoặc truyền liên tục. Không chờ xét nghiệm cortisol,
+
+61
+00:03:59,121 --> 00:04:03,390
+vì đồng thuận quốc tế không đưa ra được khuyến cáo nên dùng xét nghiệm nào.
+
+62
+00:04:03,590 --> 00:04:07,814
+Lợi ích rõ nhất là hết sốc sớm hơn. Về tử vong, tỷ số nguy cơ 0,92,
+
+63
+00:04:07,664 --> 00:04:11,340
+chưa chắc chắn. Đổi lại là tăng đường huyết và tăng natri.
+
+64
+00:04:11,540 --> 00:04:16,277
+Đừng quên hai tình huống: xuất huyết thượng thận, và người đã dùng corticoid lâu ngày,
+
+65
+00:04:16,127 --> 00:04:17,930
+kể cả thuốc không rõ nguồn gốc.
+
+66
+00:04:19,380 --> 00:04:23,755
+Vì sao có người đang đỡ lại nhiễm khuẩn lần nữa? Trong nhiễm khuẩn huyết,
+
+67
+00:04:23,605 --> 00:04:27,923
+viêm mạnh và ức chế miễn dịch xảy ra cùng lúc. Tế bào lympho chết nhiều,
+
+68
+00:04:27,773 --> 00:04:29,370
+phần còn lại đáp ứng kém.
+
+69
+00:04:29,570 --> 00:04:33,014
+Dấu hiệu là xấu đi sau tuần đầu: sốt lại, cần vận mạch lại,
+
+70
+00:04:32,864 --> 00:04:35,080
+xuất hiện nấm hoặc vi khuẩn đa kháng.
+
+71
+00:04:35,280 --> 00:04:37,410
+Việc cần làm là cấy lại, tìm ổ mới,
+
+72
+00:04:37,260 --> 00:04:42,049
+rút những catheter không còn cần. Thuốc kích thích miễn dịch chưa dùng thường quy,
+
+73
+00:04:41,899 --> 00:04:45,670
+và hướng dẫn 2026 gợi ý không dùng globulin miễn dịch tĩnh mạch.
+
+74
+00:04:47,120 --> 00:04:49,640
+Tim tốt, phổi tốt, mà không cai được máy thở,
+
+75
+00:04:49,490 --> 00:04:54,169
+hãy nghĩ tới yếu cơ. Ở người nhiễm khuẩn huyết nặng, tỷ lệ là 64%. Một hình ảnh gợi ý:
+
+76
+00:04:54,019 --> 00:04:57,750
+kích thích đau, người bệnh nhăn mặt nhưng tay chân không nhúc nhích.
+
+77
+00:04:57,950 --> 00:05:02,577
+Khi người bệnh tỉnh và hợp tác, chấm sức cơ 12 nhóm cơ, mỗi nhóm tối đa 5 điểm,
+
+78
+00:05:02,427 --> 00:05:06,260
+tổng 60. Ví dụ hai tay mỗi nhóm 3 điểm, hai chân mỗi nhóm 2 điểm.
+
+79
+00:05:06,460 --> 00:05:11,525
+Tổng 30 trên 60, dưới ngưỡng 48, là yếu cơ mắc phải tại hồi sức. Nếu yếu không đối xứng,
+
+80
+00:05:11,375 --> 00:05:15,490
+liệt mặt, rối loạn cảm giác khu trú, phải tìm bệnh khác và làm điện cơ.
+
+81
+00:05:15,690 --> 00:05:20,509
+Phòng ngừa là an thần nhẹ, vận động sớm, kiểm soát đường huyết, và dùng giãn cơ,
+
+82
+00:05:20,359 --> 00:05:22,960
+corticoid đúng chỉ định, ngắn nhất có thể.
+
+83
+00:05:24,410 --> 00:05:29,716
+Gom cả loạt bài vào một trang, dùng cho buổi khám sáng. Tim: đầu chi, lactate, nhịp,
+
+84
+00:05:29,566 --> 00:05:34,320
+và siêu âm nếu còn giảm tưới máu. Máu: tiểu cầu, INR, chấm SIC, và nhìn da.
+
+85
+00:05:34,520 --> 00:05:39,145
+Não: giảm an thần rồi mới khám, tìm giật cơ, rà thuốc. Thận và gan: nước tiểu,
+
+86
+00:05:38,995 --> 00:05:40,350
+creatinin, bilirubin.
+
+87
+00:05:40,550 --> 00:05:44,479
+Bụng và cơ: dung nạp ăn, cử động tứ chi. Và mỗi khi một tạng xấu đi,
+
+88
+00:05:44,329 --> 00:05:47,980
+trở lại ba câu hỏi của phần một: ổ nhiễm, kháng sinh, tưới máu.
+
+89
+00:05:49,430 --> 00:05:53,764
+Người sống sót ra viện, nhưng câu chuyện chưa hết. Khoảng một nửa hồi phục,
+
+90
+00:05:53,614 --> 00:05:58,060
+một phần ba tử vong trong năm sau, và một phần sáu còn di chứng nặng kéo dài.
+
+91
+00:05:58,260 --> 00:06:01,530
+Gần 43% phải nhập viện lại trong 90 ngày.
+
+92
+00:06:01,730 --> 00:06:03,024
+Ở người lớn tuổi,
+
+93
+00:06:02,874 --> 00:06:08,879
+suy giảm nhận thức vừa đến nặng tăng từ 6% lên gần 17%. Biến cố tim mạch cao hơn dân số
+
+94
+00:06:08,729 --> 00:06:10,360
+chung 1,4 đến 1,9 lần.
+
+95
+00:06:11,810 --> 00:06:15,396
+Vì vậy giấy ra viện nên có sáu dòng. Một, ổ nhiễm, tác nhân,
+
+96
+00:06:15,246 --> 00:06:17,286
+kháng sinh và ngày kết thúc. Hai,
+
+97
+00:06:17,136 --> 00:06:22,440
+LVEF thấp nhất và lúc ra viện. Nếu chưa bình thường thì hẹn siêu âm lại sau 1 đến 3 tháng.
+
+98
+00:06:22,640 --> 00:06:27,601
+Ba, có rung nhĩ mới, DIC hay huyết khối không, và chống đông tới khi nào. Bốn,
+
+99
+00:06:27,451 --> 00:06:30,870
+creatinin nền, đỉnh và lúc ra, kèm ngày kiểm tra lại.
+
+100
+00:06:31,070 --> 00:06:32,744
+Năm, thuốc nào phải ngừng,
+
+101
+00:06:32,594 --> 00:06:38,020
+thuốc nào phải dùng lại. Hướng dẫn 2026 gợi ý có dược sĩ đối chiếu thuốc khi chuyển tuyến.
+
+102
+00:06:38,220 --> 00:06:40,502
+Sáu, sức cơ, nuốt, trí nhớ, tâm trạng,
+
+103
+00:06:40,352 --> 00:06:46,450
+và những dấu hiệu phải quay lại ngay. Người đã thở máy trên 48 giờ nên được giới thiệu phục hồi chức năng.
+
+104
+00:06:47,900 --> 00:06:52,317
+Tình huống cuối cùng. Nam 68 tuổi, viêm phổi, đã ngừng vận mạch hai ngày,
+
+105
+00:06:52,167 --> 00:06:56,175
+không dùng an thần. Creatinin từ 1 lên 3,1. Cefepime ngày thứ năm,
+
+106
+00:06:56,025 --> 00:07:00,325
+chưa chỉnh liều. Sáng nay lơ mơ, giật cơ hai tay. Không có dấu khu trú,
+
+107
+00:07:00,175 --> 00:07:04,300
+đường huyết và natri bình thường, phim cắt lớp não không bất thường.
+
+108
+00:07:04,500 --> 00:07:06,330
+Quý vị nghĩ gì, và làm gì?
+
+109
+00:07:06,530 --> 00:07:09,240
+Quý vị có thể tạm dừng video để suy nghĩ.
+
+110
+00:07:17,840 --> 00:07:21,712
+Đáp án là B. Khoảng ngày thứ tư trở đi, suy thận, lơ mơ kèm giật cơ,
+
+111
+00:07:21,562 --> 00:07:24,230
+đủ ba mảnh ghép của độc thần kinh do cefepime.
+
+112
+00:07:24,430 --> 00:07:28,047
+Ngừng cefepime, chuyển sang kháng sinh khác phù hợp với vi khuẩn,
+
+113
+00:07:27,897 --> 00:07:32,260
+đo nồng độ nếu có. Làm điện não đồ để tìm co giật không biểu hiện vận động. Cho
+
+114
+00:07:32,110 --> 00:07:35,247
+midazolam chỉ để người bệnh nằm yên sẽ che mất dấu hiệu,
+
+115
+00:07:35,097 --> 00:07:36,420
+và làm sảng nặng thêm.
+
+116
+00:07:37,870 --> 00:07:41,533
+Tóm lại cả loạt. Phần một: huyết áp đạt chưa phải tưới máu đạt,
+
+117
+00:07:41,383 --> 00:07:43,540
+hãy siêu âm lại sau khi có vận mạch.
+
+118
+00:07:43,740 --> 00:07:47,570
+Phần hai: thuốc tăng co bóp cần đủ ba điều kiện, và phải biết ngừng.
+
+119
+00:07:47,770 --> 00:07:52,240
+Phần ba: chấm SIC mỗi ngày. Điều trị DIC là điều trị ổ nhiễm.
+
+120
+00:07:52,440 --> 00:07:55,950
+Phần bốn: vân lưới kèm lactate cao là cấp cứu tính bằng giờ.
+
+121
+00:07:56,150 --> 00:07:58,795
+Phần năm: với mỗi tạng, tìm nguyên nhân sửa được,
+
+122
+00:07:58,645 --> 00:08:02,309
+rồi viết lại đầy đủ cho người khám sau. Nội dung này dùng để học tập,
+
+123
+00:08:02,159 --> 00:08:06,739
+không thay thế phác đồ tại đơn vị và phán đoán lâm sàng của quý đồng nghiệp. Cảm ơn quý
+
+124
+00:08:06,589 --> 00:08:09,590
+vị đã theo dõi trọn loạt bài của Thư Viện Y Khoa Online.

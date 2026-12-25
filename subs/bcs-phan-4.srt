@@ -1,0 +1,503 @@
+1
+00:00:04,900 --> 00:00:08,391
+Thưa quý đồng nghiệp, một thanh niên 21 tuổi, sốt 14 giờ,
+
+2
+00:00:08,241 --> 00:00:12,845
+đau bắp chân. Huyết áp trung bình 74. Đầu mũi có chấm tím, gối nổi vân lưới,
+
+3
+00:00:12,695 --> 00:00:16,010
+lactate 9. Huyết áp đẹp như vậy, có phải ca nhẹ không?
+
+4
+00:00:16,210 --> 00:00:22,862
+Phần ba đã nói về DIC. Nhưng không phải mọi giảm tiểu cầu đều là DIC. Có hai bệnh mà điều trị khác hẳn,
+
+5
+00:00:22,712 --> 00:00:24,440
+bỏ sót là mất người bệnh.
+
+6
+00:00:24,640 --> 00:00:27,385
+Và có một thể DIC cực mạnh, tính bằng giờ,
+
+7
+00:00:27,235 --> 00:00:31,030
+đó là ban xuất huyết tối cấp. Đây là nội dung của phần bốn.
+
+8
+00:00:32,480 --> 00:00:37,350
+Ở khoa hồi sức, chỉ 9 đến 19% số ca giảm tiểu cầu là do DIC.
+
+9
+00:00:37,550 --> 00:00:41,886
+Trong phần còn lại, có hai bệnh phải loại ngay, vì cách xử trí khác hẳn:
+
+10
+00:00:41,736 --> 00:00:46,828
+giảm tiểu cầu do heparin, gọi tắt là HIT, và ban xuất huyết giảm tiểu cầu huyết khối,
+
+11
+00:00:46,678 --> 00:00:47,700
+gọi tắt là TTP.
+
+12
+00:00:47,900 --> 00:00:51,450
+Các nguyên nhân khác gồm thuốc, bệnh gan, suy tuỷ, pha loãng,
+
+13
+00:00:51,300 --> 00:00:55,629
+lọc máu. Ở nước ta phải nhớ sốt xuất huyết Dengue và sốt rét. Và trước hết,
+
+14
+00:00:55,479 --> 00:00:57,970
+hãy lặp lại mẫu để loại giảm tiểu cầu giả.
+
+15
+00:00:59,420 --> 00:01:03,012
+Hai câu hỏi tách được phần lớn các bệnh: tiểu cầu giảm nhanh thế nào,
+
+16
+00:01:02,862 --> 00:01:07,153
+và thời gian đông máu có dài không. DIC: giảm dần trong 1 đến 4 ngày, đông máu dài,
+
+17
+00:01:07,003 --> 00:01:08,450
+nhiễm khuẩn đang nặng lên.
+
+18
+00:01:08,650 --> 00:01:12,202
+HIT: giảm hơn một nửa, thường vào ngày 5 đến 10 sau khi dùng heparin,
+
+19
+00:01:12,052 --> 00:01:13,435
+đông máu gần bình thường,
+
+20
+00:01:13,285 --> 00:01:16,640
+và điều nghịch lý là người bệnh bị huyết khối chứ không chảy máu.
+
+21
+00:01:16,840 --> 00:01:21,122
+TTP: tiểu cầu rất thấp, thiếu máu tan máu, phết máu nhiều mảnh vỡ hồng cầu,
+
+22
+00:01:20,972 --> 00:01:22,830
+nhưng đông máu gần bình thường.
+
+23
+00:01:23,030 --> 00:01:27,819
+Bệnh gan thì tiểu cầu giảm nhẹ và ổn định từ trước. Do thuốc thì tiểu cầu có thể rất
+
+24
+00:01:27,669 --> 00:01:29,420
+thấp mà đông máu bình thường.
+
+25
+00:01:30,870 --> 00:01:34,540
+Nghi HIT thì chấm thang 4T, bốn mục, mỗi mục tối đa 2 điểm.
+
+26
+00:01:34,740 --> 00:01:40,139
+Ví dụ một người bệnh đang ổn dần, dùng heparin đã 7 ngày. Tiểu cầu từ 240 xuống 90,
+
+27
+00:01:39,989 --> 00:01:44,250
+giảm hơn một nửa, 2 điểm. Đúng khoảng ngày 5 đến 10, thêm 2 điểm.
+
+28
+00:01:44,450 --> 00:01:48,442
+Có huyết khối mới ở tĩnh mạch đùi, 2 điểm. Nguyên nhân khác, tức nhiễm khuẩn,
+
+29
+00:01:48,292 --> 00:01:49,640
+có thể góp phần, 1 điểm.
+
+30
+00:01:49,840 --> 00:01:53,442
+Tổng 7 điểm, xác suất cao, khoảng 64%. Trong nhiễm khuẩn huyết,
+
+31
+00:01:53,292 --> 00:01:55,799
+mục nguyên nhân khác gần như luôn mất điểm,
+
+32
+00:01:55,649 --> 00:01:59,416
+nên thang có thể đánh giá thấp. Vì vậy hãy nhìn thêm hai dấu hiệu:
+
+33
+00:01:59,266 --> 00:02:00,950
+thời điểm và huyết khối mới.
+
+34
+00:02:02,400 --> 00:02:07,269
+Nghi HIT cao thì ngừng ngay heparin và chuyển sang thuốc chống đông không phải heparin,
+
+35
+00:02:07,119 --> 00:02:10,523
+trong lúc chờ xét nghiệm. Chỉ ngừng heparin thôi là chưa đủ,
+
+36
+00:02:10,373 --> 00:02:12,150
+vì nguy cơ huyết khối vẫn còn.
+
+37
+00:02:12,350 --> 00:02:15,973
+Nghi TTP thì xem phết máu tìm mảnh vỡ hồng cầu, làm LDH,
+
+38
+00:02:15,823 --> 00:02:20,500
+lấy máu đo ADAMTS13 và hội chẩn thay huyết tương ngay, không chờ kết quả.
+
+39
+00:02:20,700 --> 00:02:24,749
+Còn một ca đã gọi là DIC mà điều trị đúng vẫn không đỡ, hãy nghĩ lại:
+
+40
+00:02:24,599 --> 00:02:28,930
+bệnh vi mạch huyết khối, hoặc hội chứng thực bào máu với ferritin rất cao.
+
+41
+00:02:30,380 --> 00:02:35,605
+Gom lại thành một đường đi. Tiểu cầu dưới 150: lặp lại mẫu, xem tốc độ giảm,
+
+42
+00:02:35,455 --> 00:02:38,210
+xem ngày bắt đầu heparin, rồi chấm SIC.
+
+43
+00:02:38,410 --> 00:02:43,680
+SIC âm tính mà tiểu cầu vẫn giảm thì tìm nguyên nhân khác, bắt đầu bằng HIT và TTP.
+
+44
+00:02:43,880 --> 00:02:47,630
+SIC dương tính thì chấm overt DIC và tìm ổ nhiễm.
+
+45
+00:02:47,830 --> 00:02:51,420
+Và dù thang điểm ra sao, hãy lật chăn nhìn đầu mũi, gối, ngón tay,
+
+46
+00:02:51,270 --> 00:02:54,860
+ngón chân. Vân lưới hoặc đầu chi tím đưa ta sang một cấp cứu khác.
+
+47
+00:02:56,310 --> 00:03:01,989
+Ban xuất huyết tối cấp là thể huyết khối cực mạnh của DIC trong nhiễm khuẩn. Tử vong
+
+48
+00:03:01,839 --> 00:03:04,688
+khoảng 60%. Gốc rễ là protein C cạn kiệt,
+
+49
+00:03:04,538 --> 00:03:06,860
+đông máu vi mạch không còn phanh.
+
+50
+00:03:07,060 --> 00:03:10,532
+Trên da, dấu sớm nhất là vân lưới ở mũi, gối, bàn chân,
+
+51
+00:03:10,382 --> 00:03:13,370
+đầu chi. Đây chính là lúc cần bắt đầu điều trị.
+
+52
+00:03:13,570 --> 00:03:15,944
+Sau đó là ban xuất huyết dạng lưới,
+
+53
+00:03:15,794 --> 00:03:22,360
+rồi hoại tử. Có thể tới hoại tử hết bề dày da chỉ trong 24 đến 48 giờ. Chờ tới lúc da đen là đã muộn.
+
+54
+00:03:23,810 --> 00:03:28,290
+Đây là ảnh ban xuất huyết lan rộng ở một người sốc nhiễm khuẩn có giảm tiểu cầu. Ta
+
+55
+00:03:28,140 --> 00:03:31,160
+muốn nhận ra người bệnh trước khi da thành như thế này.
+
+56
+00:03:31,360 --> 00:03:35,948
+Vì vậy ở mọi người nhiễm khuẩn huyết, mỗi lần khám hãy nhìn mũi, tai, gối, ngón tay,
+
+57
+00:03:35,798 --> 00:03:37,110
+ngón chân, và sờ mạch.
+
+58
+00:03:37,310 --> 00:03:41,940
+Nếu chưa rõ, có thể sinh thiết da, nhưng không vì chờ sinh thiết mà trì hoãn điều trị.
+
+59
+00:03:43,390 --> 00:03:49,222
+Bốn mảnh ghép cần nhớ. Da vân lưới hoặc ban mới. Đông máu dài ra rất nhanh. Tiểu cầu
+
+60
+00:03:49,072 --> 00:03:52,740
+dưới 100 kèm D-dimer rất cao. Và protein C dưới 40%.
+
+61
+00:03:52,940 --> 00:03:55,665
+Một dấu hiệu rất đáng giá là sự không khớp:
+
+62
+00:03:55,515 --> 00:04:01,713
+lactate rất cao trong khi huyết áp chưa tụt. Lactate đó chủ yếu đến từ mô thiếu máu vì vi huyết khối,
+
+63
+00:04:01,563 --> 00:04:03,090
+hơn là từ tụt huyết áp.
+
+64
+00:04:03,290 --> 00:04:08,132
+Tác nhân hay gặp là não mô cầu và phế cầu. Hãy hỏi ngay ba điều: đã cắt lách chưa,
+
+65
+00:04:07,982 --> 00:04:12,080
+có lạm dụng rượu không, gần đây có tiếp xúc hay bị chó mèo cắn không.
+
+66
+00:04:13,530 --> 00:04:18,151
+Đầu chi tím và da hoại tử còn có những nguyên nhân khác. Trước hết hỏi tờ thuốc:
+
+67
+00:04:18,001 --> 00:04:21,280
+hoại tử da do warfarin, và HIT ở người vừa dùng heparin.
+
+68
+00:04:21,480 --> 00:04:26,433
+Thứ hai là các bệnh tự miễn và mạch máu: hội chứng kháng phospholipid thảm hoạ,
+
+69
+00:04:26,283 --> 00:04:29,230
+viêm mạch cryoglobulin, viêm mạch IgA, và TTP.
+
+70
+00:04:29,430 --> 00:04:34,162
+Thứ ba là hoại tử chi đối xứng, do vi huyết khối ở đầu chi trong lúc DIC và sốc,
+
+71
+00:04:34,012 --> 00:04:37,369
+gan sốc là yếu tố thúc đẩy. Dù chưa phân biệt được ngay,
+
+72
+00:04:37,219 --> 00:04:39,660
+kháng sinh và hồi sức vẫn phải đi trước.
+
+73
+00:04:41,110 --> 00:04:44,451
+Xử trí theo đồng hồ. Ngay lập tức: kháng sinh, hồi sức,
+
+74
+00:04:44,301 --> 00:04:49,150
+hội chẩn huyết học. Nghi não mô cầu thì cách ly giọt bắn. Lấy máu đo protein C và
+
+75
+00:04:49,000 --> 00:04:51,586
+antithrombin trước khi truyền huyết tương,
+
+76
+00:04:51,436 --> 00:04:56,112
+vì truyền rồi thì kết quả không còn đúng. Nếu còn sốc, cho hydrocortisone sớm,
+
+77
+00:04:55,962 --> 00:04:58,200
+vì có thể đã xuất huyết thượng thận.
+
+78
+00:04:58,400 --> 00:05:02,707
+Trong 3 đến 6 giờ: bù protein C cô đặc và antithrombin nếu có,
+
+79
+00:05:02,557 --> 00:05:05,590
+tủa lạnh khi fibrinogen dưới 1 gam mỗi lít.
+
+80
+00:05:05,790 --> 00:05:09,681
+Trong 12 giờ: nếu nguy cơ chảy máu cho phép, bắt đầu heparin,
+
+81
+00:05:09,531 --> 00:05:11,460
+kèm huyết tương và vitamin K.
+
+82
+00:05:11,660 --> 00:05:15,019
+Sau 12 giờ: xét nghiệm mỗi ngày. Khi protein C lên trên 40%,
+
+83
+00:05:14,869 --> 00:05:19,190
+hoặc diễn tiến không giống ban xuất huyết tối cấp, xem xét ngừng. Phải nói rõ:
+
+84
+00:05:19,040 --> 00:05:21,810
+đây là ý kiến chuyên gia, chưa có thử nghiệm lớn.
+
+85
+00:05:23,260 --> 00:05:28,430
+Liều theo tổng quan năm 2025. Protein C cô đặc 100 IU/kg tĩnh mạch,
+
+86
+00:05:28,280 --> 00:05:30,003
+rồi mỗi ngày một lần,
+
+87
+00:05:29,853 --> 00:05:36,222
+giữ hoạt tính trên 80%. Đây là cách dùng ngoài nhãn. Antithrombin liều đầu 2000 IU,
+
+88
+00:05:36,072 --> 00:05:38,170
+sau đó chỉnh theo nồng độ.
+
+89
+00:05:38,370 --> 00:05:41,912
+Heparin không phân đoạn 80 đơn vị/kg tiêm tĩnh mạch,
+
+90
+00:05:41,762 --> 00:05:47,716
+rồi 18 đơn vị/kg/giờ. Có thể bỏ liều nạp nếu nguy cơ chảy máu cao. Theo dõi bằng anti-Xa,
+
+91
+00:05:47,566 --> 00:05:48,825
+đích 0,3 đến 0,7,
+
+92
+00:05:48,675 --> 00:05:54,630
+vì aPTT đã dài sẵn nên không tin được. Ở đây không dùng heparin trọng lượng phân tử thấp.
+
+93
+00:05:54,830 --> 00:05:59,613
+Huyết tương 2 đơn vị rồi 1 đơn vị mỗi 4 giờ nếu chịu được thể tích. Vitamin K 10 mi li
+
+94
+00:05:59,463 --> 00:06:03,922
+gam truyền chậm. Tác giả chính của bài có nhận phí tư vấn từ hãng làm protein C,
+
+95
+00:06:03,772 --> 00:06:05,700
+quý vị nên biết điều này khi đọc.
+
+96
+00:06:07,150 --> 00:06:12,976
+Phần lớn bệnh viện không có sẵn protein C cô đặc. Việc đầu tiên là gọi tuyến trên ngay từ lúc nghi,
+
+97
+00:06:12,826 --> 00:06:14,180
+không chờ da hoại tử.
+
+98
+00:06:14,380 --> 00:06:19,182
+Hội chẩn thay huyết tương với dịch thay là huyết tương tươi, 1,5 đến 2 thể tích máu,
+
+99
+00:06:19,032 --> 00:06:23,890
+và theo dõi calci ion. Chỉ truyền huyết tương thông thường thì không đủ bù protein C.
+
+100
+00:06:24,090 --> 00:06:24,909
+Với đầu chi:
+
+101
+00:06:24,759 --> 00:06:29,701
+hạ liều vận mạch ngay khi có thể. Mất mạch không có nghĩa là mất chi. Đừng cắt cụt sớm
+
+102
+00:06:29,551 --> 00:06:31,150
+nếu không có hoại thư ướt,
+
+103
+00:06:31,000 --> 00:06:32,320
+hãy chờ ranh giới rõ.
+
+104
+00:06:33,770 --> 00:06:40,136
+Trở lại chàng thanh niên. 21 tuổi, 65 ký, sốt 14 giờ, đau bắp chân, buồn nôn. Tỉnh táo,
+
+105
+00:06:39,986 --> 00:06:45,780
+huyết áp trung bình 74. Vân lưới ở gối, chấm tím ở mũi và ngón chân. Lactate 9,
+
+106
+00:06:45,630 --> 00:06:47,280
+tiểu cầu 71, INR 2,1.
+
+107
+00:06:47,480 --> 00:06:49,070
+Việc nào phải làm ngay?
+
+108
+00:06:49,270 --> 00:06:51,980
+Quý vị có thể tạm dừng video để suy nghĩ.
+
+109
+00:07:00,580 --> 00:07:04,855
+Đáp án là C. Lactate không tương xứng với huyết áp, da vân lưới, đông máu dài:
+
+110
+00:07:04,705 --> 00:07:06,812
+phải nghĩ tới ban xuất huyết tối cấp,
+
+111
+00:07:06,662 --> 00:07:11,307
+nghi do não mô cầu. Kháng sinh ngay. Cấy máu nếu không làm chậm kháng sinh. Hoãn chọc
+
+112
+00:07:11,157 --> 00:07:13,370
+dịch não tuỷ vì đang rối loạn đông máu.
+
+113
+00:07:13,570 --> 00:07:19,028
+Cách ly giọt bắn, lấy máu đo protein C và antithrombin trước khi truyền huyết tương,
+
+114
+00:07:18,878 --> 00:07:21,745
+rồi gọi huyết học. Nếu có protein C cô đặc,
+
+115
+00:07:21,595 --> 00:07:24,841
+100 IU/kg với 65 ký là 6500 đơn vị. Nếu không có,
+
+116
+00:07:24,691 --> 00:07:28,885
+hội chẩn thay huyết tương và chuyển tuyến sớm. Bài học lớn nhất:
+
+117
+00:07:28,735 --> 00:07:32,360
+huyết áp còn bình thường không loại trừ được bệnh nặng.
+
+118
+00:07:33,810 --> 00:07:40,228
+Tóm lại. Phần lớn giảm tiểu cầu tại hồi sức không phải DIC. Tiểu cầu giảm ở ngày 5 đến 10 sau heparin,
+
+119
+00:07:40,078 --> 00:07:42,440
+có huyết khối mới, hãy nghĩ tới HIT.
+
+120
+00:07:42,640 --> 00:07:46,950
+Tan máu, nhiều mảnh vỡ, đông máu gần bình thường, hãy nghĩ tới TTP.
+
+121
+00:07:47,150 --> 00:07:51,512
+Vân lưới, lactate cao mà huyết áp chưa tụt, hãy nghĩ tới ban xuất huyết tối cấp,
+
+122
+00:07:51,362 --> 00:07:55,460
+phải xử trí trong vài giờ. Lấy máu trước huyết tương, và không cắt cụt sớm.
+
+123
+00:07:55,660 --> 00:07:58,515
+Phần cuối của loạt bài sẽ đi tới não, gan, ruột, cơ,
+
+124
+00:07:58,365 --> 00:08:01,064
+và tờ giấy ra viện. Nội dung này dùng để học tập,
+
+125
+00:08:00,914 --> 00:08:05,433
+không thay thế phác đồ tại đơn vị và phán đoán lâm sàng của quý đồng nghiệp. Hẹn gặp
+
+126
+00:08:05,283 --> 00:08:07,410
+lại quý vị tại Thư Viện Y Khoa Online.

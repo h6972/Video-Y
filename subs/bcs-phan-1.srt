@@ -1,0 +1,503 @@
+1
+00:00:04,900 --> 00:00:09,237
+Thưa quý đồng nghiệp, một người bệnh sốc nhiễm khuẩn, đã dẫn lưu ổ nhiễm,
+
+2
+00:00:09,087 --> 00:00:14,170
+đã đủ dịch. Huyết áp trung bình 68, đạt đích. Nhưng đầu chi vẫn lạnh, lactate vẫn 5,3.
+
+3
+00:00:14,370 --> 00:00:18,760
+Ta tăng noradrenalin tiếp, truyền thêm dịch, hay dừng lại để nhìn quả tim?
+
+4
+00:00:18,960 --> 00:00:23,684
+Đây là loạt năm phần về biến chứng của nhiễm khuẩn huyết. Hai phần đầu dành cho tim.
+
+5
+00:00:23,534 --> 00:00:25,264
+Phần này trả lời hai câu hỏi:
+
+6
+00:00:25,114 --> 00:00:28,150
+khi nào phải siêu âm lại, và nhìn thấy gì thì làm gì.
+
+7
+00:00:29,600 --> 00:00:33,306
+Trước hết là khung nhìn chung cho cả loạt. Khi một tạng mới suy,
+
+8
+00:00:33,156 --> 00:00:37,750
+hoặc suy thêm sau 24 đến 48 giờ điều trị, đừng vội thêm thuốc cho riêng tạng đó.
+
+9
+00:00:37,950 --> 00:00:42,369
+Hãy hỏi ba câu. Ổ nhiễm đã được giải quyết chưa? Kháng sinh có đúng và đủ không? Tưới
+
+10
+00:00:42,219 --> 00:00:47,140
+máu có đủ không? Biến chứng cơ quan rất thường là dấu hiệu của một nguyên nhân chưa được xử lý.
+
+11
+00:00:47,340 --> 00:00:52,290
+Với câu hỏi thứ ba, quả tim là nơi hay bị bỏ quên, vì con số huyết áp trông đã đẹp.
+
+12
+00:00:53,740 --> 00:00:59,439
+Bệnh cơ tim nhiễm khuẩn chưa có định nghĩa được cả thế giới thống nhất. Nếu lấy tiêu
+
+13
+00:00:59,289 --> 00:01:01,487
+chí LVEF giảm mới trong 72 giờ,
+
+14
+00:01:01,337 --> 00:01:02,610
+tỷ lệ gộp là 20%.
+
+15
+00:01:02,810 --> 00:01:08,306
+Nếu tính rối loạn tâm trương thì gần một nửa. Tính tổn thương thất phải thì khoảng một
+
+16
+00:01:08,156 --> 00:01:10,047
+phần ba. Có bài báo ghi 10%,
+
+17
+00:01:09,897 --> 00:01:12,720
+có bài ghi 70%, chỉ vì mỗi nơi đo một kiểu.
+
+18
+00:01:12,920 --> 00:01:19,548
+Điểm chung là tiên lượng xấu hơn. Người có LVEF giảm mới có tỷ số chênh tử vong ngắn hạn là 2,3,
+
+19
+00:01:19,398 --> 00:01:22,990
+sau khi hiệu chỉnh sai lệch công bố còn khoảng 1,7.
+
+20
+00:01:24,440 --> 00:01:27,174
+Vì sao tim yếu đi? Không phải do tắc mạch vành:
+
+21
+00:01:27,024 --> 00:01:31,681
+lưu lượng vành vẫn được bảo tồn. Trong máu người bệnh có những chất ức chế cơ tim,
+
+22
+00:01:31,531 --> 00:01:34,430
+như yếu tố hoại tử u, interleukin và nitric oxide.
+
+23
+00:01:34,630 --> 00:01:36,811
+Thụ thể beta giảm và kém đáp ứng,
+
+24
+00:01:36,661 --> 00:01:41,980
+sợi cơ giảm nhạy với calci. Vì vậy có khi ta truyền dobutamine mà tim không trả lời.
+
+25
+00:01:42,180 --> 00:01:43,262
+Ty thể rối loạn,
+
+26
+00:01:43,112 --> 00:01:48,678
+có giả thuyết cho rằng tế bào cơ tim tạm ngủ đông để sống sót. Chức năng tim có thể hồi phục,
+
+27
+00:01:48,528 --> 00:01:50,250
+thường trong 7 đến 10 ngày.
+
+28
+00:01:50,450 --> 00:01:52,611
+Và cơ tim phù. Trong thực nghiệm,
+
+29
+00:01:52,461 --> 00:01:57,792
+nước trong cơ tim tăng 3,5% có thể làm giảm cung lượng tới 40%. Đây là thêm một lý do
+
+30
+00:01:57,642 --> 00:01:59,560
+để không truyền dịch quá tay.
+
+31
+00:02:01,010 --> 00:02:05,397
+Đây là ý quan trọng nhất của phần này. Lúc mới vào, mạch giãn, hậu tải rất thấp,
+
+32
+00:02:05,247 --> 00:02:08,680
+tim bóp vào khoảng trống nên phân suất tống máu trông rất tốt.
+
+33
+00:02:08,880 --> 00:02:12,603
+Khi noradrenalin nâng huyết áp lên, hậu tải trở lại,
+
+34
+00:02:12,453 --> 00:02:18,306
+quả tim yếu mới lộ ra. Một ca được báo cáo có LVEF 70% trước khi dùng noradrenalin,
+
+35
+00:02:18,156 --> 00:02:23,940
+và còn 40% sau đó. Thuốc không nhất thiết làm hại tim, nó làm lộ ra cái đã có sẵn.
+
+36
+00:02:24,140 --> 00:02:25,665
+Trong một nghiên cứu,
+
+37
+00:02:25,515 --> 00:02:31,229
+tỷ lệ phát hiện tăng từ 22% ở giờ 24 lên gần 32% ở giờ 72. Vì vậy một lần siêu âm lúc
+
+38
+00:02:31,079 --> 00:02:35,484
+vào viện không loại trừ được bệnh. Và khi đọc phân suất tống máu,
+
+39
+00:02:35,334 --> 00:02:38,430
+hãy ghi kèm huyết áp và liều vận mạch lúc đo.
+
+40
+00:02:39,880 --> 00:02:47,310
+Còn xét nghiệm thì sao? NT-proBNP tăng ở hơn 97% người bệnh, troponin tăng ở gần 85%.
+
+41
+00:02:47,510 --> 00:02:52,075
+Một xét nghiệm mà gần như ai cũng dương tính thì không chẩn đoán được gì. Peptide lợi
+
+42
+00:02:51,925 --> 00:02:54,620
+niệu cũng không đoán được ai sẽ đáp ứng với dịch.
+
+43
+00:02:54,820 --> 00:02:59,230
+Giá trị của chúng là có một mốc nền để theo dõi. Nếu troponin tăng vọt,
+
+44
+00:02:59,080 --> 00:03:02,650
+hãy ghi lại điện tâm đồ, siêu âm, và tìm nhồi máu cơ tim.
+
+45
+00:03:04,100 --> 00:03:08,086
+Vậy siêu âm khi nào? Chúng tôi đề xuất ba mốc. Mốc một, trong giờ đầu,
+
+46
+00:03:07,936 --> 00:03:11,813
+để tìm những thứ phải xử trí ngay: tràn dịch ép tim, thất phải giãn,
+
+47
+00:03:11,663 --> 00:03:14,170
+thất trái bóp rất kém, hay đang thiếu dịch.
+
+48
+00:03:14,370 --> 00:03:19,168
+Mốc hai, ngay sau khi huyết áp trung bình đạt đích. Đây là mốc hay bị bỏ quên nhất,
+
+49
+00:03:19,018 --> 00:03:20,680
+và là lúc suy co bóp lộ ra.
+
+50
+00:03:20,880 --> 00:03:26,381
+Mốc ba, sau 24 đến 72 giờ, hoặc bất cứ khi nào thêm thuốc tăng co bóp, đổi chế độ thở,
+
+51
+00:03:26,231 --> 00:03:27,750
+hay người bệnh xấu đi.
+
+52
+00:03:27,950 --> 00:03:32,967
+Ngoài ba mốc đó, nếu đã đủ dịch, đủ huyết áp mà đầu chi vẫn lạnh, lactate không giảm,
+
+53
+00:03:32,817 --> 00:03:33,940
+thì siêu âm ngay.
+
+54
+00:03:35,390 --> 00:03:40,534
+Siêu âm tại giường chỉ cần trả lời bốn câu hỏi. Một, thất trái bóp thế nào:
+
+55
+00:03:40,384 --> 00:03:45,860
+LVEF dưới 50% hoặc giảm hơn 10% so với trước là suy co bóp, từ 70% là tăng động.
+
+56
+00:03:46,060 --> 00:03:49,519
+Hai, cung lượng có đủ không: đo VTI ở đường ra thất trái,
+
+57
+00:03:49,369 --> 00:03:54,918
+dưới 14 xăng ti mét gợi ý cung lượng thấp. Nếu chỉ được chọn một con số để theo dõi điều trị,
+
+58
+00:03:54,768 --> 00:03:59,330
+hãy chọn con số này, vì LVEF bình thường vẫn có thể đi cùng cung lượng thấp.
+
+59
+00:03:59,530 --> 00:04:03,498
+Ba, thất trái giãn ra thế nào: vận tốc e phẩy ở vách dưới 7,
+
+60
+00:04:03,348 --> 00:04:05,280
+tỷ số E trên e phẩy trên 15.
+
+61
+00:04:05,480 --> 00:04:10,267
+Bốn, thất phải ra sao: diện tích thất phải trên thất trái lớn hơn 0,6,
+
+62
+00:04:10,117 --> 00:04:14,572
+vận tốc S phẩy từ 10 trở xuống. Đừng loại trừ bằng TAPSE đơn độc,
+
+63
+00:04:14,422 --> 00:04:17,950
+vì 63,5% ca suy thất phải vẫn có TAPSE bình thường.
+
+64
+00:04:19,400 --> 00:04:22,518
+Có bốn cái bẫy khi đọc siêu âm ở người đang sốc. Bẫy một,
+
+65
+00:04:22,368 --> 00:04:26,110
+tin vào phân suất tống máu đo lúc huyết áp còn thấp, như ta vừa thấy.
+
+66
+00:04:26,310 --> 00:04:26,928
+Bẫy hai,
+
+67
+00:04:26,778 --> 00:04:31,903
+chờ tỷ số E trên e phẩy tới 15 mới nghĩ tới áp lực đổ đầy cao. Ở nhóm người bệnh này,
+
+68
+00:04:31,753 --> 00:04:37,112
+từ khoảng 7,5 đến 9 đã có thể là gợi ý. Nhịp quá nhanh thì sóng E và sóng A nhập làm một,
+
+69
+00:04:36,962 --> 00:04:37,580
+khó đọc.
+
+70
+00:04:37,780 --> 00:04:42,357
+Bẫy ba, dựa vào tĩnh mạch chủ dưới để quyết định truyền dịch ở người đang thở máy,
+
+71
+00:04:42,207 --> 00:04:44,570
+có áp lực ổ bụng cao, hoặc suy thất phải.
+
+72
+00:04:44,770 --> 00:04:48,296
+Bẫy bốn, kết luận trên một hình mờ. Khi PEEP từ 15 trở lên,
+
+73
+00:04:48,146 --> 00:04:52,760
+người bệnh phù nhiều hoặc có dẫn lưu ngực, hãy cân nhắc siêu âm qua thực quản.
+
+74
+00:04:54,210 --> 00:04:58,708
+Đây là mặt cắt bốn buồng từ mỏm. Clip này là của một người bệnh thuyên tắc phổi,
+
+75
+00:04:58,558 --> 00:05:01,480
+chúng tôi mượn để minh hoạ dấu hiệu thất phải giãn.
+
+76
+00:05:01,680 --> 00:05:06,504
+Bình thường thất phải nhỏ hơn thất trái rõ rệt. Khi tỷ lệ vượt 0,6 là giãn,
+
+77
+00:05:06,354 --> 00:05:07,750
+vượt 1 là giãn nặng.
+
+78
+00:05:07,950 --> 00:05:12,053
+Gặp hình này ở người nhiễm khuẩn huyết, trước khi quy cho nhiễm khuẩn,
+
+79
+00:05:11,903 --> 00:05:15,780
+hãy tìm thuyên tắc phổi, tăng CO₂, và xem lại áp lực trên máy thở.
+
+80
+00:05:15,980 --> 00:05:21,090
+Và dừng ngay dịch truyền nhanh. Đổ thêm dịch vào thất phải đã giãn chỉ ép thất trái nhỏ hơn.
+
+81
+00:05:22,540 --> 00:05:27,719
+Từ bốn câu hỏi đó, ta gọi tên kiểu hình. Kiểu A, suy tâm thu thất trái: chỉnh tiền tải,
+
+82
+00:05:27,569 --> 00:05:28,874
+giữ huyết áp vừa đủ,
+
+83
+00:05:28,724 --> 00:05:34,770
+và nếu còn giảm tưới máu thì xét thuốc tăng co bóp. Đừng chỉ tăng noradrenalin để chữa con số lactate.
+
+84
+00:05:34,970 --> 00:05:39,253
+Kiểu B, tăng động: thất trái nhỏ, thành gần chạm nhau. Phải tìm thiếu dịch, sốt,
+
+85
+00:05:39,103 --> 00:05:42,560
+thiếu máu, thừa catecholamine. Tránh thêm thuốc kích thích beta.
+
+86
+00:05:42,760 --> 00:05:46,220
+Kiểu C, rối loạn tâm trương: phân suất tống máu có thể bình thường,
+
+87
+00:05:46,070 --> 00:05:50,270
+nhưng truyền thêm dịch là phù phổi. Kiểm soát nhịp nhanh, rút dịch khi đã qua sốc.
+
+88
+00:05:50,470 --> 00:05:54,492
+Kiểu D, tổn thương thất phải: thở máy bảo vệ thất phải, áp lực đẩy dưới 18,
+
+89
+00:05:54,342 --> 00:05:57,228
+tránh để CO₂ lên cao, giữ huyết áp để nuôi vành phải,
+
+90
+00:05:57,078 --> 00:06:01,100
+và không truyền dịch nhanh. Một người bệnh có thể mang nhiều kiểu cùng lúc,
+
+91
+00:06:00,950 --> 00:06:02,700
+và có thể đổi kiểu sau vài giờ.
+
+92
+00:06:04,150 --> 00:06:10,193
+Phân loại như vậy có ý nghĩa tiên lượng. Geri siêu âm qua thực quản cho 360 người sốc
+
+93
+00:06:10,043 --> 00:06:14,977
+nhiễm khuẩn. Tử vong tại hồi sức ở nhóm suy tâm thu thất trái là 50%,
+
+94
+00:06:14,827 --> 00:06:16,780
+nhóm suy thất phải là 42%.
+
+95
+00:06:16,980 --> 00:06:20,481
+Đáng chú ý, gần một phần năm số người vẫn còn thiếu dịch,
+
+96
+00:06:20,331 --> 00:06:24,890
+và tử vong gần 39%. Vì vậy phải loại thiếu dịch trước khi gọi là tăng động.
+
+97
+00:06:25,090 --> 00:06:26,273
+Trong nghiên cứu này,
+
+98
+00:06:26,123 --> 00:06:30,849
+nhóm tăng động và nhóm đã hồi sức tốt có tử vong thấp hơn nhiều. Các nhóm chồng lấp với nhau,
+
+99
+00:06:30,699 --> 00:06:34,440
+nên hãy coi kiểu hình là một bức ảnh chụp tại một thời điểm, và chụp lại.
+
+100
+00:06:35,890 --> 00:06:41,639
+Bệnh cơ tim nhiễm khuẩn điển hình giảm co bóp lan toả. Nếu vận động bất thường theo vùng của một nhánh vành,
+
+101
+00:06:41,489 --> 00:06:45,320
+hoặc ST chênh lên, thì đó là nhồi máu cho đến khi chứng minh ngược lại.
+
+102
+00:06:45,520 --> 00:06:49,123
+Nếu mỏm phình, đáy tăng động, vượt quá vùng một nhánh vành,
+
+103
+00:06:48,973 --> 00:06:54,390
+nghĩ tới Takotsubo. Lúc này phải tìm tắc đường ra thất trái và bớt catecholamine nếu được.
+
+104
+00:06:54,590 --> 00:06:56,309
+Diễn tiến tối cấp, loạn nhịp,
+
+105
+00:06:56,159 --> 00:07:00,314
+troponin rất cao thì nghĩ tới viêm cơ tim. Còn thất trái giãn, thành mỏng,
+
+106
+00:07:00,164 --> 00:07:03,940
+có sẹo thì có lẽ bệnh đã có từ trước, hãy tìm lại phiếu siêu âm cũ.
+
+107
+00:07:05,390 --> 00:07:09,805
+Mời quý vị một tình huống. Người phụ nữ 70 tuổi, tăng huyết áp lâu năm,
+
+108
+00:07:09,655 --> 00:07:14,191
+sốc nhiễm khuẩn từ đường niệu. Sau khi thêm dobutamine, huyết áp lại tụt,
+
+109
+00:07:14,041 --> 00:07:18,216
+xuất hiện tiếng thổi tâm thu mới. Siêu âm: LVEF 75%, thất trái nhỏ,
+
+110
+00:07:18,066 --> 00:07:21,460
+vận tốc ở đường ra tăng cao với đỉnh muộn. Phổi trong.
+
+111
+00:07:21,660 --> 00:07:23,090
+Quý vị làm gì tiếp?
+
+112
+00:07:23,290 --> 00:07:26,160
+Quý vị có thể tạm dừng video để suy nghĩ.
+
+113
+00:07:34,760 --> 00:07:38,677
+Đáp án là C. Đây là tắc đường ra thất trái động. Tim càng bóp mạnh,
+
+114
+00:07:38,527 --> 00:07:44,750
+càng rỗng thì đường ra càng hẹp. Vì vậy dobutamine và mọi thuốc tăng co bóp là chống chỉ định trong lúc này.
+
+115
+00:07:44,950 --> 00:07:49,695
+Ngừng dobutamine, truyền dịch từng lượng nhỏ và đánh giá lại, bớt catecholamine,
+
+116
+00:07:49,545 --> 00:07:54,462
+cân nhắc vasopressin để giữ huyết áp mà không kích thích tim. Một số nghiên cứu gặp
+
+117
+00:07:54,312 --> 00:07:56,701
+hiện tượng này ở 22 đến 30% người bệnh,
+
+118
+00:07:56,551 --> 00:08:00,090
+nên hãy nghĩ tới nó mỗi khi tăng thuốc mà huyết áp lại tụt.
+
+119
+00:08:01,540 --> 00:08:04,570
+Tóm lại. Huyết áp đạt đích chưa phải tưới máu đạt đích.
+
+120
+00:08:04,770 --> 00:08:09,960
+Siêu âm lại sau khi đã có vận mạch, và nhìn VTI chứ không chỉ nhìn LVEF.
+
+121
+00:08:10,160 --> 00:08:11,294
+Gọi tên kiểu hình,
+
+122
+00:08:11,144 --> 00:08:16,870
+vì mỗi kiểu có một việc phải làm và một việc phải tránh. Còn các chỉ dấu tim chỉ để theo dõi xu hướng.
+
+123
+00:08:17,070 --> 00:08:21,783
+Ở phần hai, ta sẽ bàn khi nào mở dobutamine, vì sao không dùng chẹn beta thường quy,
+
+124
+00:08:21,633 --> 00:08:24,661
+và xử trí rung nhĩ mới. Nội dung này dùng để học tập,
+
+125
+00:08:24,511 --> 00:08:29,278
+không thay thế phác đồ tại đơn vị và phán đoán lâm sàng của quý đồng nghiệp. Xin chào
+
+126
+00:08:29,128 --> 00:08:31,940
+và hẹn gặp lại quý vị tại Thư Viện Y Khoa Online.

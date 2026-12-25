@@ -1,0 +1,483 @@
+1
+00:00:04,900 --> 00:00:08,933
+Thưa quý đồng nghiệp, ở phần một, ta đã siêu âm lại sau khi huyết áp đạt đích,
+
+2
+00:00:08,783 --> 00:00:11,770
+và thấy quả tim bóp kém. Vậy có mở dobutamine ngay không?
+
+3
+00:00:11,970 --> 00:00:16,440
+Chưa. Trước khi mở, phải đủ ba điều kiện. Khi đã mở, phải đo trước và đo sau.
+
+4
+00:00:16,640 --> 00:00:20,829
+Và nếu không có đáp ứng thì phải biết ngừng. Phần này đi qua thuốc tăng co bóp,
+
+5
+00:00:20,679 --> 00:00:23,590
+chẹn beta, rung nhĩ mới, và hỗ trợ tuần hoàn bằng máy.
+
+6
+00:00:25,040 --> 00:00:30,503
+Hướng dẫn Surviving Sepsis 2026 gợi ý dùng thuốc tăng co bóp khi có đủ ba điều kiện:
+
+7
+00:00:30,353 --> 00:00:34,805
+có rối loạn chức năng tim, còn giảm tưới máu kéo dài, và đã đủ dịch,
+
+8
+00:00:34,655 --> 00:00:38,790
+đủ huyết áp. Đây là khuyến cáo có điều kiện, chứng cứ rất thấp.
+
+9
+00:00:38,990 --> 00:00:42,135
+Nghĩa là LVEF thấp mà đầu chi đã ấm, lactate đang giảm,
+
+10
+00:00:41,985 --> 00:00:44,149
+thì chưa cần. Ta điều trị người bệnh,
+
+11
+00:00:43,999 --> 00:00:49,540
+không điều trị phân suất tống máu. Còn khi có tắc đường ra thất trái động thì tuyệt đối không dùng.
+
+12
+00:00:49,740 --> 00:00:55,570
+Có hai cách. Một là thêm dobutamine vào noradrenalin. Hai là dùng adrenalin đơn độc.
+
+13
+00:00:57,020 --> 00:01:04,568
+Thử nghiệm CATS so sánh hai cách này ở 330 người sốc nhiễm khuẩn. Tử vong 28 ngày là 40% ở nhóm adrenalin,
+
+14
+00:01:04,418 --> 00:01:10,850
+34% ở nhóm noradrenalin có hoặc không kèm dobutamine. Khác biệt không có ý nghĩa thống kê.
+
+15
+00:01:11,050 --> 00:01:13,720
+Loạn nhịp nặng cũng tương đương. Nhưng cần nhớ,
+
+16
+00:01:13,570 --> 00:01:19,296
+adrenalin tự nó làm tăng lactate. Dùng adrenalin rồi thấy lactate tăng thì chưa chắc là tưới máu xấu đi,
+
+17
+00:01:19,146 --> 00:01:21,280
+phải nhìn thêm đầu chi và cung lượng.
+
+18
+00:01:21,480 --> 00:01:22,674
+Cách chọn thực tế:
+
+19
+00:01:22,524 --> 00:01:28,590
+người bệnh nhịp nhanh hoặc có loạn nhịp thì ưu tiên noradrenalin. Nhịp chậm thì có thể chọn adrenalin.
+
+20
+00:01:30,040 --> 00:01:35,110
+Liều cụ thể, đều truyền tĩnh mạch liên tục. Dobutamine bắt đầu 2 đến 3 µg/kg/phút,
+
+21
+00:01:34,960 --> 00:01:37,810
+chỉnh từng bước nhỏ. Khoảng liều là 2 đến 20,
+
+22
+00:01:37,660 --> 00:01:41,950
+Trường môn Tim mạch Hoa Kỳ lấy trần là 10. Không cần chỉnh theo thận.
+
+23
+00:01:42,150 --> 00:01:48,843
+Ví dụ người 60 ký, liều 2,5 µg/kg/phút, pha 250 mi li gam trong 50 mL,
+
+24
+00:01:48,693 --> 00:01:51,180
+tốc độ bơm là 1,8 mL/giờ.
+
+25
+00:01:51,380 --> 00:01:58,090
+Adrenalin từ 0,01 đến 0,5 µg/kg/phút, theo dõi lactate, đường huyết, kali và nhịp tim.
+
+26
+00:01:58,290 --> 00:02:00,516
+Milrinone 0,125 đến 0,5 µg/kg/phút,
+
+27
+00:02:00,366 --> 00:02:05,556
+không dùng liều nạp khi huyết áp thấp. Thuốc thải qua thận nên phải giảm liều khi suy
+
+28
+00:02:05,406 --> 00:02:08,403
+thận. Bằng chứng trong nhiễm khuẩn huyết rất ít,
+
+29
+00:02:08,253 --> 00:02:10,360
+nên đây chỉ là lựa chọn thay thế.
+
+30
+00:02:11,810 --> 00:02:15,906
+Quan trọng hơn liều là cách làm. Trước khi mở thuốc, ghi lại ba thứ: VTI,
+
+31
+00:02:15,756 --> 00:02:17,960
+thời gian đổ đầy mao mạch, và lactate.
+
+32
+00:02:18,160 --> 00:02:22,150
+Bắt đầu liều thấp. Sau 30 đến 60 phút, đo lại đúng ba thứ đó.
+
+33
+00:02:22,350 --> 00:02:26,088
+Tưới máu tốt lên thì giữ liều thấp nhất có tác dụng. Không tốt lên,
+
+34
+00:02:25,938 --> 00:02:29,140
+hoặc xuất hiện nhịp nhanh, tụt huyết áp, thì ngừng thuốc.
+
+35
+00:02:29,340 --> 00:02:33,730
+Đừng để thuốc chạy tiếp chỉ vì phân suất tống máu trên màn hình trông đẹp hơn.
+
+36
+00:02:35,180 --> 00:02:38,534
+Levosimendan làm sợi cơ nhạy hơn với calci,
+
+37
+00:02:38,384 --> 00:02:44,495
+trên lý thuyết rất hợp với bệnh này. Nhưng trong thử nghiệm LeoPARDS, 516 người,
+
+38
+00:02:44,345 --> 00:02:48,370
+tử vong 28 ngày là 34,5% so với 30,9%, không có lợi.
+
+39
+00:02:48,570 --> 00:02:50,294
+Nhịp nhanh trên thất nhiều hơn,
+
+40
+00:02:50,144 --> 00:02:54,560
+cai máy thở chậm hơn. Thử nghiệm có hạn chế là không chọn riêng người có suy co bóp.
+
+41
+00:02:54,760 --> 00:03:00,670
+Dù vậy, với dữ liệu hiện có, hướng dẫn năm 2026 gợi ý không dùng levosimendan.
+
+42
+00:03:02,120 --> 00:03:06,324
+Nhịp tim 130 trong sốc nhiễm khuẩn trông rất đáng lo,
+
+43
+00:03:06,174 --> 00:03:12,825
+và chẹn beta tác dụng ngắn từng rất hứa hẹn. Thử nghiệm STRESS-L ở Anh dùng landiolol
+
+44
+00:03:12,675 --> 00:03:17,720
+để đưa nhịp về 80 đến 94. Tử vong 28 ngày là 37,1% so với 25,4%.
+
+45
+00:03:17,920 --> 00:03:22,737
+Khác biệt tử vong chưa có ý nghĩa thống kê, nhưng biến cố nặng thì có:
+
+46
+00:03:22,587 --> 00:03:25,670
+25,4% so với 6,4%. Thử nghiệm phải dừng sớm.
+
+47
+00:03:25,870 --> 00:03:30,328
+Nhịp nhanh trong sốc thường là cách cơ thể giữ cung lượng. Lấy đi nhịp nhanh khi tim
+
+48
+00:03:30,178 --> 00:03:32,020
+đang yếu là lấy đi cả cung lượng.
+
+49
+00:03:33,470 --> 00:03:38,951
+Hai hướng dẫn mới nhất trả lời khác nhau. Surviving Sepsis 2026 gợi ý không dùng chẹn
+
+50
+00:03:38,801 --> 00:03:45,661
+beta để điều trị sốc nhiễm khuẩn. Hướng dẫn Nhật Bản gợi ý dùng khi nhịp nhanh kéo dài sau hồi sức ban đầu,
+
+51
+00:03:45,511 --> 00:03:46,100
+mức 2C.
+
+52
+00:03:46,300 --> 00:03:48,018
+Vì sao? Khi gộp các thử nghiệm,
+
+53
+00:03:47,868 --> 00:03:52,266
+lợi ích chủ yếu đến từ các nghiên cứu một trung tâm. Tính riêng các thử nghiệm nhiều
+
+54
+00:03:52,116 --> 00:03:56,210
+trung tâm thì không còn thấy lợi. Phía Nhật coi trọng việc giảm loạn nhịp hơn.
+
+55
+00:03:56,410 --> 00:04:00,690
+Loạt bài này chọn cách thận trọng: không dùng thường quy. Trước một nhịp nhanh,
+
+56
+00:04:00,540 --> 00:04:04,245
+hãy tìm đau, sốt, thiếu dịch, thiếu máu, ép tim, thừa catecholamine,
+
+57
+00:04:04,095 --> 00:04:07,120
+và rung nhĩ. Riêng rung nhĩ nhanh là một bài toán khác.
+
+58
+00:04:08,570 --> 00:04:13,588
+Rung nhĩ mới gặp ở khoảng 6% người nhiễm khuẩn huyết nặng theo hồ sơ hành chính,
+
+59
+00:04:13,438 --> 00:04:15,840
+các nhóm nghiên cứu khác ghi tới 22%.
+
+60
+00:04:16,040 --> 00:04:22,270
+Đột quỵ trong viện ở nhóm này là 2,6%, so với 0,69% ở người không có rung nhĩ.
+
+61
+00:04:22,470 --> 00:04:25,899
+Tin tốt là tới 83% tự trở về nhịp xoang trong 48 giờ đầu,
+
+62
+00:04:25,749 --> 00:04:31,020
+nếu nguyên nhân thúc đẩy được xử lý đúng. Vì vậy bước đầu tiên không phải là mở tủ thuốc.
+
+63
+00:04:32,470 --> 00:04:36,688
+Bước một, tìm yếu tố thúc đẩy: hạ kali, hạ magie, thiếu oxy, quá tải dịch,
+
+64
+00:04:36,538 --> 00:04:39,821
+catecholamine liều cao, đau, sốt, và một thứ rất dễ quên,
+
+65
+00:04:39,671 --> 00:04:41,580
+đầu catheter nằm trong nhĩ phải.
+
+66
+00:04:41,780 --> 00:04:45,655
+Bước hai, hỏi: có phải chính rung nhĩ gây sụp huyết động không? Nếu có,
+
+67
+00:04:45,505 --> 00:04:50,010
+sốc điện đồng bộ. Tái phát ngay là chuyện thường gặp, nên hay phải thêm amiodarone.
+
+68
+00:04:50,210 --> 00:04:50,949
+Nếu không,
+
+69
+00:04:50,799 --> 00:04:55,719
+kiểm soát tần số. Khi huyết động không ổn định hoặc phân suất tống máu giảm nặng,
+
+70
+00:04:55,569 --> 00:04:57,839
+có thể cân nhắc amiodarone, digoxin,
+
+71
+00:04:57,689 --> 00:05:04,200
+hoặc chẹn beta tác dụng rất ngắn với theo dõi sát. Tránh diltiazem và verapamil khi phân suất tống máu giảm.
+
+72
+00:05:05,650 --> 00:05:11,045
+Liều dùng. Amiodarone 150 đến 300 mi li gam, truyền tĩnh mạch trong một giờ,
+
+73
+00:05:10,895 --> 00:05:16,360
+rồi 10 đến 50 mg/giờ trong 24 giờ. Theo dõi huyết áp, khoảng QT và nhịp chậm.
+
+74
+00:05:16,560 --> 00:05:21,911
+Digoxin 0,25 đến 0,5 mi li gam tiêm tĩnh mạch chậm, nhắc lại 0,25 mỗi 6 giờ,
+
+75
+00:05:21,761 --> 00:05:25,676
+tối đa 1,5 mi li gam trong 24 giờ. Thuốc thải qua thận,
+
+76
+00:05:25,526 --> 00:05:28,550
+nên suy thận phải giảm liều và đo nồng độ.
+
+77
+00:05:28,750 --> 00:05:32,758
+Nếu dùng chung hai thuốc, amiodarone làm tăng nồng độ digoxin,
+
+78
+00:05:32,608 --> 00:05:35,620
+nên giảm liều digoxin một phần ba đến một nửa.
+
+79
+00:05:35,820 --> 00:05:36,747
+Về chống đông:
+
+80
+00:05:36,597 --> 00:05:42,185
+lợi ích phòng đột quỵ trong lúc đang nguy kịch vì nhiễm khuẩn chưa chắc chắn. Cân nhắc từng người,
+
+81
+00:05:42,035 --> 00:05:46,126
+nhất là khi tiểu cầu thấp. Nhưng nhớ ghi rung nhĩ mới vào giấy ra viện,
+
+82
+00:05:45,976 --> 00:05:48,290
+vì một phần ba đến một nửa sẽ tái phát.
+
+83
+00:05:49,740 --> 00:05:54,690
+Khi tim suy quá nặng mà thuốc không giữ nổi, còn một lựa chọn: VA-ECMO.
+
+84
+00:05:54,890 --> 00:05:57,171
+Trong nghiên cứu của Bréchot,
+
+85
+00:05:57,021 --> 00:06:03,051
+nhóm dùng máy có phân suất tống máu trung bình chỉ 17%. Sống sau 90 ngày là 60%,
+
+86
+00:06:02,901 --> 00:06:08,490
+so với 25% ở nhóm không dùng. Sau khi cân bằng hai nhóm là 51% so với 14%.
+
+87
+00:06:08,690 --> 00:06:12,730
+Nhưng đây là nghiên cứu quan sát, lấy từ các sổ bộ khác nhau,
+
+88
+00:06:12,580 --> 00:06:17,640
+nên chưa thể khẳng định. Cái giá cũng cao: chảy máu lớn 48%, cắt cụt lớn 15%.
+
+89
+00:06:17,840 --> 00:06:23,762
+Vì vậy hãy gọi trung tâm ECMO sớm khi LVEF từ 35% trở xuống, lactate từ 4 mmol/L,
+
+90
+00:06:23,612 --> 00:06:25,330
+liều thuốc tăng nhanh,
+
+91
+00:06:25,180 --> 00:06:30,105
+mà ổ nhiễm kiểm soát được. Còn nếu tim bóp tốt và chỉ có giãn mạch,
+
+92
+00:06:29,955 --> 00:06:32,100
+VA-ECMO không phải lời giải.
+
+93
+00:06:33,550 --> 00:06:36,713
+Gom hai phần về tim vào một lưu đồ. Người bệnh đủ dịch,
+
+94
+00:06:36,563 --> 00:06:40,986
+đủ huyết áp mà vẫn giảm tưới máu. Trước hết xem lại ổ nhiễm, chảy máu, ép tim,
+
+95
+00:06:40,836 --> 00:06:43,780
+tràn khí màng phổi. Rồi ghi điện tâm đồ và siêu âm.
+
+96
+00:06:43,980 --> 00:06:49,330
+Tim bóp kém, VTI dưới 14: thêm dobutamine hoặc dùng adrenalin, rồi đo lại.
+
+97
+00:06:49,530 --> 00:06:53,465
+Thất trái nhỏ, tăng động: tìm thiếu dịch, tìm tắc đường ra. Thất phải giãn:
+
+98
+00:06:53,315 --> 00:06:56,240
+ngừng truyền nhanh, chỉnh máy thở, tìm thuyên tắc phổi.
+
+99
+00:06:56,440 --> 00:06:58,633
+Tâm trương kém: ngừng truyền nhanh,
+
+100
+00:06:58,483 --> 00:07:03,070
+kiểm soát nhịp. Còn nếu tim hoàn toàn bình thường thì vấn đề nằm ở mạch máu,
+
+101
+00:07:02,920 --> 00:07:07,390
+lúc này mới là chỗ của vasopressin 0,03 đơn vị mỗi phút và hydrocortisone.
+
+102
+00:07:08,840 --> 00:07:15,499
+Trở lại người bệnh mở đầu loạt bài. Nữ 62 tuổi, 55 ký, viêm đường mật đã dẫn lưu,
+
+103
+00:07:15,349 --> 00:07:21,366
+noradrenalin 0,25 µg/kg/phút, huyết áp trung bình 68. Nhịp 128 không đều,
+
+104
+00:07:21,216 --> 00:07:27,634
+kali 3,1. Đầu chi lạnh, lactate từ 5,1 lên 5,3. LVEF lúc vào 55%, nay còn 32%,
+
+105
+00:07:27,484 --> 00:07:31,170
+VTI 10 xăng ti mét, tĩnh mạch chủ dưới giãn.
+
+106
+00:07:31,370 --> 00:07:32,800
+Bước nào hợp lý nhất?
+
+107
+00:07:33,000 --> 00:07:35,470
+Quý vị có thể tạm dừng video để suy nghĩ.
+
+108
+00:07:44,070 --> 00:07:49,294
+Đáp án là C. Tĩnh mạch chủ dưới đã giãn nên không truyền thêm. Tim đang yếu nên không
+
+109
+00:07:49,144 --> 00:07:55,740
+dùng esmolol. Nâng huyết áp cao hơn chỉ thêm gánh cho tim. Người bệnh đủ cả ba điều kiện để dùng dobutamine.
+
+110
+00:07:55,940 --> 00:07:59,493
+Bù kali, magie. Dobutamine 2,5 µg/kg/phút,
+
+111
+00:07:59,343 --> 00:08:06,299
+với 55 ký là 1,65 mL/giờ. Rung nhĩ nhanh thì amiodarone 150 mi li gam trong một giờ,
+
+112
+00:08:06,149 --> 00:08:11,403
+theo dõi sát huyết áp. Sau 45 phút, VTI lên 14, đầu chi ấm hơn,
+
+113
+00:08:11,253 --> 00:08:15,130
+lactate còn 3,9. Ta giữ liều, không tăng thêm.
+
+114
+00:08:16,580 --> 00:08:20,236
+Tóm lại. Thuốc tăng co bóp cần đủ ba điều kiện. Đo trước, đo sau,
+
+115
+00:08:20,086 --> 00:08:21,530
+không đáp ứng thì ngừng.
+
+116
+00:08:21,730 --> 00:08:25,240
+Không dùng levosimendan, không dùng chẹn beta thường quy.
+
+117
+00:08:25,440 --> 00:08:30,790
+Rung nhĩ mới thì sửa kali, magie và oxy trước. Tim suy nặng thì gọi trung tâm ECMO sớm.
+
+118
+00:08:30,990 --> 00:08:35,338
+Ở phần ba, ta rời quả tim để sang dòng máu: chấm điểm SIC và DIC,
+
+119
+00:08:35,188 --> 00:08:40,570
+và vì sao fibrinogen bình thường vẫn có thể là DIC. Nội dung này dùng để học tập,
+
+120
+00:08:40,420 --> 00:08:45,996
+không thay thế phác đồ tại đơn vị và phán đoán lâm sàng của quý đồng nghiệp. Hẹn gặp
+
+121
+00:08:45,846 --> 00:08:48,450
+lại quý vị tại Thư Viện Y Khoa Online.
