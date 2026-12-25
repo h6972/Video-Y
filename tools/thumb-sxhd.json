@@ -1,0 +1,58 @@
+[
+ {
+  "out": "thumbs/sxhd-phan-1.png",
+  "hook": "HẾT SỐT,<br>VÀO SỐC",
+  "line2": "Huyết áp 110/92?",
+  "chips": [
+   "Hiệu áp ≤ 20 mmHg",
+   "Ngày 4–6"
+  ],
+  "badge": "PHẦN 1/4",
+  "tag": "Nhận diện sốc Dengue",
+  "img": null,
+  "c": "coral",
+  "art": "<svg width=\"620\" height=\"560\" viewBox=\"0 0 620 560\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M70 130 C230 130 330 145 420 190 S540 330 570 420\" fill=\"none\" stroke=\"#fb7185\" stroke-width=\"16\" stroke-linecap=\"round\"/><path d=\"M70 380 C220 350 320 280 410 250 S540 380 570 480\" fill=\"none\" stroke=\"#60a5fa\" stroke-width=\"16\" stroke-linecap=\"round\"/><path d=\"M400 192 V244\" stroke=\"#fbbf24\" stroke-width=\"10\"/><circle cx=\"400\" cy=\"218\" r=\"78\" fill=\"none\" stroke=\"#fbbf24\" stroke-width=\"9\"/><text x=\"80\" y=\"100\" font-family=\"Inter, Arial\" font-weight=\"800\" font-size=\"44\" fill=\"#fb7185\">110</text><text x=\"80\" y=\"440\" font-family=\"Inter, Arial\" font-weight=\"800\" font-size=\"44\" fill=\"#60a5fa\">92</text><text x=\"330\" y=\"105\" font-family=\"Inter, Arial\" font-weight=\"800\" font-size=\"58\" fill=\"#fbbf24\">18</text></svg>"
+ },
+ {
+  "out": "thumbs/sxhd-phan-2.png",
+  "hook": "TRUYỀN<br>BAO NHIÊU?",
+  "line2": "Hematocrit chỉ đường",
+  "chips": [
+   "15 ml/kg giờ đầu",
+   "QĐ 3848/2026"
+  ],
+  "badge": "PHẦN 2/4",
+  "tag": "Dịch chống sốc Dengue",
+  "img": null,
+  "c": "teal",
+  "art": "<svg width=\"620\" height=\"560\" viewBox=\"0 0 620 560\" xmlns=\"http://www.w3.org/2000/svg\"><g fill=\"rgba(45,212,191,.22)\" stroke=\"#2dd4bf\" stroke-width=\"6\"><rect x=\"70\" y=\"80\" width=\"110\" height=\"400\" rx=\"12\"/><rect x=\"195\" y=\"200\" width=\"110\" height=\"280\" rx=\"12\"/><rect x=\"320\" y=\"310\" width=\"110\" height=\"170\" rx=\"12\"/><rect x=\"445\" y=\"400\" width=\"110\" height=\"80\" rx=\"12\"/></g><g font-family=\"Inter, Arial\" font-weight=\"800\" font-size=\"52\" fill=\"#fff\" text-anchor=\"middle\"><text x=\"125\" y=\"300\">15</text><text x=\"250\" y=\"355\">10</text><text x=\"375\" y=\"412\">6</text><text x=\"500\" y=\"456\">3</text></g><g transform=\"translate(420,150) scale(1.2)\"><path d=\"M0 -70 C28 -28 46 -4 46 24 A46 46 0 0 1 -46 24 C-46 -4 -28 -28 0 -70 Z\" fill=\"#60a5fa\"/></g><g transform=\"translate(530,230) scale(0.7)\"><path d=\"M0 -70 C28 -28 46 -4 46 24 A46 46 0 0 1 -46 24 C-46 -4 -28 -28 0 -70 Z\" fill=\"#60a5fa\"/></g></svg>"
+ },
+ {
+  "out": "thumbs/sxhd-phan-3.png",
+  "hook": "DỪNG<br>LẠI!",
+  "line2": "Chảy máu · quá tải",
+  "chips": [
+   "4 câu hỏi",
+   "Vận mạch"
+  ],
+  "badge": "PHẦN 3/4",
+  "tag": "Khi dịch không đủ",
+  "img": null,
+  "c": "coral",
+  "art": "<svg width=\"620\" height=\"560\" viewBox=\"0 0 620 560\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M210 30 H410 L550 170 V370 L410 510 H210 L70 370 V170 Z\" fill=\"#e11d48\" stroke=\"#fff\" stroke-width=\"14\" stroke-linejoin=\"round\"/><g transform=\"translate(310,235) scale(2.1)\"><path d=\"M0 -70 C28 -28 46 -4 46 24 A46 46 0 0 1 -46 24 C-46 -4 -28 -28 0 -70 Z\" fill=\"#fff\"/></g><text x=\"310\" y=\"440\" text-anchor=\"middle\" font-family=\"Inter, Arial\" font-weight=\"800\" font-size=\"58\" fill=\"#fff\">40 ml/kg</text></svg>"
+ },
+ {
+  "out": "thumbs/sxhd-phan-4.png",
+  "hook": "QUA SỐC,<br>CHƯA XONG",
+  "line2": "Suy tạng · cơ địa",
+  "chips": [
+   "Điểm DDIS",
+   "Thực bào máu"
+  ],
+  "badge": "PHẦN 4/4",
+  "tag": "Sốc Dengue người lớn",
+  "img": null,
+  "c": "amber",
+  "art": "<svg width=\"620\" height=\"560\" viewBox=\"0 0 620 560\" xmlns=\"http://www.w3.org/2000/svg\"><g font-family=\"Inter, Arial\" font-weight=\"800\" font-size=\"40\" text-anchor=\"middle\"><circle cx=\"190\" cy=\"150\" r=\"108\" fill=\"rgba(251,191,36,.2)\" stroke=\"#fbbf24\" stroke-width=\"9\"/><text x=\"190\" y=\"164\" fill=\"#fff\">GAN</text><circle cx=\"440\" cy=\"150\" r=\"108\" fill=\"rgba(96,165,250,.2)\" stroke=\"#60a5fa\" stroke-width=\"9\"/><text x=\"440\" y=\"164\" fill=\"#fff\">THẬN</text><circle cx=\"190\" cy=\"400\" r=\"108\" fill=\"rgba(251,113,133,.2)\" stroke=\"#fb7185\" stroke-width=\"9\"/><text x=\"190\" y=\"414\" fill=\"#fff\">TIM</text><circle cx=\"440\" cy=\"400\" r=\"108\" fill=\"rgba(45,212,191,.2)\" stroke=\"#2dd4bf\" stroke-width=\"9\"/><text x=\"440\" y=\"414\" fill=\"#fff\">MÁU</text></g></svg>"
+ }
+]
