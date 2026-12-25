@@ -1,0 +1,42 @@
+{
+ "petechiae.jpg": {
+  "title": "File:Erythema with petechiae on patient with dengue fever.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Erythema_with_petechiae_on_patient_with_dengue_fever.jpg",
+  "license": "CC BY 3.0",
+  "artist": "Emy Abi Thomas, Mary John,1 and Bimal Kanish",
+  "w": 565,
+  "h": 417
+ },
+ "recovery-rash.jpg": {
+  "title": "File:Dengue recovery rash (White islands in red sea).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Dengue_recovery_rash_(White_islands_in_red_sea).jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Ranjan Premaratna. Professor in medicine. Department of medicine. University of kelaniya. Sri Lanka.",
+  "w": 1011,
+  "h": 768
+ },
+ "ascites-us.jpg": {
+  "title": "File:Ascites ultrasound 2.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Ascites_ultrasound_2.JPG",
+  "license": "CC BY 3.0",
+  "artist": "Samir",
+  "w": 629,
+  "h": 484
+ },
+ "oximeter.jpg": {
+  "title": "File:Pulox Pulse Oximeter.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Pulox_Pulse_Oximeter.JPG",
+  "license": "CC0",
+  "artist": "Stefan Bellini",
+  "w": 3513,
+  "h": 2649
+ },
+ "aedes.jpg": {
+  "title": "File:Aedes aegypti CDC9176.tif",
+  "page": "https://commons.wikimedia.org/wiki/File:Aedes_aegypti_CDC9176.tif",
+  "license": "Public domain",
+  "artist": "James Gathany",
+  "w": 3240,
+  "h": 2296
+ }
+}
