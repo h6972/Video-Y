@@ -1,0 +1,72 @@
+[
+ {
+  "out": "thumbs/bcs-phan-1.png",
+  "hook": "MAP ĐẠT,<br>TIM YẾU?",
+  "line2": "Bệnh cơ tim nhiễm khuẩn",
+  "chips": [
+   "Siêu âm lại sau vận mạch",
+   "VTI < 14 cm"
+  ],
+  "badge": "PHẦN 1/5",
+  "tag": "Siêu âm tim",
+  "img": null,
+  "c": "coral",
+  "art": "<svg width=\"620\" height=\"560\" viewBox=\"0 0 620 560\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M290 480 C120 360 70 270 100 190 C130 115 235 110 290 200 C345 110 450 115 480 190 C510 270 460 360 290 480 Z\" fill=\"rgba(225,29,72,.22)\" stroke=\"#fda4af\" stroke-width=\"10\" stroke-linejoin=\"round\"/><polyline points=\"60,310 200,310 225,280 250,340 280,220 310,390 335,310 520,310\" fill=\"none\" stroke=\"#fcd34d\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"490\" cy=\"140\" r=\"100\" fill=\"#e11d48\" stroke=\"#fff\" stroke-width=\"6\"/><text x=\"490\" y=\"162\" text-anchor=\"middle\" font-family=\"Inter, Arial\" font-weight=\"800\" font-size=\"62\" fill=\"#fff\">VTI</text></svg>"
+ },
+ {
+  "out": "thumbs/bcs-phan-2.png",
+  "hook": "TIM YẾU,<br>THÊM GÌ?",
+  "line2": "Dobutamine · rung nhĩ",
+  "chips": [
+   "Đủ ba điều kiện",
+   "Không đáp ứng: ngừng"
+  ],
+  "badge": "PHẦN 2/5",
+  "tag": "Điều trị tim",
+  "img": null,
+  "c": "teal",
+  "art": "<svg width=\"620\" height=\"560\" viewBox=\"0 0 620 560\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M290 480 C120 360 70 270 100 190 C130 115 235 110 290 200 C345 110 450 115 480 190 C510 270 460 360 290 480 Z\" fill=\"rgba(225,29,72,.22)\" stroke=\"#fda4af\" stroke-width=\"10\" stroke-linejoin=\"round\"/><path d=\"M290 200 C250 265 225 300 225 335 A65 65 0 0 0 355 335 C355 300 330 265 290 200 Z\" fill=\"rgba(20,184,166,.35)\" stroke=\"#5eead4\" stroke-width=\"9\" stroke-linejoin=\"round\"/><circle cx=\"490\" cy=\"140\" r=\"100\" fill=\"#0f766e\" stroke=\"#fff\" stroke-width=\"6\"/><text x=\"490\" y=\"158\" text-anchor=\"middle\" font-family=\"Inter, Arial\" font-weight=\"800\" font-size=\"52\" fill=\"#fff\">3 ĐK</text></svg>"
+ },
+ {
+  "out": "thumbs/bcs-phan-3.png",
+  "hook": "VẪN LÀ<br>DIC!",
+  "line2": "Fibrinogen bình thường",
+  "chips": [
+   "Độ nhạy chỉ 28%",
+   "Tìm ổ nhiễm trước"
+  ],
+  "badge": "PHẦN 3/5",
+  "tag": "SIC · DIC",
+  "img": null,
+  "c": "amber",
+  "art": "<svg width=\"620\" height=\"560\" viewBox=\"0 0 620 560\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M60 200 C200 260 330 180 520 330\" fill=\"none\" stroke=\"#fcd34d\" stroke-width=\"7\" stroke-linecap=\"round\" opacity=\".85\"/><path d=\"M70 400 C200 300 340 420 520 260\" fill=\"none\" stroke=\"#fcd34d\" stroke-width=\"7\" stroke-linecap=\"round\" opacity=\".85\"/><path d=\"M120 140 C180 260 200 380 170 500\" fill=\"none\" stroke=\"#fcd34d\" stroke-width=\"7\" stroke-linecap=\"round\" opacity=\".85\"/><path d=\"M330 170 C300 290 380 390 360 510\" fill=\"none\" stroke=\"#fcd34d\" stroke-width=\"7\" stroke-linecap=\"round\" opacity=\".85\"/><path d=\"M60 300 C220 330 380 270 530 420\" fill=\"none\" stroke=\"#fcd34d\" stroke-width=\"7\" stroke-linecap=\"round\" opacity=\".85\"/><circle cx=\"150\" cy=\"260\" r=\"48\" fill=\"rgba(225,29,72,.55)\" stroke=\"#fda4af\" stroke-width=\"7\"/><circle cx=\"150\" cy=\"260\" r=\"19\" fill=\"rgba(0,0,0,.18)\"/><circle cx=\"290\" cy=\"350\" r=\"56\" fill=\"rgba(225,29,72,.55)\" stroke=\"#fda4af\" stroke-width=\"7\"/><circle cx=\"290\" cy=\"350\" r=\"22\" fill=\"rgba(0,0,0,.18)\"/><circle cx=\"420\" cy=\"440\" r=\"46\" fill=\"rgba(225,29,72,.55)\" stroke=\"#fda4af\" stroke-width=\"7\"/><circle cx=\"420\" cy=\"440\" r=\"18\" fill=\"rgba(0,0,0,.18)\"/><circle cx=\"230\" cy=\"460\" r=\"40\" fill=\"rgba(225,29,72,.55)\" stroke=\"#fda4af\" stroke-width=\"7\"/><circle cx=\"230\" cy=\"460\" r=\"16\" fill=\"rgba(0,0,0,.18)\"/><circle cx=\"420\" cy=\"300\" r=\"38\" fill=\"rgba(225,29,72,.55)\" stroke=\"#fda4af\" stroke-width=\"7\"/><circle cx=\"420\" cy=\"300\" r=\"15\" fill=\"rgba(0,0,0,.18)\"/><circle cx=\"490\" cy=\"140\" r=\"100\" fill=\"#d97706\" stroke=\"#fff\" stroke-width=\"6\"/><text x=\"490\" y=\"162\" text-anchor=\"middle\" font-family=\"Inter, Arial\" font-weight=\"800\" font-size=\"62\" fill=\"#fff\">28%</text></svg>"
+ },
+ {
+  "out": "thumbs/bcs-phan-4.png",
+  "hook": "MŨI TÍM,<br>CÒN VÀI GIỜ",
+  "line2": "Ban xuất huyết tối cấp",
+  "chips": [
+   "Lactate 9, huyết áp đẹp",
+   "HIT · TTP"
+  ],
+  "badge": "PHẦN 4/5",
+  "tag": "Giảm tiểu cầu",
+  "img": null,
+  "c": "violet",
+  "art": "<svg width=\"620\" height=\"560\" viewBox=\"0 0 620 560\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M130 210 C190 170 230 250 200 300 C160 340 90 290 130 210\" fill=\"none\" stroke=\"#c084fc\" stroke-width=\"13\" stroke-linecap=\"round\" opacity=\".9\"/><path d=\"M200 300 C260 260 330 300 310 370 C260 420 180 380 200 300\" fill=\"none\" stroke=\"#c084fc\" stroke-width=\"13\" stroke-linecap=\"round\" opacity=\".9\"/><path d=\"M310 370 C370 330 440 380 410 450 C350 500 290 440 310 370\" fill=\"none\" stroke=\"#c084fc\" stroke-width=\"13\" stroke-linecap=\"round\" opacity=\".9\"/><path d=\"M290 180 C350 160 390 230 350 280 C300 300 260 230 290 180\" fill=\"none\" stroke=\"#c084fc\" stroke-width=\"13\" stroke-linecap=\"round\" opacity=\".9\"/><path d=\"M350 280 C410 260 470 310 440 360\" fill=\"none\" stroke=\"#c084fc\" stroke-width=\"13\" stroke-linecap=\"round\" opacity=\".9\"/><circle cx=\"490\" cy=\"140\" r=\"100\" fill=\"#7c3aed\" stroke=\"#fff\" stroke-width=\"6\"/><text x=\"490\" y=\"160\" text-anchor=\"middle\" font-family=\"Inter, Arial\" font-weight=\"800\" font-size=\"58\" fill=\"#fff\">GẤP</text></svg>"
+ },
+ {
+  "out": "thumbs/bcs-phan-5.png",
+  "hook": "QUA SỐC,<br>CHƯA TỈNH?",
+  "line2": "Não · gan · ruột · cơ",
+  "chips": [
+   "Cefepime và giật cơ",
+   "Giấy ra viện 6 dòng"
+  ],
+  "badge": "PHẦN 5/5",
+  "tag": "Sau sốc",
+  "img": null,
+  "c": "blue",
+  "art": "<svg width=\"620\" height=\"560\" viewBox=\"0 0 620 560\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"110\" y=\"110\" width=\"330\" height=\"410\" rx=\"22\" fill=\"rgba(255,255,255,.12)\" stroke=\"#e2e8f0\" stroke-width=\"9\"/><polyline points=\"150,180 168,198 200,162\" fill=\"none\" stroke=\"#5eead4\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"235\" y1=\"180\" x2=\"400\" y2=\"180\" stroke=\"#e2e8f0\" stroke-width=\"10\" stroke-linecap=\"round\"/><polyline points=\"150,260 168,278 200,242\" fill=\"none\" stroke=\"#5eead4\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"235\" y1=\"260\" x2=\"400\" y2=\"260\" stroke=\"#e2e8f0\" stroke-width=\"10\" stroke-linecap=\"round\"/><polyline points=\"150,340 168,358 200,322\" fill=\"none\" stroke=\"#5eead4\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"235\" y1=\"340\" x2=\"400\" y2=\"340\" stroke=\"#e2e8f0\" stroke-width=\"10\" stroke-linecap=\"round\"/><polyline points=\"150,420 168,438 200,402\" fill=\"none\" stroke=\"#5eead4\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"235\" y1=\"420\" x2=\"400\" y2=\"420\" stroke=\"#e2e8f0\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"490\" cy=\"140\" r=\"100\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"6\"/><text x=\"490\" y=\"156\" text-anchor=\"middle\" font-family=\"Inter, Arial\" font-weight=\"800\" font-size=\"46\" fill=\"#fff\">6 dòng</text></svg>"
+ }
+]

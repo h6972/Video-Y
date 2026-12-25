@@ -1,0 +1,1011 @@
+{
+ "title": "Biến chứng của nhiễm khuẩn huyết – Phần 1: Tim: siêu âm và bốn kiểu hình",
+ "theme": "benh-hoc",
+ "tts": "vieneu",
+ "vieneu": {
+  "voice": "Adam"
+ },
+ "voice": "vi-VN-NamMinhNeural",
+ "rate": "-8%",
+ "series": "THƯ VIỆN Y KHOA ONLINE",
+ "subtitle": "Bệnh học Hồi sức cấp cứu",
+ "part": "Biến chứng của nhiễm khuẩn huyết · Phần 1/5",
+ "source_short": "Nguồn: SSC 2026 · J-SSCG 2024 · ISTH 2025 · ISTH 2019 · BCSH 2009 · ACC/AHA 2023 · ESC 2024",
+ "sign": "Thư Viện Y Khoa Online",
+ "lexicon": {
+  "dexmedetomidine": "đếch me đê tô mi đin",
+  "tranexamic acid": "tra nê xa mích",
+  "thrombomodulin": "thrôm bô mô đu lin",
+  "hydrocortisone": "hy đrô cooc ti dôn",
+  "PROWESS-SHOCK": "prao ét sốc",
+  "catecholamine": "ca tê cô la min",
+  "đơn vị/kg/giờ": "đơn vị mỗi ký mỗi giờ",
+  "levosimendan": "lê vô xi men đan",
+  "antithrombin": "an ti thrôm bin",
+  "pantoprazole": "pan tô pra dôn",
+  "vasopressin": "va dô prét xin",
+  "dobutamine": "đô bu ta min",
+  "amiodarone": "a mi ô đa rôn",
+  "enoxaparin": "ê nốc xa pa rin",
+  "fibrinogen": "phi bri nô gen",
+  "glycocalyx": "gờ li cô ca lích",
+  "µg/kg/phút": "mi crô gam mỗi ký mỗi phút",
+  "Takotsubo": "ta cô xu bô",
+  "NT-proBNP": "en tê prô bê en pê",
+  "KyberSept": "kai bơ xép",
+  "milrinone": "min ri nôn",
+  "landiolol": "lan đi ô lôn",
+  "diltiazem": "đin ti a dem",
+  "verapamil": "vê ra pa min",
+  "midazolam": "mi đa dô lam",
+  "corticoid": "cooc ti cô ít",
+  "creatinin": "crê a ti nin",
+  "bilirubin": "bi li ru bin",
+  "đơn vị/kg": "đơn vị mỗi ký",
+  "ADAMTS13": "a đam tê ét mười ba",
+  "LeoPARDS": "lê ô pát",
+  "STRESS-L": "xtrét eo",
+  "cefepime": "xê phê pim",
+  "propofol": "prô pô phôn",
+  "thrombin": "thrôm bin",
+  "cortisol": "cooc ti dôn",
+  "troponin": "trô pô nin",
+  "ACC/AHA": "a xê xê, a hát a",
+  "VA-ECMO": "ếch mô tĩnh mạch động mạch",
+  "D-dimer": "đê đai mơ",
+  "anti-Xa": "an ti mười a",
+  "SCARLET": "xca lét",
+  "PROWESS": "prao ét",
+  "Bréchot": "brê sô",
+  "CAM-ICU": "cam ai xi u",
+  "digoxin": "đi gô xin",
+  "esmolol": "ét mô lôn",
+  "heparin": "hê pa rin",
+  "lactate": "lắc tát",
+  "mg/ngày": "mi li gam mỗi ngày",
+  "J-SSCG": "hướng dẫn Nhật Bản",
+  "JAAM-2": "giam hai",
+  "REVISE": "ri vai",
+  "fibrin": "phi brin",
+  "mL/giờ": "mi li lít mỗi giờ",
+  "mg/giờ": "mi li gam mỗi giờ",
+  "mmol/L": "mi li mol mỗi lít",
+  "TAPSE": "táp xi",
+  "PACER": "pây xơ",
+  "PADIS": "pa đít",
+  "IU/kg": "đơn vị quốc tế mỗi ký",
+  "mL/kg": "mi li lít mỗi ký",
+  "mg/dL": "mi li gam mỗi đề xi lít",
+  "cmH₂O": "xăng ti mét nước",
+  "ISTH": "i ét tê hát",
+  "BCSH": "bê xê ét hát",
+  "ECMO": "ếch mô",
+  "LVEF": "phân suất tống máu",
+  "aPTT": "a pê tê tê",
+  "SOFA": "sô pha",
+  "CATS": "cát",
+  "Geri": "giê ri",
+  "mmHg": "mi li mét thuỷ ngân",
+  "SSC": "ét ét xê",
+  "ESC": "e ét xê",
+  "VTI": "vê tê i",
+  "SIC": "ét i xê",
+  "DIC": "đê i xê",
+  "INR": "i en rờ",
+  "HIT": "hít",
+  "TTP": "tê tê pê",
+  "g/L": "gam mỗi lít",
+  " mg": " mi li gam",
+  " cm": " xăng ti mét",
+  "4T": "bốn tê",
+  "IU": "đơn vị quốc tế",
+  "mL": "mi li lít"
+ },
+ "brand": {
+  "next": "Phần 2: Tim: thuốc, rung nhĩ mới, ECMO"
+ },
+ "rail": [
+  {
+   "k": "tim",
+   "t": "Tim: siêu âm"
+  },
+  {
+   "k": "dt",
+   "t": "Tim: điều trị"
+  },
+  {
+   "k": "dic",
+   "t": "SIC và DIC"
+  },
+  {
+   "k": "tc",
+   "t": "Tiểu cầu, ban tối cấp"
+  },
+  {
+   "k": "tang",
+   "t": "Não, gan, ruột, cơ"
+  },
+  {
+   "k": "sau",
+   "t": "Sau ra viện"
+  }
+ ],
+ "scenes": [
+  {
+   "layout": "title",
+   "chapter": "Mở đầu",
+   "kicker": "BIẾN CHỨNG NHIỄM KHUẨN HUYẾT · PHẦN 1/5",
+   "title": "Huyết áp đạt,<br>tưới máu chưa",
+   "subtitle": "Bệnh cơ tim nhiễm khuẩn: siêu âm và bốn kiểu hình",
+   "badges": [
+    {
+     "t": "MAP 68 mmHg",
+     "c": "teal",
+     "at": 0
+    },
+    {
+     "t": "Lactate 5,3",
+     "c": "coral",
+     "at": 0
+    },
+    {
+     "t": "Siêu âm lại",
+     "c": "amber",
+     "at": 2
+    }
+   ],
+   "note": "SSC 2026 · Sato, CHEST 2025 · đồng thuận siêu âm Ý 2025<br>Geri 2019 · Hollenberg · Zakynthinos",
+   "note_at": 2,
+   "lines": [
+    "Thưa quý đồng nghiệp, một người bệnh sốc nhiễm khuẩn, đã dẫn lưu ổ nhiễm, đã đủ dịch. Huyết áp trung bình 68, đạt đích. Nhưng đầu chi vẫn lạnh, lactate vẫn 5,3.",
+    "Ta tăng noradrenalin tiếp, truyền thêm dịch, hay dừng lại để nhìn quả tim?",
+    "Đây là loạt năm phần về biến chứng của nhiễm khuẩn huyết. Hai phần đầu dành cho tim. Phần này trả lời hai câu hỏi: khi nào phải siêu âm lại, và nhìn thấy gì thì làm gì."
+   ],
+   "id": "s01"
+  },
+  {
+   "layout": "flow",
+   "rail": "tim",
+   "chapter": "Khung chung",
+   "title": "Một tạng xấu đi: hỏi ba câu trước khi thêm thuốc",
+   "ref": "Tổng hợp từ Oh 2026, ch. 16 · không phải hình gốc",
+   "nodes": [
+    {
+     "id": "s",
+     "t": "Tạng mới suy, hoặc suy thêm",
+     "d": "sau 24–48 giờ điều trị",
+     "x": 246,
+     "y": 330,
+     "w": 397,
+     "h": 150,
+     "c": "coral",
+     "at": 0
+    },
+    {
+     "id": "a",
+     "t": "Ổ nhiễm đã giải quyết chưa?",
+     "d": "dẫn lưu, cắt lọc, rút catheter",
+     "x": 812,
+     "y": 130,
+     "w": 453,
+     "h": 130,
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "id": "b",
+     "t": "Kháng sinh đúng và đủ chưa?",
+     "d": "phổ, liều, thời điểm",
+     "x": 812,
+     "y": 330,
+     "w": 453,
+     "h": 130,
+     "c": "blue",
+     "at": 1
+    },
+    {
+     "id": "c",
+     "t": "Tưới máu đủ chưa?",
+     "d": "không chỉ nhìn huyết áp",
+     "x": 812,
+     "y": 530,
+     "w": 453,
+     "h": 130,
+     "c": "teal",
+     "at": 1
+    },
+    {
+     "id": "t",
+     "t": "Tim",
+     "d": "chủ đề hôm nay",
+     "x": 1322,
+     "y": 530,
+     "w": 246,
+     "h": 130,
+     "c": "violet",
+     "at": 2
+    }
+   ],
+   "edges": [
+    {
+     "a": "s",
+     "b": "a",
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "a": "s",
+     "b": "b",
+     "c": "blue",
+     "at": 1
+    },
+    {
+     "a": "s",
+     "b": "c",
+     "c": "teal",
+     "at": 1
+    },
+    {
+     "a": "c",
+     "b": "t",
+     "c": "violet",
+     "at": 2
+    }
+   ],
+   "lines": [
+    "Trước hết là khung nhìn chung cho cả loạt. Khi một tạng mới suy, hoặc suy thêm sau 24 đến 48 giờ điều trị, đừng vội thêm thuốc cho riêng tạng đó.",
+    "Hãy hỏi ba câu. Ổ nhiễm đã được giải quyết chưa? Kháng sinh có đúng và đủ không? Tưới máu có đủ không? Biến chứng cơ quan rất thường là dấu hiệu của một nguyên nhân chưa được xử lý.",
+    "Với câu hỏi thứ ba, quả tim là nơi hay bị bỏ quên, vì con số huyết áp trông đã đẹp."
+   ],
+   "id": "s02"
+  },
+  {
+   "layout": "stats",
+   "rail": "tim",
+   "chapter": "Thường gặp đến đâu",
+   "title": "Mỗi con số đi kèm một định nghĩa",
+   "ref": "Hasegawa, phân tích gộp 16 nghiên cứu, 2132 người · Sato, CHEST 2025 · Hollenberg",
+   "tiles": [
+    {
+     "tag": "LVEF GIẢM MỚI",
+     "v": 20,
+     "suf": "%",
+     "l": "trong 72 giờ đầu",
+     "d": "khoảng tin cậy 16–25%",
+     "c": "coral",
+     "at": 0
+    },
+    {
+     "tag": "TÂM TRƯƠNG",
+     "v": 48,
+     "pre": "~",
+     "suf": "%",
+     "l": "rối loạn tâm trương",
+     "d": "các nghiên cứu: 20–57%",
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "tag": "THẤT PHẢI",
+     "v": 35,
+     "pre": "~",
+     "suf": "%",
+     "l": "tổn thương thất phải",
+     "d": "tuỳ thông số dùng để định nghĩa",
+     "c": "violet",
+     "at": 1
+    }
+   ],
+   "note": {
+    "t": "LVEF giảm mới: odds tử vong ngắn hạn gấp 2,3 lần (1,43–3,69); hiệu chỉnh sai lệch công bố còn 1,72",
+    "at": 2,
+    "c": "blue"
+   },
+   "lines": [
+    "Bệnh cơ tim nhiễm khuẩn chưa có định nghĩa được cả thế giới thống nhất. Nếu lấy tiêu chí LVEF giảm mới trong 72 giờ, tỷ lệ gộp là 20%.",
+    "Nếu tính rối loạn tâm trương thì gần một nửa. Tính tổn thương thất phải thì khoảng một phần ba. Có bài báo ghi 10%, có bài ghi 70%, chỉ vì mỗi nơi đo một kiểu.",
+    "Điểm chung là tiên lượng xấu hơn. Người có LVEF giảm mới có tỷ số chênh tử vong ngắn hạn là 2,3, sau khi hiệu chỉnh sai lệch công bố còn khoảng 1,7."
+   ],
+   "id": "s03"
+  },
+  {
+   "layout": "pathway",
+   "rail": "tim",
+   "chapter": "Cơ chế",
+   "title": "Tim yếu không phải vì tắc mạch vành",
+   "ref": "Hollenberg, tr. 424–431 · Zakynthinos, tr. 4–7 · vẽ lại, không phải hình gốc",
+   "steps": [
+    {
+     "n": "VIÊM",
+     "t": "Chất ức chế cơ tim",
+     "d": "TNF, interleukin 1 beta, NO lưu hành trong máu",
+     "at": 0,
+     "c": "coral"
+    },
+    {
+     "n": "THỤ THỂ",
+     "t": "Đường beta kém đáp ứng",
+     "d": "sợi cơ giảm nhạy với calci",
+     "at": 1,
+     "c": "violet"
+    },
+    {
+     "n": "NĂNG LƯỢNG",
+     "t": "Ty thể rối loạn",
+     "d": "tế bào “ngủ đông”, chưa chết",
+     "at": 2,
+     "c": "blue"
+    },
+    {
+     "n": "PHÙ",
+     "t": "Cơ tim ngấm nước",
+     "d": "thêm một lý do không quá tải dịch",
+     "at": 3,
+     "c": "amber"
+    }
+   ],
+   "lines": [
+    "Vì sao tim yếu đi? Không phải do tắc mạch vành: lưu lượng vành vẫn được bảo tồn. Trong máu người bệnh có những chất ức chế cơ tim, như yếu tố hoại tử u, interleukin và nitric oxide.",
+    "Thụ thể beta giảm và kém đáp ứng, sợi cơ giảm nhạy với calci. Vì vậy có khi ta truyền dobutamine mà tim không trả lời.",
+    "Ty thể rối loạn, có giả thuyết cho rằng tế bào cơ tim tạm ngủ đông để sống sót. Chức năng tim có thể hồi phục, thường trong 7 đến 10 ngày.",
+    "Và cơ tim phù. Trong thực nghiệm, nước trong cơ tim tăng 3,5% có thể làm giảm cung lượng tới 40%. Đây là thêm một lý do để không truyền dịch quá tay."
+   ],
+   "id": "s04"
+  },
+  {
+   "layout": "curve",
+   "rail": "tim",
+   "chapter": "Vận mạch làm lộ",
+   "title": "Siêu âm lúc vào có thể đẹp một cách giả tạo",
+   "ref": "Sato, CHEST 2025, tr. 1384 · Zakynthinos, tr. 4, 7 · minh hoạ định tính, không phải số liệu đo",
+   "xl": "Thời gian: trước → sau vận mạch",
+   "yl": "Mức thay đổi",
+   "curves": [
+    {
+     "pts": [
+      [
+       3,
+       28
+      ],
+      [
+       25,
+       30
+      ],
+      [
+       40,
+       46
+      ],
+      [
+       58,
+       68
+      ],
+      [
+       78,
+       74
+      ],
+      [
+       96,
+       75
+      ]
+     ],
+     "c": "teal",
+     "label": "Huyết áp, hậu tải",
+     "at": 0
+    },
+    {
+     "pts": [
+      [
+       3,
+       84
+      ],
+      [
+       25,
+       82
+      ],
+      [
+       40,
+       70
+      ],
+      [
+       58,
+       46
+      ],
+      [
+       78,
+       34
+      ],
+      [
+       96,
+       31
+      ]
+     ],
+     "c": "coral",
+     "label": "",
+     "at": 1
+    }
+   ],
+   "points": [
+    {
+     "x": 14,
+     "y": 83,
+     "t": "LVEF 70%",
+     "c": "coral",
+     "at": 1,
+     "dx": 14,
+     "dy": -22
+    },
+    {
+     "x": 80,
+     "y": 34,
+     "t": "LVEF 40%",
+     "c": "coral",
+     "at": 1,
+     "dx": 4,
+     "dy": 48
+    }
+   ],
+   "notes": [
+    {
+     "tag": "TRƯỚC VẬN MẠCH",
+     "t": "Mạch giãn, hậu tải thấp: tim bóp dễ, LVEF trông tốt",
+     "at": 0,
+     "c": "blue"
+    },
+    {
+     "tag": "SAU VẬN MẠCH",
+     "t": "Hậu tải trở lại: suy co bóp lộ ra",
+     "at": 1,
+     "c": "coral"
+    },
+    {
+     "tag": "TỶ LỆ PHÁT HIỆN",
+     "t": "22% ở 24 giờ → 31,8% ở 72 giờ",
+     "at": 2,
+     "c": "amber"
+    }
+   ],
+   "lines": [
+    "Đây là ý quan trọng nhất của phần này. Lúc mới vào, mạch giãn, hậu tải rất thấp, tim bóp vào khoảng trống nên phân suất tống máu trông rất tốt.",
+    "Khi noradrenalin nâng huyết áp lên, hậu tải trở lại, quả tim yếu mới lộ ra. Một ca được báo cáo có LVEF 70% trước khi dùng noradrenalin, và còn 40% sau đó. Thuốc không nhất thiết làm hại tim, nó làm lộ ra cái đã có sẵn.",
+    "Trong một nghiên cứu, tỷ lệ phát hiện tăng từ 22% ở giờ 24 lên gần 32% ở giờ 72. Vì vậy một lần siêu âm lúc vào viện không loại trừ được bệnh. Và khi đọc phân suất tống máu, hãy ghi kèm huyết áp và liều vận mạch lúc đo."
+   ],
+   "id": "s05"
+  },
+  {
+   "layout": "box",
+   "rail": "tim",
+   "chapter": "Chỉ dấu tim",
+   "title": "Troponin tăng: báo động, không phải chẩn đoán",
+   "ref": "Đồng thuận siêu âm Ý 2025, tr. 308 · Hollenberg, tr. 428 · Carbone, tr. 9",
+   "box": {
+    "tag": "TĂNG Ở GẦN NHƯ MỌI NGƯỜI",
+    "t": "NT-proBNP tăng ở <b>97,4%</b><br>Troponin tăng ở <b>84,5%</b>",
+    "at": 0,
+    "c": "coral",
+    "size": 40
+   },
+   "notes": [
+    {
+     "tag": "KHÔNG DÙNG ĐỂ",
+     "t": "Chẩn đoán bệnh cơ tim nhiễm khuẩn, hay đoán đáp ứng dịch",
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "tag": "DÙNG ĐỂ",
+     "t": "Có mốc nền, theo xu hướng",
+     "at": 2,
+     "c": "teal"
+    },
+    {
+     "tag": "TĂNG VỌT",
+     "t": "Điện tâm đồ lặp lại, siêu âm: tìm nhồi máu",
+     "at": 2,
+     "c": "blue"
+    }
+   ],
+   "lines": [
+    "Còn xét nghiệm thì sao? NT-proBNP tăng ở hơn 97% người bệnh, troponin tăng ở gần 85%.",
+    "Một xét nghiệm mà gần như ai cũng dương tính thì không chẩn đoán được gì. Peptide lợi niệu cũng không đoán được ai sẽ đáp ứng với dịch.",
+    "Giá trị của chúng là có một mốc nền để theo dõi. Nếu troponin tăng vọt, hãy ghi lại điện tâm đồ, siêu âm, và tìm nhồi máu cơ tim."
+   ],
+   "id": "s06"
+  },
+  {
+   "layout": "timeline",
+   "rail": "tim",
+   "chapter": "Ba mốc siêu âm",
+   "title": "Siêu âm tim ba lần, không phải một lần",
+   "ref": "Đồng thuận siêu âm Ý 2025, tr. 310–311 · SSC 2026, tr. 901 · ba mốc là đề xuất thực hành",
+   "events": [
+    {
+     "year": "Giờ đầu",
+     "t": "Tìm việc phải làm ngay",
+     "d": "ép tim, thất phải giãn, thất trái bóp rất kém, thiếu dịch",
+     "at": 0,
+     "c": "coral"
+    },
+    {
+     "year": "Đạt đích",
+     "t": "Ngay khi MAP đạt đích",
+     "d": "suy co bóp có lộ ra không?",
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "year": "24–72 giờ",
+     "t": "Hoặc khi có thay đổi",
+     "d": "thêm tăng co bóp, đổi máy thở, xấu đi",
+     "at": 2,
+     "c": "teal"
+    }
+   ],
+   "note": {
+    "t": "Còn giảm tưới máu dù đủ dịch và đủ huyết áp: siêu âm ngay, không chờ mốc",
+    "at": 3,
+    "c": "violet"
+   },
+   "lines": [
+    "Vậy siêu âm khi nào? Chúng tôi đề xuất ba mốc. Mốc một, trong giờ đầu, để tìm những thứ phải xử trí ngay: tràn dịch ép tim, thất phải giãn, thất trái bóp rất kém, hay đang thiếu dịch.",
+    "Mốc hai, ngay sau khi huyết áp trung bình đạt đích. Đây là mốc hay bị bỏ quên nhất, và là lúc suy co bóp lộ ra.",
+    "Mốc ba, sau 24 đến 72 giờ, hoặc bất cứ khi nào thêm thuốc tăng co bóp, đổi chế độ thở, hay người bệnh xấu đi.",
+    "Ngoài ba mốc đó, nếu đã đủ dịch, đủ huyết áp mà đầu chi vẫn lạnh, lactate không giảm, thì siêu âm ngay."
+   ],
+   "id": "s07"
+  },
+  {
+   "layout": "compare",
+   "rail": "tim",
+   "chapter": "Đo gì",
+   "title": "Bốn câu hỏi, mỗi câu một con số chính",
+   "ref": "Đồng thuận siêu âm Ý 2025, tr. 310 · Sato, CHEST 2025, tr. 1386–1387 · Zakynthinos, tr. 14–15",
+   "head": [
+    "Câu hỏi",
+    "Đo",
+    "Gợi ý bất thường"
+   ],
+   "widths": "1.1fr 1.2fr 1.7fr",
+   "rows": [
+    {
+     "cells": [
+      "<b>Thất trái bóp?</b>",
+      "LVEF",
+      "< 50% hoặc giảm > 10% so với nền · ≥ 70%: tăng động"
+     ],
+     "at": 0,
+     "c": "coral"
+    },
+    {
+     "cells": [
+      "<b>Cung lượng?</b>",
+      "VTI đường ra thất trái",
+      "<b>< 14 cm</b> (bình thường > 18 cm)"
+     ],
+     "at": 1,
+     "c": "teal",
+     "hl": true
+    },
+    {
+     "cells": [
+      "<b>Tâm trương?</b>",
+      "e′ và E/e′ vách",
+      "e′ < 7 cm/s · E/e′ > 15"
+     ],
+     "at": 2,
+     "c": "amber"
+    },
+    {
+     "cells": [
+      "<b>Thất phải?</b>",
+      "Tỷ lệ RV/LV · S′",
+      "RV/LV > 0,6 · S′ ≤ 10 cm/s"
+     ],
+     "at": 3,
+     "c": "violet"
+    }
+   ],
+   "lines": [
+    "Siêu âm tại giường chỉ cần trả lời bốn câu hỏi. Một, thất trái bóp thế nào: LVEF dưới 50% hoặc giảm hơn 10% so với trước là suy co bóp, từ 70% là tăng động.",
+    "Hai, cung lượng có đủ không: đo VTI ở đường ra thất trái, dưới 14 xăng ti mét gợi ý cung lượng thấp. Nếu chỉ được chọn một con số để theo dõi điều trị, hãy chọn con số này, vì LVEF bình thường vẫn có thể đi cùng cung lượng thấp.",
+    "Ba, thất trái giãn ra thế nào: vận tốc e phẩy ở vách dưới 7, tỷ số E trên e phẩy trên 15.",
+    "Bốn, thất phải ra sao: diện tích thất phải trên thất trái lớn hơn 0,6, vận tốc S phẩy từ 10 trở xuống. Đừng loại trừ bằng TAPSE đơn độc, vì 63,5% ca suy thất phải vẫn có TAPSE bình thường."
+   ],
+   "id": "s08"
+  },
+  {
+   "layout": "list",
+   "rail": "tim",
+   "chapter": "Bẫy khi đọc",
+   "title": "Bốn cái bẫy khi đọc siêu âm ở người sốc",
+   "ref": "Sato, CHEST 2025, tr. 1384, 1387 · Vieillard-Baron, pdf 5 · Zakynthinos, tr. 15",
+   "items": [
+    {
+     "t": "LVEF đẹp lúc huyết áp còn thấp",
+     "d": "hậu tải thấp làm tim trông khoẻ hơn thật",
+     "at": 0,
+     "c": "coral"
+    },
+    {
+     "t": "E/e′ chưa tới 15 vẫn có thể là cao",
+     "d": "ở sốc nhiễm khuẩn, từ 7,5–9 đã có thể gợi ý áp lực đổ đầy tăng",
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "t": "Tĩnh mạch chủ dưới khi thở máy",
+     "d": "cũng mất giá trị khi áp lực ổ bụng cao, suy thất phải",
+     "at": 2,
+     "c": "blue"
+    },
+    {
+     "t": "Cửa sổ kém",
+     "d": "PEEP ≥ 15 cmH₂O, phù nhiều, dẫn lưu ngực: xét siêu âm qua thực quản",
+     "at": 3,
+     "c": "violet"
+    }
+   ],
+   "lines": [
+    "Có bốn cái bẫy khi đọc siêu âm ở người đang sốc. Bẫy một, tin vào phân suất tống máu đo lúc huyết áp còn thấp, như ta vừa thấy.",
+    "Bẫy hai, chờ tỷ số E trên e phẩy tới 15 mới nghĩ tới áp lực đổ đầy cao. Ở nhóm người bệnh này, từ khoảng 7,5 đến 9 đã có thể là gợi ý. Nhịp quá nhanh thì sóng E và sóng A nhập làm một, khó đọc.",
+    "Bẫy ba, dựa vào tĩnh mạch chủ dưới để quyết định truyền dịch ở người đang thở máy, có áp lực ổ bụng cao, hoặc suy thất phải.",
+    "Bẫy bốn, kết luận trên một hình mờ. Khi PEEP từ 15 trở lên, người bệnh phù nhiều hoặc có dẫn lưu ngực, hãy cân nhắc siêu âm qua thực quản."
+   ],
+   "id": "s09"
+  },
+  {
+   "layout": "media",
+   "rail": "tim",
+   "chapter": "Hình ảnh",
+   "title": "Bốn buồng từ mỏm: so thất phải với thất trái",
+   "ref": "Clip của người bệnh thuyên tắc phổi, dùng minh hoạ dấu thất phải giãn · ngưỡng: Sato, CHEST 2025, tr. 1387",
+   "panels": [
+    {
+     "seq": "../../media/pe2026/echo_admission/f_%03d.jpg",
+     "n": 41,
+     "fps": 25,
+     "ar": 1.105,
+     "at": 0,
+     "cap": "Mặt cắt bốn buồng từ mỏm: thất phải giãn",
+     "credit": "Clip: Hewing B và cs · CC BY 2.0 · Wikimedia Commons",
+     "marks": [
+      {
+       "type": "label",
+       "x": 38,
+       "y": 40,
+       "c": "coral",
+       "at": 0,
+       "t": "Thất phải"
+      },
+      {
+       "type": "label",
+       "x": 63,
+       "y": 40,
+       "c": "teal",
+       "at": 0,
+       "t": "Thất trái"
+      }
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "tag": "RV/LV > 0,6",
+     "t": "Thất phải giãn · > 1: giãn nặng",
+     "at": 1,
+     "c": "coral"
+    },
+    {
+     "tag": "TRƯỚC KHI QUY CHO NHIỄM KHUẨN",
+     "t": "Tìm thuyên tắc phổi, tăng CO₂, áp lực thở quá cao",
+     "at": 2,
+     "c": "amber"
+    },
+    {
+     "tag": "VIỆC PHẢI TRÁNH",
+     "t": "Truyền thêm dịch khi thất phải đã giãn",
+     "at": 3,
+     "c": "violet"
+    }
+   ],
+   "notes_w": 520,
+   "lines": [
+    "Đây là mặt cắt bốn buồng từ mỏm. Clip này là của một người bệnh thuyên tắc phổi, chúng tôi mượn để minh hoạ dấu hiệu thất phải giãn.",
+    "Bình thường thất phải nhỏ hơn thất trái rõ rệt. Khi tỷ lệ vượt 0,6 là giãn, vượt 1 là giãn nặng.",
+    "Gặp hình này ở người nhiễm khuẩn huyết, trước khi quy cho nhiễm khuẩn, hãy tìm thuyên tắc phổi, tăng CO₂, và xem lại áp lực trên máy thở.",
+    "Và dừng ngay dịch truyền nhanh. Đổ thêm dịch vào thất phải đã giãn chỉ ép thất trái nhỏ hơn."
+   ],
+   "id": "s10"
+  },
+  {
+   "layout": "cards",
+   "rail": "tim",
+   "chapter": "Bốn kiểu hình",
+   "title": "Gọi tên kiểu hình để biết việc phải làm",
+   "ref": "Sato, CHEST 2025, tr. 1386–1391 · đồng thuận siêu âm Ý 2025, tr. 309–311",
+   "cards": [
+    {
+     "tag": "A · SUY TÂM THU TRÁI",
+     "t": "LVEF < 50% mới, VTI thấp",
+     "items": [
+      "Làm: chỉnh tiền tải, xét tăng co bóp",
+      "Tránh: chỉ tăng noradrenalin"
+     ],
+     "c": "coral",
+     "at": 0
+    },
+    {
+     "tag": "B · TĂNG ĐỘNG",
+     "t": "LVEF ≥ 70%, thất trái nhỏ",
+     "items": [
+      "Làm: tìm thiếu dịch, sốt, thiếu máu",
+      "Tránh: thêm thuốc kích thích beta"
+     ],
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "tag": "C · TÂM TRƯƠNG",
+     "t": "e′ thấp, E/e′ cao",
+     "items": [
+      "Làm: giữ nhịp, rút dịch khi qua sốc",
+      "Tránh: truyền dịch vì “LVEF tốt”"
+     ],
+     "c": "blue",
+     "at": 2
+    },
+    {
+     "tag": "D · THẤT PHẢI",
+     "t": "RV/LV > 0,6, S′ thấp",
+     "items": [
+      "Làm: áp lực đẩy < 18, tránh tăng CO₂",
+      "Tránh: truyền dịch nhanh"
+     ],
+     "c": "violet",
+     "at": 3
+    }
+   ],
+   "lines": [
+    "Từ bốn câu hỏi đó, ta gọi tên kiểu hình. Kiểu A, suy tâm thu thất trái: chỉnh tiền tải, giữ huyết áp vừa đủ, và nếu còn giảm tưới máu thì xét thuốc tăng co bóp. Đừng chỉ tăng noradrenalin để chữa con số lactate.",
+    "Kiểu B, tăng động: thất trái nhỏ, thành gần chạm nhau. Phải tìm thiếu dịch, sốt, thiếu máu, thừa catecholamine. Tránh thêm thuốc kích thích beta.",
+    "Kiểu C, rối loạn tâm trương: phân suất tống máu có thể bình thường, nhưng truyền thêm dịch là phù phổi. Kiểm soát nhịp nhanh, rút dịch khi đã qua sốc.",
+    "Kiểu D, tổn thương thất phải: thở máy bảo vệ thất phải, áp lực đẩy dưới 18, tránh để CO₂ lên cao, giữ huyết áp để nuôi vành phải, và không truyền dịch nhanh. Một người bệnh có thể mang nhiều kiểu cùng lúc, và có thể đổi kiểu sau vài giờ."
+   ],
+   "id": "s11"
+  },
+  {
+   "layout": "bars",
+   "rail": "tim",
+   "chapter": "Tiên lượng",
+   "title": "Hai kiểu hình nguy hiểm nhất: suy thất trái và suy thất phải",
+   "ref": "Geri 2019 · 360 người, siêu âm qua thực quản trong 12 giờ đầu",
+   "groups": [
+    {
+     "t": "Suy tâm thu thất trái",
+     "d": "17,7% số người",
+     "at": 0,
+     "c": "coral",
+     "hl": true,
+     "bars": [
+      {
+       "k": "Tử vong ICU",
+       "v": 50,
+       "lab": "50,0%"
+      }
+     ]
+    },
+    {
+     "t": "Suy thất phải",
+     "d": "22,5%",
+     "at": 0,
+     "c": "violet",
+     "bars": [
+      {
+       "k": "Tử vong ICU",
+       "v": 42,
+       "lab": "42,0%"
+      }
+     ]
+    },
+    {
+     "t": "Còn thiếu dịch",
+     "d": "19,4%",
+     "at": 1,
+     "c": "blue",
+     "bars": [
+      {
+       "k": "Tử vong ICU",
+       "v": 38.6,
+       "lab": "38,6%"
+      }
+     ]
+    },
+    {
+     "t": "Tăng động",
+     "d": "23,3%",
+     "at": 2,
+     "c": "amber",
+     "bars": [
+      {
+       "k": "Tử vong ICU",
+       "v": 23.8,
+       "lab": "23,8%"
+      }
+     ]
+    },
+    {
+     "t": "Hồi sức tốt",
+     "d": "16,9%",
+     "at": 2,
+     "c": "teal",
+     "bars": [
+      {
+       "k": "Tử vong ICU",
+       "v": 21.3,
+       "lab": "21,3%"
+      }
+     ]
+    }
+   ],
+   "max": 65,
+   "notes": [
+    {
+     "t": "Cụm suy tim: tử vong 50% và 42%",
+     "c": "teal",
+     "at": 0
+    },
+    {
+     "t": "Còn thiếu dịch vẫn gặp ở gần 1/5 số người",
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "t": "Các cụm chồng lấp: kiểu hình là ảnh chụp một thời điểm",
+     "c": "violet",
+     "at": 2
+    }
+   ],
+   "notes_w": 400,
+   "lines": [
+    "Phân loại như vậy có ý nghĩa tiên lượng. Geri siêu âm qua thực quản cho 360 người sốc nhiễm khuẩn. Tử vong tại hồi sức ở nhóm suy tâm thu thất trái là 50%, nhóm suy thất phải là 42%.",
+    "Đáng chú ý, gần một phần năm số người vẫn còn thiếu dịch, và tử vong gần 39%. Vì vậy phải loại thiếu dịch trước khi gọi là tăng động.",
+    "Trong nghiên cứu này, nhóm tăng động và nhóm đã hồi sức tốt có tử vong thấp hơn nhiều. Các nhóm chồng lấp với nhau, nên hãy coi kiểu hình là một bức ảnh chụp tại một thời điểm, và chụp lại."
+   ],
+   "id": "s12"
+  },
+  {
+   "layout": "compare",
+   "rail": "tim",
+   "chapter": "Phân biệt",
+   "title": "Tim yếu ở người nhiễm khuẩn: đừng quên bốn bệnh này",
+   "ref": "Đồng thuận siêu âm Ý 2025, tr. 307–312 · Carbone, tr. 2–3",
+   "head": [
+    "Bệnh",
+    "Gợi ý",
+    "Việc làm"
+   ],
+   "widths": "1.1fr 1.9fr 1.5fr",
+   "rows": [
+    {
+     "cells": [
+      "<b>Nhồi máu cơ tim</b>",
+      "Rối loạn vận động theo vùng một nhánh vành, ST chênh",
+      "Điện tâm đồ lặp lại, hội chẩn chụp vành"
+     ],
+     "at": 0,
+     "c": "coral"
+    },
+    {
+     "cells": [
+      "<b>Takotsubo</b>",
+      "Phình mỏm vượt vùng một nhánh vành, đáy tăng động",
+      "Tìm tắc đường ra, bớt catecholamine nếu được"
+     ],
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "cells": [
+      "<b>Viêm cơ tim</b>",
+      "Tối cấp, loạn nhịp, troponin rất cao",
+      "Cộng hưởng từ tim khi ổn định"
+     ],
+     "at": 2,
+     "c": "violet"
+    },
+    {
+     "cells": [
+      "<b>Bệnh cơ tim có sẵn</b>",
+      "Thất giãn, thành mỏng, sẹo",
+      "Tìm siêu âm cũ để so"
+     ],
+     "at": 2,
+     "c": "blue"
+    }
+   ],
+   "lines": [
+    "Bệnh cơ tim nhiễm khuẩn điển hình giảm co bóp lan toả. Nếu vận động bất thường theo vùng của một nhánh vành, hoặc ST chênh lên, thì đó là nhồi máu cho đến khi chứng minh ngược lại.",
+    "Nếu mỏm phình, đáy tăng động, vượt quá vùng một nhánh vành, nghĩ tới Takotsubo. Lúc này phải tìm tắc đường ra thất trái và bớt catecholamine nếu được.",
+    "Diễn tiến tối cấp, loạn nhịp, troponin rất cao thì nghĩ tới viêm cơ tim. Còn thất trái giãn, thành mỏng, có sẹo thì có lẽ bệnh đã có từ trước, hãy tìm lại phiếu siêu âm cũ."
+   ],
+   "id": "s13"
+  },
+  {
+   "layout": "quiz",
+   "rail": "tim",
+   "chapter": "Tình huống",
+   "title": "Tình huống: càng tăng thuốc, huyết áp càng tụt",
+   "ref": "Ca giả định · đồng thuận siêu âm Ý 2025, tr. 309–311",
+   "case": "Nữ 70 tuổi, tăng huyết áp lâu năm, sốc nhiễm khuẩn đường niệu. Tăng noradrenalin rồi thêm dobutamine, huyết áp lại tụt. Tiếng thổi tâm thu mới. Siêu âm: LVEF 75%, thất trái nhỏ, vận tốc đường ra tăng cao, đỉnh muộn. Phổi trong.",
+   "case_at": 0,
+   "q": "Làm gì tiếp?",
+   "q_at": 1,
+   "options": [
+    "Tăng dobutamine",
+    "Thêm levosimendan",
+    "Ngừng dobutamine, dịch từng ít một, cân nhắc vasopressin",
+    "Lợi tiểu tĩnh mạch"
+   ],
+   "answer": 2,
+   "answer_at": 3,
+   "explain": "Tắc đường ra thất trái động: thuốc tăng co bóp làm tắc nặng hơn.",
+   "countdown": {
+    "after": 2,
+    "s": 8
+   },
+   "lines": [
+    "Mời quý vị một tình huống. Người phụ nữ 70 tuổi, tăng huyết áp lâu năm, sốc nhiễm khuẩn từ đường niệu. Sau khi thêm dobutamine, huyết áp lại tụt, xuất hiện tiếng thổi tâm thu mới. Siêu âm: LVEF 75%, thất trái nhỏ, vận tốc ở đường ra tăng cao với đỉnh muộn. Phổi trong.",
+    "Quý vị làm gì tiếp?",
+    "Quý vị có thể tạm dừng video để suy nghĩ.",
+    "Đáp án là C. Đây là tắc đường ra thất trái động. Tim càng bóp mạnh, càng rỗng thì đường ra càng hẹp. Vì vậy dobutamine và mọi thuốc tăng co bóp là chống chỉ định trong lúc này.",
+    "Ngừng dobutamine, truyền dịch từng lượng nhỏ và đánh giá lại, bớt catecholamine, cân nhắc vasopressin để giữ huyết áp mà không kích thích tim. Một số nghiên cứu gặp hiện tượng này ở 22 đến 30% người bệnh, nên hãy nghĩ tới nó mỗi khi tăng thuốc mà huyết áp lại tụt."
+   ],
+   "id": "s14"
+  },
+  {
+   "layout": "summary",
+   "rail": "tim",
+   "chapter": "Tổng kết",
+   "title": "Năm điều mang về giường bệnh",
+   "dense": true,
+   "items": [
+    {
+     "t": "Huyết áp đạt đích chưa phải tưới máu đạt đích",
+     "d": "nhìn đầu chi, lactate, nước tiểu",
+     "at": 0,
+     "c": "coral"
+    },
+    {
+     "t": "Siêu âm lại sau khi có vận mạch",
+     "d": "lần đầu bình thường không loại trừ",
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "t": "Nhìn VTI, không chỉ LVEF",
+     "d": "< 14 cm gợi ý cung lượng thấp",
+     "at": 1,
+     "c": "teal"
+    },
+    {
+     "t": "Gọi tên kiểu hình, mỗi kiểu có việc phải tránh",
+     "d": "suy trái · tăng động · tâm trương · thất phải",
+     "at": 2,
+     "c": "blue"
+    },
+    {
+     "t": "Troponin và NT-proBNP không chẩn đoán được",
+     "d": "nhưng tăng vọt thì tìm nhồi máu",
+     "at": 2,
+     "c": "violet"
+    }
+   ],
+   "lines": [
+    "Tóm lại. Huyết áp đạt đích chưa phải tưới máu đạt đích.",
+    "Siêu âm lại sau khi đã có vận mạch, và nhìn VTI chứ không chỉ nhìn LVEF.",
+    "Gọi tên kiểu hình, vì mỗi kiểu có một việc phải làm và một việc phải tránh. Còn các chỉ dấu tim chỉ để theo dõi xu hướng.",
+    "Ở phần hai, ta sẽ bàn khi nào mở dobutamine, vì sao không dùng chẹn beta thường quy, và xử trí rung nhĩ mới. Nội dung này dùng để học tập, không thay thế phác đồ tại đơn vị và phán đoán lâm sàng của quý đồng nghiệp. Xin chào và hẹn gặp lại quý vị tại Thư Viện Y Khoa Online."
+   ],
+   "id": "s15"
+  }
+ ]
+}

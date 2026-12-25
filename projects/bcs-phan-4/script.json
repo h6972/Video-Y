@@ -1,0 +1,924 @@
+{
+ "title": "Biến chứng của nhiễm khuẩn huyết – Phần 4: Giảm tiểu cầu, ban xuất huyết tối cấp",
+ "theme": "benh-hoc",
+ "tts": "vieneu",
+ "vieneu": {
+  "voice": "Adam"
+ },
+ "voice": "vi-VN-NamMinhNeural",
+ "rate": "-8%",
+ "series": "THƯ VIỆN Y KHOA ONLINE",
+ "subtitle": "Bệnh học Hồi sức cấp cứu",
+ "part": "Biến chứng của nhiễm khuẩn huyết · Phần 4/5",
+ "source_short": "Nguồn: SSC 2026 · J-SSCG 2024 · ISTH 2025 · ISTH 2019 · BCSH 2009 · ACC/AHA 2023 · ESC 2024",
+ "sign": "Thư Viện Y Khoa Online",
+ "lexicon": {
+  "dexmedetomidine": "đếch me đê tô mi đin",
+  "tranexamic acid": "tra nê xa mích",
+  "thrombomodulin": "thrôm bô mô đu lin",
+  "hydrocortisone": "hy đrô cooc ti dôn",
+  "PROWESS-SHOCK": "prao ét sốc",
+  "catecholamine": "ca tê cô la min",
+  "đơn vị/kg/giờ": "đơn vị mỗi ký mỗi giờ",
+  "levosimendan": "lê vô xi men đan",
+  "antithrombin": "an ti thrôm bin",
+  "pantoprazole": "pan tô pra dôn",
+  "vasopressin": "va dô prét xin",
+  "dobutamine": "đô bu ta min",
+  "amiodarone": "a mi ô đa rôn",
+  "enoxaparin": "ê nốc xa pa rin",
+  "fibrinogen": "phi bri nô gen",
+  "glycocalyx": "gờ li cô ca lích",
+  "µg/kg/phút": "mi crô gam mỗi ký mỗi phút",
+  "Takotsubo": "ta cô xu bô",
+  "NT-proBNP": "en tê prô bê en pê",
+  "KyberSept": "kai bơ xép",
+  "milrinone": "min ri nôn",
+  "landiolol": "lan đi ô lôn",
+  "diltiazem": "đin ti a dem",
+  "verapamil": "vê ra pa min",
+  "midazolam": "mi đa dô lam",
+  "corticoid": "cooc ti cô ít",
+  "creatinin": "crê a ti nin",
+  "bilirubin": "bi li ru bin",
+  "đơn vị/kg": "đơn vị mỗi ký",
+  "ADAMTS13": "a đam tê ét mười ba",
+  "LeoPARDS": "lê ô pát",
+  "STRESS-L": "xtrét eo",
+  "cefepime": "xê phê pim",
+  "propofol": "prô pô phôn",
+  "thrombin": "thrôm bin",
+  "cortisol": "cooc ti dôn",
+  "troponin": "trô pô nin",
+  "ACC/AHA": "a xê xê, a hát a",
+  "VA-ECMO": "ếch mô tĩnh mạch động mạch",
+  "D-dimer": "đê đai mơ",
+  "anti-Xa": "an ti mười a",
+  "SCARLET": "xca lét",
+  "PROWESS": "prao ét",
+  "Bréchot": "brê sô",
+  "CAM-ICU": "cam ai xi u",
+  "digoxin": "đi gô xin",
+  "esmolol": "ét mô lôn",
+  "heparin": "hê pa rin",
+  "lactate": "lắc tát",
+  "mg/ngày": "mi li gam mỗi ngày",
+  "J-SSCG": "hướng dẫn Nhật Bản",
+  "JAAM-2": "giam hai",
+  "REVISE": "ri vai",
+  "fibrin": "phi brin",
+  "mL/giờ": "mi li lít mỗi giờ",
+  "mg/giờ": "mi li gam mỗi giờ",
+  "mmol/L": "mi li mol mỗi lít",
+  "TAPSE": "táp xi",
+  "PACER": "pây xơ",
+  "PADIS": "pa đít",
+  "IU/kg": "đơn vị quốc tế mỗi ký",
+  "mL/kg": "mi li lít mỗi ký",
+  "mg/dL": "mi li gam mỗi đề xi lít",
+  "cmH₂O": "xăng ti mét nước",
+  "ISTH": "i ét tê hát",
+  "BCSH": "bê xê ét hát",
+  "ECMO": "ếch mô",
+  "LVEF": "phân suất tống máu",
+  "aPTT": "a pê tê tê",
+  "SOFA": "sô pha",
+  "CATS": "cát",
+  "Geri": "giê ri",
+  "mmHg": "mi li mét thuỷ ngân",
+  "SSC": "ét ét xê",
+  "ESC": "e ét xê",
+  "VTI": "vê tê i",
+  "SIC": "ét i xê",
+  "DIC": "đê i xê",
+  "INR": "i en rờ",
+  "HIT": "hít",
+  "TTP": "tê tê pê",
+  "g/L": "gam mỗi lít",
+  " mg": " mi li gam",
+  " cm": " xăng ti mét",
+  "4T": "bốn tê",
+  "IU": "đơn vị quốc tế",
+  "mL": "mi li lít"
+ },
+ "brand": {
+  "next": "Phần 5: Não, gan, ruột, cơ và ngày ra viện"
+ },
+ "rail": [
+  {
+   "k": "tim",
+   "t": "Tim: siêu âm"
+  },
+  {
+   "k": "dt",
+   "t": "Tim: điều trị"
+  },
+  {
+   "k": "dic",
+   "t": "SIC và DIC"
+  },
+  {
+   "k": "tc",
+   "t": "Tiểu cầu, ban tối cấp"
+  },
+  {
+   "k": "tang",
+   "t": "Não, gan, ruột, cơ"
+  },
+  {
+   "k": "sau",
+   "t": "Sau ra viện"
+  }
+ ],
+ "scenes": [
+  {
+   "layout": "title",
+   "chapter": "Mở đầu",
+   "kicker": "BIẾN CHỨNG NHIỄM KHUẨN HUYẾT · PHẦN 4/5",
+   "title": "Đầu mũi tím,<br>lactate 9,<br>huyết áp đẹp",
+   "subtitle": "Giảm tiểu cầu và ban xuất huyết tối cấp",
+   "badges": [
+    {
+     "t": "HIT",
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "t": "TTP",
+     "c": "violet",
+     "at": 1
+    },
+    {
+     "t": "Ban tối cấp: tính bằng giờ",
+     "c": "coral",
+     "at": 2
+    }
+   ],
+   "note": "J-SSCG 2024 · Adelborg · Oh 2026 · ISTH 2019<br>Bendapudi 2025 · Colling",
+   "note_at": 2,
+   "lines": [
+    "Thưa quý đồng nghiệp, một thanh niên 21 tuổi, sốt 14 giờ, đau bắp chân. Huyết áp trung bình 74. Đầu mũi có chấm tím, gối nổi vân lưới, lactate 9. Huyết áp đẹp như vậy, có phải ca nhẹ không?",
+    "Phần ba đã nói về DIC. Nhưng không phải mọi giảm tiểu cầu đều là DIC. Có hai bệnh mà điều trị khác hẳn, bỏ sót là mất người bệnh.",
+    "Và có một thể DIC cực mạnh, tính bằng giờ, đó là ban xuất huyết tối cấp. Đây là nội dung của phần bốn."
+   ],
+   "id": "s01"
+  },
+  {
+   "layout": "stats",
+   "rail": "tc",
+   "chapter": "Đừng gọi tất cả là DIC",
+   "title": "Phần lớn giảm tiểu cầu ở hồi sức không phải DIC",
+   "ref": "J-SSCG 2024, tr. 29 · Oh 2026, ch. 113",
+   "tiles": [
+    {
+     "tag": "DO DIC",
+     "v": 19,
+     "pre": "9–",
+     "suf": "%",
+     "l": "số ca giảm tiểu cầu tại hồi sức",
+     "d": "phần còn lại có nguyên nhân khác",
+     "c": "coral",
+     "at": 0
+    },
+    {
+     "tag": "PHẢI LOẠI NGAY",
+     "v": 2,
+     "suf": " bệnh",
+     "l": "HIT và TTP",
+     "d": "xử trí khác hẳn DIC",
+     "c": "amber",
+     "at": 1
+    }
+   ],
+   "note": {
+    "t": "Còn lại: thuốc, bệnh gan, suy tuỷ, pha loãng, lọc máu, ECMO, Dengue, sốt rét, thực bào máu, giả giảm tiểu cầu",
+    "at": 2,
+    "c": "blue"
+   },
+   "lines": [
+    "Ở khoa hồi sức, chỉ 9 đến 19% số ca giảm tiểu cầu là do DIC.",
+    "Trong phần còn lại, có hai bệnh phải loại ngay, vì cách xử trí khác hẳn: giảm tiểu cầu do heparin, gọi tắt là HIT, và ban xuất huyết giảm tiểu cầu huyết khối, gọi tắt là TTP.",
+    "Các nguyên nhân khác gồm thuốc, bệnh gan, suy tuỷ, pha loãng, lọc máu. Ở nước ta phải nhớ sốt xuất huyết Dengue và sốt rét. Và trước hết, hãy lặp lại mẫu để loại giảm tiểu cầu giả."
+   ],
+   "id": "s02"
+  },
+  {
+   "layout": "compare",
+   "rail": "tc",
+   "chapter": "Bảng phân biệt",
+   "title": "Nhìn tốc độ giảm và thời gian đông máu",
+   "ref": "Adelborg, tr. 810 (Bảng III) · J-SSCG 2024, tr. 29 · Oh 2026, ch. 113",
+   "head": [
+    "",
+    "Tiểu cầu",
+    "PT, aPTT",
+    "Gợi ý"
+   ],
+   "widths": "0.8fr 1.4fr 1.2fr 1.7fr",
+   "rows": [
+    {
+     "cells": [
+      "<b>DIC</b>",
+      "Giảm dần trong 1–4 ngày",
+      "Kéo dài",
+      "Nhiễm khuẩn nặng lên, D-dimer cao"
+     ],
+     "at": 0,
+     "c": "coral"
+    },
+    {
+     "cells": [
+      "<b>HIT</b>",
+      "Giảm > 50%, ngày 5–10 sau heparin",
+      "Gần bình thường",
+      "Huyết khối mới, hoại tử da"
+     ],
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "cells": [
+      "<b>TTP</b>",
+      "Rất thấp",
+      "Gần bình thường",
+      "Mảnh vỡ hồng cầu, LDH cao, ADAMTS13 giảm nặng"
+     ],
+     "at": 2,
+     "c": "violet"
+    },
+    {
+     "cells": [
+      "<b>Bệnh gan</b>",
+      "Giảm nhẹ, ổn định",
+      "Kéo dài",
+      "Bilirubin, albumin, siêu âm cũ"
+     ],
+     "at": 3,
+     "c": "blue"
+    },
+    {
+     "cells": [
+      "<b>Do thuốc</b>",
+      "Có thể < 20",
+      "Bình thường",
+      "Thuốc mới dùng"
+     ],
+     "at": 3,
+     "c": "teal"
+    }
+   ],
+   "lines": [
+    "Hai câu hỏi tách được phần lớn các bệnh: tiểu cầu giảm nhanh thế nào, và thời gian đông máu có dài không. DIC: giảm dần trong 1 đến 4 ngày, đông máu dài, nhiễm khuẩn đang nặng lên.",
+    "HIT: giảm hơn một nửa, thường vào ngày 5 đến 10 sau khi dùng heparin, đông máu gần bình thường, và điều nghịch lý là người bệnh bị huyết khối chứ không chảy máu.",
+    "TTP: tiểu cầu rất thấp, thiếu máu tan máu, phết máu nhiều mảnh vỡ hồng cầu, nhưng đông máu gần bình thường.",
+    "Bệnh gan thì tiểu cầu giảm nhẹ và ổn định từ trước. Do thuốc thì tiểu cầu có thể rất thấp mà đông máu bình thường."
+   ],
+   "id": "s03"
+  },
+  {
+   "layout": "gauge",
+   "rail": "tc",
+   "chapter": "Thang 4T",
+   "title": "Nghi HIT: chấm thang 4T",
+   "ref": "Textbook of Critical Care 8, 2024, tr. 512.e1 · Oh 2026, ch. 113 · người bệnh giả định",
+   "max": 8,
+   "zones": [
+    {
+     "to": 3,
+     "t": "≤ 3: thấp",
+     "c": "teal"
+    },
+    {
+     "to": 5,
+     "t": "4–5: vừa",
+     "c": "amber"
+    },
+    {
+     "to": 8,
+     "t": "6–8: cao",
+     "c": "coral"
+    }
+   ],
+   "parts": [
+    {
+     "t": "Mức giảm: 240 → 90 (> 50%, đáy ≥ 20)",
+     "v": 2,
+     "at": 1,
+     "c": "blue"
+    },
+    {
+     "t": "Thời điểm: ngày 7 sau heparin",
+     "v": 2,
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "t": "Huyết khối mới ở tĩnh mạch đùi",
+     "v": 2,
+     "at": 2,
+     "c": "coral"
+    },
+    {
+     "t": "Nguyên nhân khác: có thể",
+     "v": 1,
+     "at": 2,
+     "c": "violet"
+    }
+   ],
+   "chip_cols": 2,
+   "verdict": "7 điểm: xác suất cao (~64%) → ngừng ngay heparin",
+   "verdict_at": 3,
+   "lines": [
+    "Nghi HIT thì chấm thang 4T, bốn mục, mỗi mục tối đa 2 điểm.",
+    "Ví dụ một người bệnh đang ổn dần, dùng heparin đã 7 ngày. Tiểu cầu từ 240 xuống 90, giảm hơn một nửa, 2 điểm. Đúng khoảng ngày 5 đến 10, thêm 2 điểm.",
+    "Có huyết khối mới ở tĩnh mạch đùi, 2 điểm. Nguyên nhân khác, tức nhiễm khuẩn, có thể góp phần, 1 điểm.",
+    "Tổng 7 điểm, xác suất cao, khoảng 64%. Trong nhiễm khuẩn huyết, mục nguyên nhân khác gần như luôn mất điểm, nên thang có thể đánh giá thấp. Vì vậy hãy nhìn thêm hai dấu hiệu: thời điểm và huyết khối mới."
+   ],
+   "id": "s04"
+  },
+  {
+   "layout": "cards",
+   "rail": "tc",
+   "chapter": "Hai bệnh phải loại",
+   "title": "HIT và TTP: điều trị khác hẳn DIC",
+   "ref": "Oh 2026, ch. 113 · Adelborg, tr. 809–810 · J-SSCG 2024, tr. 29",
+   "cards": [
+    {
+     "tag": "NGHI HIT CAO",
+     "t": "Ngừng ngay heparin",
+     "items": [
+      "Thay bằng thuốc chống đông không phải heparin",
+      "Làm xét nghiệm, không chờ kết quả mới ngừng"
+     ],
+     "c": "amber",
+     "at": 0
+    },
+    {
+     "tag": "NGHI TTP",
+     "t": "Phết máu, LDH, ADAMTS13",
+     "items": [
+      "Lấy máu trước khi điều trị",
+      "Hội chẩn thay huyết tương ngay"
+     ],
+     "c": "violet",
+     "at": 1
+    },
+    {
+     "tag": "DIC KHÔNG ĐÁP ỨNG",
+     "t": "Nghĩ lại từ đầu",
+     "items": [
+      "Bệnh vi mạch huyết khối",
+      "Hội chứng thực bào máu: ferritin rất cao"
+     ],
+     "c": "blue",
+     "at": 2
+    }
+   ],
+   "lines": [
+    "Nghi HIT cao thì ngừng ngay heparin và chuyển sang thuốc chống đông không phải heparin, trong lúc chờ xét nghiệm. Chỉ ngừng heparin thôi là chưa đủ, vì nguy cơ huyết khối vẫn còn.",
+    "Nghi TTP thì xem phết máu tìm mảnh vỡ hồng cầu, làm LDH, lấy máu đo ADAMTS13 và hội chẩn thay huyết tương ngay, không chờ kết quả.",
+    "Còn một ca đã gọi là DIC mà điều trị đúng vẫn không đỡ, hãy nghĩ lại: bệnh vi mạch huyết khối, hoặc hội chứng thực bào máu với ferritin rất cao."
+   ],
+   "id": "s05"
+  },
+  {
+   "layout": "flow",
+   "rail": "tc",
+   "chapter": "Lưu đồ",
+   "title": "Tiểu cầu giảm ở người nhiễm khuẩn huyết",
+   "ref": "Tổng hợp từ ISTH 2019, J-SSCG 2024, Oh 2026 · không phải hình gốc",
+   "nodes": [
+    {
+     "id": "a",
+     "t": "Tiểu cầu < 150",
+     "d": "lặp lại mẫu, xem tốc độ giảm, lịch heparin",
+     "x": 220,
+     "y": 330,
+     "w": 360,
+     "h": 170,
+     "c": "blue",
+     "at": 0
+    },
+    {
+     "id": "b",
+     "t": "Chấm SIC",
+     "d": "tiểu cầu, INR, SOFA",
+     "x": 690,
+     "y": 330,
+     "w": 320,
+     "h": 130,
+     "c": "teal",
+     "at": 0
+    },
+    {
+     "id": "c",
+     "t": "Âm tính",
+     "d": "HIT? TTP? gan, thuốc, Dengue, sốt rét",
+     "x": 1200,
+     "y": 130,
+     "w": 440,
+     "h": 150,
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "id": "d",
+     "t": "Dương tính",
+     "d": "chấm overt DIC, tìm ổ nhiễm, xem da và đầu chi",
+     "x": 1200,
+     "y": 370,
+     "w": 440,
+     "h": 170,
+     "c": "coral",
+     "at": 2
+    },
+    {
+     "id": "e",
+     "t": "Da vân lưới, đầu chi tím?",
+     "d": "nghĩ ban xuất huyết tối cấp",
+     "x": 1200,
+     "y": 600,
+     "w": 440,
+     "h": 140,
+     "c": "violet",
+     "at": 3
+    }
+   ],
+   "edges": [
+    {
+     "a": "a",
+     "b": "b",
+     "c": "teal",
+     "at": 0
+    },
+    {
+     "a": "b",
+     "b": "c",
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "a": "b",
+     "b": "d",
+     "c": "coral",
+     "at": 2
+    },
+    {
+     "a": "b",
+     "b": "e",
+     "c": "violet",
+     "at": 3
+    }
+   ],
+   "lines": [
+    "Gom lại thành một đường đi. Tiểu cầu dưới 150: lặp lại mẫu, xem tốc độ giảm, xem ngày bắt đầu heparin, rồi chấm SIC.",
+    "SIC âm tính mà tiểu cầu vẫn giảm thì tìm nguyên nhân khác, bắt đầu bằng HIT và TTP.",
+    "SIC dương tính thì chấm overt DIC và tìm ổ nhiễm.",
+    "Và dù thang điểm ra sao, hãy lật chăn nhìn đầu mũi, gối, ngón tay, ngón chân. Vân lưới hoặc đầu chi tím đưa ta sang một cấp cứu khác."
+   ],
+   "id": "s06"
+  },
+  {
+   "layout": "pathway",
+   "rail": "tc",
+   "chapter": "Ban xuất huyết tối cấp",
+   "title": "Từ vân lưới đến hoại tử: có khi chỉ 24–48 giờ",
+   "ref": "Bendapudi, Blood 2025, tr. 1358–1361 · Colling, pdf 7 · vẽ lại, không phải hình gốc",
+   "steps": [
+    {
+     "n": "CƠ CHẾ",
+     "t": "Protein C cạn kiệt",
+     "d": "đông vi mạch không còn phanh",
+     "at": 0,
+     "c": "violet"
+    },
+    {
+     "n": "SỚM NHẤT",
+     "t": "Da vân lưới",
+     "d": "mũi, gối, bàn chân, đầu chi: lúc cần điều trị",
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "n": "TIẾP THEO",
+     "t": "Ban xuất huyết dạng lưới",
+     "d": "lan nhanh, tím sẫm",
+     "at": 2,
+     "c": "coral"
+    },
+    {
+     "n": "MUỘN",
+     "t": "Hoại tử da, đầu chi",
+     "d": "cả bề dày da",
+     "at": 2,
+     "c": "blue"
+    }
+   ],
+   "lines": [
+    "Ban xuất huyết tối cấp là thể huyết khối cực mạnh của DIC trong nhiễm khuẩn. Tử vong khoảng 60%. Gốc rễ là protein C cạn kiệt, đông máu vi mạch không còn phanh.",
+    "Trên da, dấu sớm nhất là vân lưới ở mũi, gối, bàn chân, đầu chi. Đây chính là lúc cần bắt đầu điều trị.",
+    "Sau đó là ban xuất huyết dạng lưới, rồi hoại tử. Có thể tới hoại tử hết bề dày da chỉ trong 24 đến 48 giờ. Chờ tới lúc da đen là đã muộn."
+   ],
+   "id": "s07"
+  },
+  {
+   "layout": "media",
+   "rail": "tc",
+   "chapter": "Hình ảnh",
+   "title": "Ban xuất huyết lan rộng ở người sốc nhiễm khuẩn",
+   "ref": "Ảnh minh hoạ ban xuất huyết · tác giả ghi: sốc nhiễm khuẩn, giảm tiểu cầu · Bendapudi 2025, tr. 1360–1361",
+   "panels": [
+    {
+     "src": "../../media/sepsis/raw/purpura_septic.jpg",
+     "ar": 1.566,
+     "at": 0,
+     "cap": "Ban xuất huyết ở bàn tay, cẳng tay",
+     "credit": "Ảnh: AfroBrazilian · CC BY-SA 4.0 · Wikimedia Commons"
+    }
+   ],
+   "notes": [
+    {
+     "tag": "ĐỪNG CHỜ TỚI MỨC NÀY",
+     "t": "Điều trị tốt nhất ở giai đoạn vân lưới",
+     "at": 0,
+     "c": "coral"
+    },
+    {
+     "tag": "KHÁM MỖI LẦN",
+     "t": "Mũi, tai, gối, ngón tay, ngón chân, sờ mạch",
+     "at": 1,
+     "c": "teal"
+    },
+    {
+     "tag": "KHÔNG RÕ THÌ",
+     "t": "Sinh thiết da, nhưng không trì hoãn điều trị",
+     "at": 2,
+     "c": "blue"
+    }
+   ],
+   "notes_w": 480,
+   "lines": [
+    "Đây là ảnh ban xuất huyết lan rộng ở một người sốc nhiễm khuẩn có giảm tiểu cầu. Ta muốn nhận ra người bệnh trước khi da thành như thế này.",
+    "Vì vậy ở mọi người nhiễm khuẩn huyết, mỗi lần khám hãy nhìn mũi, tai, gối, ngón tay, ngón chân, và sờ mạch.",
+    "Nếu chưa rõ, có thể sinh thiết da, nhưng không vì chờ sinh thiết mà trì hoãn điều trị."
+   ],
+   "id": "s08"
+  },
+  {
+   "layout": "box",
+   "rail": "tc",
+   "chapter": "Nhận diện",
+   "title": "Bốn mảnh ghép để nghĩ tới ban xuất huyết tối cấp",
+   "ref": "Bendapudi, Blood 2025, tr. 1358–1361, 1366–1367 (Bảng 1) · Colling, pdf 4",
+   "box": {
+    "tag": "TIÊU CHUẨN GỢI Ý",
+    "t": "Da vân lưới hoặc ban mới<br>INR ≥ 1,5 hoặc aPTT ≥ 45 giây<br>Tiểu cầu < 100 · D-dimer > 3000 ng/mL<br><b>Protein C < 40%</b>",
+    "at": 0,
+    "c": "coral",
+    "size": 32
+   },
+   "notes": [
+    {
+     "tag": "DẤU KHÔNG KHỚP",
+     "t": "Lactate rất cao, huyết áp chưa tụt",
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "tag": "TÁC NHÂN",
+     "t": "Não mô cầu, phế cầu, Capnocytophaga (chó, mèo)",
+     "at": 2,
+     "c": "violet"
+    },
+    {
+     "tag": "HỎI NGAY",
+     "t": "Cắt lách? Rượu? Tiếp xúc chó mèo?",
+     "at": 2,
+     "c": "teal"
+    }
+   ],
+   "lines": [
+    "Bốn mảnh ghép cần nhớ. Da vân lưới hoặc ban mới. Đông máu dài ra rất nhanh. Tiểu cầu dưới 100 kèm D-dimer rất cao. Và protein C dưới 40%.",
+    "Một dấu hiệu rất đáng giá là sự không khớp: lactate rất cao trong khi huyết áp chưa tụt. Lactate đó chủ yếu đến từ mô thiếu máu vì vi huyết khối, hơn là từ tụt huyết áp.",
+    "Tác nhân hay gặp là não mô cầu và phế cầu. Hãy hỏi ngay ba điều: đã cắt lách chưa, có lạm dụng rượu không, gần đây có tiếp xúc hay bị chó mèo cắn không."
+   ],
+   "id": "s09"
+  },
+  {
+   "layout": "cards",
+   "rail": "tc",
+   "chapter": "Phân biệt",
+   "title": "Đầu chi tím, da hoại tử: không phải lúc nào cũng là bệnh này",
+   "ref": "Colling, pdf 8 · Bendapudi, Blood 2025, tr. 1360 · ISTH 2019, tr. 4",
+   "cards": [
+    {
+     "tag": "THUỐC",
+     "t": "Hỏi tờ thuốc",
+     "items": [
+      "Hoại tử da do warfarin",
+      "HIT: vừa dùng heparin"
+     ],
+     "c": "amber",
+     "at": 0
+    },
+    {
+     "tag": "TỰ MIỄN, MẠCH MÁU",
+     "t": "Hỏi bệnh nền",
+     "items": [
+      "Kháng phospholipid thảm hoạ",
+      "Viêm mạch cryoglobulin, IgA",
+      "TTP"
+     ],
+     "c": "violet",
+     "at": 1
+    },
+    {
+     "tag": "HOẠI TỬ CHI ĐỐI XỨNG",
+     "t": "Do vi huyết khối",
+     "items": [
+      "Trong bệnh cảnh DIC và sốc",
+      "Gan sốc là yếu tố thúc đẩy",
+      "Hạ vận mạch khi có thể"
+     ],
+     "c": "blue",
+     "at": 2
+    }
+   ],
+   "lines": [
+    "Đầu chi tím và da hoại tử còn có những nguyên nhân khác. Trước hết hỏi tờ thuốc: hoại tử da do warfarin, và HIT ở người vừa dùng heparin.",
+    "Thứ hai là các bệnh tự miễn và mạch máu: hội chứng kháng phospholipid thảm hoạ, viêm mạch cryoglobulin, viêm mạch IgA, và TTP.",
+    "Thứ ba là hoại tử chi đối xứng, do vi huyết khối ở đầu chi trong lúc DIC và sốc, gan sốc là yếu tố thúc đẩy. Dù chưa phân biệt được ngay, kháng sinh và hồi sức vẫn phải đi trước."
+   ],
+   "id": "s10"
+  },
+  {
+   "layout": "timeline",
+   "rail": "tc",
+   "chapter": "Đồng hồ xử trí",
+   "title": "Ban xuất huyết tối cấp: xử trí theo giờ",
+   "ref": "Bendapudi, Blood 2025, tr. 1361–1364 · ý kiến chuyên gia · cách ly: thực hành chung",
+   "events": [
+    {
+     "year": "Ngay",
+     "t": "Kháng sinh, hồi sức",
+     "d": "lấy máu protein C, antithrombin TRƯỚC huyết tương",
+     "at": 0,
+     "c": "coral"
+    },
+    {
+     "year": "3–6 giờ",
+     "t": "Bù protein C, antithrombin",
+     "d": "tủa lạnh khi fibrinogen < 1 g/L",
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "year": "< 12 giờ",
+     "t": "Heparin nếu kháng đông được",
+     "d": "kèm huyết tương, vitamin K",
+     "at": 2,
+     "c": "blue"
+    },
+    {
+     "year": "> 12 giờ",
+     "t": "Xét nghiệm mỗi ngày",
+     "d": "protein C > 40%: xét ngừng phác đồ",
+     "at": 3,
+     "c": "teal"
+    }
+   ],
+   "note": {
+    "t": "Nghi não mô cầu: cách ly giọt bắn · còn sốc: hydrocortisone sớm, coi chừng xuất huyết thượng thận",
+    "at": 0,
+    "c": "violet"
+   },
+   "lines": [
+    "Xử trí theo đồng hồ. Ngay lập tức: kháng sinh, hồi sức, hội chẩn huyết học. Nghi não mô cầu thì cách ly giọt bắn. Lấy máu đo protein C và antithrombin trước khi truyền huyết tương, vì truyền rồi thì kết quả không còn đúng. Nếu còn sốc, cho hydrocortisone sớm, vì có thể đã xuất huyết thượng thận.",
+    "Trong 3 đến 6 giờ: bù protein C cô đặc và antithrombin nếu có, tủa lạnh khi fibrinogen dưới 1 gam mỗi lít.",
+    "Trong 12 giờ: nếu nguy cơ chảy máu cho phép, bắt đầu heparin, kèm huyết tương và vitamin K.",
+    "Sau 12 giờ: xét nghiệm mỗi ngày. Khi protein C lên trên 40%, hoặc diễn tiến không giống ban xuất huyết tối cấp, xem xét ngừng. Phải nói rõ: đây là ý kiến chuyên gia, chưa có thử nghiệm lớn."
+   ],
+   "id": "s11"
+  },
+  {
+   "layout": "list",
+   "rail": "tc",
+   "chapter": "Liều",
+   "title": "Liều theo tổng quan 2025: cần hội chẩn huyết học",
+   "ref": "Bendapudi, Blood 2025, tr. 1362–1364 · ý kiến chuyên gia · protein C dùng ngoài nhãn · tác giả chính nhận phí tư vấn của hãng thuốc",
+   "items": [
+    {
+     "t": "Protein C cô đặc 100 IU/kg tĩnh mạch",
+     "d": "rồi một lần/ngày, giữ hoạt tính > 80%",
+     "at": 0,
+     "c": "violet"
+    },
+    {
+     "t": "Antithrombin: liều đầu 2000 IU tĩnh mạch",
+     "d": "rồi một lần/ngày, đích > 80% · làm tăng tác dụng heparin",
+     "at": 0,
+     "c": "blue"
+    },
+    {
+     "t": "Heparin 80 đơn vị/kg, rồi 18 đơn vị/kg/giờ",
+     "d": "bỏ liều nạp khi nguy cơ chảy máu · anti-Xa 0,3–0,7, không theo aPTT · không dùng LMWH",
+     "at": 1,
+     "c": "coral"
+    },
+    {
+     "t": "Huyết tương 2 đơn vị, rồi 1 đơn vị mỗi 4 giờ",
+     "d": "nếu chịu được thể tích",
+     "at": 2,
+     "c": "amber"
+    },
+    {
+     "t": "Vitamin K 10 mg truyền tĩnh mạch chậm, một lần",
+     "d": "tiểu cầu: truyền khi < 30 × 10⁹/L",
+     "at": 2,
+     "c": "teal"
+    }
+   ],
+   "dense": true,
+   "lines": [
+    "Liều theo tổng quan năm 2025. Protein C cô đặc 100 IU/kg tĩnh mạch, rồi mỗi ngày một lần, giữ hoạt tính trên 80%. Đây là cách dùng ngoài nhãn. Antithrombin liều đầu 2000 IU, sau đó chỉnh theo nồng độ.",
+    "Heparin không phân đoạn 80 đơn vị/kg tiêm tĩnh mạch, rồi 18 đơn vị/kg/giờ. Có thể bỏ liều nạp nếu nguy cơ chảy máu cao. Theo dõi bằng anti-Xa, đích 0,3 đến 0,7, vì aPTT đã dài sẵn nên không tin được. Ở đây không dùng heparin trọng lượng phân tử thấp.",
+    "Huyết tương 2 đơn vị rồi 1 đơn vị mỗi 4 giờ nếu chịu được thể tích. Vitamin K 10 mi li gam truyền chậm. Tác giả chính của bài có nhận phí tư vấn từ hãng làm protein C, quý vị nên biết điều này khi đọc."
+   ],
+   "id": "s12"
+  },
+  {
+   "layout": "flow",
+   "rail": "tc",
+   "chapter": "Khi thiếu thuốc",
+   "title": "Không có protein C cô đặc thì làm gì?",
+   "ref": "Bendapudi, Blood 2025, tr. 1363–1364 · tổng hợp, không phải hình gốc",
+   "nodes": [
+    {
+     "id": "a",
+     "t": "Nghi ban xuất huyết tối cấp",
+     "d": "không có protein C cô đặc",
+     "x": 221,
+     "y": 310,
+     "w": 368,
+     "h": 150,
+     "c": "coral",
+     "at": 0
+    },
+    {
+     "id": "b",
+     "t": "Gọi tuyến trên ngay",
+     "d": "trong lúc vẫn hồi sức, kháng sinh",
+     "x": 736,
+     "y": 120,
+     "w": 423,
+     "h": 140,
+     "c": "amber",
+     "at": 0
+    },
+    {
+     "id": "c",
+     "t": "Hội chẩn thay huyết tương",
+     "d": "1,5–2 thể tích máu, dịch thay là huyết tương tươi; theo dõi calci ion",
+     "x": 736,
+     "y": 330,
+     "w": 423,
+     "h": 170,
+     "c": "blue",
+     "at": 1
+    },
+    {
+     "id": "d",
+     "t": "Giữ chi",
+     "d": "hạ vận mạch khi có thể, tránh rạch cân",
+     "x": 736,
+     "y": 560,
+     "w": 423,
+     "h": 140,
+     "c": "teal",
+     "at": 2
+    },
+    {
+     "id": "e",
+     "t": "Chưa cắt cụt sớm",
+     "d": "trừ hoại thư ướt; chờ ranh giới rõ",
+     "x": 1261,
+     "y": 560,
+     "w": 368,
+     "h": 150,
+     "c": "violet",
+     "at": 2
+    }
+   ],
+   "edges": [
+    {
+     "a": "a",
+     "b": "b",
+     "c": "amber",
+     "at": 0
+    },
+    {
+     "a": "a",
+     "b": "c",
+     "c": "blue",
+     "at": 1
+    },
+    {
+     "a": "a",
+     "b": "d",
+     "c": "teal",
+     "at": 2
+    },
+    {
+     "a": "d",
+     "b": "e",
+     "c": "violet",
+     "at": 2
+    }
+   ],
+   "lines": [
+    "Phần lớn bệnh viện không có sẵn protein C cô đặc. Việc đầu tiên là gọi tuyến trên ngay từ lúc nghi, không chờ da hoại tử.",
+    "Hội chẩn thay huyết tương với dịch thay là huyết tương tươi, 1,5 đến 2 thể tích máu, và theo dõi calci ion. Chỉ truyền huyết tương thông thường thì không đủ bù protein C.",
+    "Với đầu chi: hạ liều vận mạch ngay khi có thể. Mất mạch không có nghĩa là mất chi. Đừng cắt cụt sớm nếu không có hoại thư ướt, hãy chờ ranh giới rõ."
+   ],
+   "id": "s13"
+  },
+  {
+   "layout": "quiz",
+   "rail": "tc",
+   "chapter": "Tình huống",
+   "title": "Tình huống: thanh niên 21 tuổi, sốt 14 giờ",
+   "ref": "Ca giả định · áp dụng Bendapudi, Blood 2025",
+   "case": "Nam 21 tuổi, 65 kg, sốt 14 giờ, đau hai bắp chân, buồn nôn. Tỉnh, MAP 74 mmHg. Vân lưới ở gối, chấm tím ở mũi và ngón chân. Lactate 9 mmol/L, tiểu cầu 71, INR 2,1, aPTT 58 giây.",
+   "case_at": 0,
+   "q": "Việc nào phải làm ngay?",
+   "q_at": 1,
+   "options": [
+    "Chọc dịch não tuỷ rồi mới kháng sinh",
+    "Truyền huyết tương và tiểu cầu để sửa xét nghiệm",
+    "Kháng sinh ngay; lấy máu protein C, antithrombin; gọi huyết học",
+    "Theo dõi vì huyết áp còn tốt"
+   ],
+   "answer": 2,
+   "answer_at": 3,
+   "explain": "Lactate không khớp với huyết áp + da vân lưới + INR dài nhanh: nghĩ ban xuất huyết tối cấp, xử trí ngay.",
+   "countdown": {
+    "after": 2,
+    "s": 8
+   },
+   "lines": [
+    "Trở lại chàng thanh niên. 21 tuổi, 65 ký, sốt 14 giờ, đau bắp chân, buồn nôn. Tỉnh táo, huyết áp trung bình 74. Vân lưới ở gối, chấm tím ở mũi và ngón chân. Lactate 9, tiểu cầu 71, INR 2,1.",
+    "Việc nào phải làm ngay?",
+    "Quý vị có thể tạm dừng video để suy nghĩ.",
+    "Đáp án là C. Lactate không tương xứng với huyết áp, da vân lưới, đông máu dài: phải nghĩ tới ban xuất huyết tối cấp, nghi do não mô cầu. Kháng sinh ngay. Cấy máu nếu không làm chậm kháng sinh. Hoãn chọc dịch não tuỷ vì đang rối loạn đông máu.",
+    "Cách ly giọt bắn, lấy máu đo protein C và antithrombin trước khi truyền huyết tương, rồi gọi huyết học. Nếu có protein C cô đặc, 100 IU/kg với 65 ký là 6500 đơn vị. Nếu không có, hội chẩn thay huyết tương và chuyển tuyến sớm. Bài học lớn nhất: huyết áp còn bình thường không loại trừ được bệnh nặng."
+   ],
+   "id": "s14"
+  },
+  {
+   "layout": "summary",
+   "rail": "tc",
+   "chapter": "Tổng kết",
+   "title": "Năm điều mang về giường bệnh",
+   "dense": true,
+   "items": [
+    {
+     "t": "Chỉ 9–19% giảm tiểu cầu tại hồi sức là DIC",
+     "d": "tìm nguyên nhân khác",
+     "at": 0,
+     "c": "blue"
+    },
+    {
+     "t": "Ngày 5–10 sau heparin, huyết khối mới: nghĩ HIT",
+     "d": "ngừng heparin, đổi thuốc chống đông",
+     "at": 0,
+     "c": "amber"
+    },
+    {
+     "t": "Tan máu, mảnh vỡ, đông máu gần bình thường: nghĩ TTP",
+     "d": "hội chẩn thay huyết tương ngay",
+     "at": 1,
+     "c": "violet"
+    },
+    {
+     "t": "Vân lưới + lactate cao + huyết áp chưa tụt",
+     "d": "nghĩ ban xuất huyết tối cấp, xử trí trong vài giờ",
+     "at": 2,
+     "c": "coral"
+    },
+    {
+     "t": "Lấy máu protein C trước huyết tương; không cắt cụt sớm",
+     "d": "gọi tuyến trên từ lúc nghi",
+     "at": 2,
+     "c": "teal"
+    }
+   ],
+   "lines": [
+    "Tóm lại. Phần lớn giảm tiểu cầu tại hồi sức không phải DIC. Tiểu cầu giảm ở ngày 5 đến 10 sau heparin, có huyết khối mới, hãy nghĩ tới HIT.",
+    "Tan máu, nhiều mảnh vỡ, đông máu gần bình thường, hãy nghĩ tới TTP.",
+    "Vân lưới, lactate cao mà huyết áp chưa tụt, hãy nghĩ tới ban xuất huyết tối cấp, phải xử trí trong vài giờ. Lấy máu trước huyết tương, và không cắt cụt sớm.",
+    "Phần cuối của loạt bài sẽ đi tới não, gan, ruột, cơ, và tờ giấy ra viện. Nội dung này dùng để học tập, không thay thế phác đồ tại đơn vị và phán đoán lâm sàng của quý đồng nghiệp. Hẹn gặp lại quý vị tại Thư Viện Y Khoa Online."
+   ],
+   "id": "s15"
+  }
+ ]
+}

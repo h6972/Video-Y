@@ -1,0 +1,175 @@
+{
+ "title": "Biến chứng của nhiễm khuẩn huyết – video ngắn 2",
+ "theme": "benh-hoc",
+ "tts": "vieneu",
+ "vieneu": {
+  "voice": "Mỹ Duyên",
+  "tempo": 1.15
+ },
+ "voice": "vi-VN-NamMinhNeural",
+ "rate": "-8%",
+ "series": "THƯ VIỆN Y KHOA ONLINE",
+ "subtitle": "Bệnh học Hồi sức cấp cứu",
+ "part": "Biến chứng của nhiễm khuẩn huyết · Video ngắn",
+ "source_short": "Nguồn: SSC 2026 · J-SSCG 2024 · ISTH 2025 · ISTH 2019 · BCSH 2009 · ACC/AHA 2023 · ESC 2024",
+ "sign": "Thư Viện Y Khoa Online",
+ "lexicon": {
+  "dexmedetomidine": "đếch me đê tô mi đin",
+  "tranexamic acid": "tra nê xa mích",
+  "thrombomodulin": "thrôm bô mô đu lin",
+  "hydrocortisone": "hy đrô cooc ti dôn",
+  "PROWESS-SHOCK": "prao ét sốc",
+  "catecholamine": "ca tê cô la min",
+  "đơn vị/kg/giờ": "đơn vị mỗi ký mỗi giờ",
+  "levosimendan": "lê vô xi men đan",
+  "antithrombin": "an ti thrôm bin",
+  "pantoprazole": "pan tô pra dôn",
+  "vasopressin": "va dô prét xin",
+  "dobutamine": "đô bu ta min",
+  "amiodarone": "a mi ô đa rôn",
+  "enoxaparin": "ê nốc xa pa rin",
+  "fibrinogen": "phi bri nô gen",
+  "glycocalyx": "gờ li cô ca lích",
+  "µg/kg/phút": "mi crô gam mỗi ký mỗi phút",
+  "Takotsubo": "ta cô xu bô",
+  "NT-proBNP": "en tê prô bê en pê",
+  "KyberSept": "kai bơ xép",
+  "milrinone": "min ri nôn",
+  "landiolol": "lan đi ô lôn",
+  "diltiazem": "đin ti a dem",
+  "verapamil": "vê ra pa min",
+  "midazolam": "mi đa dô lam",
+  "corticoid": "cooc ti cô ít",
+  "creatinin": "crê a ti nin",
+  "bilirubin": "bi li ru bin",
+  "đơn vị/kg": "đơn vị mỗi ký",
+  "ADAMTS13": "a đam tê ét mười ba",
+  "LeoPARDS": "lê ô pát",
+  "STRESS-L": "xtrét eo",
+  "cefepime": "xê phê pim",
+  "propofol": "prô pô phôn",
+  "thrombin": "thrôm bin",
+  "cortisol": "cooc ti dôn",
+  "troponin": "trô pô nin",
+  "ACC/AHA": "a xê xê, a hát a",
+  "VA-ECMO": "ếch mô tĩnh mạch động mạch",
+  "D-dimer": "đê đai mơ",
+  "anti-Xa": "an ti mười a",
+  "SCARLET": "xca lét",
+  "PROWESS": "prao ét",
+  "Bréchot": "brê sô",
+  "CAM-ICU": "cam ai xi u",
+  "digoxin": "đi gô xin",
+  "esmolol": "ét mô lôn",
+  "heparin": "hê pa rin",
+  "lactate": "lắc tát",
+  "mg/ngày": "mi li gam mỗi ngày",
+  "J-SSCG": "hướng dẫn Nhật Bản",
+  "JAAM-2": "giam hai",
+  "REVISE": "ri vai",
+  "fibrin": "phi brin",
+  "mL/giờ": "mi li lít mỗi giờ",
+  "mg/giờ": "mi li gam mỗi giờ",
+  "mmol/L": "mi li mol mỗi lít",
+  "TAPSE": "táp xi",
+  "PACER": "pây xơ",
+  "PADIS": "pa đít",
+  "IU/kg": "đơn vị quốc tế mỗi ký",
+  "mL/kg": "mi li lít mỗi ký",
+  "mg/dL": "mi li gam mỗi đề xi lít",
+  "cmH₂O": "xăng ti mét nước",
+  "ISTH": "i ét tê hát",
+  "BCSH": "bê xê ét hát",
+  "ECMO": "ếch mô",
+  "LVEF": "phân suất tống máu",
+  "aPTT": "a pê tê tê",
+  "SOFA": "sô pha",
+  "CATS": "cát",
+  "Geri": "giê ri",
+  "mmHg": "mi li mét thuỷ ngân",
+  "SSC": "ét ét xê",
+  "ESC": "e ét xê",
+  "VTI": "vê tê i",
+  "SIC": "ét i xê",
+  "DIC": "đê i xê",
+  "INR": "i en rờ",
+  "HIT": "hít",
+  "TTP": "tê tê pê",
+  "g/L": "gam mỗi lít",
+  " mg": " mi li gam",
+  " cm": " xăng ti mét",
+  "4T": "bốn tê",
+  "IU": "đơn vị quốc tế",
+  "mL": "mi li lít"
+ },
+ "brand": {
+  "intro": false,
+  "outro_s": 3.5,
+  "next": "Trọn bài giảng: link ở bio · bình luận ghim"
+ },
+ "format": "vertical",
+ "scenes": [
+  {
+   "layout": "hook",
+   "kicker": "BIẾN CHỨNG NHIỄM KHUẨN HUYẾT",
+   "hook": "Sốc nhiễm khuẩn,<br>nhịp 130:<br>chẹn beta?",
+   "sub": "Thử nghiệm STRESS-L",
+   "c": "amber",
+   "lines": [
+    "Sốc nhiễm khuẩn, nhịp tim 130. Bạn có muốn hạ nhịp bằng chẹn beta không?"
+   ],
+   "id": "s01"
+  },
+  {
+   "layout": "bars",
+   "chapter": "STRESS-L 2023",
+   "title": "Landiolol trong sốc nhiễm khuẩn",
+   "ref": "STRESS-L, JAMA 2023, n = 126, dừng sớm · SSC 2026",
+   "groups": [
+    {
+     "t": "Tử vong 28 ngày",
+     "d": "P = 0,16",
+     "at": 0,
+     "c": "amber",
+     "bars": [
+      {
+       "k": "Landiolol",
+       "v": 37.1,
+       "lab": "37,1%"
+      },
+      {
+       "k": "Thường quy",
+       "v": 25.4,
+       "lab": "25,4%"
+      }
+     ]
+    },
+    {
+     "t": "Biến cố nặng",
+     "d": "P = 0,006",
+     "at": 1,
+     "c": "coral",
+     "bars": [
+      {
+       "k": "Landiolol",
+       "v": 25.4,
+       "lab": "25,4%"
+      },
+      {
+       "k": "Thường quy",
+       "v": 6.4,
+       "lab": "6,4%"
+      }
+     ]
+    }
+   ],
+   "max": 56,
+   "lines": [
+    "Một thử nghiệm ở Anh đã làm vậy. Tử vong 28 ngày 37% so với 25%, khác biệt chưa có ý nghĩa.",
+    "Nhưng biến cố nặng thì tăng rõ, 25% so với 6%. Thử nghiệm phải dừng sớm.",
+    "Nhịp nhanh thường là cách cơ thể giữ cung lượng. Hướng dẫn 2026 gợi ý không dùng chẹn beta để điều trị sốc nhiễm khuẩn. Hãy tìm nguyên nhân trước: đau, sốt, thiếu dịch, thiếu máu, rung nhĩ. Xem trọn bài giảng ở link trong bio nhé!"
+   ],
+   "id": "s02"
+  }
+ ]
+}

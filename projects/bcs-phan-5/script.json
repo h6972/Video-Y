@@ -1,0 +1,925 @@
+{
+ "title": "Biến chứng của nhiễm khuẩn huyết – Phần 5: Não, gan, ruột, cơ và ngày ra viện",
+ "theme": "benh-hoc",
+ "tts": "vieneu",
+ "vieneu": {
+  "voice": "Adam"
+ },
+ "voice": "vi-VN-NamMinhNeural",
+ "rate": "-8%",
+ "series": "THƯ VIỆN Y KHOA ONLINE",
+ "subtitle": "Bệnh học Hồi sức cấp cứu",
+ "part": "Biến chứng của nhiễm khuẩn huyết · Phần 5/5",
+ "source_short": "Nguồn: SSC 2026 · J-SSCG 2024 · ISTH 2025 · ISTH 2019 · BCSH 2009 · ACC/AHA 2023 · ESC 2024",
+ "sign": "Thư Viện Y Khoa Online",
+ "lexicon": {
+  "dexmedetomidine": "đếch me đê tô mi đin",
+  "tranexamic acid": "tra nê xa mích",
+  "thrombomodulin": "thrôm bô mô đu lin",
+  "hydrocortisone": "hy đrô cooc ti dôn",
+  "PROWESS-SHOCK": "prao ét sốc",
+  "catecholamine": "ca tê cô la min",
+  "đơn vị/kg/giờ": "đơn vị mỗi ký mỗi giờ",
+  "levosimendan": "lê vô xi men đan",
+  "antithrombin": "an ti thrôm bin",
+  "pantoprazole": "pan tô pra dôn",
+  "vasopressin": "va dô prét xin",
+  "dobutamine": "đô bu ta min",
+  "amiodarone": "a mi ô đa rôn",
+  "enoxaparin": "ê nốc xa pa rin",
+  "fibrinogen": "phi bri nô gen",
+  "glycocalyx": "gờ li cô ca lích",
+  "µg/kg/phút": "mi crô gam mỗi ký mỗi phút",
+  "Takotsubo": "ta cô xu bô",
+  "NT-proBNP": "en tê prô bê en pê",
+  "KyberSept": "kai bơ xép",
+  "milrinone": "min ri nôn",
+  "landiolol": "lan đi ô lôn",
+  "diltiazem": "đin ti a dem",
+  "verapamil": "vê ra pa min",
+  "midazolam": "mi đa dô lam",
+  "corticoid": "cooc ti cô ít",
+  "creatinin": "crê a ti nin",
+  "bilirubin": "bi li ru bin",
+  "đơn vị/kg": "đơn vị mỗi ký",
+  "ADAMTS13": "a đam tê ét mười ba",
+  "LeoPARDS": "lê ô pát",
+  "STRESS-L": "xtrét eo",
+  "cefepime": "xê phê pim",
+  "propofol": "prô pô phôn",
+  "thrombin": "thrôm bin",
+  "cortisol": "cooc ti dôn",
+  "troponin": "trô pô nin",
+  "ACC/AHA": "a xê xê, a hát a",
+  "VA-ECMO": "ếch mô tĩnh mạch động mạch",
+  "D-dimer": "đê đai mơ",
+  "anti-Xa": "an ti mười a",
+  "SCARLET": "xca lét",
+  "PROWESS": "prao ét",
+  "Bréchot": "brê sô",
+  "CAM-ICU": "cam ai xi u",
+  "digoxin": "đi gô xin",
+  "esmolol": "ét mô lôn",
+  "heparin": "hê pa rin",
+  "lactate": "lắc tát",
+  "mg/ngày": "mi li gam mỗi ngày",
+  "J-SSCG": "hướng dẫn Nhật Bản",
+  "JAAM-2": "giam hai",
+  "REVISE": "ri vai",
+  "fibrin": "phi brin",
+  "mL/giờ": "mi li lít mỗi giờ",
+  "mg/giờ": "mi li gam mỗi giờ",
+  "mmol/L": "mi li mol mỗi lít",
+  "TAPSE": "táp xi",
+  "PACER": "pây xơ",
+  "PADIS": "pa đít",
+  "IU/kg": "đơn vị quốc tế mỗi ký",
+  "mL/kg": "mi li lít mỗi ký",
+  "mg/dL": "mi li gam mỗi đề xi lít",
+  "cmH₂O": "xăng ti mét nước",
+  "ISTH": "i ét tê hát",
+  "BCSH": "bê xê ét hát",
+  "ECMO": "ếch mô",
+  "LVEF": "phân suất tống máu",
+  "aPTT": "a pê tê tê",
+  "SOFA": "sô pha",
+  "CATS": "cát",
+  "Geri": "giê ri",
+  "mmHg": "mi li mét thuỷ ngân",
+  "SSC": "ét ét xê",
+  "ESC": "e ét xê",
+  "VTI": "vê tê i",
+  "SIC": "ét i xê",
+  "DIC": "đê i xê",
+  "INR": "i en rờ",
+  "HIT": "hít",
+  "TTP": "tê tê pê",
+  "g/L": "gam mỗi lít",
+  " mg": " mi li gam",
+  " cm": " xăng ti mét",
+  "4T": "bốn tê",
+  "IU": "đơn vị quốc tế",
+  "mL": "mi li lít"
+ },
+ "brand": {
+  "next": "Trọn bộ chuyên đề: thuvienykhoa.online"
+ },
+ "rail": [
+  {
+   "k": "tim",
+   "t": "Tim: siêu âm"
+  },
+  {
+   "k": "dt",
+   "t": "Tim: điều trị"
+  },
+  {
+   "k": "dic",
+   "t": "SIC và DIC"
+  },
+  {
+   "k": "tc",
+   "t": "Tiểu cầu, ban tối cấp"
+  },
+  {
+   "k": "tang",
+   "t": "Não, gan, ruột, cơ"
+  },
+  {
+   "k": "sau",
+   "t": "Sau ra viện"
+  }
+ ],
+ "scenes": [
+  {
+   "layout": "title",
+   "chapter": "Mở đầu",
+   "kicker": "BIẾN CHỨNG NHIỄM KHUẨN HUYẾT · PHẦN 5/5",
+   "title": "Qua sốc rồi,<br>sao chưa khoẻ?",
+   "subtitle": "Não · gan · ruột · thượng thận · cơ · ngày ra viện",
+   "badges": [
+    {
+     "t": "Chưa tỉnh",
+     "c": "violet",
+     "at": 0
+    },
+    {
+     "t": "Vàng da",
+     "c": "amber",
+     "at": 0
+    },
+    {
+     "t": "Không cai được máy",
+     "c": "coral",
+     "at": 0
+    }
+   ],
+   "note": "SSC 2026 · PADIS 2025 · J-SSCG 2024 · ATS 2014<br>Sonneville · Strnad · REVISE 2024 · Prescott 2018",
+   "note_at": 2,
+   "lines": [
+    "Thưa quý đồng nghiệp, đây là phần cuối của loạt bài. Người bệnh đã qua sốc, vận mạch đã ngừng. Nhưng họ chưa tỉnh, da bắt đầu vàng, và không cai được máy thở.",
+    "Đó không phải là vận rủi. Mỗi dấu hiệu có một danh sách nguyên nhân sửa được.",
+    "Ta sẽ đi lần lượt qua não, gan, ruột, thượng thận, cơ, và kết thúc ở một tờ giấy hay bị viết vội nhất: giấy ra viện."
+   ],
+   "id": "s01"
+  },
+  {
+   "layout": "cards",
+   "rail": "tang",
+   "chapter": "Bệnh não",
+   "title": "Bệnh não do nhiễm khuẩn huyết: gặp ở khoảng một nửa",
+   "ref": "Sonneville, pdf 2–3 · Gofton, tr. 557–558",
+   "cards": [
+    {
+     "tag": "LÀ GÌ",
+     "t": "Rối loạn não lan toả",
+     "d": "nhiễm khuẩn ở ngoài hệ thần kinh trung ương, từ sảng tới hôn mê",
+     "c": "violet",
+     "at": 0
+    },
+    {
+     "tag": "SỬA ĐƯỢC",
+     "t": "Tìm mỗi ngày",
+     "items": [
+      "Đường huyết < 3 hoặc > 10 mmol/L",
+      "PaCO₂ > 45 mmHg · Na⁺ > 145",
+      "Midazolam, cefepime"
+     ],
+     "c": "teal",
+     "at": 1,
+     "hl": true
+    },
+    {
+     "tag": "KHÔNG PHẢI CỦA NÓ",
+     "t": "Phải đi tìm bệnh khác",
+     "items": [
+      "Dấu thần kinh khu trú",
+      "Co giật",
+      "Cứng gáy"
+     ],
+     "c": "coral",
+     "at": 2
+    }
+   ],
+   "lines": [
+    "Bệnh não do nhiễm khuẩn huyết gặp ở khoảng một nửa số người bệnh, từ sảng nhẹ tới hôn mê. Hôn mê sâu thì nguy cơ tử vong cao hơn khoảng ba lần.",
+    "Điều đáng làm nhất là tìm yếu tố sửa được: đường huyết quá thấp hoặc quá cao, ứ CO₂, natri cao, và hai thuốc, midazolam và cefepime.",
+    "Dấu thần kinh khu trú, co giật, cứng gáy thường không phải của bệnh não nhiễm khuẩn đơn thuần. Khi gặp, phải tìm nhồi máu, xuất huyết, viêm màng não."
+   ],
+   "id": "s02"
+  },
+  {
+   "layout": "flow",
+   "rail": "tang",
+   "chapter": "Chưa tỉnh",
+   "title": "Ngừng an thần rồi mà chưa tỉnh",
+   "ref": "Sonneville, pdf 3–6 · Gofton, tr. 559–560 · tổng hợp, không phải hình gốc",
+   "nodes": [
+    {
+     "id": "a",
+     "t": "Ngừng an thần, khám lại",
+     "d": "ý thức, đồng tử, tứ chi, giật cơ",
+     "x": 212,
+     "y": 330,
+     "w": 368,
+     "h": 150,
+     "c": "blue",
+     "at": 0
+    },
+    {
+     "id": "b",
+     "t": "CT não",
+     "d": "khu trú, co giật mới, hôn mê không giải thích được",
+     "x": 755,
+     "y": 110,
+     "w": 442,
+     "h": 150,
+     "c": "coral",
+     "at": 1
+    },
+    {
+     "id": "c",
+     "t": "Điện não đồ",
+     "d": "co giật, giật cơ, chưa tỉnh sau 48 giờ",
+     "x": 755,
+     "y": 330,
+     "w": 442,
+     "h": 150,
+     "c": "amber",
+     "at": 2
+    },
+    {
+     "id": "d",
+     "t": "Cộng hưởng từ",
+     "d": "dấu thân não, bệnh não kéo dài",
+     "x": 755,
+     "y": 550,
+     "w": 442,
+     "h": 150,
+     "c": "violet",
+     "at": 3
+    },
+    {
+     "id": "e",
+     "t": "Rà thuốc",
+     "d": "cefepime, benzodiazepin, suy thận",
+     "x": 1270,
+     "y": 330,
+     "w": 350,
+     "h": 150,
+     "c": "teal",
+     "at": 3
+    }
+   ],
+   "edges": [
+    {
+     "a": "a",
+     "b": "b",
+     "c": "coral",
+     "at": 1
+    },
+    {
+     "a": "a",
+     "b": "c",
+     "c": "amber",
+     "at": 2
+    },
+    {
+     "a": "a",
+     "b": "d",
+     "c": "violet",
+     "at": 3
+    },
+    {
+     "a": "c",
+     "b": "e",
+     "c": "teal",
+     "at": 3
+    }
+   ],
+   "lines": [
+    "Người bệnh chưa tỉnh, bước đầu tiên là ngừng thuốc an thần rồi khám lại. Bảng kiểm CAM-ICU âm tính chưa loại trừ được sảng, vì trong thực hành thường quy độ nhạy chưa tới một nửa.",
+    "Chụp cắt lớp não khi có dấu khu trú, co giật mới, hoặc hôn mê không giải thích được.",
+    "Điện não đồ khi co giật, giật cơ, hoặc chưa tỉnh sau 48 giờ ngừng an thần. Có người co giật mà không hề giật tay chân.",
+    "Cộng hưởng từ khi có dấu thân não hoặc bệnh não kéo dài. Và luôn rà lại tờ thuốc."
+   ],
+   "id": "s03"
+  },
+  {
+   "layout": "box",
+   "rail": "tang",
+   "chapter": "Cefepime",
+   "title": "Lơ mơ kèm giật cơ: nhìn lại liều cefepime",
+   "ref": "Sonneville, pdf 7–8",
+   "box": {
+    "tag": "BA MẢNH GHÉP",
+    "t": "<b>Khoảng ngày thứ 4</b> dùng cefepime<br>+ suy thận<br>+ lơ mơ, <em>giật cơ</em>",
+    "at": 0,
+    "c": "amber",
+    "size": 38
+   },
+   "notes": [
+    {
+     "tag": "TẦN SUẤT DẤU HIỆU",
+     "t": "Rối loạn ý thức 93% · giật cơ 37% · co giật không vận động 28%",
+     "at": 1,
+     "c": "violet"
+    },
+    {
+     "tag": "LÀM GÌ",
+     "t": "Điện não đồ, đo nồng độ nếu có, giảm liều hoặc ngừng",
+     "at": 2,
+     "c": "teal"
+    },
+    {
+     "tag": "KẾT QUẢ",
+     "t": "Thường cải thiện sau khoảng 3 ngày",
+     "at": 2,
+     "c": "blue"
+    }
+   ],
+   "lines": [
+    "Một chẩn đoán hay bị bỏ quên là ngộ độc thần kinh do cefepime. Ba mảnh ghép: dùng thuốc được khoảng 4 ngày, có suy thận, và người bệnh lơ mơ kèm giật cơ.",
+    "Rối loạn ý thức gặp ở 93%, giật cơ 37%, và 28% có co giật không biểu hiện vận động, chỉ thấy trên điện não đồ.",
+    "Nghi thì làm điện não đồ, đo nồng độ thuốc nếu có, giảm liều hoặc đổi kháng sinh khác. Thường cải thiện sau khoảng 3 ngày. Phòng ngừa đơn giản là chỉnh liều theo chức năng thận."
+   ],
+   "id": "s04"
+  },
+  {
+   "layout": "cards",
+   "rail": "tang",
+   "chapter": "Thận và phổi",
+   "title": "Thận và phổi: ba điều dễ quên trong nhiễm khuẩn huyết",
+   "ref": "Zarbock, tr. 402–406 · J-SSCG 2024, tr. 7–8 · SSC 2026, khuyến cáo 83–84, 89 · chi tiết ở loạt bài riêng",
+   "cards": [
+    {
+     "tag": "THIỂU NIỆU",
+     "t": "Nhìn tĩnh mạch trước khi truyền",
+     "items": [
+      "Tĩnh mạch chủ dưới giãn, thất phải suy",
+      "Ứ trệ tĩnh mạch: không truyền thêm"
+     ],
+     "c": "blue",
+     "at": 0
+    },
+    {
+     "tag": "LỌC MÁU",
+     "t": "Khi có chỉ định, không vì sốc",
+     "items": [
+      "Không bắt đầu sớm khi chưa có chỉ định",
+      "Lọc hấp phụ nội độc tố: gợi ý không dùng"
+     ],
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "tag": "QUA SỐC",
+     "t": "Chủ động rút dịch",
+     "items": [
+      "Lợi tiểu trước",
+      "Siêu lọc khi lợi tiểu không đủ"
+     ],
+     "c": "teal",
+     "at": 2,
+     "hl": true
+    }
+   ],
+   "lines": [
+    "Thận và phổi đã có loạt bài riêng, ở đây chỉ nhắc ba điều. Một, thiểu niệu không phải lúc nào cũng là thiếu dịch. Nếu tĩnh mạch chủ dưới giãn, thất phải suy, thì thận đang bị ứ máu, truyền thêm chỉ nặng hơn.",
+    "Hai, lọc máu khi có chỉ định, không lọc sớm chỉ vì đang sốc. Lọc hấp phụ nội độc tố để chữa sốc thì cả hướng dẫn Nhật Bản và hướng dẫn 2026 đều gợi ý không dùng.",
+    "Ba, khi đã qua sốc, hãy chủ động rút dịch: lợi tiểu trước, siêu lọc khi lợi tiểu không đủ. Đây là việc nhỏ giúp phổi, thận, và cả quả tim."
+   ],
+   "id": "s05"
+  },
+  {
+   "layout": "compare",
+   "rail": "tang",
+   "chapter": "Gan",
+   "title": "Vàng da, men gan tăng: hai kiểu, và một bệnh phải loại trước",
+   "ref": "Perez-Ruiz, pdf 4–9 · Strnad, tr. 59–61",
+   "head": [
+    "",
+    "Viêm gan thiếu oxy",
+    "Ứ mật do nhiễm khuẩn"
+   ],
+   "widths": "0.9fr 1.5fr 1.5fr",
+   "rows": [
+    {
+     "cells": [
+      "<b>Vì sao</b>",
+      "Giảm dòng máu, ứ huyết do suy tim phải",
+      "Viêm làm giảm vận chuyển mật, không tắc"
+     ],
+     "at": 1,
+     "c": "blue"
+    },
+    {
+     "cells": [
+      "<b>Xét nghiệm</b>",
+      "AST, ALT tăng vọt, kinh điển > 20 lần",
+      "Bilirubin > 2 mg/dL, ALP và GGT tăng"
+     ],
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "cells": [
+      "<b>Tử vong</b>",
+      "40–60%",
+      "27–48%"
+     ],
+     "at": 2,
+     "c": "coral"
+    },
+    {
+     "cells": [
+      "<b>Làm gì</b>",
+      "Phục hồi tưới máu, xem tim phải",
+      "Ăn đường ruột sớm, chỉnh liều thuốc"
+     ],
+     "at": 2,
+     "c": "teal",
+     "hl": true
+    }
+   ],
+   "lines": [
+    "Da vàng. Trước khi gọi là ứ mật do nhiễm khuẩn, phải loại tắc mật và viêm đường mật, vì đó có thể chính là ổ nhiễm. Siêu âm trước, rồi cắt lớp hoặc cộng hưởng từ, có tắc thì dẫn lưu ngay.",
+    "Loại được rồi, còn hai kiểu chính. Men gan tăng vọt trên 20 lần là viêm gan thiếu oxy, do giảm dòng máu và ứ huyết từ tim phải. Bilirubin tăng, phosphatase kiềm tăng, không có tắc, là ứ mật do nhiễm khuẩn.",
+    "Cả hai đều tiên lượng nặng, và không có thuốc đặc hiệu. Việc cần làm là phục hồi tưới máu, cho ăn đường ruột sớm, và chỉnh liều những thuốc thải qua gan."
+   ],
+   "id": "s06"
+  },
+  {
+   "layout": "list",
+   "rail": "tang",
+   "chapter": "Đường tiêu hoá",
+   "title": "Ruột cũng suy: bốn độ tổn thương đường tiêu hoá cấp",
+   "ref": "Hội Hồi sức châu Âu 2012 (Reintam Blaser), tr. 386–387 · chưa có bản mới trong bộ nguồn",
+   "items": [
+    {
+     "t": "Độ I: thoáng qua",
+     "d": "giảm nhu động lúc sốc sớm · huyết động tạm ổn: cho ăn trong 24–48 giờ",
+     "at": 0,
+     "c": "teal"
+    },
+    {
+     "t": "Độ II: cần can thiệp",
+     "d": "ứ dạ dày, áp lực ổ bụng 12–15 mmHg · thuốc tăng nhu động, ống qua môn vị",
+     "at": 1,
+     "c": "blue"
+    },
+    {
+     "t": "Độ III: không hồi phục dù can thiệp",
+     "d": "áp lực 15–20 mmHg · tìm bệnh ổ bụng bỏ sót",
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "t": "Độ IV: đe doạ tính mạng",
+     "d": "thiếu máu ruột, hội chứng khoang bụng · can thiệp cấp",
+     "at": 2,
+     "c": "coral"
+    }
+   ],
+   "lines": [
+    "Ruột cũng là một tạng có thể suy. Độ một chỉ thoáng qua, ví dụ giảm nhu động lúc sốc sớm. Khi huyết động tạm ổn, vẫn cho ăn qua đường ruột trong 24 đến 48 giờ, bắt đầu lượng nhỏ.",
+    "Độ hai, ứ dạ dày, tiêu chảy, cần thuốc tăng nhu động. Độ ba, can thiệp rồi mà không khá, phải tìm bệnh ổ bụng bị bỏ sót.",
+    "Độ bốn là đe doạ tính mạng. Hội chứng khoang bụng là khi áp lực ổ bụng trên 20 mmHg, đo ít nhất hai lần, kèm suy tạng mới. Hãy nghĩ tới nó khi thiểu niệu, bụng căng, áp lực đường thở tăng sau khi truyền nhiều dịch. Còn lactate tăng trở lại kèm chướng bụng thì phải nghĩ tới thiếu máu ruột."
+   ],
+   "id": "s07"
+  },
+  {
+   "layout": "bars",
+   "rail": "tang",
+   "chapter": "Dự phòng loét",
+   "title": "Pantoprazole: giảm chảy máu, không giảm tử vong",
+   "ref": "REVISE, NEJM 2024 · 4821 người thở máy · SSC 2026, khuyến cáo 87",
+   "groups": [
+    {
+     "t": "Chảy máu tiêu hoá trên quan trọng",
+     "d": "HR 0,30 (0,19–0,47)",
+     "at": 0,
+     "c": "teal",
+     "bars": [
+      {
+       "k": "Pantoprazole",
+       "v": 1,
+       "lab": "1,0%"
+      },
+      {
+       "k": "Giả dược",
+       "v": 3.5,
+       "lab": "3,5%"
+      }
+     ]
+    },
+    {
+     "t": "Tử vong 90 ngày",
+     "d": "HR 0,94 (0,85–1,04)",
+     "at": 1,
+     "c": "amber",
+     "bars": [
+      {
+       "k": "Pantoprazole",
+       "v": 29.1,
+       "lab": "29,1%"
+      },
+      {
+       "k": "Giả dược",
+       "v": 30.9,
+       "lab": "30,9%"
+      }
+     ]
+    }
+   ],
+   "max": 42,
+   "notes": [
+    {
+     "t": "Pantoprazole 40 mg tĩnh mạch, một lần mỗi ngày",
+     "c": "teal",
+     "at": 0
+    },
+    {
+     "t": "Viêm phổi thở máy: 23,2% so với 23,8%",
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "t": "Hết nguy cơ thì ngừng, đừng để theo người bệnh về nhà",
+     "c": "violet",
+     "at": 2
+    }
+   ],
+   "notes_w": 460,
+   "lines": [
+    "Dự phòng loét do stress có đáng không? Thử nghiệm REVISE trên hơn 4800 người thở máy cho thấy pantoprazole giảm chảy máu tiêu hoá trên từ 3,5% xuống 1%.",
+    "Tử vong không khác, viêm phổi thở máy cũng không tăng.",
+    "Hướng dẫn 2026 gợi ý dùng khi có yếu tố nguy cơ chảy máu, trong đó có sốc và rối loạn đông máu. Liều là 40 mi li gam tĩnh mạch mỗi ngày. Và điều hay quên nhất: hết nguy cơ thì ngừng, đừng để thuốc theo người bệnh về nhà."
+   ],
+   "id": "s08"
+  },
+  {
+   "layout": "box",
+   "rail": "tang",
+   "chapter": "Thượng thận",
+   "title": "Sốc còn cần vận mạch: đừng chờ xét nghiệm cortisol",
+   "ref": "SSC 2026, khuyến cáo 79, tr. 907–908 · đồng thuận CIRCI 2017, tr. 2–5",
+   "box": {
+    "tag": "HYDROCORTISONE",
+    "t": "<b>200 mg/ngày</b> tĩnh mạch<br>50 mg mỗi 6 giờ, hoặc truyền liên tục",
+    "at": 0,
+    "c": "teal",
+    "size": 38
+   },
+   "notes": [
+    {
+     "tag": "LỢI ÍCH",
+     "t": "Hết sốc sớm hơn; tử vong RR 0,92 (0,83–1,01)",
+     "at": 1,
+     "c": "blue"
+    },
+    {
+     "tag": "CÁI GIÁ",
+     "t": "Tăng đường huyết, tăng natri",
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "tag": "ĐỪNG QUÊN",
+     "t": "Xuất huyết thượng thận, corticoid dùng lâu ngày trước đó",
+     "at": 2,
+     "c": "coral"
+    }
+   ],
+   "lines": [
+    "Sốc nhiễm khuẩn còn cần vận mạch thì gợi ý hydrocortisone 200 mi li gam mỗi ngày, chia 50 mi li gam mỗi 6 giờ hoặc truyền liên tục. Không chờ xét nghiệm cortisol, vì đồng thuận quốc tế không đưa ra được khuyến cáo nên dùng xét nghiệm nào.",
+    "Lợi ích rõ nhất là hết sốc sớm hơn. Về tử vong, tỷ số nguy cơ 0,92, chưa chắc chắn. Đổi lại là tăng đường huyết và tăng natri.",
+    "Đừng quên hai tình huống: xuất huyết thượng thận, và người đã dùng corticoid lâu ngày, kể cả thuốc không rõ nguồn gốc."
+   ],
+   "id": "s09"
+  },
+  {
+   "layout": "cards",
+   "rail": "tang",
+   "chapter": "Miễn dịch",
+   "title": "Nhiễm khuẩn quay lại sau tuần đầu",
+   "ref": "Hotchkiss 2013 · Boomer 2011 · SSC 2026, khuyến cáo 82, tr. 909",
+   "cards": [
+    {
+     "tag": "VÌ SAO",
+     "t": "Miễn dịch cạn kiệt",
+     "d": "viêm mạnh và ức chế miễn dịch xuất hiện cùng lúc",
+     "c": "violet",
+     "at": 0
+    },
+    {
+     "tag": "DẤU HIỆU",
+     "t": "Xấu lại sau khi đã đỡ",
+     "items": [
+      "Sốt lại, vận mạch lại",
+      "Lympho thấp kéo dài",
+      "Nấm, Acinetobacter, CMV"
+     ],
+     "c": "coral",
+     "at": 1
+    },
+    {
+     "tag": "VIỆC LÀM",
+     "t": "Cấy lại, tìm ổ, rút thiết bị",
+     "items": [
+      "Xuống thang kháng sinh đúng lúc",
+      "Corticoid ngắn nhất đủ dùng"
+     ],
+     "c": "teal",
+     "at": 2,
+     "hl": true
+    }
+   ],
+   "lines": [
+    "Vì sao có người đang đỡ lại nhiễm khuẩn lần nữa? Trong nhiễm khuẩn huyết, viêm mạnh và ức chế miễn dịch xảy ra cùng lúc. Tế bào lympho chết nhiều, phần còn lại đáp ứng kém.",
+    "Dấu hiệu là xấu đi sau tuần đầu: sốt lại, cần vận mạch lại, xuất hiện nấm hoặc vi khuẩn đa kháng.",
+    "Việc cần làm là cấy lại, tìm ổ mới, rút những catheter không còn cần. Thuốc kích thích miễn dịch chưa dùng thường quy, và hướng dẫn 2026 gợi ý không dùng globulin miễn dịch tĩnh mạch."
+   ],
+   "id": "s10"
+  },
+  {
+   "layout": "gauge",
+   "rail": "tang",
+   "chapter": "Yếu cơ",
+   "title": "Không cai được máy: đo sức cơ bằng thang MRC",
+   "ref": "ATS 2014, tr. 1439–1441 · Latronico, tr. 931–933 · người bệnh giả định",
+   "max": 60,
+   "zones": [
+    {
+     "to": 48,
+     "t": "< 48: yếu cơ mắc phải tại hồi sức",
+     "c": "coral"
+    },
+    {
+     "to": 60,
+     "t": "48–60",
+     "c": "teal"
+    }
+   ],
+   "parts": [
+    {
+     "t": "Hai tay: 6 nhóm cơ × 3 điểm",
+     "v": 18,
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "t": "Hai chân: 6 nhóm cơ × 2 điểm",
+     "v": 12,
+     "at": 1,
+     "c": "violet"
+    }
+   ],
+   "chip_cols": 2,
+   "verdict": "30/60: yếu cơ mắc phải tại hồi sức",
+   "verdict_at": 2,
+   "lines": [
+    "Tim tốt, phổi tốt, mà không cai được máy thở, hãy nghĩ tới yếu cơ. Ở người nhiễm khuẩn huyết nặng, tỷ lệ là 64%. Một hình ảnh gợi ý: kích thích đau, người bệnh nhăn mặt nhưng tay chân không nhúc nhích.",
+    "Khi người bệnh tỉnh và hợp tác, chấm sức cơ 12 nhóm cơ, mỗi nhóm tối đa 5 điểm, tổng 60. Ví dụ hai tay mỗi nhóm 3 điểm, hai chân mỗi nhóm 2 điểm.",
+    "Tổng 30 trên 60, dưới ngưỡng 48, là yếu cơ mắc phải tại hồi sức. Nếu yếu không đối xứng, liệt mặt, rối loạn cảm giác khu trú, phải tìm bệnh khác và làm điện cơ.",
+    "Phòng ngừa là an thần nhẹ, vận động sớm, kiểm soát đường huyết, và dùng giãn cơ, corticoid đúng chỉ định, ngắn nhất có thể."
+   ],
+   "id": "s11"
+  },
+  {
+   "layout": "list",
+   "rail": "tang",
+   "chapter": "Mỗi ngày một trang",
+   "title": "Bảng tầm soát biến chứng mỗi sáng",
+   "ref": "Tổng hợp cả loạt bài · nhịp làm là đề xuất thực hành",
+   "items": [
+    {
+     "t": "Tim: đầu chi, lactate, nhịp",
+     "d": "còn giảm tưới máu: siêu âm, đo VTI",
+     "at": 0,
+     "c": "coral"
+    },
+    {
+     "t": "Máu: tiểu cầu, INR, chấm SIC",
+     "d": "nhìn mũi, gối, ngón tay, ngón chân",
+     "at": 0,
+     "c": "amber"
+    },
+    {
+     "t": "Não: giảm an thần rồi khám",
+     "d": "giật cơ, khu trú, rà cefepime",
+     "at": 1,
+     "c": "violet"
+    },
+    {
+     "t": "Thận, gan: nước tiểu, creatinin, bilirubin",
+     "d": "bilirubin > 2 mg/dL: siêu âm đường mật",
+     "at": 1,
+     "c": "blue"
+    },
+    {
+     "t": "Bụng, cơ: dung nạp ăn, cử động tứ chi",
+     "d": "áp lực ổ bụng khi nghi",
+     "at": 2,
+     "c": "teal"
+    },
+    {
+     "t": "Mỗi tạng xấu đi: tìm lại ổ nhiễm",
+     "d": "ổ nhiễm · kháng sinh · tưới máu",
+     "at": 2,
+     "c": "coral"
+    }
+   ],
+   "dense": true,
+   "lines": [
+    "Gom cả loạt bài vào một trang, dùng cho buổi khám sáng. Tim: đầu chi, lactate, nhịp, và siêu âm nếu còn giảm tưới máu. Máu: tiểu cầu, INR, chấm SIC, và nhìn da.",
+    "Não: giảm an thần rồi mới khám, tìm giật cơ, rà thuốc. Thận và gan: nước tiểu, creatinin, bilirubin.",
+    "Bụng và cơ: dung nạp ăn, cử động tứ chi. Và mỗi khi một tạng xấu đi, trở lại ba câu hỏi của phần một: ổ nhiễm, kháng sinh, tưới máu."
+   ],
+   "id": "s12"
+  },
+  {
+   "layout": "stats",
+   "rail": "sau",
+   "chapter": "Sau nhiễm khuẩn huyết",
+   "title": "Ra viện chưa phải là khỏi",
+   "ref": "Prescott, JAMA 2018, tr. 1–5 · Prescott, JAMA 2015 · Iwashyna, JAMA 2010 · số liệu Hoa Kỳ",
+   "tiles": [
+    {
+     "tag": "TÁI NHẬP VIỆN 90 NGÀY",
+     "v": 42.6,
+     "dec": 1,
+     "suf": "%",
+     "l": "sau nhiễm khuẩn huyết",
+     "d": "",
+     "c": "coral",
+     "at": 1
+    },
+    {
+     "tag": "SUY GIẢM NHẬN THỨC",
+     "v": 16.7,
+     "dec": 1,
+     "suf": "%",
+     "l": "vừa đến nặng, trước đó 6,1%",
+     "d": "người lớn tuổi",
+     "c": "violet",
+     "at": 2
+    },
+    {
+     "tag": "BIẾN CỐ TIM MẠCH",
+     "v": 1.9,
+     "dec": 1,
+     "pre": "1,4–",
+     "suf": "×",
+     "l": "so với dân số chung",
+     "d": "",
+     "c": "amber",
+     "at": 2
+    }
+   ],
+   "note": {
+    "t": "Khoảng một nửa hồi phục · một phần ba tử vong trong năm sau · một phần sáu còn di chứng nặng",
+    "at": 0,
+    "c": "blue"
+   },
+   "lines": [
+    "Người sống sót ra viện, nhưng câu chuyện chưa hết. Khoảng một nửa hồi phục, một phần ba tử vong trong năm sau, và một phần sáu còn di chứng nặng kéo dài.",
+    "Gần 43% phải nhập viện lại trong 90 ngày.",
+    "Ở người lớn tuổi, suy giảm nhận thức vừa đến nặng tăng từ 6% lên gần 17%. Biến cố tim mạch cao hơn dân số chung 1,4 đến 1,9 lần."
+   ],
+   "id": "s13"
+  },
+  {
+   "layout": "list",
+   "rail": "sau",
+   "chapter": "Giấy ra viện",
+   "title": "Sáu dòng cần có trong giấy ra viện",
+   "ref": "SSC 2026, tr. 914–918 · mẫu ghi và mốc siêu âm 1–3 tháng là đề xuất của chuyên đề",
+   "items": [
+    {
+     "t": "Ổ nhiễm, tác nhân, kháng sinh, ngày kết thúc",
+     "d": "",
+     "at": 0,
+     "c": "coral"
+    },
+    {
+     "t": "Tim: LVEF thấp nhất và lúc ra",
+     "d": "chưa bình thường: siêu âm lại sau 1–3 tháng",
+     "at": 0,
+     "c": "amber"
+    },
+    {
+     "t": "Rung nhĩ mới, DIC, huyết khối",
+     "d": "chống đông: có hay không, tới khi nào",
+     "at": 1,
+     "c": "blue"
+    },
+    {
+     "t": "Creatinin nền, đỉnh, lúc ra",
+     "d": "hẹn ngày kiểm tra lại",
+     "at": 1,
+     "c": "teal"
+    },
+    {
+     "t": "Thuốc phải ngừng, thuốc phải dùng lại",
+     "d": "ngừng: thuốc dạ dày, an thần · xem lại: thuốc tim mạch, chống đông cũ",
+     "at": 2,
+     "c": "violet"
+    },
+    {
+     "t": "Sức cơ, nuốt, trí nhớ, tâm trạng · dấu hiệu quay lại",
+     "d": "sốt, khó thở, lơ mơ, tiểu ít",
+     "at": 3,
+     "c": "coral"
+    }
+   ],
+   "dense": true,
+   "lines": [
+    "Vì vậy giấy ra viện nên có sáu dòng. Một, ổ nhiễm, tác nhân, kháng sinh và ngày kết thúc. Hai, LVEF thấp nhất và lúc ra viện. Nếu chưa bình thường thì hẹn siêu âm lại sau 1 đến 3 tháng.",
+    "Ba, có rung nhĩ mới, DIC hay huyết khối không, và chống đông tới khi nào. Bốn, creatinin nền, đỉnh và lúc ra, kèm ngày kiểm tra lại.",
+    "Năm, thuốc nào phải ngừng, thuốc nào phải dùng lại. Hướng dẫn 2026 gợi ý có dược sĩ đối chiếu thuốc khi chuyển tuyến.",
+    "Sáu, sức cơ, nuốt, trí nhớ, tâm trạng, và những dấu hiệu phải quay lại ngay. Người đã thở máy trên 48 giờ nên được giới thiệu phục hồi chức năng."
+   ],
+   "id": "s14"
+  },
+  {
+   "layout": "quiz",
+   "rail": "tang",
+   "chapter": "Tình huống",
+   "title": "Tình huống: ngày thứ năm, bỗng lơ mơ",
+   "ref": "Ca giả định · áp dụng Sonneville, pdf 3–8",
+   "case": "Nam 68 tuổi, viêm phổi, đã ngừng vận mạch hai ngày, không dùng an thần. Creatinin 1,0 → 3,1 mg/dL. Cefepime ngày thứ 5, chưa chỉnh liều. Sáng nay lơ mơ, giật cơ hai tay. Không khu trú, không sốt, đường huyết và natri bình thường, CT não không bất thường.",
+   "case_at": 0,
+   "q": "Nghĩ gì và làm gì?",
+   "q_at": 1,
+   "options": [
+    "Sảng do nằm hồi sức: cho midazolam",
+    "Độc thần kinh do cefepime: đổi kháng sinh, làm điện não đồ",
+    "Bệnh não nhiễm khuẩn: tăng liều cefepime",
+    "Theo dõi thêm 48 giờ"
+   ],
+   "answer": 1,
+   "answer_at": 3,
+   "explain": "Khoảng ngày 4 + suy thận + giật cơ. Tìm co giật không biểu hiện vận động.",
+   "countdown": {
+    "after": 2,
+    "s": 8
+   },
+   "lines": [
+    "Tình huống cuối cùng. Nam 68 tuổi, viêm phổi, đã ngừng vận mạch hai ngày, không dùng an thần. Creatinin từ 1 lên 3,1. Cefepime ngày thứ năm, chưa chỉnh liều. Sáng nay lơ mơ, giật cơ hai tay. Không có dấu khu trú, đường huyết và natri bình thường, phim cắt lớp não không bất thường.",
+    "Quý vị nghĩ gì, và làm gì?",
+    "Quý vị có thể tạm dừng video để suy nghĩ.",
+    "Đáp án là B. Khoảng ngày thứ tư trở đi, suy thận, lơ mơ kèm giật cơ, đủ ba mảnh ghép của độc thần kinh do cefepime.",
+    "Ngừng cefepime, chuyển sang kháng sinh khác phù hợp với vi khuẩn, đo nồng độ nếu có. Làm điện não đồ để tìm co giật không biểu hiện vận động. Cho midazolam chỉ để người bệnh nằm yên sẽ che mất dấu hiệu, và làm sảng nặng thêm."
+   ],
+   "id": "s15"
+  },
+  {
+   "layout": "summary",
+   "rail": "sau",
+   "chapter": "Tổng kết",
+   "title": "Năm phần trong một trang",
+   "dense": true,
+   "items": [
+    {
+     "t": "Phần 1: huyết áp đạt chưa phải tưới máu đạt",
+     "d": "siêu âm lại sau khi có vận mạch",
+     "at": 0,
+     "c": "coral"
+    },
+    {
+     "t": "Phần 2: tăng co bóp cần đủ ba điều kiện",
+     "d": "đo trước, đo sau, không đáp ứng thì ngừng",
+     "at": 1,
+     "c": "teal"
+    },
+    {
+     "t": "Phần 3: chấm SIC mỗi ngày",
+     "d": "điều trị DIC là điều trị ổ nhiễm",
+     "at": 2,
+     "c": "amber"
+    },
+    {
+     "t": "Phần 4: vân lưới và lactate cao",
+     "d": "ban xuất huyết tối cấp, tính bằng giờ",
+     "at": 3,
+     "c": "violet"
+    },
+    {
+     "t": "Phần 5: tìm nguyên nhân sửa được",
+     "d": "và viết tờ giấy ra viện cho người khám sau",
+     "at": 4,
+     "c": "blue"
+    }
+   ],
+   "lines": [
+    "Tóm lại cả loạt. Phần một: huyết áp đạt chưa phải tưới máu đạt, hãy siêu âm lại sau khi có vận mạch.",
+    "Phần hai: thuốc tăng co bóp cần đủ ba điều kiện, và phải biết ngừng.",
+    "Phần ba: chấm SIC mỗi ngày. Điều trị DIC là điều trị ổ nhiễm.",
+    "Phần bốn: vân lưới kèm lactate cao là cấp cứu tính bằng giờ.",
+    "Phần năm: với mỗi tạng, tìm nguyên nhân sửa được, rồi viết lại đầy đủ cho người khám sau. Nội dung này dùng để học tập, không thay thế phác đồ tại đơn vị và phán đoán lâm sàng của quý đồng nghiệp. Cảm ơn quý vị đã theo dõi trọn loạt bài của Thư Viện Y Khoa Online."
+   ],
+   "id": "s16"
+  }
+ ]
+}
