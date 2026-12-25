@@ -1,0 +1,27 @@
+1
+00:00:00,700 --> 00:00:07,739
+Sốt xuất huyết ngày thứ 5, vừa hết sốt. Huyết áp 110 trên 92. Bạn có yên tâm không?
+
+2
+00:00:09,189 --> 00:00:17,005
+Lấy 110 trừ 92, còn 18. Hiệu áp từ 20 mmHg trở xuống là huyết áp kẹt.
+
+3
+00:00:17,205 --> 00:00:22,699
+Giờ nắm bàn tay người bệnh. Lạnh, ẩm, ép đầu ngón tay hơn 2 giây mới hồng lại,
+
+4
+00:00:22,549 --> 00:00:24,960
+mạch nhanh nhẹ: đó là sốc Dengue,
+
+5
+00:00:24,810 --> 00:00:30,715
+dù huyết áp tâm thu còn 110. Đừng chờ tụt huyết áp mới xử trí. Nhưng nếu bàn tay ấm,
+
+6
+00:00:30,565 --> 00:00:32,428
+mạch chậm rõ, tiểu nhiều,
+
+7
+00:00:32,278 --> 00:00:37,703
+thì có thể người bệnh đang hồi phục. Xem trọn bài giảng ở link trong bio nhé!

@@ -1,0 +1,547 @@
+1
+00:00:04,900 --> 00:00:06,215
+Thưa quý đồng nghiệp,
+
+2
+00:00:06,065 --> 00:00:10,765
+đây là phần cuối của loạt bài Sốc sốt xuất huyết Dengue người lớn. Huyết áp đã ổn.
+
+3
+00:00:10,615 --> 00:00:14,983
+Nhưng trong 11 ca tử vong ở người lớn Dengue nặng tại Thành phố Hồ Chí Minh,
+
+4
+00:00:14,833 --> 00:00:19,200
+9 ca mất vào ngày nằm viện thứ 18 đến 25, vì sốc nhiễm khuẩn và suy đa tạng.
+
+5
+00:00:19,400 --> 00:00:23,465
+Tức là qua được cơn sốc chưa phải đã xong. Phần này nói về gan, thận, tim,
+
+6
+00:00:23,315 --> 00:00:26,110
+về hội chứng thực bào máu và nhiễm khuẩn kèm theo.
+
+7
+00:00:26,310 --> 00:00:30,607
+Sau đó là những người bệnh không giống ai: cao tuổi, béo phì, mang thai, suy tim,
+
+8
+00:00:30,457 --> 00:00:32,860
+bệnh thận mạn. Và cuối cùng, khi nào cho về.
+
+9
+00:00:34,310 --> 00:00:40,540
+Trong 891 người lớn Dengue nặng, gan là tạng bị nhiều nhất: 22% có tổn thương gan nặng.
+
+10
+00:00:40,740 --> 00:00:45,076
+Thận chỉ 2,8%. Ít, nhưng ở một nghiên cứu khác tại Việt Nam,
+
+11
+00:00:44,926 --> 00:00:50,170
+người có tổn thương thận cấp tử vong 12,5%, so với 0,6% ở người không có.
+
+12
+00:00:50,370 --> 00:00:56,235
+Tim 1,6%, thần kinh 1,5%. Riêng tim, con số thay đổi rất nhiều tuỳ định nghĩa:
+
+13
+00:00:56,085 --> 00:00:58,360
+một phân tích gộp cho ra 21%.
+
+14
+00:00:58,560 --> 00:01:01,083
+Nhóm này có 82,7% người bệnh vào sốc,
+
+15
+00:01:00,933 --> 00:01:07,110
+và một người có thể tổn thương nhiều tạng. Vì vậy ra sốc sớm vẫn là việc đầu tiên để giữ tạng.
+
+16
+00:01:08,560 --> 00:01:12,630
+Men gan dưới 400 đơn vị mỗi lít là mức nhẹ, chống sốc như thường.
+
+17
+00:01:12,830 --> 00:01:17,173
+Từ 400 trở lên, đổi ba thứ: tránh Ringer lactat, tránh paracetamol,
+
+18
+00:01:17,023 --> 00:01:23,743
+và hạn chế cao phân tử. Cần dịch keo thì dùng albumin 5 đến 10%. Nếu khoa có Ringer acetat thì dùng thay;
+
+19
+00:01:23,593 --> 00:01:27,060
+không có thì đừng trì hoãn chống sốc chỉ để chờ dịch.
+
+20
+00:01:27,260 --> 00:01:33,400
+Từ 1.000 trở lên là nặng: khi đã ra sốc, hạn chế dịch còn 2 phần 3 đến 3 phần 4 nhu cầu,
+
+21
+00:01:33,250 --> 00:01:35,170
+vitamin K1 10 mg mỗi ngày.
+
+22
+00:01:35,370 --> 00:01:38,724
+Còn suy gan cấp là khi có vàng da, PT trên 15 giây,
+
+23
+00:01:38,574 --> 00:01:44,000
+INR từ 1,5. Lúc này theo dõi tri giác, đường huyết, tìm nhiễm khuẩn và hội chẩn sớm.
+
+24
+00:01:45,450 --> 00:01:49,867
+Bộ Y tế cho dùng N-acetylcystein trong tổn thương gan nặng,
+
+25
+00:01:49,717 --> 00:01:54,640
+suy gan cấp. Liều nạp 150 mg/kg trong 1 giờ. Người 60 ký là 9 gam.
+
+26
+00:01:54,840 --> 00:02:00,510
+Tiếp theo 50 mg/kg trong 4 giờ, rồi 100 mg/kg trong 16 giờ.
+
+27
+00:02:00,710 --> 00:02:08,220
+Sau đó có thể duy trì 100 mg/kg mỗi ngày trong 48 đến 72 giờ. Nhớ cộng thể tích pha thuốc vào tổng dịch.
+
+28
+00:02:08,420 --> 00:02:12,080
+Khi truyền liều nạp, theo dõi phản ứng dạng phản vệ. Và cần nói thật:
+
+29
+00:02:11,930 --> 00:02:15,438
+chứng cứ trong Dengue chỉ là các loạt ca nhỏ, trong một loạt 8 ca,
+
+30
+00:02:15,288 --> 00:02:19,050
+5 người bệnh não gan độ 1, 2 đều sống, còn 3 người độ 3, 4 đều tử vong.
+
+31
+00:02:20,500 --> 00:02:25,102
+Với thận, việc quan trọng nhất là ra sốc sớm, hạn chế dextran và HES,
+
+32
+00:02:24,952 --> 00:02:26,650
+và tránh thuốc độc thận.
+
+33
+00:02:26,850 --> 00:02:31,195
+Xét lọc máu liên tục khi pH dưới 7,35 và bicarbonate dưới 17, kèm một trong ba:
+
+34
+00:02:31,045 --> 00:02:34,221
+lactate từ 4 trở lên hoặc đang tăng, huyết động không ổn,
+
+35
+00:02:34,071 --> 00:02:39,531
+hoặc có tổn thương tạng khác. Cũng xét lọc khi tổn thương thận có biến chứng không đáp ứng nội khoa,
+
+36
+00:02:39,381 --> 00:02:44,150
+hoặc khi còn phải truyền dịch, truyền máu mà nguy cơ phù phổi cao và lợi tiểu thất bại.
+
+37
+00:02:44,350 --> 00:02:49,381
+Với tim, nghi ngờ khi người bệnh khó thở tăng lên trong lúc truyền dịch, loạn nhịp,
+
+38
+00:02:49,231 --> 00:02:53,380
+hoặc gan to nhanh. Làm troponin, NT-proBNP, điện tim và siêu âm tim.
+
+39
+00:02:53,580 --> 00:02:58,100
+Xử trí bằng dobutamin, noradrenalin, chống loạn nhịp, tạo nhịp tạm khi cần,
+
+40
+00:02:57,950 --> 00:03:03,170
+và ECMO khi kém đáp ứng. Corticoid và IVIG chỉ bàn sau hội chẩn, không dùng thường quy.
+
+41
+00:03:04,620 --> 00:03:08,203
+Bốn rối loạn phải sửa ngay tại giường. Đường huyết dưới 70:
+
+42
+00:03:08,053 --> 00:03:12,450
+15 đến 25 gam glucose tĩnh mạch, thử lại sau 15 phút, rồi truyền duy trì.
+
+43
+00:03:12,650 --> 00:03:19,339
+Calci ion dưới 1 mmol/L hoặc có triệu chứng: calci clorid 10% 10 đến 20 ml, pha loãng,
+
+44
+00:03:19,189 --> 00:03:22,761
+tiêm chậm. Nhãn thuốc giới hạn 1 ml mỗi phút,
+
+45
+00:03:22,611 --> 00:03:28,160
+nên 20 ml cần ít nhất 20 phút. Không truyền chung đường với bicarbonat.
+
+46
+00:03:28,360 --> 00:03:32,647
+Toan chuyển hoá chỉ bù bicarbonat khi pH dưới 7,2, bicarbonat dưới 10,
+
+47
+00:03:32,497 --> 00:03:36,430
+và kèm tổn thương thận cấp. Trước đó, thứ sửa toan là chống sốc.
+
+48
+00:03:36,630 --> 00:03:41,744
+Co giật: diazepam 10 mg tĩnh mạch chậm, lặp lại sau 10 phút nếu cần, tối đa 3 liều,
+
+49
+00:03:41,594 --> 00:03:43,180
+và luôn tìm nguyên nhân.
+
+50
+00:03:44,630 --> 00:03:49,968
+Kết quả ferritin về rất cao. Đã là thực bào máu chưa? Đừng vội. Phác đồ Bộ Y tế đòi sốt
+
+51
+00:03:49,818 --> 00:03:51,996
+từ 38,5 độ kéo dài ít nhất 7 ngày,
+
+52
+00:03:51,846 --> 00:03:54,620
+đó là điều kiện bắt buộc của tăng viêm nặng.
+
+53
+00:03:54,820 --> 00:04:00,111
+Kèm theo là ít nhất 4 trong 6 dấu hiệu, như ferritin từ 5.000 hoặc LDH từ 1.000,
+
+54
+00:03:59,961 --> 00:04:02,810
+giảm ít nhất hai trong ba dòng tế bào máu.
+
+55
+00:04:03,010 --> 00:04:08,094
+Fibrinogen dưới 1,5 gam mỗi lít, triglycerid từ 3, men gan từ 1.000,
+
+56
+00:04:07,944 --> 00:04:12,520
+CRP từ 30. Thực bào máu thì cần ít nhất 5 trong 8 tiêu chuẩn.
+
+57
+00:04:12,720 --> 00:04:15,413
+Cái bẫy nằm ở đây: tiểu cầu giảm, ferritin tăng,
+
+58
+00:04:15,263 --> 00:04:19,970
+men gan tăng đều có sẵn trong Dengue nặng thông thường. Vì vậy phải đòi đủ tiêu chuẩn,
+
+59
+00:04:19,820 --> 00:04:21,030
+nhất là sốt kéo dài.
+
+60
+00:04:22,480 --> 00:04:26,624
+Tổ chức Y tế Thế giới gợi ý không dùng corticoid và không dùng IVIG,
+
+61
+00:04:26,474 --> 00:04:31,910
+kể cả ở Dengue nặng. Vậy vì sao Bộ Y tế lại có mục corticoid? Hai câu này không mâu thuẫn.
+
+62
+00:04:32,110 --> 00:04:38,590
+Lời khuyên không dùng nói về dùng thường quy. Còn ở đây là một nhóm nhỏ có biến chứng miễn dịch,
+
+63
+00:04:38,440 --> 00:04:41,426
+được xác định bằng tiêu chuẩn. Với nhóm đó:
+
+64
+00:04:41,276 --> 00:04:44,723
+dexamethason 10 mg/m² mỗi ngày trong 2 đến 3 ngày,
+
+65
+00:04:44,573 --> 00:04:48,350
+hoặc methylprednisolon 30 mg/kg mỗi ngày, tối đa 1 gam.
+
+66
+00:04:48,550 --> 00:04:54,513
+Đánh giá lại sau 3 đến 5 ngày. Đáp ứng thì giảm liều trong 1 đến 2 tuần. Không đáp ứng thì xét IVIG,
+
+67
+00:04:54,363 --> 00:04:56,780
+nhớ rằng đó cũng là một lượng dịch lớn.
+
+68
+00:04:56,980 --> 00:05:03,019
+Gộp 133 ca Dengue có thực bào máu, tử vong 19,3%. Chứng cứ cho liều điều trị còn yếu,
+
+69
+00:05:02,869 --> 00:05:04,890
+nên hội chẩn huyết học sớm.
+
+70
+00:05:06,340 --> 00:05:12,378
+Nhiễm khuẩn kèm theo thì nhận ra bằng cách nào? Nhóm nghiên cứu ở Singapore đưa ra điểm DDIS,
+
+71
+00:05:12,228 --> 00:05:16,810
+năm mục, mỗi mục một điểm. Mạch từ 90 lần mỗi phút. Bạch cầu từ 6 G/L.
+
+72
+00:05:17,010 --> 00:05:24,600
+Hematocrit dưới 40%. Natri dưới 135 mmol/L. Urê từ 5 mmol/L.
+
+73
+00:05:24,800 --> 00:05:30,070
+Từ 4 điểm trở lên, độ đặc hiệu 94,4%: phải cấy máu và tìm ổ nhiễm.
+
+74
+00:05:30,270 --> 00:05:35,882
+Trong nghiên cứu gốc chỉ 4% có đồng nhiễm. Nhưng ở người bệnh nằm hồi sức tại Réunion,
+
+75
+00:05:35,732 --> 00:05:40,646
+con số là 33%. Ngoài điểm số, hãy nghi ngờ khi hiệu áp rộng, bạch cầu tăng,
+
+76
+00:05:40,496 --> 00:05:44,330
+sốt lại sau khi đã hết, hoặc sốc không đi cùng hematocrit.
+
+77
+00:05:45,780 --> 00:05:51,614
+Người đàn ông 45 tuổi đã ra sốc Dengue từ ngày thứ 5. Ngày thứ 8,
+
+78
+00:05:51,464 --> 00:05:58,084
+sốt trở lại 39 độ. Mạch 110, huyết áp 88 trên 40, chi ấm. Bạch cầu 12 G/L,
+
+79
+00:05:57,934 --> 00:06:04,030
+hematocrit 36%, natri 131, urê 8 mmol/L. Catheter trung tâm vẫn còn.
+
+80
+00:06:04,230 --> 00:06:05,900
+Ta nghĩ gì, và làm gì?
+
+81
+00:06:06,100 --> 00:06:08,810
+Quý vị có thể tạm dừng video để suy nghĩ.
+
+82
+00:06:17,410 --> 00:06:22,792
+Đáp án: sốc nhiễm khuẩn. DDIS đủ 5 trên 5 điểm. Hiệu áp 48, rộng chứ không hẹp. Chi ấm,
+
+83
+00:06:22,642 --> 00:06:27,422
+hematocrit không tăng, ngày bệnh đã qua giai đoạn thoát huyết tương. Cấy máu,
+
+84
+00:06:27,272 --> 00:06:29,166
+kháng sinh sớm, noradrenalin,
+
+85
+00:06:29,016 --> 00:06:33,375
+rút hoặc thay catheter nếu nghi là ổ nhiễm. Không phải tái sốc Dengue,
+
+86
+00:06:33,225 --> 00:06:38,306
+nên cao phân tử không giải quyết được vấn đề. Thực bào máu thì chưa đủ tiêu chuẩn,
+
+87
+00:06:38,156 --> 00:06:40,050
+nhưng sẽ xét nếu sốt kéo dài.
+
+88
+00:06:41,500 --> 00:06:46,130
+Năm việc không làm thường quy. Thứ nhất, corticoid và IVIG, trừ nhóm vừa nói.
+
+89
+00:06:46,330 --> 00:06:46,902
+Thứ hai,
+
+90
+00:06:46,752 --> 00:06:51,760
+thuốc kháng viêm không steroid và aspirin. Đây là khuyến cáo mạnh của Tổ chức Y tế Thế giới.
+
+91
+00:06:51,960 --> 00:06:53,870
+Thứ ba, tiểu cầu dự phòng.
+
+92
+00:06:54,070 --> 00:06:55,041
+Thứ tư, statin:
+
+93
+00:06:54,891 --> 00:07:00,620
+thử nghiệm trên 300 người lớn cho thấy an toàn nhưng không có lợi ích lâm sàng. Và thứ năm là dopamin.
+
+94
+00:07:02,070 --> 00:07:05,819
+Người từ 60 tuổi nên nhập viện sớm dù chưa có dấu hiệu cảnh báo,
+
+95
+00:07:05,669 --> 00:07:09,980
+và trong giai đoạn nguy hiểm, nghe phổi, xem tĩnh mạch cổ mỗi 2 đến 4 giờ.
+
+96
+00:07:10,180 --> 00:07:12,518
+Người suy tim: thử từng 5 ml/kg,
+
+97
+00:07:12,368 --> 00:07:18,605
+đánh giá lại mỗi 15 đến 30 phút. Phân suất tống máu dưới 30% mà có sốc thì cần dobutamin,
+
+98
+00:07:18,455 --> 00:07:24,350
+không dùng noradrenalin đơn thuần. Tổ chức Y tế Liên Mỹ cũng gợi ý liều nhỏ 5 đến 10
+
+99
+00:07:24,200 --> 00:07:26,470
+ml/kg cho nhóm nguy cơ quá tải.
+
+100
+00:07:26,670 --> 00:07:31,860
+Bệnh thận mạn: tối đa 5 đến 7 ml/kg/giờ, thấp hơn nữa ở giai đoạn 4 và 5.
+
+101
+00:07:32,060 --> 00:07:38,195
+Thalassemia và tan máu mạn có hematocrit nền thấp. Con số 36% có thể đã là cô đặc máu.
+
+102
+00:07:38,045 --> 00:07:40,770
+Phải so với nền của chính người bệnh.
+
+103
+00:07:42,220 --> 00:07:42,829
+Béo phì:
+
+104
+00:07:42,679 --> 00:07:48,159
+tính dịch theo cân nặng hiệu chỉnh như đã nói ở phần hai. Đặt ống thông tiểu sớm để theo dõi,
+
+105
+00:07:48,009 --> 00:07:53,490
+và nếu còn phải truyền điện giải tốc độ cao thì xét chuyển sớm sang cao phân tử hoặc albumin.
+
+106
+00:07:53,690 --> 00:07:55,953
+Thai phụ: hematocrit sinh lý thấp hơn,
+
+107
+00:07:55,803 --> 00:08:00,736
+nên con số tưởng bình thường có thể đã là cô đặc. Chống sốc như người không mang thai,
+
+108
+00:08:00,586 --> 00:08:02,960
+và sau 22 tuần thì cho nằm nghiêng trái.
+
+109
+00:08:03,160 --> 00:08:08,266
+Tránh mổ và tránh khởi phát chuyển dạ trong giai đoạn nguy hiểm. Nếu buộc phải sinh,
+
+110
+00:08:08,116 --> 00:08:13,870
+cần tiểu cầu trên 50 G/L khi sinh thường và trên 75 khi mổ. Luôn phân biệt với hội chứng HELLP.
+
+111
+00:08:14,070 --> 00:08:19,192
+Đái tháo đường: ngưng metformin và thuốc ức chế SGLT2, dùng insulin,
+
+112
+00:08:19,042 --> 00:08:23,580
+giữ đường huyết 140 đến 180, và tìm nhiễm toan ceton đi kèm.
+
+113
+00:08:25,030 --> 00:08:28,647
+Khi nào cho về? Đủ cả sáu điều. Một, đã qua ngày 6 đến 7,
+
+114
+00:08:28,497 --> 00:08:31,020
+và ít nhất 2 đến 3 ngày sau khi ra sốc.
+
+115
+00:08:31,220 --> 00:08:34,082
+Hai, mạch, huyết áp, nhịp thở bình thường. Ba,
+
+116
+00:08:33,932 --> 00:08:36,970
+hết sốt ít nhất 48 giờ mà không cần thuốc hạ sốt.
+
+117
+00:08:37,170 --> 00:08:41,594
+Bốn, tổng trạng tốt. Năm, hematocrit bình thường hoặc ổn định. Và sáu,
+
+118
+00:08:41,444 --> 00:08:44,280
+tiểu cầu đang tăng, tốt nhất đã trên 50 G/L.
+
+119
+00:08:44,480 --> 00:08:45,456
+Trong lúc chờ,
+
+120
+00:08:45,306 --> 00:08:50,531
+rút sớm catheter và ống thông. Nhiễm khuẩn bệnh viện gặp ở 7,5% người lớn Dengue nặng,
+
+121
+00:08:50,381 --> 00:08:52,950
+và đứng sau phần lớn các ca tử vong muộn.
+
+122
+00:08:54,400 --> 00:08:59,239
+Trước khi khép lại, ta ôn cả loạt bài qua tám sai lầm. Yên tâm khi người bệnh hết sốt,
+
+123
+00:08:59,089 --> 00:09:01,910
+và chỉ ghi huyết áp tâm thu mà không ghi hiệu áp.
+
+124
+00:09:02,110 --> 00:09:06,740
+Tính dịch theo cân nặng thực ở người béo phì, và quên cộng lượng dịch của tuyến trước.
+
+125
+00:09:06,940 --> 00:09:10,220
+Mừng khi hematocrit giảm trong lúc người bệnh vẫn còn sốc,
+
+126
+00:09:10,070 --> 00:09:13,890
+và truyền cao phân tử lần ba mà chưa siêu âm tim, chưa tìm chảy máu.
+
+127
+00:09:14,090 --> 00:09:15,637
+Truyền tiểu cầu theo con số,
+
+128
+00:09:15,487 --> 00:09:18,880
+và truyền dịch tiếp khi người bệnh đã sang giai đoạn tái hấp thu.
+
+129
+00:09:20,330 --> 00:09:23,109
+Tóm lại cả loạt. Phần một: khi hết sốt,
+
+130
+00:09:22,959 --> 00:09:29,040
+hãy nắm bàn tay và tính hiệu áp. Từ 20 mmHg trở xuống kèm dấu hiệu giảm tưới máu là sốc.
+
+131
+00:09:29,240 --> 00:09:33,534
+Phần hai: giờ đầu 15 ml/kg tinh thể, đánh giá lại đúng một giờ,
+
+132
+00:09:33,384 --> 00:09:35,310
+và để hematocrit chỉ đường.
+
+133
+00:09:35,510 --> 00:09:38,700
+Phần ba: sau hai lần cao phân tử, dừng lại để nghĩ.
+
+134
+00:09:38,900 --> 00:09:43,075
+Phần bốn: qua cơn sốc chưa phải đã xong. Tìm nhiễm khuẩn, bảo vệ gan thận,
+
+135
+00:09:42,925 --> 00:09:45,632
+rút catheter sớm. Nội dung này dùng để học tập,
+
+136
+00:09:45,482 --> 00:09:50,364
+không thay thế phác đồ tại đơn vị và phán đoán lâm sàng của quý đồng nghiệp. Cảm ơn quý
+
+137
+00:09:50,214 --> 00:09:53,410
+vị đã theo dõi trọn loạt bài của Thư Viện Y Khoa Online.

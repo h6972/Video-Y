@@ -1,0 +1,627 @@
+1
+00:00:04,900 --> 00:00:06,098
+Thưa quý đồng nghiệp,
+
+2
+00:00:05,948 --> 00:00:10,588
+đây là phần ba của loạt bài Sốc sốt xuất huyết Dengue người lớn. Giờ đầu tinh thể đã xong,
+
+3
+00:00:10,438 --> 00:00:13,930
+cao phân tử lần một, lần hai cũng đã xong. Tay người bệnh vẫn lạnh.
+
+4
+00:00:14,130 --> 00:00:17,673
+Phản xạ dễ nhất là treo thêm một chai nữa. Nhưng ở thời điểm này,
+
+5
+00:00:17,523 --> 00:00:20,440
+thêm một chai theo quán tính là lúc phù phổi bắt đầu.
+
+6
+00:00:20,640 --> 00:00:24,133
+Phần ba bàn về việc dừng lại đúng lúc, bốn câu hỏi phải trả lời,
+
+7
+00:00:23,983 --> 00:00:27,110
+và ba con đường phía sau: máu, vận mạch, hoặc ngưng dịch.
+
+8
+00:00:28,560 --> 00:00:33,240
+Cộng lại: 15 ml/kg giờ đầu, 10 đến 15 của cao phân tử lần một,
+
+9
+00:00:33,090 --> 00:00:39,670
+10 của lần hai. Người bệnh đã nhận khoảng 35 đến 40 ml/kg. Đây là điểm dừng để nghĩ lại.
+
+10
+00:00:39,870 --> 00:00:44,060
+Câu thứ nhất: có chảy máu không? Xem hematocrit, sờ bụng, nhìn phân,
+
+11
+00:00:43,910 --> 00:00:46,020
+hỏi kinh nguyệt và ra máu âm đạo.
+
+12
+00:00:46,220 --> 00:00:48,086
+Câu thứ hai: toan máu, hạ calci,
+
+13
+00:00:47,936 --> 00:00:51,410
+hạ đường huyết đã được sửa chưa? Có khi chỉ cần một ống đường.
+
+14
+00:00:51,610 --> 00:00:56,160
+Câu thứ ba: tim bóp thế nào? Đặt đầu dò lên tim, ghi điện tim, làm troponin.
+
+15
+00:00:56,360 --> 00:00:58,643
+Và chỉ sau ba câu đó mới tới câu thứ tư:
+
+16
+00:00:58,493 --> 00:01:01,310
+truyền thêm dịch thì cung lượng tim có tăng không?
+
+17
+00:01:02,760 --> 00:01:06,576
+Siêu âm tại giường trả lời nhanh nhất. Dịch trong ổ bụng, dịch màng phổi,
+
+18
+00:01:06,426 --> 00:01:09,439
+thành túi mật dày cho biết huyết tương đã thoát ra ngoài,
+
+19
+00:01:09,289 --> 00:01:11,950
+nhưng chưa cho biết lòng mạch đang thừa hay thiếu.
+
+20
+00:01:12,150 --> 00:01:17,660
+Phổi có từ ba đường B trở lên trong một trường khảo sát là bất thường. Gặp hình này thì dừng tay lại.
+
+21
+00:01:17,860 --> 00:01:20,487
+Tĩnh mạch chủ dưới ở người còn tự thở:
+
+22
+00:01:20,337 --> 00:01:24,593
+dưới 1,5 xăng ti mét và xẹp trên 50% khi hít vào là thiếu dịch;
+
+23
+00:01:24,443 --> 00:01:30,068
+trên 2,1 xăng ti mét và xẹp dưới 20% là dư dịch. Khoảng giữa thì duy trì hoặc ngưng.
+
+24
+00:01:29,918 --> 00:01:32,740
+Người đã thở máy thì không dùng bảng này.
+
+25
+00:01:34,190 --> 00:01:36,254
+Cách kiểm tra là nâng chân thụ động,
+
+26
+00:01:36,104 --> 00:01:40,719
+hoặc một nghiệm pháp truyền dịch nhỏ. Cung lượng tim hoặc chỉ số tưới máu ngoại biên
+
+27
+00:01:40,569 --> 00:01:42,260
+tăng trên 10% là còn đáp ứng.
+
+28
+00:01:42,460 --> 00:01:48,210
+Còn đáp ứng: cao phân tử 10 đến 15 ml/kg/giờ, hoặc albumin nếu có chỉ định.
+
+29
+00:01:48,410 --> 00:01:51,715
+Không đáp ứng, hoặc đã quá tải mà còn sốc: chuyển sang vận mạch,
+
+30
+00:01:51,565 --> 00:01:53,440
+đồng thời tìm nguyên nhân sốc khác.
+
+31
+00:01:53,640 --> 00:01:59,470
+Đã phù phổi: ngưng dịch hẳn, dobutamin 5 đến 10 µg/kg/phút và hỗ trợ hô hấp.
+
+32
+00:01:59,670 --> 00:02:01,611
+Một nguyên tắc chung của hồi sức:
+
+33
+00:02:01,461 --> 00:02:07,147
+đáp ứng với dịch không có nghĩa là cần dịch. Người khoẻ cũng đáp ứng. Chỉ truyền thêm khi vừa đáp ứng,
+
+34
+00:02:06,997 --> 00:02:10,620
+vừa còn giảm tưới máu, vừa chưa có dấu hiệu không dung nạp dịch.
+
+35
+00:02:12,070 --> 00:02:16,742
+Thừa dịch hại tới mức nào? Ở một khoa hồi sức tại Karachi,
+
+36
+00:02:16,592 --> 00:02:23,370
+135 người sốc Dengue rất nặng, tử vong 30 ngày là 50% khi cân bằng dịch dưới 3,5 lít,
+
+37
+00:02:23,220 --> 00:02:27,580
+gần 81% khi từ 3,5 đến 8 lít, và 92,5% khi trên 8 lít.
+
+38
+00:02:27,780 --> 00:02:28,702
+Con số gây sốc,
+
+39
+00:02:28,552 --> 00:02:33,488
+nhưng phải đọc cẩn thận. Đây là nghiên cứu hồi cứu. Người nặng hơn thì được truyền nhiều hơn,
+
+40
+00:02:33,338 --> 00:02:36,010
+nên không thể kết luận chính dịch gây ra tử vong.
+
+41
+00:02:36,210 --> 00:02:40,915
+Một nghiên cứu lớn hơn, đa số là trẻ em, cho thấy cứ thêm 10 ml/kg trong 24 giờ,
+
+42
+00:02:40,765 --> 00:02:45,640
+nguy cơ suy hô hấp kèm ứ dịch tăng khoảng 18%. Hai nguồn khác nhau, cùng một hướng.
+
+43
+00:02:47,090 --> 00:02:53,816
+Loạt bài này đề xuất noradrenalin là thuốc đầu tay. Tổ chức Y tế Liên Mỹ khuyến cáo mạnh,
+
+44
+00:02:53,666 --> 00:02:59,800
+và quyết định 3848 cũng đặt nó trong các lựa chọn. Liều từ 0,05 đến 2 µg/kg/phút.
+
+45
+00:03:00,000 --> 00:03:04,748
+Adrenalin 0,05 đến 1 µg/kg/phút là phương án khác của Bộ Y tế;
+
+46
+00:03:04,598 --> 00:03:10,310
+phía Liên Mỹ để dành cho lúc đã có noradrenalin và vasopressin mà chưa đạt.
+
+47
+00:03:10,510 --> 00:03:14,259
+Vasopressin liều cố định 0,03 đơn vị mỗi phút,
+
+48
+00:03:14,109 --> 00:03:21,380
+thêm khi noradrenalin đã tới 0,25 đến 0,5. Quyết định 3848 không nêu thuốc này ở người lớn.
+
+49
+00:03:21,580 --> 00:03:26,046
+Dobutamin 5 đến 10 µg/kg/phút khi phù phổi hoặc tim bóp kém,
+
+50
+00:03:25,896 --> 00:03:29,570
+và nên đi kèm noradrenalin khi huyết áp còn thấp.
+
+51
+00:03:29,770 --> 00:03:33,109
+Dopamin thì không: tử vong cao hơn noradrenalin. Cần nói rõ,
+
+52
+00:03:32,959 --> 00:03:35,820
+thứ tự này suy từ sốc nhiễm khuẩn và sốc nói chung,
+
+53
+00:03:35,670 --> 00:03:37,840
+chưa có thử nghiệm riêng trong Dengue.
+
+54
+00:03:39,290 --> 00:03:47,472
+Quy ra tốc độ bơm. Lấy ví dụ 4 mg noradrenalin tính theo dạng base, pha đủ 50 ml,
+
+55
+00:03:47,322 --> 00:03:53,520
+tức 80 µg/ml. Người 60 ký, liều 0,1 µg/kg/phút là 4,5 ml/giờ.
+
+56
+00:03:53,720 --> 00:03:59,005
+Trong lúc chờ đường trung tâm, có thể truyền tạm qua tĩnh mạch ngoại biên,
+
+57
+00:03:58,855 --> 00:04:03,447
+không vượt 0,2 µg/kg/phút với noradrenalin và 0,1 với adrenalin,
+
+58
+00:04:03,297 --> 00:04:05,390
+và phải theo dõi thoát mạch.
+
+59
+00:04:05,590 --> 00:04:07,176
+Đọc kỹ nhãn ống thuốc:
+
+60
+00:04:07,026 --> 00:04:12,659
+8 mg noradrenalin tartrat tương ứng 4 mg base. Nhầm chỗ này là sai liều gấp đôi. Đặt
+
+61
+00:04:12,509 --> 00:04:14,552
+đường trung tâm dưới siêu âm,
+
+62
+00:04:14,402 --> 00:04:16,380
+tránh vị trí khó ép cầm máu.
+
+63
+00:04:17,830 --> 00:04:24,335
+Trở lại câu hỏi thứ nhất. Dấu hiệu rõ nhất là hematocrit giảm hơn 20%, hoặc dưới 35%,
+
+64
+00:04:24,185 --> 00:04:25,980
+mà người bệnh vẫn sốc.
+
+65
+00:04:26,180 --> 00:04:29,348
+Hematocrit thấp ngay lúc vào sốc cũng vậy,
+
+66
+00:04:29,198 --> 00:04:34,810
+vì đáng lẽ máu phải cô đặc. Và sốc không cải thiện sau 40 đến 60 ml/kg dịch.
+
+67
+00:04:35,010 --> 00:04:38,585
+Tinh vi hơn là toan chuyển hoá kéo dài dù huyết áp tâm thu bình thường,
+
+68
+00:04:38,435 --> 00:04:41,720
+nhất là khi đau và chướng bụng. Máu có thể đang nằm trong ổ bụng.
+
+69
+00:04:41,920 --> 00:04:44,266
+Ở người lớn tại Thành phố Hồ Chí Minh,
+
+70
+00:04:44,116 --> 00:04:47,617
+gần một nửa số ca chảy máu nặng là từ đường tiêu hoá trên,
+
+71
+00:04:47,467 --> 00:04:52,470
+và 40% phụ nữ trong nhóm này chảy máu âm đạo. Hai câu hỏi đơn giản, không được quên.
+
+72
+00:04:53,920 --> 00:04:56,328
+Hồng cầu lắng 5 đến 10 ml/kg,
+
+73
+00:04:56,178 --> 00:05:01,933
+khi hematocrit từ 35% trở xuống mà sốc đáp ứng kém với từ 40 ml/kg dịch,
+
+74
+00:05:01,783 --> 00:05:09,250
+hoặc khi hematocrit giảm nhanh trên 20% mà vẫn còn sốc. Nếu đang chảy máu ồ ạt thì mốc là 40%,
+
+75
+00:05:09,100 --> 00:05:11,430
+đừng chờ hematocrit tụt sâu.
+
+76
+00:05:11,630 --> 00:05:15,843
+Huyết tương tươi đông lạnh khi rối loạn đông máu, nhưng phải kèm chảy máu nặng,
+
+77
+00:05:15,693 --> 00:05:17,180
+sắp làm thủ thuật xâm lấn,
+
+78
+00:05:17,030 --> 00:05:20,523
+hoặc đã truyền máu lượng lớn. INR xấu đơn độc chưa phải chỉ định,
+
+79
+00:05:20,373 --> 00:05:22,580
+vì mỗi túi huyết tương cũng là thể tích.
+
+80
+00:05:22,780 --> 00:05:27,490
+Kết tủa lạnh khi đang chảy máu nặng và fibrinogen dưới 1 g/L.
+
+81
+00:05:27,690 --> 00:05:31,573
+Tiểu cầu khi dưới 50 G/L và đang chảy máu nặng. Mục tiêu là cầm máu,
+
+82
+00:05:31,423 --> 00:05:34,318
+không phải đưa số lượng về bình thường. Song song,
+
+83
+00:05:34,168 --> 00:05:39,040
+chảy máu tiêu hoá trên cần thuốc ức chế bơm proton, và nội soi sau khi chỉnh đông máu.
+
+84
+00:05:40,490 --> 00:05:46,314
+Còn tiểu cầu thấp mà không chảy máu thì sao? Một thử nghiệm ngẫu nhiên ở 372 người lớn
+
+85
+00:05:46,164 --> 00:05:52,515
+có tiểu cầu từ 20 G/L trở xuống. Chảy máu gặp ở 21% nhóm được truyền và 26% nhóm không truyền,
+
+86
+00:05:52,365 --> 00:05:54,890
+khác biệt không có ý nghĩa thống kê.
+
+87
+00:05:55,090 --> 00:05:58,680
+Trong khi đó, biến cố bất lợi là 13 ca so với 2 ca.
+
+88
+00:05:58,880 --> 00:06:04,230
+Vì vậy cả Tổ chức Y tế Liên Mỹ và Tổ chức Y tế Thế giới đều không gợi ý truyền tiểu cầu dự phòng.
+
+89
+00:06:04,430 --> 00:06:08,525
+Bộ Y tế cho phép xem xét từng trường hợp khi dưới 5 G/L, chẳng hạn trước mổ,
+
+90
+00:06:08,375 --> 00:06:11,950
+trước thủ thuật xâm lấn, hoặc đang dùng thuốc chống đông. Xem xét,
+
+91
+00:06:11,800 --> 00:06:13,300
+không phải tự động truyền.
+
+92
+00:06:14,750 --> 00:06:16,458
+Người bệnh phù, tràn dịch,
+
+93
+00:06:16,308 --> 00:06:20,652
+mà vẫn sốc. Lợi tiểu hay truyền thêm? Hãy hỏi ngày bệnh. Ngày 4 đến 5,
+
+94
+00:06:20,502 --> 00:06:23,588
+hematocrit còn cao, thì dịch thừa nằm ngoài mạch,
+
+95
+00:06:23,438 --> 00:06:27,782
+còn trong lòng mạch vẫn thiếu. Cao phân tử 10 ml/kg trong 1 đến 2 giờ,
+
+96
+00:06:27,632 --> 00:06:29,520
+hoặc albumin khi có chỉ định.
+
+97
+00:06:29,720 --> 00:06:34,263
+Cũng ngày đó nhưng hematocrit bình thường hoặc thấp thì nghĩ tới mất máu,
+
+98
+00:06:34,113 --> 00:06:36,430
+và truyền hồng cầu lắng 5 ml/kg/giờ.
+
+99
+00:06:36,630 --> 00:06:40,255
+Ngày 6 đến 7, huyết động ổn, hematocrit không cao:
+
+100
+00:06:40,105 --> 00:06:43,660
+dịch đang trở về lòng mạch. Giảm hoặc ngưng dịch,
+
+101
+00:06:43,510 --> 00:06:47,900
+thở áp lực dương. Furosemid 0,5 mg/kg chỉ xem xét vào ngày 7.
+
+102
+00:06:48,100 --> 00:06:51,200
+Còn đã phù phổi thì ngưng dịch, dobutamin,
+
+103
+00:06:51,050 --> 00:06:56,890
+và furosemid 0,5 đến 1 mg/kg khi huyết động cho phép, có thể lặp lại sau một giờ.
+
+104
+00:06:58,340 --> 00:07:01,515
+Khi quá tải ảnh hưởng tới phổi, ta đi theo bậc: oxy,
+
+105
+00:07:01,365 --> 00:07:05,530
+rồi oxy dòng cao hoặc thở áp lực dương liên tục qua mũi, rồi thở máy.
+
+106
+00:07:05,730 --> 00:07:10,855
+Có một tình huống cần đặt ống sớm dù SpO₂ còn từ 95%: người bệnh đang sốc,
+
+107
+00:07:10,705 --> 00:07:14,351
+vẫn thở nhanh, rút lõm ngực khi đã thở áp lực dương,
+
+108
+00:07:14,201 --> 00:07:20,940
+trong khi còn phải truyền từ 7 ml/kg/giờ trong nhiều giờ. Lượng dịch sắp vào sẽ làm phổi xấu thêm.
+
+109
+00:07:21,140 --> 00:07:24,586
+Thuốc đặt ống ưu tiên ketamin. Hạn chế midazolam,
+
+110
+00:07:24,436 --> 00:07:27,210
+diazepam và morphin vì dễ tụt huyết áp.
+
+111
+00:07:27,410 --> 00:07:31,261
+Tràn dịch màng phổi thì không đặt dẫn lưu, chỉ chọc hút khi chèn ép,
+
+112
+00:07:31,111 --> 00:07:32,840
+và phải chỉnh đông máu trước.
+
+113
+00:07:34,290 --> 00:07:39,026
+Tình huống thứ nhất. Người đàn ông 64 tuổi, 65 ký, suy tim,
+
+114
+00:07:38,876 --> 00:07:45,089
+đang uống bisoprolol. Ngày thứ 5, tuyến trước đã truyền 3.500 ml trong 10 giờ,
+
+115
+00:07:44,939 --> 00:07:50,297
+tức 54 ml/kg. Mạch 84, huyết áp 92 trên 70, đổ đầy mao mạch 4 giây,
+
+116
+00:07:50,147 --> 00:07:56,827
+SpO₂ 88%. Hematocrit từ 46 xuống 33%. Phân đen. Siêu âm thấy phân suất tống máu 28%,
+
+117
+00:07:56,677 --> 00:08:02,190
+nhiều đường B, tĩnh mạch chủ dưới 2,3 xăng ti mét, gần như không xẹp.
+
+118
+00:08:02,390 --> 00:08:03,500
+Bước nào đúng?
+
+119
+00:08:03,700 --> 00:08:06,490
+Quý vị có thể tạm dừng video để suy nghĩ.
+
+120
+00:08:15,090 --> 00:08:19,817
+Đáp án: ngưng dịch điện giải, truyền hồng cầu lắng 5 ml/kg, khoảng 325 ml,
+
+121
+00:08:19,667 --> 00:08:23,219
+chậm và theo dõi phổi, dùng noradrenalin kèm dobutamin,
+
+122
+00:08:23,069 --> 00:08:27,487
+và hỗ trợ hô hấp. Người này có ba vấn đề cùng lúc: chảy máu tiêu hoá,
+
+123
+00:08:27,337 --> 00:08:32,744
+quá tải và suy bơm. Mạch 84 là do chẹn beta. Hiệu áp 22 không loại trừ sốc khi đổ đầy
+
+124
+00:08:32,594 --> 00:08:35,589
+mao mạch 4 giây. Thêm thuốc ức chế bơm proton,
+
+125
+00:08:35,439 --> 00:08:36,455
+ngưng aspirin,
+
+126
+00:08:36,305 --> 00:08:41,836
+và hội chẩn nội soi sau khi chỉnh đông máu. Sai lầm nguy hiểm nhất là đọc huyết áp thấp
+
+127
+00:08:41,686 --> 00:08:43,320
+rồi truyền 15 ml/kg/giờ,
+
+128
+00:08:43,170 --> 00:08:45,980
+như thể người bệnh chưa nhận giọt dịch nào.
+
+129
+00:08:47,430 --> 00:08:50,147
+Còn một cái bẫy cuối. Người bệnh đã ra sốc,
+
+130
+00:08:49,997 --> 00:08:54,505
+rồi hiệu áp lại hẹp. Có năm khả năng. Tái sốc: chi lạnh, hematocrit tăng,
+
+131
+00:08:54,355 --> 00:08:55,580
+tĩnh mạch chủ xẹp.
+
+132
+00:08:55,780 --> 00:08:59,050
+Chảy máu: hematocrit giảm, bụng chướng, phân đen.
+
+133
+00:08:59,250 --> 00:09:02,387
+Quá tải: khó thở, phổi nhiều đường B. Và hạ đường huyết,
+
+134
+00:09:02,237 --> 00:09:04,840
+chỉ cần một giọt máu đầu ngón tay để loại trừ.
+
+135
+00:09:05,040 --> 00:09:09,238
+Khả năng thứ năm lại là tin tốt: người bệnh đang hồi phục. Chi ấm, mạch chậm và rõ,
+
+136
+00:09:09,088 --> 00:09:10,896
+tiểu nhiều, thì không truyền dịch,
+
+137
+00:09:10,746 --> 00:09:14,066
+chỉ lưu kim và theo dõi. Phác đồ viết điều này trong phần trẻ em,
+
+138
+00:09:13,916 --> 00:09:16,310
+nhưng cơ chế tái hấp thu ở người lớn cũng vậy.
+
+139
+00:09:17,760 --> 00:09:25,861
+Tình huống thứ hai, người bệnh nữ 26 tuổi quen thuộc. Giờ thứ 30, huyết áp 110 trên 92,
+
+140
+00:09:25,711 --> 00:09:28,785
+hiệu áp 18. Bàn tay ấm, mạch 64,
+
+141
+00:09:28,635 --> 00:09:34,360
+rõ. Tiểu 2 ml/kg/giờ. Hematocrit 36%. Tổng dịch đã 134 ml/kg.
+
+142
+00:09:34,560 --> 00:09:35,670
+Ta làm gì?
+
+143
+00:09:35,870 --> 00:09:38,420
+Quý vị có thể tạm dừng video để suy nghĩ.
+
+144
+00:09:47,020 --> 00:09:50,900
+Đáp án: ngưng dịch, lưu kim, theo dõi quá tải. Hiệu áp hẹp,
+
+145
+00:09:50,750 --> 00:09:56,716
+nhưng mọi dấu hiệu khác nói rằng người bệnh đang hồi phục. Hematocrit 36% là về gần nền 38%,
+
+146
+00:09:56,566 --> 00:10:02,153
+không phải chảy máu. Thêm một chai cao phân tử lúc này là đưa người bệnh thẳng vào phù
+
+147
+00:10:02,003 --> 00:10:04,050
+phổi. Hiệu áp là dấu hiệu quý,
+
+148
+00:10:03,900 --> 00:10:06,010
+nhưng chỉ khi đọc cùng bàn tay.
+
+149
+00:10:07,460 --> 00:10:12,813
+Tóm lại phần ba. Sau hai lần cao phân tử mà còn sốc thì dừng lại, hỏi bốn câu: chảy máu,
+
+150
+00:10:12,663 --> 00:10:14,410
+ABCD, tim, và đáp ứng dịch.
+
+151
+00:10:14,610 --> 00:10:18,920
+Không đáp ứng dịch thì noradrenalin, thêm dobutamin khi tim bóp kém.
+
+152
+00:10:19,120 --> 00:10:23,110
+Hematocrit giảm trên 20% mà còn sốc thì truyền máu.
+
+153
+00:10:23,310 --> 00:10:25,620
+Không truyền tiểu cầu chỉ vì con số thấp.
+
+154
+00:10:25,820 --> 00:10:28,054
+Và khi chi ấm, mạch chậm rõ, tiểu nhiều,
+
+155
+00:10:27,904 --> 00:10:32,274
+hãy ngưng dịch dù hiệu áp còn hẹp. Phần bốn khép lại loạt bài với gan, thận, tim,
+
+156
+00:10:32,124 --> 00:10:33,473
+hội chứng thực bào máu,
+
+157
+00:10:33,323 --> 00:10:38,370
+và những người bệnh không giống ai. Cảm ơn quý đồng nghiệp đã theo dõi Thư Viện Y Khoa Online.

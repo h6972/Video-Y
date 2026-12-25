@@ -1,0 +1,575 @@
+1
+00:00:04,900 --> 00:00:07,862
+Thưa quý đồng nghiệp. Một người bệnh sốt cao bốn ngày,
+
+2
+00:00:07,712 --> 00:00:12,392
+sáng nay vừa hết sốt. Gia đình mừng, người bệnh xin về. Với bệnh sốt xuất huyết Dengue,
+
+3
+00:00:12,242 --> 00:00:13,850
+đây lại là lúc phải lo nhất.
+
+4
+00:00:14,050 --> 00:00:19,470
+Sốc đến khi sốt lui, và nó đến lặng lẽ: huyết áp tâm thu còn 100, người bệnh còn tỉnh,
+
+5
+00:00:19,320 --> 00:00:22,840
+còn nói chuyện. Chỉ có bàn tay lạnh và hiệu áp hẹp lại.
+
+6
+00:00:23,040 --> 00:00:27,054
+Loạt bài bốn phần này bám theo quyết định 3848 của Bộ Y tế,
+
+7
+00:00:26,904 --> 00:00:31,246
+ban hành ngày 8 tháng 12 năm 2026, dành cho người từ đủ 16 tuổi,
+
+8
+00:00:31,096 --> 00:00:36,028
+và đặt cạnh hai hướng dẫn quốc tế mới. Phần một trả lời câu hỏi đầu tiên:
+
+9
+00:00:35,878 --> 00:00:37,600
+làm sao nhận ra sốc sớm.
+
+10
+00:00:39,050 --> 00:00:44,955
+Đây không còn là bệnh của riêng trẻ em. Trong 891 người lớn bị Dengue nặng nhập một
+
+11
+00:00:44,805 --> 00:00:47,936
+bệnh viện ở Thành phố Hồ Chí Minh năm 2022,
+
+12
+00:00:47,786 --> 00:00:50,640
+gần 83% có sốc, tuổi trung bình chỉ 29.
+
+13
+00:00:50,840 --> 00:00:53,474
+Cứ ba người sốc thì một người sốc lại,
+
+14
+00:00:53,324 --> 00:00:57,070
+trong 24 đến 48 giờ. Nghĩa là ra sốc chưa phải là xong.
+
+15
+00:00:57,270 --> 00:01:02,943
+Tử vong 1,2%, tức 11 người. Đáng chú ý, 9 trong số đó không chết vì sốc lúc đầu,
+
+16
+00:01:02,793 --> 00:01:07,500
+mà vì nhiễm khuẩn và suy đa tạng, vào ngày nằm viện thứ 18 đến 25.
+
+17
+00:01:07,700 --> 00:01:08,749
+Ở đảo Réunion,
+
+18
+00:01:08,599 --> 00:01:14,269
+nhóm nằm hồi sức có trung vị 63 tuổi thì tử vong tới 25%. Hai con số này khác nhau chủ
+
+19
+00:01:14,119 --> 00:01:16,066
+yếu vì người bệnh khác nhau,
+
+20
+00:01:15,916 --> 00:01:18,890
+nên không so trực tiếp để chấm điểm phác đồ.
+
+21
+00:01:20,340 --> 00:01:26,148
+Sốc sốt xuất huyết Dengue là suy tuần hoàn do thoát huyết tương. Người bệnh vật vã hoặc li bì,
+
+22
+00:01:25,998 --> 00:01:29,278
+lạnh đầu chi, mạch nhanh nhỏ, huyết áp kẹt hoặc tụt,
+
+23
+00:01:29,128 --> 00:01:32,890
+tiểu ít. Huyết áp kẹt nghĩa là hiệu áp từ 20 mmHg trở xuống.
+
+24
+00:01:33,090 --> 00:01:35,963
+Sốc nặng ở người lớn, theo quyết định 3848,
+
+25
+00:01:35,813 --> 00:01:39,320
+là khi mạch không bắt được và huyết áp không đo được.
+
+26
+00:01:39,520 --> 00:01:43,270
+Tái sốc là khi huyết động đã ổn định hơn 6 giờ rồi sốc trở lại.
+
+27
+00:01:43,470 --> 00:01:48,727
+Hiệu áp là phép trừ đơn giản: 100 trên 85 thì hiệu áp 15. Con số 100 làm ta yên tâm,
+
+28
+00:01:48,577 --> 00:01:54,260
+con số 15 mới nói sự thật. Vì vậy hãy viết hiệu áp thành một cột riêng trên phiếu theo dõi.
+
+29
+00:01:55,710 --> 00:02:00,020
+Bệnh có ba giai đoạn. Từ ngày 1 đến ngày 3 là sốt, nguy cơ chính là mất nước.
+
+30
+00:02:00,220 --> 00:02:05,257
+Từ ngày 3 đến ngày 6, thường nhất là ngày 4 và 5, là giai đoạn nguy hiểm. Sốt lui dần,
+
+31
+00:02:05,107 --> 00:02:09,689
+trong khi huyết tương thoát ra ngoài mạch suốt 24 đến 48 giờ. Hematocrit tăng,
+
+32
+00:02:09,539 --> 00:02:12,530
+tiểu cầu giảm nhanh. Sốc nằm ở đoạn giao nhau này.
+
+33
+00:02:12,730 --> 00:02:16,353
+Từ ngày 7, dịch trở lại lòng mạch. Người bệnh thèm ăn, tiểu nhiều,
+
+34
+00:02:16,203 --> 00:02:20,720
+mạch có thể chậm. Lúc này kẻ thù đổi vai: không còn là thiếu dịch, mà là thừa dịch.
+
+35
+00:02:22,170 --> 00:02:29,419
+Số liệu người lớn Việt Nam khớp với khung đó. Trong 112 người lớn vào sốc tại Thành phố Hồ Chí Minh,
+
+36
+00:02:29,269 --> 00:02:33,040
+13,4% vào sốc ngày 4, và 55,4% vào sốc đúng ngày 5.
+
+37
+00:02:33,240 --> 00:02:39,040
+Thêm 27,7% ở ngày 6. Vì vậy câu hỏi đầu tiên ở phòng cấp cứu không phải là sốt bao nhiêu độ,
+
+38
+00:02:38,890 --> 00:02:42,110
+mà là hôm nay ngày thứ mấy, và hết sốt từ lúc nào.
+
+39
+00:02:42,310 --> 00:02:47,703
+Dấu hiệu cảnh báo giúp nhiều: 76% người vào sốc có từ hai dấu hiệu trở lên,
+
+40
+00:02:47,553 --> 00:02:49,660
+so với 15% ở nhóm không sốc.
+
+41
+00:02:49,860 --> 00:02:54,304
+Nhưng Tổ chức Y tế Thế giới nhắc rằng không phải ca nặng nào cũng có dấu hiệu cảnh báo
+
+42
+00:02:54,154 --> 00:02:57,450
+trước đó. Không có dấu hiệu cảnh báo thì vẫn phải hẹn khám lại.
+
+43
+00:02:58,900 --> 00:03:04,206
+Vì sao huyết áp tâm thu lại đánh lừa ta? Mặt trong mạch máu có một lớp lông mịn gọi là glycocalyx,
+
+44
+00:03:04,056 --> 00:03:09,625
+hàng rào chính giữ huyết tương. Phản ứng viêm làm lớp này hỏng. Ở người nhiễm lần hai với một týp khác,
+
+45
+00:03:09,475 --> 00:03:10,730
+viêm thường mạnh hơn.
+
+46
+00:03:10,930 --> 00:03:15,880
+Huyết tương thấm ra khoang ngoài mạch, hồng cầu ở lại. Máu cô đặc, hematocrit tăng.
+
+47
+00:03:16,080 --> 00:03:16,980
+Tim đập nhanh,
+
+48
+00:03:16,830 --> 00:03:21,371
+mạch ngoại biên co lại để giữ huyết áp. Sức cản tăng nên huyết áp tâm trương tăng,
+
+49
+00:03:21,221 --> 00:03:22,710
+còn tâm thu tạm giữ được.
+
+50
+00:03:22,910 --> 00:03:24,628
+Vì vậy hiệu áp hẹp lại trước,
+
+51
+00:03:24,478 --> 00:03:28,736
+tụt huyết áp đến sau. Chờ tới lúc tụt huyết áp là đã muộn. Sốc càng kéo dài,
+
+52
+00:03:28,586 --> 00:03:31,060
+nguy cơ chảy máu nặng và suy tạng càng cao.
+
+53
+00:03:32,510 --> 00:03:34,817
+Hãy nhìn hai đường này. Đường trên là tâm thu,
+
+54
+00:03:34,667 --> 00:03:38,100
+đường dưới là tâm trương. Đây là hình minh hoạ, không phải số liệu đo.
+
+55
+00:03:38,300 --> 00:03:39,814
+Trong giai đoạn bù trừ,
+
+56
+00:03:39,664 --> 00:03:43,667
+hai đường tiến lại gần nhau. 110 trên 92 kèm bàn tay lạnh là sốc,
+
+57
+00:03:43,517 --> 00:03:45,090
+dù số đầu trông rất đẹp.
+
+58
+00:03:45,290 --> 00:03:48,320
+Khi cả hai đường cùng rơi thì cơ thể đã hết khả năng bù.
+
+59
+00:03:48,520 --> 00:03:52,092
+Tài liệu của Tổ chức Y tế Thế giới lưu ý thêm: ở người lớn,
+
+60
+00:03:51,942 --> 00:03:57,022
+hiệu áp từ 20 trở xuống có thể đã là một tình trạng sốc nặng hơn so với trẻ em. Người
+
+61
+00:03:56,872 --> 00:03:58,530
+lớn giữ huyết áp giỏi hơn,
+
+62
+00:03:58,380 --> 00:04:00,270
+nên khi lộ ra thì đã muộn hơn.
+
+63
+00:04:01,720 --> 00:04:04,765
+Tại giường, ta gom sáu dấu hiệu. Bắt đầu bằng bàn tay:
+
+64
+00:04:04,615 --> 00:04:07,070
+ấm hay lạnh. Rồi thời gian đổ đầy mao mạch.
+
+65
+00:04:07,270 --> 00:04:12,889
+Chỉ số tưới máu ngoại biên và hiệu áp cho hai con số khách quan. Đổ đầy mao mạch và chỉ
+
+66
+00:04:12,739 --> 00:04:15,654
+số tưới máu là điểm mới của quyết định 3848;
+
+67
+00:04:15,504 --> 00:04:19,740
+bản năm 2023 chỉ đánh giá đáp ứng bằng mạch, huyết áp và hiệu áp.
+
+68
+00:04:19,940 --> 00:04:24,771
+Cuối cùng là mạch và nước tiểu. Đừng đòi đủ sáu. Chi lạnh cộng hiệu áp hẹp là đủ để bắt
+
+69
+00:04:24,621 --> 00:04:29,130
+đầu chống sốc. Và chính bộ dấu hiệu này sẽ được dùng lại sau mỗi giờ truyền dịch.
+
+70
+00:04:30,580 --> 00:04:36,532
+Hai phép đo rẻ tiền cần làm cho đúng. Thời gian đổ đầy mao mạch theo hướng dẫn của Tổ chức Y tế Liên Mỹ:
+
+71
+00:04:36,382 --> 00:04:41,050
+ép lam kính lên mặt lòng đốt xa ngón trỏ, bàn tay ngang tim, giữ 10 giây rồi thả.
+
+72
+00:04:41,250 --> 00:04:44,921
+Theo quyết định 3848 của Bộ Y tế, từ 2 giây trở xuống là đạt,
+
+73
+00:04:44,771 --> 00:04:48,615
+trên 3 giây là sốc. Khoảng giữa 2 và 3 giây chưa được phân loại;
+
+74
+00:04:48,465 --> 00:04:50,520
+ta coi là nghi ngờ và đo lại sớm.
+
+75
+00:04:50,720 --> 00:04:55,658
+Nếu máy đo oxy có chỉ số tưới máu ngoại biên, trên 1,4 là bình thường,
+
+76
+00:04:55,508 --> 00:05:00,310
+từ 1,4 trở xuống là cảnh báo, dưới 0,7 là sốc, dưới 0,5 là sốc nặng.
+
+77
+00:05:00,510 --> 00:05:04,881
+Đo ở ngón giữa, bàn tay ngang tim, chờ 30 đến 60 giây cho sóng mạch đều,
+
+78
+00:05:04,731 --> 00:05:08,340
+và nhớ lau sơn móng tay. Con số này luôn đọc cùng lâm sàng.
+
+79
+00:05:09,790 --> 00:05:11,167
+Trước khi nói tới con số,
+
+80
+00:05:11,017 --> 00:05:15,435
+hãy nhìn người bệnh. Bên trái là ban đỏ kèm chấm xuất huyết. Xuất huyết da là một trong
+
+81
+00:05:15,285 --> 00:05:16,956
+các tiêu chuẩn nghĩ tới Dengue,
+
+82
+00:05:16,806 --> 00:05:18,820
+nhưng tự nó chưa phải xuất huyết nặng.
+
+83
+00:05:19,020 --> 00:05:22,150
+Bên phải là ban hồi phục, những đảo da trắng trên nền đỏ,
+
+84
+00:05:22,000 --> 00:05:24,450
+gợi ý người bệnh đã qua giai đoạn nguy hiểm.
+
+85
+00:05:24,650 --> 00:05:29,440
+Dù vậy, da không cho biết tuần hoàn. Việc đầu tiên vẫn là sờ bàn tay và đo hiệu áp.
+
+86
+00:05:30,890 --> 00:05:35,180
+Có bốn nhóm người dễ bị bỏ sót. Người cao tuổi có thể sốt nhẹ hoặc không sốt,
+
+87
+00:05:35,030 --> 00:05:37,760
+và nhịp tim không tăng ngay cả khi tụt huyết áp.
+
+88
+00:05:37,960 --> 00:05:43,157
+Người đang uống thuốc chẹn beta mất phản ứng nhịp nhanh. Mạch 84 ở họ không có nghĩa là
+
+89
+00:05:43,007 --> 00:05:45,710
+ổn. Hãy hỏi thuốc đang dùng ngay ở phút đầu.
+
+90
+00:05:45,910 --> 00:05:49,303
+Người bệnh thận mạn có huyết áp nền cao và động mạch vôi hoá,
+
+91
+00:05:49,153 --> 00:05:54,460
+nên huyết áp tâm thu giữ được tới giai đoạn cuối của sốc. Nước tiểu ở họ cũng không còn đáng tin.
+
+92
+00:05:54,660 --> 00:05:59,487
+Cuối cùng là mạch chậm. Mạch chậm khi chi còn lạnh là dấu hiệu đáng lo. Mạch chậm, rõ,
+
+93
+00:05:59,337 --> 00:06:03,239
+chi ấm, tiểu nhiều, ở ngày 6 hay 7, lại là hồi phục. Cùng một con số,
+
+94
+00:06:03,089 --> 00:06:04,490
+hai ý nghĩa trái ngược.
+
+95
+00:06:05,940 --> 00:06:09,174
+Xét nghiệm quan trọng nhất là hematocrit,
+
+96
+00:06:09,024 --> 00:06:14,890
+và nó luôn phải so với một mốc. Không có số trước bệnh thì ở tuổi 15 đến 40,
+
+97
+00:06:14,740 --> 00:06:18,650
+quyết định 3848 lấy nền 43% cho nam và 38% cho nữ.
+
+98
+00:06:18,850 --> 00:06:22,649
+Hematocrit tăng thì dễ hiểu: huyết tương đang thoát. Khi nó giảm,
+
+99
+00:06:22,499 --> 00:06:26,074
+có ba câu chuyện. Chi ấm, hiệu áp rộng, tiểu tốt: dịch đã đủ,
+
+100
+00:06:25,924 --> 00:06:28,600
+hoặc dịch đang được tái hấp thu. Giảm tốc độ.
+
+101
+00:06:28,800 --> 00:06:33,670
+Hematocrit giảm mà người bệnh vẫn sốc: đó là chảy máu, cho tới khi chứng minh ngược lại.
+
+102
+00:06:33,870 --> 00:06:36,743
+Hematocrit giảm kèm khó thở, tĩnh mạch cổ nổi:
+
+103
+00:06:36,593 --> 00:06:39,525
+máu bị pha loãng vì quá tải. Con số giống nhau,
+
+104
+00:06:39,375 --> 00:06:44,260
+xử trí khác hẳn nhau. Đừng bao giờ đọc hematocrit mà chưa sờ bàn tay người bệnh.
+
+105
+00:06:45,710 --> 00:06:51,728
+Có cách nào biết trước ai sẽ sốc? Nhóm nghiên cứu tại Thành phố Hồ Chí Minh đề xuất thang điểm ba mục:
+
+106
+00:06:51,578 --> 00:06:54,662
+hematocrit tăng từ 5% so với hôm trước được 3 điểm,
+
+107
+00:06:54,512 --> 00:06:59,610
+tiểu cầu giảm từ một nửa trở lên được 4 điểm, có từ hai dấu hiệu cảnh báo được 6 điểm.
+
+108
+00:06:59,810 --> 00:07:06,530
+Thử một ca giả định. Hematocrit hôm qua 40, hôm nay 42,5. Tăng 6%, tính theo tỷ lệ,
+
+109
+00:07:06,380 --> 00:07:07,480
+được 3 điểm.
+
+110
+00:07:07,680 --> 00:07:11,269
+Người bệnh đau bụng nhiều và nôn liên tục, hai dấu hiệu cảnh báo,
+
+111
+00:07:11,119 --> 00:07:14,390
+thêm 6 điểm. Tiểu cầu giảm chưa tới một nửa nên không cộng.
+
+112
+00:07:14,590 --> 00:07:16,499
+Tổng 9 điểm, nhóm nguy cơ cao,
+
+113
+00:07:16,349 --> 00:07:21,542
+theo dõi mỗi 30 đến 60 phút. Thang điểm này mới được kiểm định nội bộ ở một trung tâm.
+
+114
+00:07:21,392 --> 00:07:24,064
+Hãy dùng nó để chọn người cần theo dõi dày,
+
+115
+00:07:23,914 --> 00:07:25,940
+không dùng để cho người bệnh về.
+
+116
+00:07:27,390 --> 00:07:32,834
+Chẩn đoán phân biệt quan trọng nhất là sốc nhiễm khuẩn. Trong một đoàn hệ người lớn tại
+
+117
+00:07:32,684 --> 00:07:34,173
+Thành phố Hồ Chí Minh,
+
+118
+00:07:34,023 --> 00:07:38,980
+hematocrit cao nhất có trung vị 53% ở sốc Dengue, so với 38% ở sốc nhiễm khuẩn.
+
+119
+00:07:39,180 --> 00:07:43,007
+Huyết áp trung bình thấp nhất là 80 so với 52. Nói cách khác,
+
+120
+00:07:42,857 --> 00:07:47,890
+chờ huyết áp trung bình dưới 65 mới gọi là sốc thì sẽ bỏ sót phần lớn sốc Dengue.
+
+121
+00:07:48,090 --> 00:07:50,426
+Hiệu áp rộng, bàn tay ấm, bạch cầu cao,
+
+122
+00:07:50,276 --> 00:07:55,303
+hematocrit không tăng thì phải nghĩ tới nhiễm khuẩn. Hai bệnh cũng có thể đi cùng nhau,
+
+123
+00:07:55,153 --> 00:07:56,480
+ta sẽ bàn ở phần bốn.
+
+124
+00:07:56,680 --> 00:08:02,620
+Tử vong là 4% so với 30%. Sốc Dengue được nhận ra sớm thì phần lớn cứu được. Thêm một bẫy:
+
+125
+00:08:02,470 --> 00:08:05,902
+xét nghiệm nhanh NS1 âm tính không loại trừ Dengue,
+
+126
+00:08:05,752 --> 00:08:08,990
+vì ở người nhiễm lần hai độ nhạy chỉ khoảng 60%.
+
+127
+00:08:10,440 --> 00:08:17,838
+Tình huống. Một phụ nữ 26 tuổi, cao 158 xăng ti mét, nặng 72,4 ký, ngày thứ 5 của bệnh,
+
+128
+00:08:17,688 --> 00:08:25,002
+hết sốt từ sáng. Mạch 112, huyết áp 100 trên 85, bàn tay lạnh, đổ đầy mao mạch 4 giây,
+
+129
+00:08:24,852 --> 00:08:30,500
+chỉ số tưới máu 0,6. Hematocrit 50%, tiểu cầu 22 G/L, lactate 3,6.
+
+130
+00:08:30,700 --> 00:08:32,130
+Nhận định nào đúng?
+
+131
+00:08:32,330 --> 00:08:35,280
+Quý vị có thể tạm dừng video để suy nghĩ.
+
+132
+00:08:43,880 --> 00:08:49,136
+Đáp án: người bệnh đã sốc. Hiệu áp chỉ 15, bàn tay lạnh, đổ đầy mao mạch 4 giây,
+
+133
+00:08:48,986 --> 00:08:53,923
+chỉ số tưới máu dưới 0,7. Hematocrit 50% so với nền 38% của nữ là tăng 32%,
+
+134
+00:08:53,773 --> 00:08:59,157
+huyết tương đã thoát rất nhiều. Huyết áp tâm thu 100 chỉ là lớp vỏ. Tiểu cầu 22 mà
+
+135
+00:08:59,007 --> 00:09:04,774
+không chảy máu thì chưa phải việc của giờ đầu. Việc cần làm ngay là chống sốc bằng dịch,
+
+136
+00:09:04,624 --> 00:09:09,370
+và truyền bao nhiêu cho người nặng 72 ký này là câu chuyện của phần hai.
+
+137
+00:09:10,820 --> 00:09:16,170
+Tóm lại phần một. Hỏi ngày bệnh và giờ hết sốt. Người lớn thường vào sốc ngày 4 đến ngày 6.
+
+138
+00:09:16,370 --> 00:09:21,140
+Tính hiệu áp ở mọi lần đo. Từ 20 mmHg trở xuống kèm bàn tay lạnh là sốc,
+
+139
+00:09:20,990 --> 00:09:22,680
+bất kể huyết áp tâm thu.
+
+140
+00:09:22,880 --> 00:09:26,310
+Sờ tay, đo đổ đầy mao mạch và chỉ số tưới máu ngoại biên.
+
+141
+00:09:26,510 --> 00:09:29,780
+Hematocrit giảm mà vẫn sốc thì nghĩ tới chảy máu.
+
+142
+00:09:29,980 --> 00:09:33,143
+Và hạ ngưỡng nghi ngờ ở người cao tuổi, người dùng chẹn beta,
+
+143
+00:09:32,993 --> 00:09:36,995
+người bệnh thận mạn. Phần hai, ta bước vào giờ đầu tiên: truyền gì, bao nhiêu,
+
+144
+00:09:36,845 --> 00:09:41,490
+và khi nào đổi sang cao phân tử. Cảm ơn quý đồng nghiệp đã theo dõi Thư Viện Y Khoa Online.
