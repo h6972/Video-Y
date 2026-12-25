@@ -34,3 +34,5 @@ body.rail .scene:not(.l-title):not(.l-brand):not(.l-endscreen){left:400px}
 .pw .sd{font-size:24px;color:var(--mut);margin-top:12px;line-height:1.45}
 .defn{font-family:Lora,Georgia,serif}
 #subs{color:#fff;background:rgba(28,37,51,.88)}
+
+.gmk{border-left-color:#1f2937}.gmn{color:#1f2937}

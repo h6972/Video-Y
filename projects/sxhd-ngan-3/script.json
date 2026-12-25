@@ -1,0 +1,155 @@
+{
+ "title": "Sốc sốt xuất huyết Dengue người lớn – video ngắn 3",
+ "theme": "benh-hoc",
+ "tts": "vieneu",
+ "vieneu": {
+  "voice": "Mỹ Duyên",
+  "tempo": 1.15
+ },
+ "voice": "vi-VN-NamMinhNeural",
+ "rate": "-8%",
+ "series": "THƯ VIỆN Y KHOA ONLINE",
+ "subtitle": "Bệnh học Hồi sức cấp cứu",
+ "part": "Sốc Dengue người lớn · Video ngắn",
+ "source_short": "Nguồn: Bộ Y tế QĐ 3848/2026 · PAHO 2026 · WHO 2025 · nghiên cứu người lớn TP.HCM 2022–2026",
+ "sign": "Thư Viện Y Khoa Online",
+ "lexicon": {
+  "N-acetylcystein": "nờ a xê tin xít tê in",
+  "Ringer lactat": "rinh gơ lắc tát",
+  "Ringer acetat": "rinh gơ a xê tát",
+  "hematocrit": "hê ma tô crít",
+  "Hematocrit": "Hê ma tô crít",
+  "glycocalyx": "gờ li cô ca lích",
+  "fibrinogen": "phi bri nô gen",
+  "µg/kg/phút": "mi crô gam mỗi ký mỗi phút",
+  "NT-proBNP": "nờ tê prô bê en pê",
+  "metformin": "mét pho min",
+  "ml/kg/giờ": "mi li lít mỗi ký mỗi giờ",
+  "Singapore": "xinh ga po",
+  "ferritin": "phe ri tin",
+  "Ferritin": "Phe ri tin",
+  "troponin": "trô pô nin",
+  "catheter": "ca tê tơ",
+  "albumin": "an bu min",
+  "Albumin": "An bu min",
+  "dextran": "đếch tran",
+  "Dextran": "Đếch tran",
+  "gelatin": "giê la tin",
+  "insulin": "in su lin",
+  "heparin": "hê pa rin",
+  "lactate": "lắc tát",
+  "ketamin": "kê ta min",
+  "aspirin": "át pi rin",
+  "X-quang": "ích quang",
+  "Karachi": "ca ra chi",
+  "Réunion": "rê uy ni ông",
+  "Dengue": "đen gi",
+  "Ringer": "rinh gơ",
+  "B-line": "bi lai",
+  "mmol/L": "mi li mon mỗi lít",
+  "statin": "xta tin",
+  "ml/giờ": "mi li lít mỗi giờ",
+  "Lancet": "lan xét",
+  "ng/ml": "na nô gam mỗi mi li lít",
+  "SGLT2": "ét giê eo tê hai",
+  "HELLP": "heo",
+  "µg/ml": "mi crô gam mỗi mi li lít",
+  "ml/kg": "mi li lít mỗi ký",
+  "mg/kg": "mi li gam mỗi ký",
+  "mg/m²": "mi li gam mỗi mét vuông",
+  "cmH₂O": "xăng ti mét nước",
+  "PAHO": "pa hô",
+  "ABCD": "a bê xê đê",
+  "SpO₂": "ét pê ô hai",
+  "DDIS": "đê đê i ét",
+  "g/dL": "gam mỗi đề xi lít",
+  "ECMO": "éc mô",
+  "IVIG": "i vê i giê",
+  "g/kg": "gam mỗi ký",
+  "mmHg": "mi li mét thuỷ ngân",
+  "NS1": "nờ ét một",
+  "HES": "hát e ét",
+  "INR": "i nờ rờ",
+  "AST": "a ét tê",
+  "ALT": "a eo tê",
+  "BMI": "bê em i",
+  "G/L": "gi ga mỗi lít",
+  "U/L": "đơn vị mỗi lít",
+  "g/L": "gam mỗi lít",
+  "LDH": "lờ đê hát",
+  "CRP": "xê rờ pê",
+  "RR": "nguy cơ tương đối",
+  "PT": "pê tê",
+  "ml": "mi li lít",
+  "mg": "mi li gam"
+ },
+ "brand": {
+  "intro": false,
+  "outro_s": 3.5,
+  "next": "Trọn bài giảng: link ở bio · bình luận ghim"
+ },
+ "format": "vertical",
+ "scenes": [
+  {
+   "layout": "hook",
+   "kicker": "TIỂU CẦU 15 G/L",
+   "hook": "Không chảy máu:<br>có cần truyền<br>tiểu cầu?",
+   "sub": "372 người lớn đã trả lời",
+   "c": "violet",
+   "lines": [
+    "Sốt xuất huyết, tiểu cầu còn 15 G/L, không chảy máu. Có cần truyền tiểu cầu không?"
+   ],
+   "id": "s01"
+  },
+  {
+   "layout": "bars",
+   "chapter": "Lancet 2017",
+   "title": "Truyền dự phòng có lợi không?",
+   "ref": "Lye, Lancet 2017 · tiểu cầu ≤ 20 G/L",
+   "groups": [
+    {
+     "t": "Chảy máu",
+     "d": "tới ngày 7",
+     "at": 0,
+     "c": "teal",
+     "bars": [
+      {
+       "k": "Truyền",
+       "v": 21,
+       "lab": "21%"
+      },
+      {
+       "k": "Không",
+       "v": 26,
+       "lab": "26%"
+      }
+     ]
+    },
+    {
+     "t": "Biến cố",
+     "d": "số ca",
+     "at": 1,
+     "c": "coral",
+     "bars": [
+      {
+       "k": "Truyền",
+       "v": 13,
+       "lab": "13"
+      },
+      {
+       "k": "Không",
+       "v": 2,
+       "lab": "2"
+      }
+     ]
+    }
+   ],
+   "max": 40,
+   "lines": [
+    "Một thử nghiệm trên 372 người lớn đã trả lời. Chảy máu gặp ở 21% nhóm truyền và 26% nhóm không truyền, khác biệt không có ý nghĩa thống kê.",
+    "Còn biến cố bất lợi thì 13 ca so với 2 ca. Vì vậy hướng dẫn quốc tế không gợi ý truyền chỉ vì con số thấp. Truyền khi chảy máu nặng, hoặc cần mổ, làm thủ thuật. Dưới 5 G/L thì Bộ Y tế cho xem xét từng trường hợp. Xem trọn bài giảng ở link trong bio nhé!"
+   ],
+   "id": "s02"
+  }
+ ]
+}

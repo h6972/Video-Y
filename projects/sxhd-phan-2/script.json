@@ -1,0 +1,975 @@
+{
+ "title": "Sốc sốt xuất huyết Dengue người lớn – Phần 2: Truyền dịch theo hematocrit",
+ "theme": "benh-hoc",
+ "tts": "vieneu",
+ "vieneu": {
+  "voice": "Adam"
+ },
+ "voice": "vi-VN-NamMinhNeural",
+ "rate": "-8%",
+ "series": "THƯ VIỆN Y KHOA ONLINE",
+ "subtitle": "Bệnh học Hồi sức cấp cứu",
+ "part": "Sốc Dengue người lớn · Phần 2/4",
+ "source_short": "Nguồn: Bộ Y tế QĐ 3848/2026 · PAHO 2026 · WHO 2025 · nghiên cứu người lớn TP.HCM 2022–2026",
+ "sign": "Thư Viện Y Khoa Online",
+ "lexicon": {
+  "N-acetylcystein": "nờ a xê tin xít tê in",
+  "Ringer lactat": "rinh gơ lắc tát",
+  "Ringer acetat": "rinh gơ a xê tát",
+  "hematocrit": "hê ma tô crít",
+  "Hematocrit": "Hê ma tô crít",
+  "glycocalyx": "gờ li cô ca lích",
+  "fibrinogen": "phi bri nô gen",
+  "µg/kg/phút": "mi crô gam mỗi ký mỗi phút",
+  "NT-proBNP": "nờ tê prô bê en pê",
+  "metformin": "mét pho min",
+  "ml/kg/giờ": "mi li lít mỗi ký mỗi giờ",
+  "Singapore": "xinh ga po",
+  "ferritin": "phe ri tin",
+  "Ferritin": "Phe ri tin",
+  "troponin": "trô pô nin",
+  "catheter": "ca tê tơ",
+  "albumin": "an bu min",
+  "Albumin": "An bu min",
+  "dextran": "đếch tran",
+  "Dextran": "Đếch tran",
+  "gelatin": "giê la tin",
+  "insulin": "in su lin",
+  "heparin": "hê pa rin",
+  "lactate": "lắc tát",
+  "ketamin": "kê ta min",
+  "aspirin": "át pi rin",
+  "X-quang": "ích quang",
+  "Karachi": "ca ra chi",
+  "Réunion": "rê uy ni ông",
+  "Dengue": "đen gi",
+  "Ringer": "rinh gơ",
+  "B-line": "bi lai",
+  "mmol/L": "mi li mon mỗi lít",
+  "statin": "xta tin",
+  "ml/giờ": "mi li lít mỗi giờ",
+  "Lancet": "lan xét",
+  "ng/ml": "na nô gam mỗi mi li lít",
+  "SGLT2": "ét giê eo tê hai",
+  "HELLP": "heo",
+  "µg/ml": "mi crô gam mỗi mi li lít",
+  "ml/kg": "mi li lít mỗi ký",
+  "mg/kg": "mi li gam mỗi ký",
+  "mg/m²": "mi li gam mỗi mét vuông",
+  "cmH₂O": "xăng ti mét nước",
+  "PAHO": "pa hô",
+  "ABCD": "a bê xê đê",
+  "SpO₂": "ét pê ô hai",
+  "DDIS": "đê đê i ét",
+  "g/dL": "gam mỗi đề xi lít",
+  "ECMO": "éc mô",
+  "IVIG": "i vê i giê",
+  "g/kg": "gam mỗi ký",
+  "mmHg": "mi li mét thuỷ ngân",
+  "NS1": "nờ ét một",
+  "HES": "hát e ét",
+  "INR": "i nờ rờ",
+  "AST": "a ét tê",
+  "ALT": "a eo tê",
+  "BMI": "bê em i",
+  "G/L": "gi ga mỗi lít",
+  "U/L": "đơn vị mỗi lít",
+  "g/L": "gam mỗi lít",
+  "LDH": "lờ đê hát",
+  "CRP": "xê rờ pê",
+  "RR": "nguy cơ tương đối",
+  "PT": "pê tê",
+  "ml": "mi li lít",
+  "mg": "mi li gam"
+ },
+ "brand": {
+  "next": "Phần 3: Khi dịch không đủ: chảy máu, quá tải, vận mạch"
+ },
+ "rail": [
+  {
+   "k": "cc",
+   "t": "Cơ chế"
+  },
+  {
+   "k": "nd",
+   "t": "Nhận diện sốc"
+  },
+  {
+   "k": "dich",
+   "t": "Truyền dịch"
+  },
+  {
+   "k": "tb",
+   "t": "Khi dịch không đủ"
+  },
+  {
+   "k": "tang",
+   "t": "Suy tạng"
+  },
+  {
+   "k": "cd",
+   "t": "Cơ địa, xuất viện"
+  }
+ ],
+ "scenes": [
+  {
+   "layout": "title",
+   "chapter": "Mở đầu",
+   "kicker": "SỐC DENGUE NGƯỜI LỚN · PHẦN 2/4",
+   "title": "Truyền đủ,<br>rồi biết dừng",
+   "subtitle": "Bậc thang dịch theo hematocrit",
+   "badges": [
+    {
+     "t": "15 ml/kg/giờ",
+     "c": "coral",
+     "at": 1
+    },
+    {
+     "t": "Đánh giá lại sau 1 giờ",
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "t": "Hct chỉ đường",
+     "c": "teal",
+     "at": 2
+    }
+   ],
+   "note": "Phác đồ chính: Bộ Y tế QĐ 3848/2026<br>Đặt cạnh: PAHO 2026 · WHO 2025",
+   "note_at": 2,
+   "lines": [
+    "Thưa quý đồng nghiệp, đây là phần hai của loạt bài Sốc sốt xuất huyết Dengue người lớn. Ở phần một, ta đã nhận ra người phụ nữ 26 tuổi bị sốc dù huyết áp tâm thu còn 100.",
+    "Bây giờ là giờ đầu tiên. Truyền ít quá thì sốc kéo dài, chảy máu, suy tạng. Truyền nhiều quá thì 24 giờ sau người bệnh phù phổi. Khoảng an toàn rất hẹp.",
+    "Phần này đi theo đúng bậc thang của quyết định 3848 của Bộ Y tế, chỉ ra chỗ nào khác hướng dẫn quốc tế, và vì sao hematocrit là người chỉ đường."
+   ],
+   "id": "s01"
+  },
+  {
+   "layout": "compare",
+   "rail": "dich",
+   "chapter": "Trước và nay",
+   "title": "Phác đồ người lớn đổi gì so với 2023?",
+   "ref": "QĐ 2760/2023 (hết hiệu lực) · QĐ 3848/2026, tr. 19, 22–23, 27–28",
+   "head": [
+    "Vấn đề",
+    "2023",
+    "2026"
+   ],
+   "widths": "1fr 1.3fr 1.5fr",
+   "rows": [
+    {
+     "cells": [
+      "Đánh giá đáp ứng",
+      "Mạch, huyết áp, hiệu áp",
+      "Thêm chi ấm, đổ đầy mao mạch, PI"
+     ],
+     "at": 0,
+     "c": "teal"
+    },
+    {
+     "cells": [
+      "Sốc nặng, sau bolus",
+      "Luôn chuyển cao phân tử",
+      "Đánh giá lại; cao phân tử chỉ khi chưa phục hồi"
+     ],
+     "at": 1,
+     "c": "coral",
+     "hl": true
+    },
+    {
+     "cells": [
+      "Còn đáp ứng dịch?",
+      "Test dịch, theo áp lực tĩnh mạch trung tâm",
+      "Nâng chân, biến thiên áp lực mạch, tĩnh mạch chủ"
+     ],
+     "at": 2,
+     "c": "violet"
+    },
+    {
+     "cells": [
+      "Vận mạch",
+      "Noradrenalin, không ghi liều",
+      "Noradrenalin, adrenalin, dobutamin, có liều"
+     ],
+     "at": 3,
+     "c": "blue"
+    },
+    {
+     "cells": [
+      "Không đổi",
+      "15 ml/kg/giờ giờ đầu",
+      "15 ml/kg/giờ giờ đầu"
+     ],
+     "at": 4,
+     "c": "amber"
+    }
+   ],
+   "lines": [
+    "Trước hết, bản 2026 đổi gì so với bản 2023? Cách đánh giá đáp ứng có thêm độ ấm của chi, đổ đầy mao mạch và chỉ số tưới máu ngoại biên.",
+    "Với sốc nặng, bản cũ luôn chuyển sang cao phân tử sau liều bolus. Bản mới yêu cầu đánh giá lại ngay, và chỉ dùng cao phân tử khi chưa phục hồi.",
+    "Đánh giá còn đáp ứng dịch hay không nay dựa vào nghiệm pháp nâng chân, biến thiên áp lực mạch, siêu âm tĩnh mạch chủ dưới, chứ không chỉ áp lực tĩnh mạch trung tâm.",
+    "Vận mạch có liều cụ thể. Ta sẽ dùng ở phần ba.",
+    "Còn tốc độ giờ đầu thì không đổi: 15 ml/kg/giờ."
+   ],
+   "id": "s02"
+  },
+  {
+   "layout": "list",
+   "rail": "dich",
+   "chapter": "Chưa sốc",
+   "title": "Có dấu hiệu cảnh báo: không phải ai cũng cần truyền",
+   "ref": "QĐ 3848/2026, tr. 18–19, 57",
+   "items": [
+    {
+     "t": "Uống được thì uống",
+     "d": "khoảng 1,5 lần nhu cầu cơ bản trong 24 giờ, chia nhiều lần",
+     "at": 0,
+     "c": "teal"
+    },
+    {
+     "t": "Truyền khi nôn nhiều, không uống được, hoặc uống không đủ",
+     "d": "kèm hematocrit cao, tăng cao, hoặc dấu mất nước",
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "t": "6 → 3 → 1,5 ml/kg/giờ",
+     "d": "1–2 giờ → 2–4 giờ → 6–18 giờ · có thể ngưng sau 24–48 giờ",
+     "at": 2,
+     "c": "blue"
+    },
+    {
+     "t": "Vào sốc khi đang truyền, kèm hematocrit tăng",
+     "d": "liều chống sốc đầu tiên: cao phân tử 10–15 ml/kg/giờ",
+     "at": 3,
+     "c": "coral",
+     "hl": true
+    }
+   ],
+   "dense": true,
+   "lines": [
+    "Người bệnh mới có dấu hiệu cảnh báo, chưa sốc, uống được thì cho uống, khoảng một lần rưỡi nhu cầu cơ bản mỗi ngày, chia nhiều lần.",
+    "Chỉ truyền khi nôn nhiều, không uống được kèm hematocrit cao hoặc dấu mất nước, hoặc khi uống không đủ lượng theo hướng dẫn kèm hematocrit tăng cao.",
+    "Bắt đầu 6 ml/kg/giờ trong 1 đến 2 giờ, xuống 3 ml/kg/giờ trong 2 đến 4 giờ, rồi 1,5 ml/kg/giờ trong 6 đến 18 giờ. Tiếp tục tốt lên thì có thể ngưng sau 24 đến 48 giờ.",
+    "Có một nhánh cần nhớ. Nếu người bệnh vào sốc ngay trong lúc đang được truyền như vậy, và hematocrit tăng, thì quyết định 3848 cho liều chống sốc đầu tiên là cao phân tử, 10 đến 15 ml/kg/giờ. Điểm này khác hướng dẫn quốc tế, ta sẽ bàn kỹ ở phía sau."
+   ],
+   "id": "s03"
+  },
+  {
+   "layout": "formula",
+   "rail": "dich",
+   "chapter": "Cân nặng tính dịch",
+   "title": "Trước khi mở khoá dịch: cân nặng nào?",
+   "ref": "QĐ 3848/2026, tr. 23 · PAHO 2026 dùng cân nặng lý tưởng, tr. 14 · ví dụ tính của người soạn",
+   "main": {
+    "tag": "BMI ≥ 25: CÂN NẶNG HIỆU CHỈNH",
+    "c": "coral",
+    "t": "Hiệu chỉnh = lý tưởng + 0,4 × (thực − lý tưởng)",
+    "d": "Lý tưởng: nữ 45,5 · nam 50,0 + 0,91 × (chiều cao cm − 152,4) · BMI &lt; 25: dùng cân nặng thực",
+    "at": 0
+   },
+   "op": "VÍ DỤ: NỮ 158 cm, 72,4 kg",
+   "op_at": 2,
+   "options": [
+    {
+     "t": "Lý tưởng 50,6 kg",
+     "d": "45,5 + 0,91 × 5,6",
+     "at": 2,
+     "c": "teal"
+    },
+    {
+     "t": "Hiệu chỉnh 59,3 kg",
+     "d": "50,6 + 0,4 × 21,8",
+     "at": 2,
+     "c": "amber"
+    },
+    {
+     "t": "Giờ đầu: 890 ml",
+     "d": "thay vì 1.086 ml theo cân nặng thực",
+     "at": 3,
+     "c": "coral"
+    }
+   ],
+   "lines": [
+    "Trước khi mở khoá dịch, hãy tính cân nặng. Chỉ số khối cơ thể dưới 25 thì dùng cân nặng thực. Từ 25 trở lên thì dùng cân nặng hiệu chỉnh.",
+    "Cân nặng lý tưởng của nữ bằng 45,5 cộng 0,91 nhân với chiều cao trừ 152,4; của nam thì thay 45,5 bằng 50. Cân nặng hiệu chỉnh bằng lý tưởng cộng 40% phần chênh lệch.",
+    "Người bệnh của chúng ta cao 158, nặng 72,4, chỉ số khối 29. Lý tưởng là 50,6 ký, hiệu chỉnh là 59,3 ký.",
+    "Giờ đầu, 15 ml/kg/giờ tương đương 890 ml, thay vì 1.086 ml nếu lấy cân nặng thực. Sai lệch này lặp lại ở mọi nấc phía sau. Tổ chức Y tế Liên Mỹ còn dùng hẳn cân nặng lý tưởng."
+   ],
+   "id": "s04"
+  },
+  {
+   "layout": "list",
+   "rail": "dich",
+   "chapter": "Giờ đầu",
+   "title": "Sốc người lớn: 60 phút đầu tiên",
+   "ref": "QĐ 3848/2026, tr. 21–23 · checklist tổng hợp của người soạn",
+   "items": [
+    {
+     "t": "Ringer lactat hoặc NaCl 0,9%: 15 ml/kg trong 1 giờ",
+     "d": "tổn thương gan: ưu tiên Ringer acetat · ghi giờ bắt đầu và giờ đánh giá lại",
+     "at": 0,
+     "c": "coral",
+     "hl": true
+    },
+    {
+     "t": "Oxy khi SpO₂ &lt; 95%",
+     "d": "gọng mũi 2–6 lít/phút",
+     "at": 1,
+     "c": "blue"
+    },
+    {
+     "t": "Lấy máu ngay",
+     "d": "hematocrit, tiểu cầu, đường huyết, khí máu, lactate, calci, men gan, creatinin, đông máu, nhóm máu",
+     "at": 1,
+     "c": "teal"
+    },
+    {
+     "t": "Cộng dịch tuyến trước",
+     "d": "tổng ml/kg, tách riêng cao phân tử",
+     "at": 2,
+     "c": "amber"
+    },
+    {
+     "t": "Siêu âm: tim, tĩnh mạch chủ, phổi, bụng",
+     "d": "không đặt ống dạ dày, không tiêm bắp nếu không bắt buộc",
+     "at": 3,
+     "c": "violet"
+    }
+   ],
+   "dense": true,
+   "lines": [
+    "Sáu mươi phút đầu. Ringer lactat hoặc nước muối sinh lý, 15 ml/kg trong một giờ. Có tổn thương gan thì ưu tiên Ringer acetat, nhưng đừng trì hoãn chống sốc để chờ dịch. Ghi ngay hai mốc: giờ bắt đầu và giờ phải đánh giá lại.",
+    "Thở oxy khi SpO₂ dưới 95%. Lấy máu một lần cho đủ, trong đó hematocrit và nhóm máu là hai thứ không được quên.",
+    "Hỏi tuyến trước đã truyền bao nhiêu, và cộng vào. Người bệnh đã nhận 50 ml/kg ở nơi khác không phải là người bệnh mới.",
+    "Siêu âm nhanh tim, tĩnh mạch chủ dưới, phổi và bụng. Hạn chế thủ thuật gây chảy máu. Sai lầm hay gặp nhất của giờ đầu không phải là chọn sai dịch, mà là không ai quay lại đúng giờ thứ nhất."
+   ],
+   "id": "s05"
+  },
+  {
+   "layout": "compare",
+   "rail": "dich",
+   "chapter": "Bậc thang khi cải thiện",
+   "title": "Ra sốc rồi: xuống thang từng nấc",
+   "ref": "QĐ 3848/2026, tr. 22, 61 · cột cộng dồn là phép tính · Pham 2025: thực tế 86 ml/kg trong 24 giờ",
+   "head": [
+    "Nấc",
+    "Tốc độ",
+    "Thời gian",
+    "Cộng dồn"
+   ],
+   "widths": "1.2fr 1.2fr 1fr 1.1fr",
+   "rows": [
+    {
+     "cells": [
+      "Giờ đầu",
+      "15 ml/kg/giờ",
+      "1 giờ",
+      "15 ml/kg"
+     ],
+     "at": 0,
+     "c": "coral"
+    },
+    {
+     "cells": [
+      "Ra sốc",
+      "10 ml/kg/giờ",
+      "2 giờ",
+      "35 ml/kg"
+     ],
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "cells": [
+      "Tốt lên và hematocrit giảm",
+      "6 ml/kg/giờ",
+      "2 giờ",
+      "47 ml/kg"
+     ],
+     "at": 1,
+     "c": "violet"
+    },
+    {
+     "cells": [
+      "Tiếp tục ổn",
+      "3 ml/kg/giờ",
+      "5–7 giờ",
+      "62–68 ml/kg"
+     ],
+     "at": 2,
+     "c": "blue"
+    },
+    {
+     "cells": [
+      "Xem xét ngưng sau 24 giờ",
+      "1,5 ml/kg/giờ",
+      "12 giờ",
+      "80–86 ml/kg"
+     ],
+     "at": 2,
+     "c": "teal",
+     "hl": true
+    }
+   ],
+   "lines": [
+    "Sau một giờ, đánh giá lại. Nếu ra sốc, nghĩa là chi ấm, đổ đầy mao mạch từ 2 giây trở xuống, hiệu áp trên 20, nước tiểu từ 0,5 ml/kg/giờ, hematocrit giảm, thì ta xuống thang.",
+    "10 ml/kg/giờ trong 2 giờ. Nếu lâm sàng tốt lên và hematocrit giảm thì xuống 6, cũng 2 giờ.",
+    "Rồi 3 ml/kg/giờ trong 5 đến 7 giờ, 1,5 ml/kg/giờ trong 12 giờ, và xem xét ngưng sau 24 giờ. Cộng lại khoảng 80 đến 86 ml/kg. Con số thực tế ở người lớn tại Thành phố Hồ Chí Minh cũng là 86.",
+    "Mỗi lần đổi nấc là một lần khám lại. Nếu lâm sàng tốt mà hematocrit có xu hướng tăng, đừng vội xuống thang: theo dõi mạch, huyết áp mỗi giờ, xem lactate và hội chẩn."
+   ],
+   "id": "s06"
+  },
+  {
+   "layout": "flow",
+   "rail": "dich",
+   "chapter": "Còn sốc sau giờ đầu",
+   "title": "Còn sốc: hematocrit chỉ đường",
+   "ref": "Vẽ lại theo QĐ 3848/2026, tr. 22–23, 27, 61 (Phụ lục 9)",
+   "nodes": [
+    {
+     "id": "s",
+     "t": "Còn sốc sau giờ đầu",
+     "d": "chi lạnh · hiệu áp ≤ 20",
+     "x": 713,
+     "y": 75,
+     "w": 455,
+     "h": 120,
+     "c": "coral",
+     "at": 0
+    },
+    {
+     "id": "g",
+     "t": "Hct giảm &gt; 20% hoặc &lt; 35%",
+     "d": "nghĩ tới chảy máu",
+     "x": 327,
+     "y": 270,
+     "w": 475,
+     "h": 125,
+     "c": "violet",
+     "at": 1
+    },
+    {
+     "id": "k",
+     "t": "Hct tăng, đứng, giảm &lt; 20%",
+     "d": "còn thoát huyết tương",
+     "x": 1119,
+     "y": 270,
+     "w": 475,
+     "h": 125,
+     "c": "amber",
+     "at": 2
+    },
+    {
+     "id": "m",
+     "t": "Truyền máu",
+     "d": "hồng cầu lắng 5–10 ml/kg trong 1–2 giờ, tìm ổ chảy máu",
+     "x": 327,
+     "y": 470,
+     "w": 475,
+     "h": 150,
+     "c": "violet",
+     "at": 1
+    },
+    {
+     "id": "c",
+     "t": "Cao phân tử lần 1",
+     "d": "10–15 ml/kg/giờ × 1 giờ",
+     "x": 931,
+     "y": 470,
+     "w": 327,
+     "h": 150,
+     "c": "amber",
+     "at": 2
+    },
+    {
+     "id": "d",
+     "t": "Lần 2 + ABCD",
+     "d": "10 ml/kg/giờ × 1 giờ",
+     "x": 1317,
+     "y": 470,
+     "w": 307,
+     "h": 150,
+     "c": "coral",
+     "at": 3
+    }
+   ],
+   "edges": [
+    {
+     "a": "s",
+     "b": "g",
+     "c": "violet",
+     "at": 1
+    },
+    {
+     "a": "s",
+     "b": "k",
+     "c": "amber",
+     "at": 2
+    },
+    {
+     "a": "g",
+     "b": "m",
+     "c": "violet",
+     "at": 1
+    },
+    {
+     "a": "k",
+     "b": "c",
+     "c": "amber",
+     "at": 2
+    },
+    {
+     "a": "c",
+     "b": "d",
+     "c": "coral",
+     "at": 3
+    }
+   ],
+   "note": {
+    "t": "ABCD: toan máu · chảy máu (bleeding) · hạ calci · hạ đường huyết",
+    "at": 3,
+    "c": "teal",
+    "y": 610,
+    "w": 1450
+   },
+   "lines": [
+    "Nếu sau giờ đầu vẫn còn sốc, câu hỏi không phải là truyền thêm bao nhiêu, mà là hematocrit đi về đâu so với lúc vào sốc.",
+    "Hematocrit giảm hơn 20%, hoặc xuống dưới 35%: nghĩ tới chảy máu. Truyền nhanh điện giải trong khi chờ, rồi hồng cầu lắng 5 đến 10 ml/kg trong 1 đến 2 giờ, và đi tìm chỗ chảy.",
+    "Hematocrit tăng, đứng yên, hoặc giảm chưa tới 20%: huyết tương vẫn đang thoát. Truyền cao phân tử 10 đến 15 ml/kg/giờ trong một giờ. Ra sốc thì quay lại bậc thang điện giải từ nấc 10.",
+    "Vẫn không ra sốc thì xem lại hematocrit một lần nữa, rồi cao phân tử lần hai, 10 ml/kg/giờ trong một giờ, đồng thời sửa bốn thứ ABCD: toan máu, chảy máu, hạ calci và hạ đường huyết. Sau lần hai mà vẫn sốc thì dừng lại suy nghĩ; đó là nội dung của phần ba."
+   ],
+   "id": "s07"
+  },
+  {
+   "layout": "flow",
+   "rail": "dich",
+   "chapter": "Sốc nặng",
+   "title": "Mạch không bắt được, huyết áp không đo được",
+   "ref": "Vẽ lại theo QĐ 3848/2026, tr. 27, 62 (Phụ lục 10)",
+   "nodes": [
+    {
+     "id": "a",
+     "t": "Bắt mạch cảnh hoặc bẹn",
+     "d": "không có → hồi sinh tim phổi",
+     "x": 260,
+     "y": 160,
+     "w": 420,
+     "h": 150,
+     "c": "violet",
+     "at": 0
+    },
+    {
+     "id": "b",
+     "t": "15 ml/kg trong 15 phút",
+     "d": "Ringer lactat hoặc NaCl 0,9%",
+     "x": 760,
+     "y": 160,
+     "w": 420,
+     "h": 150,
+     "c": "coral",
+     "at": 1
+    },
+    {
+     "id": "e",
+     "t": "Đánh giá lại NGAY",
+     "d": "mạch, huyết áp, chi",
+     "x": 1240,
+     "y": 160,
+     "w": 380,
+     "h": 150,
+     "c": "amber",
+     "at": 2
+    },
+    {
+     "id": "o",
+     "t": "Phục hồi, ổn định",
+     "d": "15 ml/kg/giờ × 1 giờ, rồi 10 → 6 → 3 → 1,5",
+     "x": 480,
+     "y": 450,
+     "w": 560,
+     "h": 150,
+     "c": "teal",
+     "at": 2
+    },
+    {
+     "id": "x",
+     "t": "Chưa phục hồi",
+     "d": "cao phân tử 15 ml/kg/giờ × 1 giờ, xem lại hematocrit",
+     "x": 1130,
+     "y": 450,
+     "w": 560,
+     "h": 150,
+     "c": "coral",
+     "at": 3
+    }
+   ],
+   "edges": [
+    {
+     "a": "a",
+     "b": "b",
+     "c": "violet",
+     "at": 1
+    },
+    {
+     "a": "b",
+     "b": "e",
+     "c": "coral",
+     "at": 2
+    },
+    {
+     "a": "e",
+     "b": "o",
+     "c": "teal",
+     "at": 2
+    },
+    {
+     "a": "e",
+     "b": "x",
+     "c": "coral",
+     "at": 3
+    }
+   ],
+   "note": {
+    "t": "Vẫn sốc: đọc hematocrit → máu, hoặc cao phân tử 10–15 rồi 10 ml/kg/giờ, mỗi lần 1 giờ",
+    "at": 4,
+    "c": "blue",
+    "y": 600,
+    "w": 1450
+   },
+   "lines": [
+    "Khi mạch quay không bắt được và huyết áp không đo được, việc đầu tiên là đặt tay lên động mạch cảnh hoặc bẹn. Không có mạch trung tâm thì hồi sinh tim phổi, không phải truyền dịch.",
+    "Có mạch trung tâm thì truyền 15 ml/kg trong 15 phút.",
+    "Đánh giá lại ngay sau liều này. Nếu mạch, huyết áp phục hồi và ổn định, thêm một nấc 15 ml/kg/giờ trong một giờ, rồi xuống thang như thường.",
+    "Nếu chưa phục hồi thì chuyển cao phân tử 15 ml/kg/giờ trong một giờ, không ngồi chờ kết quả hematocrit.",
+    "Vẫn chưa ra sốc thì đọc hematocrit như lưu đồ trước: chảy máu thì truyền máu, còn lại thì cao phân tử 10 đến 15, rồi 10 ml/kg/giờ, mỗi lần một giờ, trước khi đánh giá đáp ứng dịch."
+   ],
+   "id": "s08"
+  },
+  {
+   "layout": "compare",
+   "rail": "dich",
+   "chapter": "Bằng chứng",
+   "title": "Tinh thể hay cao phân tử: ta thật sự biết gì?",
+   "ref": "Ngo, Clin Infect Dis 2001 · Wills, N Engl J Med 2005 · Kalimuddin 2025 – các thử nghiệm so dịch đều ở TRẺ EM",
+   "head": [
+    "Thử nghiệm",
+    "Người bệnh",
+    "Kết quả"
+   ],
+   "widths": "0.9fr 1.3fr 2fr",
+   "rows": [
+    {
+     "cells": [
+      "Ngo 2001",
+      "230 trẻ, so 4 loại dịch",
+      "Hồi phục hiệu áp: 0,5 giờ (keo) và 0,75 giờ (tinh thể); tái sốc không khác"
+     ],
+     "at": 1,
+     "c": "blue"
+    },
+    {
+     "cells": [
+      "Wills 2005, sốc vừa",
+      "383 trẻ, hiệu áp &gt; 10 và ≤ 20",
+      "Cần keo cứu vãn: Ringer lactat so với keo RR 1,08 (0,78–1,47)"
+     ],
+     "at": 2,
+     "c": "teal",
+     "hl": true
+    },
+    {
+     "cells": [
+      "Wills 2005, sốc nặng",
+      "129 trẻ, hiệu áp ≤ 10",
+      "Chỉ so dextran với HES, <b>không có nhánh Ringer lactat</b>"
+     ],
+     "at": 3,
+     "c": "amber"
+    },
+    {
+     "cells": [
+      "Người lớn",
+      "–",
+      "<b>Chưa có thử nghiệm ngẫu nhiên</b> trong sốc Dengue"
+     ],
+     "at": 4,
+     "c": "coral"
+    }
+   ],
+   "lines": [
+    "Bằng chứng đứng sau bậc thang này đến từ đâu? Phần lớn từ các thử nghiệm ở trẻ em Việt Nam, và ta phải nói rõ điều đó.",
+    "Năm 2001, trên 230 trẻ, dịch keo giúp hiệu áp hồi phục nhanh hơn một chút, nửa giờ so với 45 phút, nhưng tái sốc không khác.",
+    "Năm 2005, ở trẻ sốc vừa, Ringer lactat không thua dịch keo về nhu cầu phải dùng thêm keo cứu vãn. Đây là cơ sở để bắt đầu bằng tinh thể.",
+    "Nhưng ở nhóm sốc nặng, hiệu áp từ 10 trở xuống, thử nghiệm đó không có nhánh Ringer lactat, vì lý do đạo đức. Vì vậy ta không biết tinh thể có đủ ở nhóm này hay không.",
+    "Và ở người lớn, chưa có thử nghiệm ngẫu nhiên nào về bù dịch trong sốc Dengue. Mọi phác đồ người lớn đều là ngoại suy, kể cả những con số ta vừa học."
+   ],
+   "id": "s09"
+  },
+  {
+   "layout": "compare",
+   "rail": "dich",
+   "chapter": "Chỗ còn khác nhau",
+   "title": "Bộ Y tế, Liên Mỹ, Tổ chức Y tế Thế giới",
+   "ref": "QĐ 3848/2026, tr. 19–23 · PAHO 2026, KC 1, tr. 12–14 · WHO 2025",
+   "head": [
+    "Câu hỏi",
+    "QĐ 3848/2026",
+    "PAHO 2026",
+    "WHO 2025"
+   ],
+   "widths": "0.95fr 1.5fr 1.4fr 1.2fr",
+   "rows": [
+    {
+     "cells": [
+      "Dịch đầu tiên",
+      "Tinh thể",
+      "Tinh thể, ưu tiên cân bằng (mạnh)",
+      "Tinh thể (có điều kiện)"
+     ],
+     "at": 0,
+     "c": "teal"
+    },
+    {
+     "cells": [
+      "Không đáp ứng",
+      "Cao phân tử khi hematocrit tăng, không đổi hoặc giảm &lt; 20%",
+      "Để ngỏ dịch keo, theo dõi liên tục",
+      "Tinh thể hơn keo"
+     ],
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "cells": [
+      "Vào sốc lúc đang truyền, hematocrit tăng",
+      "<b>Cao phân tử ngay liều đầu</b>",
+      "Không có nhánh này",
+      "Không có nhánh này"
+     ],
+     "at": 2,
+     "c": "coral",
+     "hl": true
+    }
+   ],
+   "lines": [
+    "Đặt ba tài liệu cạnh nhau. Cả ba đều bắt đầu chống sốc bằng dịch tinh thể. Tổ chức Y tế Liên Mỹ khuyến cáo mạnh, ưu tiên dịch cân bằng.",
+    "Khi không đáp ứng, quyết định 3848 chuyển sang cao phân tử nếu hematocrit tăng, không đổi, hoặc giảm dưới 20%. Tổ chức Y tế Liên Mỹ vẫn để ngỏ dịch keo ở tình huống này, kèm theo dõi liên tục. Hai bên gặp nhau.",
+    "Chỗ thật sự khác là người vào sốc trong lúc đang truyền dịch, hematocrit tăng. Bộ Y tế cho cao phân tử ngay liều đầu. Lý lẽ là họ đã nhận tinh thể mà vẫn mất thể tích. Lý lẽ hợp sinh lý, nhưng chưa có thử nghiệm ở người lớn. Loạt bài này theo phác đồ Bộ Y tế, và nói rõ giới hạn đó để quý vị cân nhắc."
+   ],
+   "id": "s10"
+  },
+  {
+   "layout": "cards",
+   "rail": "dich",
+   "chapter": "Chọn cao phân tử",
+   "title": "Cao phân tử nào, tối đa bao nhiêu?",
+   "ref": "QĐ 3848/2026, tr. 20, 27, 36–37 (mục chọn loại in ở phần trẻ em) · SEARO 2011 · Wills 2005",
+   "cards": [
+    {
+     "tag": "ƯU TIÊN",
+     "t": "Dextran hoặc gelatin",
+     "d": "gelatin: tăng thể tích ít hơn, lưu lòng mạch ngắn",
+     "c": "teal",
+     "at": 0
+    },
+    {
+     "tag": "HẠN CHẾ",
+     "t": "HES",
+     "d": "không dùng khi tổn thương thận cấp, rối loạn đông máu nặng, tổn thương gan nặng, nhiễm khuẩn huyết",
+     "c": "coral",
+     "at": 1,
+     "hl": true
+    },
+    {
+     "tag": "TRẦN LIỀU",
+     "t": "Dextran 40: 30 ml/kg/ngày",
+     "d": "tổng &gt; 60 ml/kg: tăng tác dụng phụ (QĐ 3848, phần trẻ em)",
+     "c": "amber",
+     "at": 2
+    },
+    {
+     "tag": "THEO DÕI",
+     "t": "Phản vệ, chảy máu, creatinin",
+     "d": "nhãn dextran 40 (Pfizer): chống chỉ định khi giảm tiểu cầu rõ · tổn thương thận: xét albumin",
+     "c": "violet",
+     "at": 3
+    }
+   ],
+   "lines": [
+    "Chọn loại nào? Quyết định 3848 ưu tiên dextran hoặc gelatin. Gelatin tăng thể tích ít hơn và lưu trong lòng mạch ngắn hơn, nên phải theo dõi sát hơn.",
+    "HES bị hạn chế, và không dùng khi có tổn thương thận cấp, rối loạn đông máu nặng, tổn thương gan nặng hoặc nhiễm khuẩn huyết. Mục này in ở phần trẻ em của phác đồ, phần người lớn không viết lại.",
+    "Trần liều của dextran 40 là 30 ml/kg mỗi ngày, theo hướng dẫn của Tổ chức Y tế Thế giới khu vực Đông Nam Á. Quyết định 3848, trong phần trẻ em, cảnh báo tổng cao phân tử trên 60 ml/kg làm tăng tác dụng phụ trên đông máu, gan và thận.",
+    "Trong thử nghiệm năm 2005 ở trẻ em, khoảng 8% trẻ dùng dextran có phản ứng nặng. Vì vậy những phút đầu phải có người đứng cạnh giường. Nhãn dextran 40 của một hãng còn ghi chống chỉ định khi rối loạn cầm máu rõ, kể cả do giảm tiểu cầu. Dùng dextran trong Dengue vì vậy là theo phác đồ, và phải theo dõi chảy máu. Khi thận đã tổn thương, xét dùng albumin."
+   ],
+   "id": "s11"
+  },
+  {
+   "layout": "box",
+   "rail": "dich",
+   "chapter": "Albumin",
+   "title": "Albumin: thuốc có điều kiện, không phải dịch thường quy",
+   "ref": "QĐ 3848/2026, tr. 28 · PAHO 2026, KC 3, tr. 18",
+   "box": {
+    "tag": "KHI NÀO",
+    "t": "Albumin máu <b>≤ 2,5 g/dL</b> kèm <b>một trong</b>: suy gan nặng · suy thận · ARDS · đã dùng cao phân tử <b>≥ 20–30 ml/kg</b> mà huyết động chưa ổn, còn chỉ định cao phân tử",
+    "at": 0,
+    "c": "coral",
+    "size": 32
+   },
+   "notes": [
+    {
+     "tag": "LIỀU",
+     "t": "Albumin 10–20%: 1 g/kg, truyền tĩnh mạch 4–6 giờ",
+     "at": 1,
+     "c": "teal"
+    },
+    {
+     "tag": "LOẠI 20%",
+     "t": "Chỉ khi đang sốc nặng, theo dõi sát quá tải",
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "tag": "TRƯỚC LIỀU SAU",
+     "t": "Kiểm lại albumin máu",
+     "at": 2,
+     "c": "violet"
+    }
+   ],
+   "lines": [
+    "Albumin có chỗ đứng riêng. Điều kiện là albumin máu từ 2,5 g/dL trở xuống, kèm một trong các tình huống: suy gan nặng, suy thận, hội chứng suy hô hấp cấp tiến triển, hoặc đã dùng từ 20 đến 30 ml/kg cao phân tử mà huyết động vẫn chưa ổn và vẫn còn chỉ định cao phân tử.",
+    "Liều là 1 g/kg, dung dịch 10 đến 20%, truyền tĩnh mạch trong 4 đến 6 giờ. Loại 20% chỉ dùng khi đang sốc nặng, vì kéo dịch mạnh và dễ quá tải.",
+    "Kiểm lại albumin máu trước khi truyền liều sau. Tổ chức Y tế Liên Mỹ cũng chỉ gợi ý dùng cá thể hoá, kèm tinh thể, khi không đáp ứng; mức chứng cứ rất thấp."
+   ],
+   "id": "s12"
+  },
+  {
+   "layout": "timeline",
+   "rail": "dich",
+   "chapter": "Ca phần 1",
+   "title": "Theo tiếp người bệnh 26 tuổi",
+   "ref": "Ca giả định · cân nặng tính dịch 59,3 kg · áp dụng QĐ 3848/2026, tr. 22–23",
+   "events": [
+    {
+     "year": "Giờ 0",
+     "t": "Hct 50%",
+     "d": "Ringer lactat 890 ml trong 1 giờ",
+     "at": 0,
+     "c": "coral"
+    },
+    {
+     "year": "Giờ 1",
+     "t": "Còn sốc, Hct 49%",
+     "d": "dextran 40: 10 ml/kg, 593 ml trong 1 giờ",
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "year": "Giờ 2",
+     "t": "Ra sốc, Hct 43%",
+     "d": "Ringer lactat 10 → 6 → 3 ml/kg/giờ",
+     "at": 2,
+     "c": "teal"
+    },
+    {
+     "year": "Giờ 11",
+     "t": "?",
+     "d": "ổn định 9 giờ, rồi tay lạnh lại",
+     "at": 3,
+     "c": "violet"
+    }
+   ],
+   "note": {
+    "t": "Tiểu cầu 14 G/L, không chảy máu: không truyền tiểu cầu",
+    "at": 2,
+    "c": "blue"
+   },
+   "lines": [
+    "Trở lại người bệnh 26 tuổi. Giờ đầu, Ringer lactat 890 ml, tính theo 59,3 ký.",
+    "Giờ thứ nhất, hiệu áp 18, tay còn lạnh, hematocrit 49%, gần như không đổi. Không cải thiện, hematocrit giảm chưa tới 20%: dextran 40, 10 ml/kg trong một giờ.",
+    "Giờ thứ hai, huyết áp 112 trên 80, tay ấm, hematocrit 43%. Ra sốc. Ta quay lại điện giải, 10 rồi 6 rồi 3 ml/kg/giờ. Tiểu cầu 14 nhưng không chảy máu, nên không truyền tiểu cầu.",
+    "Đến giờ thứ 11, điều dưỡng gọi: tay lại lạnh. Chuyện gì đang xảy ra?"
+   ],
+   "id": "s13"
+  },
+  {
+   "layout": "quiz",
+   "rail": "dich",
+   "chapter": "Tình huống",
+   "title": "Tình huống: giờ thứ 11, tay lại lạnh",
+   "ref": "Ca giả định · áp dụng QĐ 3848/2026, tr. 22–23",
+   "case": "Cùng người bệnh. Giờ 11: mạch 118, huyết áp 98/82, đổ đầy mao mạch 4 giây. Hematocrit 42% → 48%. Tĩnh mạch chủ dưới 1,4 cm, xẹp 60%. Bụng mềm, phân vàng. Đã nhận 72 ml/kg, trong đó cao phân tử 10 ml/kg.",
+   "case_at": 0,
+   "q": "Xử trí hợp lý nhất?",
+   "q_at": 1,
+   "options": [
+    "Truyền hồng cầu lắng",
+    "Furosemid vì đã 72 ml/kg",
+    "Cao phân tử 10 ml/kg/giờ × 1 giờ, rồi xuống thang lại",
+    "Giữ 3 ml/kg/giờ, chờ sáng"
+   ],
+   "answer": 2,
+   "answer_at": 3,
+   "explain": "Ổn định &gt; 6 giờ rồi sốc lại = tái sốc · hematocrit tăng, tĩnh mạch chủ xẹp = còn thoát huyết tương.",
+   "countdown": {
+    "after": 2,
+    "s": 8
+   },
+   "lines": [
+    "Giờ 11: mạch 118, huyết áp 98 trên 82, đổ đầy mao mạch 4 giây. Hematocrit từ 42 lên 48%. Tĩnh mạch chủ dưới 1,4 xăng ti mét, xẹp 60%. Bụng mềm, phân vàng. Tổng dịch đã 72 ml/kg, trong đó cao phân tử 10.",
+    "Xử trí nào hợp lý nhất?",
+    "Quý vị có thể tạm dừng video để suy nghĩ.",
+    "Đáp án: cao phân tử 10 ml/kg/giờ trong một giờ, rồi xuống thang trở lại. Người bệnh đã ổn định 9 giờ rồi sốc lại, đó là tái sốc. Hematocrit tăng và tĩnh mạch chủ xẹp cho biết huyết tương vẫn đang thoát. Con số 72 ml/kg nhắc ta coi chừng quá tải, nhưng người bệnh chưa có dấu hiệu nào của quá tải. Chỉ số khối 29 và vào sốc sớm cũng là hai yếu tố gắn với tái sốc trong nghiên cứu tại Thành phố Hồ Chí Minh. Còn nếu hematocrit lúc này là 33% thì câu trả lời sẽ khác hẳn: tìm chảy máu và truyền hồng cầu lắng."
+   ],
+   "id": "s14"
+  },
+  {
+   "layout": "summary",
+   "rail": "dich",
+   "chapter": "Tổng kết",
+   "title": "Ghi nhớ phần 2",
+   "dense": true,
+   "items": [
+    {
+     "t": "Tính cân nặng hiệu chỉnh khi BMI ≥ 25",
+     "d": "cộng dịch của tuyến trước",
+     "at": 0,
+     "c": "amber"
+    },
+    {
+     "t": "15 ml/kg/giờ × 1 giờ, rồi quay lại đúng giờ",
+     "d": "sốc nặng: 15 ml/kg trong 15 phút",
+     "at": 1,
+     "c": "coral"
+    },
+    {
+     "t": "Ra sốc: 10 → 6 → 3 → 1,5",
+     "d": "xem xét ngưng sau 24 giờ",
+     "at": 2,
+     "c": "teal"
+    },
+    {
+     "t": "Còn sốc: hematocrit chỉ đường",
+     "d": "giảm &gt; 20% → máu · tăng, đứng, giảm ít → cao phân tử",
+     "at": 3,
+     "c": "violet"
+    },
+    {
+     "t": "Bằng chứng so dịch là từ trẻ em",
+     "d": "chưa có thử nghiệm ngẫu nhiên ở người lớn sốc",
+     "at": 4,
+     "c": "blue"
+    }
+   ],
+   "lines": [
+    "Tóm lại phần hai. Tính cân nặng hiệu chỉnh khi chỉ số khối cơ thể từ 25, và cộng dịch của tuyến trước.",
+    "15 ml/kg/giờ trong giờ đầu, rồi quay lại đúng hẹn. Mạch không bắt được thì 15 ml/kg trong 15 phút.",
+    "Ra sốc thì xuống thang 10, 6, 3, 1,5, và xem xét ngưng sau 24 giờ.",
+    "Còn sốc thì hematocrit chỉ đường: giảm trên 20% thì nghĩ tới máu; tăng, đứng yên hoặc giảm ít thì cao phân tử.",
+    "Và nhớ rằng bằng chứng so sánh các loại dịch đến từ trẻ em. Phần ba là lúc khó nhất: đã hai lần cao phân tử mà vẫn sốc. Truyền tiếp, truyền máu, vận mạch, hay dừng? Cảm ơn quý đồng nghiệp đã theo dõi Thư Viện Y Khoa Online."
+   ],
+   "id": "s15"
+  }
+ ]
+}

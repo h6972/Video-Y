@@ -1,0 +1,1122 @@
+{
+ "title": "Sốc sốt xuất huyết Dengue người lớn – Phần 1: Nhận ra sốc khi vừa hết sốt",
+ "theme": "benh-hoc",
+ "tts": "vieneu",
+ "vieneu": {
+  "voice": "Adam"
+ },
+ "voice": "vi-VN-NamMinhNeural",
+ "rate": "-8%",
+ "series": "THƯ VIỆN Y KHOA ONLINE",
+ "subtitle": "Bệnh học Hồi sức cấp cứu",
+ "part": "Sốc Dengue người lớn · Phần 1/4",
+ "source_short": "Nguồn: Bộ Y tế QĐ 3848/2026 · PAHO 2026 · WHO 2025 · nghiên cứu người lớn TP.HCM 2022–2026",
+ "sign": "Thư Viện Y Khoa Online",
+ "lexicon": {
+  "N-acetylcystein": "nờ a xê tin xít tê in",
+  "Ringer lactat": "rinh gơ lắc tát",
+  "Ringer acetat": "rinh gơ a xê tát",
+  "hematocrit": "hê ma tô crít",
+  "Hematocrit": "Hê ma tô crít",
+  "glycocalyx": "gờ li cô ca lích",
+  "fibrinogen": "phi bri nô gen",
+  "µg/kg/phút": "mi crô gam mỗi ký mỗi phút",
+  "NT-proBNP": "nờ tê prô bê en pê",
+  "metformin": "mét pho min",
+  "ml/kg/giờ": "mi li lít mỗi ký mỗi giờ",
+  "Singapore": "xinh ga po",
+  "ferritin": "phe ri tin",
+  "Ferritin": "Phe ri tin",
+  "troponin": "trô pô nin",
+  "catheter": "ca tê tơ",
+  "albumin": "an bu min",
+  "Albumin": "An bu min",
+  "dextran": "đếch tran",
+  "Dextran": "Đếch tran",
+  "gelatin": "giê la tin",
+  "insulin": "in su lin",
+  "heparin": "hê pa rin",
+  "lactate": "lắc tát",
+  "ketamin": "kê ta min",
+  "aspirin": "át pi rin",
+  "X-quang": "ích quang",
+  "Karachi": "ca ra chi",
+  "Réunion": "rê uy ni ông",
+  "Dengue": "đen gi",
+  "Ringer": "rinh gơ",
+  "B-line": "bi lai",
+  "mmol/L": "mi li mon mỗi lít",
+  "statin": "xta tin",
+  "ml/giờ": "mi li lít mỗi giờ",
+  "Lancet": "lan xét",
+  "ng/ml": "na nô gam mỗi mi li lít",
+  "SGLT2": "ét giê eo tê hai",
+  "HELLP": "heo",
+  "µg/ml": "mi crô gam mỗi mi li lít",
+  "ml/kg": "mi li lít mỗi ký",
+  "mg/kg": "mi li gam mỗi ký",
+  "mg/m²": "mi li gam mỗi mét vuông",
+  "cmH₂O": "xăng ti mét nước",
+  "PAHO": "pa hô",
+  "ABCD": "a bê xê đê",
+  "SpO₂": "ét pê ô hai",
+  "DDIS": "đê đê i ét",
+  "g/dL": "gam mỗi đề xi lít",
+  "ECMO": "éc mô",
+  "IVIG": "i vê i giê",
+  "g/kg": "gam mỗi ký",
+  "mmHg": "mi li mét thuỷ ngân",
+  "NS1": "nờ ét một",
+  "HES": "hát e ét",
+  "INR": "i nờ rờ",
+  "AST": "a ét tê",
+  "ALT": "a eo tê",
+  "BMI": "bê em i",
+  "G/L": "gi ga mỗi lít",
+  "U/L": "đơn vị mỗi lít",
+  "g/L": "gam mỗi lít",
+  "LDH": "lờ đê hát",
+  "CRP": "xê rờ pê",
+  "RR": "nguy cơ tương đối",
+  "PT": "pê tê",
+  "ml": "mi li lít",
+  "mg": "mi li gam"
+ },
+ "brand": {
+  "next": "Phần 2: Truyền dịch theo hematocrit"
+ },
+ "rail": [
+  {
+   "k": "cc",
+   "t": "Cơ chế"
+  },
+  {
+   "k": "nd",
+   "t": "Nhận diện sốc"
+  },
+  {
+   "k": "dich",
+   "t": "Truyền dịch"
+  },
+  {
+   "k": "tb",
+   "t": "Khi dịch không đủ"
+  },
+  {
+   "k": "tang",
+   "t": "Suy tạng"
+  },
+  {
+   "k": "cd",
+   "t": "Cơ địa, xuất viện"
+  }
+ ],
+ "scenes": [
+  {
+   "layout": "title",
+   "chapter": "Mở đầu",
+   "kicker": "SỐC DENGUE NGƯỜI LỚN · PHẦN 1/4",
+   "title": "Hết sốt,<br>chưa hết nguy hiểm",
+   "subtitle": "Nhận ra sốc trước khi huyết áp tụt",
+   "badges": [
+    {
+     "t": "Ngày 4–6",
+     "c": "amber",
+     "at": 0
+    },
+    {
+     "t": "Hiệu áp ≤ 20 mmHg",
+     "c": "coral",
+     "at": 1
+    },
+    {
+     "t": "QĐ 3848/2026",
+     "c": "teal",
+     "at": 2
+    }
+   ],
+   "note": "Bộ Y tế QĐ 3848 (08/12/2026) · PAHO 2026 · WHO 2025<br>Phạm vi: người từ đủ 16 tuổi",
+   "note_at": 2,
+   "lines": [
+    "Thưa quý đồng nghiệp. Một người bệnh sốt cao bốn ngày, sáng nay vừa hết sốt. Gia đình mừng, người bệnh xin về. Với bệnh sốt xuất huyết Dengue, đây lại là lúc phải lo nhất.",
+    "Sốc đến khi sốt lui, và nó đến lặng lẽ: huyết áp tâm thu còn 100, người bệnh còn tỉnh, còn nói chuyện. Chỉ có bàn tay lạnh và hiệu áp hẹp lại.",
+    "Loạt bài bốn phần này bám theo quyết định 3848 của Bộ Y tế, ban hành ngày 8 tháng 12 năm 2026, dành cho người từ đủ 16 tuổi, và đặt cạnh hai hướng dẫn quốc tế mới. Phần một trả lời câu hỏi đầu tiên: làm sao nhận ra sốc sớm."
+   ],
+   "id": "s01"
+  },
+  {
+   "layout": "stats",
+   "rail": "cc",
+   "chapter": "Người lớn Việt Nam",
+   "title": "Bức tranh tại Thành phố Hồ Chí Minh, năm 2022",
+   "ref": "Pham, PLoS Negl Trop Dis 2025 · 891 người lớn Dengue nặng, một bệnh viện, hồi cứu",
+   "tiles": [
+    {
+     "tag": "KIỂU HÌNH",
+     "v": 82.7,
+     "dec": 1,
+     "suf": "%",
+     "l": "Có sốc",
+     "d": "737/891 · tuổi trung bình 29",
+     "c": "coral",
+     "at": 0
+    },
+    {
+     "tag": "TÁI SỐC",
+     "v": 33.9,
+     "dec": 1,
+     "suf": "%",
+     "l": "Sốc lại ít nhất một lần",
+     "d": "250/737, trong 24–48 giờ",
+     "c": "amber",
+     "at": 1
+    },
+    {
+     "tag": "TỬ VONG",
+     "v": 1.2,
+     "dec": 1,
+     "suf": "%",
+     "l": "11 ca",
+     "d": "9 ca do nhiễm khuẩn, suy đa tạng muộn",
+     "c": "teal",
+     "at": 2
+    }
+   ],
+   "cols": 3,
+   "note": {
+    "t": "Vào ICU ở nơi khác: tử vong 25% (Réunion, trung vị 63 tuổi) – người bệnh khác nhau, đừng so trực tiếp",
+    "at": 3,
+    "c": "violet"
+   },
+   "lines": [
+    "Đây không còn là bệnh của riêng trẻ em. Trong 891 người lớn bị Dengue nặng nhập một bệnh viện ở Thành phố Hồ Chí Minh năm 2022, gần 83% có sốc, tuổi trung bình chỉ 29.",
+    "Cứ ba người sốc thì một người sốc lại, trong 24 đến 48 giờ. Nghĩa là ra sốc chưa phải là xong.",
+    "Tử vong 1,2%, tức 11 người. Đáng chú ý, 9 trong số đó không chết vì sốc lúc đầu, mà vì nhiễm khuẩn và suy đa tạng, vào ngày nằm viện thứ 18 đến 25.",
+    "Ở đảo Réunion, nhóm nằm hồi sức có trung vị 63 tuổi thì tử vong tới 25%. Hai con số này khác nhau chủ yếu vì người bệnh khác nhau, nên không so trực tiếp để chấm điểm phác đồ."
+   ],
+   "id": "s02"
+  },
+  {
+   "layout": "box",
+   "rail": "cc",
+   "chapter": "Định nghĩa",
+   "title": "Ba định nghĩa phải thuộc",
+   "ref": "QĐ 3848/2026, tr. 13, 23, 27",
+   "box": {
+    "tag": "SỐC SỐT XUẤT HUYẾT DENGUE",
+    "t": "Suy tuần hoàn do <b>thoát huyết tương</b>: vật vã hoặc li bì, lạnh đầu chi, mạch nhanh nhỏ, <b>hiệu áp ≤ 20 mmHg</b> hoặc tụt huyết áp, tiểu ít",
+    "at": 0,
+    "c": "coral",
+    "size": 34
+   },
+   "notes": [
+    {
+     "tag": "SỐC NẶNG Ở NGƯỜI LỚN",
+     "t": "Mạch không bắt được, huyết áp không đo được (M = 0, HA = 0)",
+     "at": 1,
+     "c": "violet"
+    },
+    {
+     "tag": "TÁI SỐC",
+     "t": "Đã ổn định hơn 6 giờ rồi sốc lại",
+     "at": 2,
+     "c": "amber"
+    },
+    {
+     "tag": "HIỆU ÁP",
+     "t": "Tâm thu trừ tâm trương: 100/85 → 15 mmHg",
+     "at": 3,
+     "c": "teal"
+    }
+   ],
+   "lines": [
+    "Sốc sốt xuất huyết Dengue là suy tuần hoàn do thoát huyết tương. Người bệnh vật vã hoặc li bì, lạnh đầu chi, mạch nhanh nhỏ, huyết áp kẹt hoặc tụt, tiểu ít. Huyết áp kẹt nghĩa là hiệu áp từ 20 mmHg trở xuống.",
+    "Sốc nặng ở người lớn, theo quyết định 3848, là khi mạch không bắt được và huyết áp không đo được.",
+    "Tái sốc là khi huyết động đã ổn định hơn 6 giờ rồi sốc trở lại.",
+    "Hiệu áp là phép trừ đơn giản: 100 trên 85 thì hiệu áp 15. Con số 100 làm ta yên tâm, con số 15 mới nói sự thật. Vì vậy hãy viết hiệu áp thành một cột riêng trên phiếu theo dõi."
+   ],
+   "id": "s03"
+  },
+  {
+   "layout": "curve",
+   "rail": "cc",
+   "chapter": "Ba giai đoạn",
+   "title": "Đường sốt đi xuống, hematocrit đi lên",
+   "ref": "QĐ 3848/2026, tr. 12–13, 25, 53 · minh hoạ định tính, không phải số liệu đo",
+   "xl": "Ngày bệnh 1 → 8",
+   "yl": "Mức thay đổi",
+   "curves": [
+    {
+     "pts": [
+      [
+       2,
+       60
+      ],
+      [
+       8,
+       92
+      ],
+      [
+       25,
+       90
+      ],
+      [
+       40,
+       84
+      ],
+      [
+       52,
+       50
+      ],
+      [
+       62,
+       30
+      ],
+      [
+       96,
+       26
+      ]
+     ],
+     "c": "amber",
+     "label": "Nhiệt độ",
+     "at": 0
+    },
+    {
+     "pts": [
+      [
+       2,
+       38
+      ],
+      [
+       25,
+       40
+      ],
+      [
+       42,
+       52
+      ],
+      [
+       56,
+       78
+      ],
+      [
+       66,
+       68
+      ],
+      [
+       75,
+       46
+      ],
+      [
+       82,
+       41
+      ],
+      [
+       96,
+       40
+      ]
+     ],
+     "c": "coral",
+     "label": "",
+     "at": 1
+    },
+    {
+     "pts": [
+      [
+       2,
+       74
+      ],
+      [
+       25,
+       62
+      ],
+      [
+       42,
+       34
+      ],
+      [
+       58,
+       10
+      ],
+      [
+       72,
+       10
+      ],
+      [
+       84,
+       34
+      ],
+      [
+       96,
+       58
+      ]
+     ],
+     "c": "violet",
+     "label": "Tiểu cầu",
+     "at": 1,
+     "dash": true
+    }
+   ],
+   "points": [
+    {
+     "x": 12,
+     "y": 39,
+     "t": "Hematocrit",
+     "c": "coral",
+     "at": 1,
+     "dx": 14,
+     "dy": 42
+    },
+    {
+     "x": 56,
+     "y": 78,
+     "t": "Sốc: thường ngày 4–5",
+     "c": "coral",
+     "at": 1,
+     "dx": 24,
+     "dy": -14
+    }
+   ],
+   "notes": [
+    {
+     "tag": "NGÀY 1–3",
+     "t": "Sốt: lo mất nước",
+     "at": 0,
+     "c": "amber"
+    },
+    {
+     "tag": "NGÀY 3–6",
+     "t": "Nguy hiểm: thoát huyết tương 24–48 giờ",
+     "at": 1,
+     "c": "coral"
+    },
+    {
+     "tag": "TỪ NGÀY 7",
+     "t": "Hồi phục: lo quá tải dịch",
+     "at": 2,
+     "c": "teal"
+    }
+   ],
+   "lines": [
+    "Bệnh có ba giai đoạn. Từ ngày 1 đến ngày 3 là sốt, nguy cơ chính là mất nước.",
+    "Từ ngày 3 đến ngày 6, thường nhất là ngày 4 và 5, là giai đoạn nguy hiểm. Sốt lui dần, trong khi huyết tương thoát ra ngoài mạch suốt 24 đến 48 giờ. Hematocrit tăng, tiểu cầu giảm nhanh. Sốc nằm ở đoạn giao nhau này.",
+    "Từ ngày 7, dịch trở lại lòng mạch. Người bệnh thèm ăn, tiểu nhiều, mạch có thể chậm. Lúc này kẻ thù đổi vai: không còn là thiếu dịch, mà là thừa dịch."
+   ],
+   "id": "s04"
+  },
+  {
+   "layout": "bars",
+   "rail": "cc",
+   "chapter": "Ngày vào sốc",
+   "title": "Người lớn vào sốc ngày nào?",
+   "ref": "Vu, PLoS Negl Trop Dis 2026 · 112 người lớn sốc, TP.HCM",
+   "groups": [
+    {
+     "t": "Ngày 4",
+     "d": "",
+     "at": 0,
+     "c": "amber",
+     "bars": [
+      {
+       "k": "Vào sốc",
+       "v": 13.4,
+       "lab": "13,4%"
+      }
+     ]
+    },
+    {
+     "t": "Ngày 5",
+     "d": "hơn một nửa",
+     "at": 0,
+     "c": "coral",
+     "hl": true,
+     "bars": [
+      {
+       "k": "Vào sốc",
+       "v": 55.4,
+       "lab": "55,4%"
+      }
+     ]
+    },
+    {
+     "t": "Ngày 6",
+     "d": "",
+     "at": 1,
+     "c": "violet",
+     "bars": [
+      {
+       "k": "Vào sốc",
+       "v": 27.7,
+       "lab": "27,7%"
+      }
+     ]
+    }
+   ],
+   "max": 75,
+   "notes": [
+    {
+     "t": "76% có từ 2 dấu hiệu cảnh báo trở lên",
+     "d": "nhóm không sốc: 15%",
+     "at": 2,
+     "c": "teal"
+    },
+    {
+     "t": "Không phải ca nặng nào cũng có dấu hiệu cảnh báo",
+     "d": "WHO 2025",
+     "at": 3,
+     "c": "amber"
+    }
+   ],
+   "notes_w": 400,
+   "lines": [
+    "Số liệu người lớn Việt Nam khớp với khung đó. Trong 112 người lớn vào sốc tại Thành phố Hồ Chí Minh, 13,4% vào sốc ngày 4, và 55,4% vào sốc đúng ngày 5.",
+    "Thêm 27,7% ở ngày 6. Vì vậy câu hỏi đầu tiên ở phòng cấp cứu không phải là sốt bao nhiêu độ, mà là hôm nay ngày thứ mấy, và hết sốt từ lúc nào.",
+    "Dấu hiệu cảnh báo giúp nhiều: 76% người vào sốc có từ hai dấu hiệu trở lên, so với 15% ở nhóm không sốc.",
+    "Nhưng Tổ chức Y tế Thế giới nhắc rằng không phải ca nặng nào cũng có dấu hiệu cảnh báo trước đó. Không có dấu hiệu cảnh báo thì vẫn phải hẹn khám lại."
+   ],
+   "id": "s05"
+  },
+  {
+   "layout": "pathway",
+   "rail": "cc",
+   "chapter": "Cơ chế",
+   "title": "Mạch máu không vỡ, nó bị thấm",
+   "ref": "Ooi, Nat Rev Dis Primers 2026 · Trung, Front Med 2020 · McBride 2022 · vẽ lại, không phải hình gốc",
+   "steps": [
+    {
+     "n": "VIÊM",
+     "t": "Lớp glycocalyx nội mô hỏng",
+     "d": "nhiễm lần hai khác týp: tăng nhiễm, tăng viêm",
+     "at": 0,
+     "c": "violet"
+    },
+    {
+     "n": "THẤM",
+     "t": "Huyết tương thoát ra ngoài",
+     "d": "24–48 giờ · hematocrit tăng",
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "n": "BÙ TRỪ",
+     "t": "Nhịp nhanh, co mạch",
+     "d": "chi lạnh · tâm trương tăng trước",
+     "at": 2,
+     "c": "blue"
+    },
+    {
+     "n": "MẤT BÙ",
+     "t": "Hiệu áp hẹp, rồi mới tụt áp",
+     "d": "sốc kéo dài → chảy máu, suy tạng",
+     "at": 3,
+     "c": "coral"
+    }
+   ],
+   "lines": [
+    "Vì sao huyết áp tâm thu lại đánh lừa ta? Mặt trong mạch máu có một lớp lông mịn gọi là glycocalyx, hàng rào chính giữ huyết tương. Phản ứng viêm làm lớp này hỏng. Ở người nhiễm lần hai với một týp khác, viêm thường mạnh hơn.",
+    "Huyết tương thấm ra khoang ngoài mạch, hồng cầu ở lại. Máu cô đặc, hematocrit tăng.",
+    "Tim đập nhanh, mạch ngoại biên co lại để giữ huyết áp. Sức cản tăng nên huyết áp tâm trương tăng, còn tâm thu tạm giữ được.",
+    "Vì vậy hiệu áp hẹp lại trước, tụt huyết áp đến sau. Chờ tới lúc tụt huyết áp là đã muộn. Sốc càng kéo dài, nguy cơ chảy máu nặng và suy tạng càng cao."
+   ],
+   "id": "s06"
+  },
+  {
+   "layout": "curve",
+   "rail": "cc",
+   "chapter": "Hiệu áp hẹp dần",
+   "title": "Hiệu áp nói trước, huyết áp tâm thu nói sau",
+   "ref": "McBride, BMC Infect Dis 2022 · WHO/TDR 2009, tr. 28 · minh hoạ định tính, không phải số liệu đo",
+   "xl": "Thời gian thoát huyết tương",
+   "yl": "Huyết áp",
+   "curves": [
+    {
+     "pts": [
+      [
+       2,
+       82
+      ],
+      [
+       30,
+       81
+      ],
+      [
+       55,
+       78
+      ],
+      [
+       72,
+       72
+      ],
+      [
+       86,
+       48
+      ],
+      [
+       97,
+       28
+      ]
+     ],
+     "c": "coral",
+     "label": "",
+     "at": 0
+    },
+    {
+     "pts": [
+      [
+       2,
+       44
+      ],
+      [
+       30,
+       50
+      ],
+      [
+       55,
+       59
+      ],
+      [
+       72,
+       62
+      ],
+      [
+       86,
+       38
+      ],
+      [
+       97,
+       14
+      ]
+     ],
+     "c": "blue",
+     "label": "",
+     "at": 0
+    }
+   ],
+   "points": [
+    {
+     "x": 14,
+     "y": 81.6,
+     "t": "Tâm thu",
+     "c": "coral",
+     "at": 0,
+     "dx": 18,
+     "dy": -20
+    },
+    {
+     "x": 14,
+     "y": 46.6,
+     "t": "Tâm trương",
+     "c": "blue",
+     "at": 0,
+     "dx": 18,
+     "dy": 42
+    },
+    {
+     "x": 60,
+     "y": 77,
+     "t": "Hiệu áp ≤ 20: đã sốc",
+     "c": "coral",
+     "at": 1,
+     "dx": -60,
+     "dy": -34
+    },
+    {
+     "x": 90,
+     "y": 40,
+     "t": "Tụt áp: muộn",
+     "c": "violet",
+     "at": 2,
+     "dx": -330,
+     "dy": 90
+    }
+   ],
+   "notes": [
+    {
+     "tag": "ĐÃ SỐC",
+     "t": "110/92 mmHg + chi lạnh",
+     "d": "hiệu áp 18",
+     "at": 1,
+     "c": "coral"
+    },
+    {
+     "tag": "NGƯỜI LỚN",
+     "t": "Hiệu áp ≤ 20 có thể đã là sốc nặng hơn trẻ em",
+     "at": 3,
+     "c": "amber"
+    }
+   ],
+   "lines": [
+    "Hãy nhìn hai đường này. Đường trên là tâm thu, đường dưới là tâm trương. Đây là hình minh hoạ, không phải số liệu đo.",
+    "Trong giai đoạn bù trừ, hai đường tiến lại gần nhau. 110 trên 92 kèm bàn tay lạnh là sốc, dù số đầu trông rất đẹp.",
+    "Khi cả hai đường cùng rơi thì cơ thể đã hết khả năng bù.",
+    "Tài liệu của Tổ chức Y tế Thế giới lưu ý thêm: ở người lớn, hiệu áp từ 20 trở xuống có thể đã là một tình trạng sốc nặng hơn so với trẻ em. Người lớn giữ huyết áp giỏi hơn, nên khi lộ ra thì đã muộn hơn."
+   ],
+   "id": "s07"
+  },
+  {
+   "layout": "compare",
+   "rail": "nd",
+   "chapter": "Dấu hiệu tại giường",
+   "title": "Sáu dấu hiệu, chưa tới hai phút",
+   "ref": "QĐ 3848/2026, tr. 22, 61, 69",
+   "head": [
+    "Dấu hiệu",
+    "Ra sốc hoặc bình thường",
+    "Còn sốc"
+   ],
+   "widths": "1fr 1.4fr 1.4fr",
+   "rows": [
+    {
+     "cells": [
+      "Bàn tay, bàn chân",
+      "Ấm",
+      "Lạnh"
+     ],
+     "at": 0,
+     "c": "coral",
+     "hl": true
+    },
+    {
+     "cells": [
+      "Đổ đầy mao mạch",
+      "≤ 2 giây",
+      "&gt; 3 giây"
+     ],
+     "at": 0,
+     "c": "amber"
+    },
+    {
+     "cells": [
+      "Chỉ số tưới máu (PI)",
+      "&gt; 1,4",
+      "&lt; 0,7 · sốc nặng &lt; 0,5"
+     ],
+     "at": 1,
+     "c": "violet"
+    },
+    {
+     "cells": [
+      "Hiệu áp",
+      "&gt; 20 mmHg",
+      "≤ 20 mmHg"
+     ],
+     "at": 1,
+     "c": "coral"
+    },
+    {
+     "cells": [
+      "Mạch",
+      "Chậm lại, rõ",
+      "Nhanh, nhẹ, khó bắt"
+     ],
+     "at": 2,
+     "c": "blue"
+    },
+    {
+     "cells": [
+      "Nước tiểu",
+      "≥ 0,5 ml/kg/giờ",
+      "Tiểu ít"
+     ],
+     "at": 2,
+     "c": "teal"
+    }
+   ],
+   "lines": [
+    "Tại giường, ta gom sáu dấu hiệu. Bắt đầu bằng bàn tay: ấm hay lạnh. Rồi thời gian đổ đầy mao mạch.",
+    "Chỉ số tưới máu ngoại biên và hiệu áp cho hai con số khách quan. Đổ đầy mao mạch và chỉ số tưới máu là điểm mới của quyết định 3848; bản năm 2023 chỉ đánh giá đáp ứng bằng mạch, huyết áp và hiệu áp.",
+    "Cuối cùng là mạch và nước tiểu. Đừng đòi đủ sáu. Chi lạnh cộng hiệu áp hẹp là đủ để bắt đầu chống sốc. Và chính bộ dấu hiệu này sẽ được dùng lại sau mỗi giờ truyền dịch."
+   ],
+   "id": "s08"
+  },
+  {
+   "layout": "media",
+   "rail": "nd",
+   "chapter": "Đo cho đúng",
+   "title": "Đổ đầy mao mạch: cả khoa đo cùng một cách",
+   "ref": "PAHO 2026, tr. 51 · QĐ 3848/2026, tr. 22, 61, 68–70",
+   "panels": [
+    {
+     "src": "../../media/sepsis/raw/crt_finger.jpg",
+     "ar": 0.593,
+     "at": 0,
+     "cap": "Ép đầu ngón tay",
+     "credit": "Ảnh: Thailand2021 · CC BY-SA 4.0 · Commons"
+    },
+    {
+     "src": "../../media/sxhd/raw/oximeter.jpg",
+     "ar": 1.326,
+     "flex": 1.5,
+     "at": 2,
+     "cap": "Kẹp đo oxy: nhiều máy hiện thêm PI",
+     "credit": "Ảnh: Stefan Bellini · CC0 · Wikimedia Commons"
+    }
+   ],
+   "notes": [
+    {
+     "tag": "CÁCH ĐO",
+     "t": "Lam kính ép mặt lòng đốt xa ngón trỏ, tay ngang tim, 10 giây rồi thả",
+     "at": 0,
+     "c": "teal"
+    },
+    {
+     "tag": "ĐỌC",
+     "t": "≤ 2 giây: đạt · > 3 giây: sốc",
+     "d": "2–3 giây: đo lại sớm, ghép dấu hiệu khác",
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "tag": "CHỈ SỐ TƯỚI MÁU (PI)",
+     "t": "> 1,4 bình thường · ≤ 1,4 cảnh báo · < 0,7 sốc · < 0,5 sốc nặng",
+     "at": 2,
+     "c": "coral"
+    },
+    {
+     "tag": "ĐO PI",
+     "t": "Ngón giữa, tay ngang tim, chờ 30–60 giây, lau sơn móng",
+     "at": 3,
+     "c": "violet"
+    }
+   ],
+   "notes_w": 480,
+   "lines": [
+    "Hai phép đo rẻ tiền cần làm cho đúng. Thời gian đổ đầy mao mạch theo hướng dẫn của Tổ chức Y tế Liên Mỹ: ép lam kính lên mặt lòng đốt xa ngón trỏ, bàn tay ngang tim, giữ 10 giây rồi thả.",
+    "Theo quyết định 3848 của Bộ Y tế, từ 2 giây trở xuống là đạt, trên 3 giây là sốc. Khoảng giữa 2 và 3 giây chưa được phân loại; ta coi là nghi ngờ và đo lại sớm.",
+    "Nếu máy đo oxy có chỉ số tưới máu ngoại biên, trên 1,4 là bình thường, từ 1,4 trở xuống là cảnh báo, dưới 0,7 là sốc, dưới 0,5 là sốc nặng.",
+    "Đo ở ngón giữa, bàn tay ngang tim, chờ 30 đến 60 giây cho sóng mạch đều, và nhớ lau sơn móng tay. Con số này luôn đọc cùng lâm sàng."
+   ],
+   "id": "s09"
+  },
+  {
+   "layout": "media",
+   "rail": "nd",
+   "chapter": "Hình ảnh",
+   "title": "Ban trên da kể chuyện ngày bệnh, không loại trừ sốc",
+   "ref": "QĐ 3848/2026, tr. 12–13 · ảnh Wikimedia Commons",
+   "panels": [
+    {
+     "src": "../../media/sxhd/raw/petechiae.jpg",
+     "ar": 1.355,
+     "at": 0,
+     "cap": "Ban đỏ kèm chấm xuất huyết",
+     "credit": "Ảnh: Thomas EA và cs · CC BY 3.0 · Commons"
+    },
+    {
+     "src": "../../media/sxhd/raw/recovery-rash.jpg",
+     "ar": 1.316,
+     "at": 1,
+     "cap": "Ban hồi phục: các đảo trắng trên nền đỏ",
+     "credit": "Ảnh: Ranjan Premaratna · CC BY-SA 4.0 · Wikimedia Commons"
+    }
+   ],
+   "notes": [
+    {
+     "tag": "XUẤT HUYẾT DA",
+     "t": "Một tiêu chuẩn của Dengue, chưa phải xuất huyết nặng",
+     "at": 0,
+     "c": "coral"
+    },
+    {
+     "tag": "BAN HỒI PHỤC",
+     "t": "Gợi ý đã qua giai đoạn nguy hiểm",
+     "at": 1,
+     "c": "teal"
+    },
+    {
+     "tag": "ĐỪNG DỪNG Ở DA",
+     "t": "Sờ chi, đo hiệu áp trước",
+     "at": 2,
+     "c": "amber"
+    }
+   ],
+   "notes_w": 380,
+   "lines": [
+    "Trước khi nói tới con số, hãy nhìn người bệnh. Bên trái là ban đỏ kèm chấm xuất huyết. Xuất huyết da là một trong các tiêu chuẩn nghĩ tới Dengue, nhưng tự nó chưa phải xuất huyết nặng.",
+    "Bên phải là ban hồi phục, những đảo da trắng trên nền đỏ, gợi ý người bệnh đã qua giai đoạn nguy hiểm.",
+    "Dù vậy, da không cho biết tuần hoàn. Việc đầu tiên vẫn là sờ bàn tay và đo hiệu áp."
+   ],
+   "id": "s10"
+  },
+  {
+   "layout": "cards",
+   "rail": "nd",
+   "chapter": "Người che dấu hiệu",
+   "title": "Bốn người bệnh có thể giấu cơn sốc",
+   "ref": "QĐ 3848/2026, tr. 25, 41, 46 · Vidanapathirana 2024 · Tejo 2024",
+   "cards": [
+    {
+     "tag": "CAO TUỔI",
+     "t": "Sốt nhẹ hoặc không sốt",
+     "d": "nhịp tim có thể không tăng dù tụt huyết áp",
+     "c": "amber",
+     "at": 0
+    },
+    {
+     "tag": "ĐANG UỐNG CHẸN BETA",
+     "t": "Mất nhịp nhanh bù trừ",
+     "d": "sốc lộ ra muộn và nặng hơn",
+     "c": "coral",
+     "at": 1,
+     "hl": true
+    },
+    {
+     "tag": "BỆNH THẬN MẠN",
+     "t": "Huyết áp nền cao, mạch vôi hoá",
+     "d": "tâm thu giữ tới cuối · nước tiểu kém tin cậy",
+     "c": "violet",
+     "at": 2
+    },
+    {
+     "tag": "MẠCH CHẬM",
+     "t": "Chi lạnh: đáng lo",
+     "d": "chi ấm, tiểu nhiều, ngày 6–7: hồi phục",
+     "c": "teal",
+     "at": 3
+    }
+   ],
+   "lines": [
+    "Có bốn nhóm người dễ bị bỏ sót. Người cao tuổi có thể sốt nhẹ hoặc không sốt, và nhịp tim không tăng ngay cả khi tụt huyết áp.",
+    "Người đang uống thuốc chẹn beta mất phản ứng nhịp nhanh. Mạch 84 ở họ không có nghĩa là ổn. Hãy hỏi thuốc đang dùng ngay ở phút đầu.",
+    "Người bệnh thận mạn có huyết áp nền cao và động mạch vôi hoá, nên huyết áp tâm thu giữ được tới giai đoạn cuối của sốc. Nước tiểu ở họ cũng không còn đáng tin.",
+    "Cuối cùng là mạch chậm. Mạch chậm khi chi còn lạnh là dấu hiệu đáng lo. Mạch chậm, rõ, chi ấm, tiểu nhiều, ở ngày 6 hay 7, lại là hồi phục. Cùng một con số, hai ý nghĩa trái ngược."
+   ],
+   "id": "s11"
+  },
+  {
+   "layout": "compare",
+   "rail": "nd",
+   "chapter": "Đọc hematocrit",
+   "title": "Hematocrit giảm: ba câu chuyện khác nhau",
+   "ref": "Tổng hợp từ QĐ 3848/2026, tr. 22–23, 25–26, 28–29, 33–34",
+   "head": [
+    "Hematocrit giảm và…",
+    "Nghĩ tới",
+    "Việc phải làm"
+   ],
+   "widths": "1.4fr 1.3fr 1.4fr",
+   "rows": [
+    {
+     "cells": [
+      "Chi ấm, hiệu áp rộng, tiểu tốt",
+      "Bù dịch đạt hoặc tái hấp thu",
+      "Giảm tốc độ, tính ngưng dịch"
+     ],
+     "at": 1,
+     "c": "teal"
+    },
+    {
+     "cells": [
+      "<b>Vẫn còn sốc</b>",
+      "<b>Chảy máu</b>",
+      "Tìm ổ chảy máu, truyền máu"
+     ],
+     "at": 2,
+     "c": "coral",
+     "hl": true
+    },
+    {
+     "cells": [
+      "Khó thở, tĩnh mạch cổ nổi",
+      "Pha loãng do quá tải",
+      "Ngưng dịch, hỗ trợ hô hấp"
+     ],
+     "at": 3,
+     "c": "violet"
+    }
+   ],
+   "lines": [
+    "Xét nghiệm quan trọng nhất là hematocrit, và nó luôn phải so với một mốc. Không có số trước bệnh thì ở tuổi 15 đến 40, quyết định 3848 lấy nền 43% cho nam và 38% cho nữ.",
+    "Hematocrit tăng thì dễ hiểu: huyết tương đang thoát. Khi nó giảm, có ba câu chuyện. Chi ấm, hiệu áp rộng, tiểu tốt: dịch đã đủ, hoặc dịch đang được tái hấp thu. Giảm tốc độ.",
+    "Hematocrit giảm mà người bệnh vẫn sốc: đó là chảy máu, cho tới khi chứng minh ngược lại.",
+    "Hematocrit giảm kèm khó thở, tĩnh mạch cổ nổi: máu bị pha loãng vì quá tải. Con số giống nhau, xử trí khác hẳn nhau. Đừng bao giờ đọc hematocrit mà chưa sờ bàn tay người bệnh."
+   ],
+   "id": "s12"
+  },
+  {
+   "layout": "gauge",
+   "rail": "nd",
+   "chapter": "Dự báo sốc",
+   "title": "Ai cần theo dõi dày? Ví dụ cộng điểm",
+   "ref": "Vu, PLoS Negl Trop Dis 2026, tr. 7–11 · một trung tâm, chỉ kiểm định nội bộ · người bệnh giả định",
+   "max": 13,
+   "zones": [
+    {
+     "to": 5,
+     "t": "Thấp ≤ 4",
+     "c": "teal"
+    },
+    {
+     "to": 8,
+     "t": "Trung bình 6–7",
+     "c": "amber"
+    },
+    {
+     "to": 13,
+     "t": "Cao ≥ 9",
+     "c": "coral"
+    }
+   ],
+   "parts": [
+    {
+     "t": "Hematocrit tăng ≥ 5% so với hôm trước",
+     "v": 3,
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "t": "Có ≥ 2 dấu hiệu cảnh báo",
+     "v": 6,
+     "at": 2,
+     "c": "coral"
+    }
+   ],
+   "chip_cols": 2,
+   "verdict": "Nhóm cao: tác giả đề xuất theo dõi mỗi 30–60 phút",
+   "verdict_at": 3,
+   "lines": [
+    "Có cách nào biết trước ai sẽ sốc? Nhóm nghiên cứu tại Thành phố Hồ Chí Minh đề xuất thang điểm ba mục: hematocrit tăng từ 5% so với hôm trước được 3 điểm, tiểu cầu giảm từ một nửa trở lên được 4 điểm, có từ hai dấu hiệu cảnh báo được 6 điểm.",
+    "Thử một ca giả định. Hematocrit hôm qua 40, hôm nay 42,5. Tăng 6%, tính theo tỷ lệ, được 3 điểm.",
+    "Người bệnh đau bụng nhiều và nôn liên tục, hai dấu hiệu cảnh báo, thêm 6 điểm. Tiểu cầu giảm chưa tới một nửa nên không cộng.",
+    "Tổng 9 điểm, nhóm nguy cơ cao, theo dõi mỗi 30 đến 60 phút. Thang điểm này mới được kiểm định nội bộ ở một trung tâm. Hãy dùng nó để chọn người cần theo dõi dày, không dùng để cho người bệnh về."
+   ],
+   "id": "s13"
+  },
+  {
+   "layout": "compare",
+   "rail": "nd",
+   "chapter": "Phân biệt",
+   "title": "Sốc Dengue hay sốc nhiễm khuẩn?",
+   "ref": "McBride, PLoS Negl Trop Dis 2024 (135 và 37 ca, TP.HCM) · gợi ý lâm sàng: tổng hợp của người soạn",
+   "head": [
+    "Đặc điểm",
+    "Sốc Dengue",
+    "Sốc nhiễm khuẩn"
+   ],
+   "widths": "1fr 1.4fr 1.4fr",
+   "rows": [
+    {
+     "cells": [
+      "Hematocrit cao nhất",
+      "53%",
+      "38%"
+     ],
+     "at": 0,
+     "c": "coral"
+    },
+    {
+     "cells": [
+      "Huyết áp trung bình thấp nhất",
+      "80 mmHg",
+      "52 mmHg"
+     ],
+     "at": 1,
+     "c": "violet"
+    },
+    {
+     "cells": [
+      "Hiệu áp, bàn tay",
+      "Hẹp, lạnh",
+      "Thường rộng, có thể ấm"
+     ],
+     "at": 2,
+     "c": "amber"
+    },
+    {
+     "cells": [
+      "Tử vong trong cùng đoàn hệ",
+      "4%",
+      "30%"
+     ],
+     "at": 3,
+     "c": "teal"
+    }
+   ],
+   "lines": [
+    "Chẩn đoán phân biệt quan trọng nhất là sốc nhiễm khuẩn. Trong một đoàn hệ người lớn tại Thành phố Hồ Chí Minh, hematocrit cao nhất có trung vị 53% ở sốc Dengue, so với 38% ở sốc nhiễm khuẩn.",
+    "Huyết áp trung bình thấp nhất là 80 so với 52. Nói cách khác, chờ huyết áp trung bình dưới 65 mới gọi là sốc thì sẽ bỏ sót phần lớn sốc Dengue.",
+    "Hiệu áp rộng, bàn tay ấm, bạch cầu cao, hematocrit không tăng thì phải nghĩ tới nhiễm khuẩn. Hai bệnh cũng có thể đi cùng nhau, ta sẽ bàn ở phần bốn.",
+    "Tử vong là 4% so với 30%. Sốc Dengue được nhận ra sớm thì phần lớn cứu được. Thêm một bẫy: xét nghiệm nhanh NS1 âm tính không loại trừ Dengue, vì ở người nhiễm lần hai độ nhạy chỉ khoảng 60%."
+   ],
+   "id": "s14"
+  },
+  {
+   "layout": "quiz",
+   "rail": "nd",
+   "chapter": "Tình huống",
+   "title": "Tình huống: huyết áp 100/85",
+   "ref": "Ca giả định · áp dụng QĐ 3848/2026, tr. 13, 22, 69",
+   "case": "Nữ 26 tuổi, 158 cm, 72,4 kg. Ngày 5, hết sốt từ sáng. Mạch 112, huyết áp 100/85 mmHg, bàn tay lạnh, đổ đầy mao mạch 4 giây, PI 0,6. Hematocrit 50%, tiểu cầu 22 G/L, lactate 3,6 mmol/L.",
+   "case_at": 0,
+   "q": "Nhận định nào đúng?",
+   "q_at": 1,
+   "options": [
+    "Dengue có dấu hiệu cảnh báo, chưa sốc",
+    "Đã sốc: hiệu áp 15, chi lạnh, PI 0,6",
+    "Chờ huyết áp tâm thu dưới 90",
+    "Truyền tiểu cầu trước"
+   ],
+   "answer": 1,
+   "answer_at": 3,
+   "explain": "Hematocrit 50% so với nền 38%: tăng 32%, thoát huyết tương nhiều.",
+   "countdown": {
+    "after": 2,
+    "s": 8
+   },
+   "lines": [
+    "Tình huống. Một phụ nữ 26 tuổi, cao 158 xăng ti mét, nặng 72,4 ký, ngày thứ 5 của bệnh, hết sốt từ sáng. Mạch 112, huyết áp 100 trên 85, bàn tay lạnh, đổ đầy mao mạch 4 giây, chỉ số tưới máu 0,6. Hematocrit 50%, tiểu cầu 22 G/L, lactate 3,6.",
+    "Nhận định nào đúng?",
+    "Quý vị có thể tạm dừng video để suy nghĩ.",
+    "Đáp án: người bệnh đã sốc. Hiệu áp chỉ 15, bàn tay lạnh, đổ đầy mao mạch 4 giây, chỉ số tưới máu dưới 0,7. Hematocrit 50% so với nền 38% của nữ là tăng 32%, huyết tương đã thoát rất nhiều. Huyết áp tâm thu 100 chỉ là lớp vỏ. Tiểu cầu 22 mà không chảy máu thì chưa phải việc của giờ đầu. Việc cần làm ngay là chống sốc bằng dịch, và truyền bao nhiêu cho người nặng 72 ký này là câu chuyện của phần hai."
+   ],
+   "id": "s15"
+  },
+  {
+   "layout": "summary",
+   "rail": "nd",
+   "chapter": "Tổng kết",
+   "title": "Ghi nhớ phần 1",
+   "dense": true,
+   "items": [
+    {
+     "t": "Hỏi ngày bệnh và giờ hết sốt",
+     "d": "sốc thường vào ngày 4–6",
+     "at": 0,
+     "c": "amber"
+    },
+    {
+     "t": "Ghi hiệu áp thành một cột riêng",
+     "d": "≤ 20 mmHg kèm chi lạnh là sốc",
+     "at": 1,
+     "c": "coral"
+    },
+    {
+     "t": "Sờ tay, đổ đầy mao mạch, PI",
+     "d": "&gt; 3 giây hoặc &lt; 0,7: sốc",
+     "at": 2,
+     "c": "teal"
+    },
+    {
+     "t": "Hematocrit giảm mà còn sốc: chảy máu",
+     "d": "luôn đọc cùng lâm sàng",
+     "at": 3,
+     "c": "violet"
+    },
+    {
+     "t": "Cao tuổi, chẹn beta, thận mạn",
+     "d": "sốc bị che, hạ ngưỡng nghi ngờ",
+     "at": 4,
+     "c": "blue"
+    }
+   ],
+   "lines": [
+    "Tóm lại phần một. Hỏi ngày bệnh và giờ hết sốt. Người lớn thường vào sốc ngày 4 đến ngày 6.",
+    "Tính hiệu áp ở mọi lần đo. Từ 20 mmHg trở xuống kèm bàn tay lạnh là sốc, bất kể huyết áp tâm thu.",
+    "Sờ tay, đo đổ đầy mao mạch và chỉ số tưới máu ngoại biên.",
+    "Hematocrit giảm mà vẫn sốc thì nghĩ tới chảy máu.",
+    "Và hạ ngưỡng nghi ngờ ở người cao tuổi, người dùng chẹn beta, người bệnh thận mạn. Phần hai, ta bước vào giờ đầu tiên: truyền gì, bao nhiêu, và khi nào đổi sang cao phân tử. Cảm ơn quý đồng nghiệp đã theo dõi Thư Viện Y Khoa Online."
+   ],
+   "id": "s16"
+  }
+ ]
+}

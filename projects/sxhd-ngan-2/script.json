@@ -1,0 +1,137 @@
+{
+ "title": "Sốc sốt xuất huyết Dengue người lớn – video ngắn 2",
+ "theme": "benh-hoc",
+ "tts": "vieneu",
+ "vieneu": {
+  "voice": "Mỹ Duyên",
+  "tempo": 1.15
+ },
+ "voice": "vi-VN-NamMinhNeural",
+ "rate": "-8%",
+ "series": "THƯ VIỆN Y KHOA ONLINE",
+ "subtitle": "Bệnh học Hồi sức cấp cứu",
+ "part": "Sốc Dengue người lớn · Video ngắn",
+ "source_short": "Nguồn: Bộ Y tế QĐ 3848/2026 · PAHO 2026 · WHO 2025 · nghiên cứu người lớn TP.HCM 2022–2026",
+ "sign": "Thư Viện Y Khoa Online",
+ "lexicon": {
+  "N-acetylcystein": "nờ a xê tin xít tê in",
+  "Ringer lactat": "rinh gơ lắc tát",
+  "Ringer acetat": "rinh gơ a xê tát",
+  "hematocrit": "hê ma tô crít",
+  "Hematocrit": "Hê ma tô crít",
+  "glycocalyx": "gờ li cô ca lích",
+  "fibrinogen": "phi bri nô gen",
+  "µg/kg/phút": "mi crô gam mỗi ký mỗi phút",
+  "NT-proBNP": "nờ tê prô bê en pê",
+  "metformin": "mét pho min",
+  "ml/kg/giờ": "mi li lít mỗi ký mỗi giờ",
+  "Singapore": "xinh ga po",
+  "ferritin": "phe ri tin",
+  "Ferritin": "Phe ri tin",
+  "troponin": "trô pô nin",
+  "catheter": "ca tê tơ",
+  "albumin": "an bu min",
+  "Albumin": "An bu min",
+  "dextran": "đếch tran",
+  "Dextran": "Đếch tran",
+  "gelatin": "giê la tin",
+  "insulin": "in su lin",
+  "heparin": "hê pa rin",
+  "lactate": "lắc tát",
+  "ketamin": "kê ta min",
+  "aspirin": "át pi rin",
+  "X-quang": "ích quang",
+  "Karachi": "ca ra chi",
+  "Réunion": "rê uy ni ông",
+  "Dengue": "đen gi",
+  "Ringer": "rinh gơ",
+  "B-line": "bi lai",
+  "mmol/L": "mi li mon mỗi lít",
+  "statin": "xta tin",
+  "ml/giờ": "mi li lít mỗi giờ",
+  "Lancet": "lan xét",
+  "ng/ml": "na nô gam mỗi mi li lít",
+  "SGLT2": "ét giê eo tê hai",
+  "HELLP": "heo",
+  "µg/ml": "mi crô gam mỗi mi li lít",
+  "ml/kg": "mi li lít mỗi ký",
+  "mg/kg": "mi li gam mỗi ký",
+  "mg/m²": "mi li gam mỗi mét vuông",
+  "cmH₂O": "xăng ti mét nước",
+  "PAHO": "pa hô",
+  "ABCD": "a bê xê đê",
+  "SpO₂": "ét pê ô hai",
+  "DDIS": "đê đê i ét",
+  "g/dL": "gam mỗi đề xi lít",
+  "ECMO": "éc mô",
+  "IVIG": "i vê i giê",
+  "g/kg": "gam mỗi ký",
+  "mmHg": "mi li mét thuỷ ngân",
+  "NS1": "nờ ét một",
+  "HES": "hát e ét",
+  "INR": "i nờ rờ",
+  "AST": "a ét tê",
+  "ALT": "a eo tê",
+  "BMI": "bê em i",
+  "G/L": "gi ga mỗi lít",
+  "U/L": "đơn vị mỗi lít",
+  "g/L": "gam mỗi lít",
+  "LDH": "lờ đê hát",
+  "CRP": "xê rờ pê",
+  "RR": "nguy cơ tương đối",
+  "PT": "pê tê",
+  "ml": "mi li lít",
+  "mg": "mi li gam"
+ },
+ "brand": {
+  "intro": false,
+  "outro_s": 3.5,
+  "next": "Trọn bài giảng: link ở bio · bình luận ghim"
+ },
+ "format": "vertical",
+ "scenes": [
+  {
+   "layout": "hook",
+   "kicker": "SỐC DENGUE",
+   "hook": "Hematocrit<br>giảm rồi:<br>mừng chưa?",
+   "sub": "46% xuống 33%",
+   "c": "amber",
+   "lines": [
+    "Đang chống sốc Dengue, hematocrit giảm từ 46 xuống 33%. Tin mừng hay tin xấu?"
+   ],
+   "id": "s01"
+  },
+  {
+   "layout": "list",
+   "chapter": "Ba nghĩa",
+   "title": "Hct giảm có 3 nghĩa",
+   "ref": "Tổng hợp từ QĐ 3848/2026, tr. 22, 25–29, 33–34",
+   "items": [
+    {
+     "t": "Chi ấm, tiểu tốt",
+     "d": "đủ dịch: giảm tốc độ, tính ngưng",
+     "at": 0,
+     "c": "teal"
+    },
+    {
+     "t": "Vẫn còn sốc",
+     "d": "chảy máu: tìm ổ, truyền máu",
+     "at": 1,
+     "c": "coral"
+    },
+    {
+     "t": "Khó thở, tĩnh mạch cổ nổi",
+     "d": "quá tải: ngưng dịch, hỗ trợ hô hấp",
+     "at": 2,
+     "c": "blue"
+    }
+   ],
+   "lines": [
+    "Tuỳ người bệnh. Nếu chi ấm, tiểu tốt, thì đúng là tin mừng: dịch đã đủ, hãy giảm tốc độ.",
+    "Nếu vẫn còn sốc thì ngược lại, phải nghĩ tới chảy máu. Hỏi phân đen, hỏi ra máu âm đạo, siêu âm bụng, và chuẩn bị máu.",
+    "Còn nếu khó thở, tĩnh mạch cổ nổi, thì máu đang bị pha loãng vì thừa dịch. Ngưng dịch. Cùng một con số, ba cách xử trí khác nhau, nên đừng bao giờ đọc hematocrit một mình. Xem trọn bài giảng ở link trong bio nhé!"
+   ],
+   "id": "s02"
+  }
+ ]
+}

@@ -1,0 +1,143 @@
+{
+ "title": "Sốc sốt xuất huyết Dengue người lớn – video ngắn 1",
+ "theme": "benh-hoc",
+ "tts": "vieneu",
+ "vieneu": {
+  "voice": "Mỹ Duyên",
+  "tempo": 1.15
+ },
+ "voice": "vi-VN-NamMinhNeural",
+ "rate": "-8%",
+ "series": "THƯ VIỆN Y KHOA ONLINE",
+ "subtitle": "Bệnh học Hồi sức cấp cứu",
+ "part": "Sốc Dengue người lớn · Video ngắn",
+ "source_short": "Nguồn: Bộ Y tế QĐ 3848/2026 · PAHO 2026 · WHO 2025 · nghiên cứu người lớn TP.HCM 2022–2026",
+ "sign": "Thư Viện Y Khoa Online",
+ "lexicon": {
+  "N-acetylcystein": "nờ a xê tin xít tê in",
+  "Ringer lactat": "rinh gơ lắc tát",
+  "Ringer acetat": "rinh gơ a xê tát",
+  "hematocrit": "hê ma tô crít",
+  "Hematocrit": "Hê ma tô crít",
+  "glycocalyx": "gờ li cô ca lích",
+  "fibrinogen": "phi bri nô gen",
+  "µg/kg/phút": "mi crô gam mỗi ký mỗi phút",
+  "NT-proBNP": "nờ tê prô bê en pê",
+  "metformin": "mét pho min",
+  "ml/kg/giờ": "mi li lít mỗi ký mỗi giờ",
+  "Singapore": "xinh ga po",
+  "ferritin": "phe ri tin",
+  "Ferritin": "Phe ri tin",
+  "troponin": "trô pô nin",
+  "catheter": "ca tê tơ",
+  "albumin": "an bu min",
+  "Albumin": "An bu min",
+  "dextran": "đếch tran",
+  "Dextran": "Đếch tran",
+  "gelatin": "giê la tin",
+  "insulin": "in su lin",
+  "heparin": "hê pa rin",
+  "lactate": "lắc tát",
+  "ketamin": "kê ta min",
+  "aspirin": "át pi rin",
+  "X-quang": "ích quang",
+  "Karachi": "ca ra chi",
+  "Réunion": "rê uy ni ông",
+  "Dengue": "đen gi",
+  "Ringer": "rinh gơ",
+  "B-line": "bi lai",
+  "mmol/L": "mi li mon mỗi lít",
+  "statin": "xta tin",
+  "ml/giờ": "mi li lít mỗi giờ",
+  "Lancet": "lan xét",
+  "ng/ml": "na nô gam mỗi mi li lít",
+  "SGLT2": "ét giê eo tê hai",
+  "HELLP": "heo",
+  "µg/ml": "mi crô gam mỗi mi li lít",
+  "ml/kg": "mi li lít mỗi ký",
+  "mg/kg": "mi li gam mỗi ký",
+  "mg/m²": "mi li gam mỗi mét vuông",
+  "cmH₂O": "xăng ti mét nước",
+  "PAHO": "pa hô",
+  "ABCD": "a bê xê đê",
+  "SpO₂": "ét pê ô hai",
+  "DDIS": "đê đê i ét",
+  "g/dL": "gam mỗi đề xi lít",
+  "ECMO": "éc mô",
+  "IVIG": "i vê i giê",
+  "g/kg": "gam mỗi ký",
+  "mmHg": "mi li mét thuỷ ngân",
+  "NS1": "nờ ét một",
+  "HES": "hát e ét",
+  "INR": "i nờ rờ",
+  "AST": "a ét tê",
+  "ALT": "a eo tê",
+  "BMI": "bê em i",
+  "G/L": "gi ga mỗi lít",
+  "U/L": "đơn vị mỗi lít",
+  "g/L": "gam mỗi lít",
+  "LDH": "lờ đê hát",
+  "CRP": "xê rờ pê",
+  "RR": "nguy cơ tương đối",
+  "PT": "pê tê",
+  "ml": "mi li lít",
+  "mg": "mi li gam"
+ },
+ "brand": {
+  "intro": false,
+  "outro_s": 3.5,
+  "next": "Trọn bài giảng: link ở bio · bình luận ghim"
+ },
+ "format": "vertical",
+ "scenes": [
+  {
+   "layout": "hook",
+   "kicker": "SỐT XUẤT HUYẾT DENGUE",
+   "hook": "Huyết áp<br>110/92:<br>bình thường?",
+   "sub": "Ngày 5, vừa hết sốt",
+   "c": "coral",
+   "lines": [
+    "Sốt xuất huyết ngày thứ 5, vừa hết sốt. Huyết áp 110 trên 92. Bạn có yên tâm không?"
+   ],
+   "id": "s01"
+  },
+  {
+   "layout": "box",
+   "chapter": "Hiệu áp",
+   "title": "Lấy 110 trừ 92",
+   "ref": "QĐ 3848/2026, tiêu chuẩn sốc Dengue",
+   "box": {
+    "tag": "HIỆU ÁP",
+    "t": "110 − 92 = <b>18 mmHg</b><br>≤ 20 là huyết áp kẹt",
+    "at": 0,
+    "c": "coral",
+    "size": 56
+   },
+   "notes": [
+    {
+     "tag": "NẮM BÀN TAY",
+     "t": "Lạnh, ẩm?",
+     "at": 1,
+     "c": "amber"
+    },
+    {
+     "tag": "ÉP ĐẦU NGÓN TAY",
+     "t": "Hồng lại sau &gt; 2 giây?",
+     "at": 1,
+     "c": "violet"
+    },
+    {
+     "tag": "BẮT MẠCH",
+     "t": "Nhanh, nhẹ?",
+     "at": 1,
+     "c": "blue"
+    }
+   ],
+   "lines": [
+    "Lấy 110 trừ 92, còn 18. Hiệu áp từ 20 mmHg trở xuống là huyết áp kẹt.",
+    "Giờ nắm bàn tay người bệnh. Lạnh, ẩm, ép đầu ngón tay hơn 2 giây mới hồng lại, mạch nhanh nhẹ: đó là sốc Dengue, dù huyết áp tâm thu còn 110. Đừng chờ tụt huyết áp mới xử trí. Nhưng nếu bàn tay ấm, mạch chậm rõ, tiểu nhiều, thì có thể người bệnh đang hồi phục. Xem trọn bài giảng ở link trong bio nhé!"
+   ],
+   "id": "s02"
+  }
+ ]
+}
